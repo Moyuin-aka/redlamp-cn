@@ -263,7 +263,7 @@ struct HealToolPanel: View {
                 Text(String(localized: "Everything", table: "Develop", bundle: RedlampLocalization.bundle)).tag(String?.none)
                 Divider()
                 ForEach(model.thingsToFind, id: \.self) { thing in
-                    Text(thing.capitalized).tag(String?.some(thing))
+                    Text(FoundThingText.display(thing).capitalized).tag(String?.some(thing))
                 }
             }
             .labelsHidden()

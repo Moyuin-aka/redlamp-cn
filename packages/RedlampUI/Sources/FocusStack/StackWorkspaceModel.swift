@@ -87,7 +87,7 @@ public final class StackWorkspaceModel: Identifiable {
             strategy = document.strategy
             strokes = document.retouch ?? []
         } catch {
-            errorMessage = error.localizedDescription
+            errorMessage = localizedEditingError(error)
         }
     }
 
@@ -150,7 +150,7 @@ public final class StackWorkspaceModel: Identifiable {
             depthMap = Self.depthMap(preview.depth)
             merged = settings
         } catch {
-            errorMessage = error.localizedDescription
+            errorMessage = localizedEditingError(error)
         }
     }
 

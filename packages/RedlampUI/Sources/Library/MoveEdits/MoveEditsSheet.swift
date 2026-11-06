@@ -20,9 +20,9 @@ final class MoveEditsSheetController: NSViewController {
     private let what = MoveEditsSheetController.note("")
     private let status = NSTextField(wrappingLabelWithString: "")
     private let progress = NSProgressIndicator()
-    private let showSetAside = NSButton(title: "Show Set-Aside Edits", target: nil, action: nil)
-    private let cancel = NSButton(title: "Cancel", target: nil, action: nil)
-    private let move = NSButton(title: "Move", target: nil, action: nil)
+    private let showSetAside = NSButton(title: String(localized: "Show Set-Aside Edits", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+    private let cancel = NSButton(title: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+    private let move = NSButton(title: String(localized: "Move", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
     /// When the sheet went up, after the command that asked for it, and whether the index's numbers were in it then,
     /// for the regression suite.
     private(set) var shown: ContinuousClock.Instant?
@@ -59,7 +59,7 @@ final class MoveEditsSheetController: NSViewController {
         )
         sheet.isReleasedWhenClosed = false
         kept = sheet
-        sheet.title = "Move Edits and Metadata"
+        sheet.title = String(localized: "Move Edits and Metadata", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         sheet.contentViewController = controller
         sheet.setContentSize(controller.view.fittingSize)
         editor.isModalDialogOpen = true
@@ -75,8 +75,8 @@ final class MoveEditsSheetController: NSViewController {
         kept.setAccessibilityIdentifier("moveEdits.kept")
         goingTo.setAccessibilityIdentifier("moveEdits.destination")
         let grid = NSGridView(views: [
-            [Self.label("Kept Now:"), kept],
-            [Self.label("Moving To:"), goingTo],
+            [Self.label(String(localized: "Kept Now:", table: "LibraryUI", bundle: RedlampLocalization.bundle)), kept],
+            [Self.label(String(localized: "Moving To:", table: "LibraryUI", bundle: RedlampLocalization.bundle)), goingTo],
         ])
         grid.rowSpacing = 6
         grid.columnSpacing = 8
@@ -191,7 +191,7 @@ final class MoveEditsSheetController: NSViewController {
             progress.isHidden = !model.isMoving
             progress.doubleValue = 0
         }
-        let title = model.isOver ? "Close" : "Cancel"
+        let title = model.isOver ? String(localized: "Close", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         if cancel.title != title {
             cancel.title = title
         }

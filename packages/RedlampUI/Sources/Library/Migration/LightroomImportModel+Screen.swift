@@ -67,6 +67,7 @@ struct LightroomImportTracking {
         var catalog = ""
         var report: LightroomReport?
         var problem: String?
+        var displayProblem: String?
         var canUndo = false
         var canImport = false
         /// While the folders are added: photos indexed of those the catalog has there, and in each folder, by path.
@@ -427,7 +428,7 @@ struct LightroomImportTracking {
             canUndo: facts.canUndo, canImport: facts.canImport,
         )
         if [.reading, .review, .undone].contains(phase) {
-            screen.problem = facts.problem
+            screen.problem = facts.displayProblem ?? facts.problem
         }
         if let report = facts.report {
             screen.review = LightroomImportScreen.Review(
@@ -666,6 +667,7 @@ extension LightroomImportModel {
         facts.catalog = catalogURL?.deletingPathExtension().lastPathComponent ?? ""
         facts.report = report
         facts.problem = problem
+        facts.displayProblem = displayProblem
         facts.canUndo = canUndo
         facts.canImport = canImport
         facts.indexed = indexed

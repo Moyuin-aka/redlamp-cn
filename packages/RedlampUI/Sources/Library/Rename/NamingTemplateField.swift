@@ -106,21 +106,21 @@ final class NamingTemplateField: NSObject, NSTextFieldDelegate {
     /// Lists the presets again: after one is saved or deleted.
     func reloadPresets() {
         listed = builtIn + (store?.saved ?? []).map {
-            Preset(title: $0.name, template: $0.template, options: $0.options, saved: $0.id)
+            Preset(title: $0.localizedName, template: $0.template, options: $0.options, saved: $0.id)
         }
         let menu = NSMenu()
         for (index, preset) in listed.enumerated() {
             if index == builtIn.count, index > 0 {
                 menu.addItem(.separator())
             }
-            menu.addItem(Self.item(preset.title, tag: index))
+            menu.addItem(Self.item(preset.saved == nil ? RedlampLocalization.libraryTitle(preset.title) : preset.title, tag: index))
         }
         menu.addItem(.separator())
-        menu.addItem(Self.item("Custom", tag: Self.custom))
+        menu.addItem(Self.item(String(localized: "Custom", table: "LibraryUI", bundle: RedlampLocalization.bundle), tag: Self.custom))
         if store != nil {
             menu.addItem(.separator())
-            menu.addItem(Self.item("Save as Preset…", tag: Self.saveItem))
-            menu.addItem(Self.item("Delete Preset", tag: Self.deleteItem))
+            menu.addItem(Self.item(String(localized: "Save as Preset…", table: "LibraryUI", bundle: RedlampLocalization.bundle), tag: Self.saveItem))
+            menu.addItem(Self.item(String(localized: "Delete Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle), tag: Self.deleteItem))
         }
         presets.menu = menu
         presets.autoenablesItems = false
@@ -178,13 +178,13 @@ final class NamingTemplateField: NSObject, NSTextFieldDelegate {
             return askName(named)
         }
         let alert = NSAlert()
-        alert.messageText = "Save the Template as a Preset"
-        alert.informativeText = "The preset keeps the template and its options."
+        alert.messageText = String(localized: "Save the Template as a Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        alert.informativeText = String(localized: "The preset keeps the template and its options.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         let name = NSTextField(frame: NSRect(x: 0, y: 0, width: 240, height: 24))
-        name.placeholderString = "Preset Name"
+        name.placeholderString = String(localized: "Preset Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         alert.accessoryView = name
-        alert.addButton(withTitle: "Save")
-        alert.addButton(withTitle: "Cancel")
+        alert.addButton(withTitle: String(localized: "Save", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        alert.addButton(withTitle: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         alert.window.initialFirstResponder = name
         let answer: @MainActor (NSApplication.ModalResponse) -> Void = { response in
             named(response == .alertFirstButtonReturn ? name.stringValue : nil)
@@ -207,22 +207,22 @@ final class NamingTemplateField: NSObject, NSTextFieldDelegate {
     /// Each token in its group, then the modifiers: the item puts the token's example in, which shows its values.
     private func tokenMenu() -> NSMenu {
         let menu = NSMenu()
-        menu.addItem(NSMenuItem(title: "Insert Token", action: nil, keyEquivalent: ""))
+        menu.addItem(NSMenuItem(title: String(localized: "Insert Token", table: "LibraryUI", bundle: RedlampLocalization.bundle), action: nil, keyEquivalent: ""))
         for category in NamingField.Category.allCases {
             let submenu = NSMenu(title: Self.title(of: category))
             for field in NamingField.allCases where field.category == category {
                 submenu.addItem(insertItem(Self.title(of: field), field.example))
                 if field == .text {
-                    submenu.addItem(insertItem("Shoot Name", "{text:shoot}"))
+                    submenu.addItem(insertItem(String(localized: "Shoot Name", table: "LibraryUI", bundle: RedlampLocalization.bundle), "{text:shoot}"))
                 }
             }
             let item = NSMenuItem(title: submenu.title, action: nil, keyEquivalent: "")
             item.submenu = submenu
             menu.addItem(item)
         }
-        let modifiers = NSMenu(title: "Modifiers")
+        let modifiers = NSMenu(title: String(localized: "Modifiers", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         for (title, text) in Self.modifiers {
-            modifiers.addItem(insertItem(title, text))
+            modifiers.addItem(insertItem(RedlampLocalization.libraryTitle(title), text))
         }
         menu.addItem(.separator())
         let item = NSMenuItem(title: modifiers.title, action: nil, keyEquivalent: "")
@@ -297,12 +297,12 @@ final class NamingTemplateField: NSObject, NSTextFieldDelegate {
 
     static func title(of category: NamingField.Category) -> String {
         switch category {
-        case .dates: "Dates"
-        case .camera: "Camera"
-        case .metadata: "Metadata"
-        case .file: "File"
-        case .numbers: "Numbers"
-        case .text: "Text"
+        case .dates: String(localized: "Dates", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .camera: String(localized: "Camera", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .metadata: String(localized: "Metadata", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .file: String(localized: "File", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .numbers: String(localized: "Numbers", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .text: String(localized: "Text", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 
@@ -320,54 +320,54 @@ final class NamingTemplateField: NSObject, NSTextFieldDelegate {
 
     private static func photoTitle(of field: NamingField) -> String {
         switch field {
-        case .date: "Date Taken"
-        case .modified: "Date Modified"
-        case .now: "Today"
-        case .camera: "Camera"
-        case .make: "Make"
-        case .model: "Model"
-        case .lens: "Lens"
-        case .iso: "ISO"
-        case .aperture: "Aperture"
-        case .shutter: "Shutter Speed"
-        case .focal: "Focal Length"
-        case .width: "Width"
-        case .height: "Height"
+        case .date: String(localized: "Date Taken", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .modified: String(localized: "Date Modified", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .now: String(localized: "Today", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .camera: String(localized: "Camera", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .make: String(localized: "Make", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .model: String(localized: "Model", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .lens: String(localized: "Lens", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .iso: String(localized: "ISO", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .aperture: String(localized: "Aperture", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .shutter: String(localized: "Shutter Speed", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .focal: String(localized: "Focal Length", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .width: String(localized: "Width", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .height: String(localized: "Height", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         default: ""
         }
     }
 
     private static func metadataTitle(of field: NamingField) -> String {
         switch field {
-        case .title: "Title"
-        case .caption: "Caption"
-        case .creator: "Creator"
-        case .copyright: "Copyright"
-        case .city: "City"
-        case .state: "State / Province"
-        case .country: "Country"
-        case .sublocation: "Sublocation"
-        case .keywords: "Keywords"
-        case .rating: "Rating"
-        case .label: "Label"
-        case .flag: "Flag"
-        case .album: "Apple Photos Album"
+        case .title: String(localized: "Title", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .caption: String(localized: "Caption", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .creator: String(localized: "Creator", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .copyright: String(localized: "Copyright", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .city: String(localized: "City", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .state: String(localized: "State / Province", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .country: String(localized: "Country", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .sublocation: String(localized: "Sublocation", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .keywords: String(localized: "Keywords", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .rating: String(localized: "Rating", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .label: String(localized: "Label", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .flag: String(localized: "Flag", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .album: String(localized: "Apple Photos Album", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         default: ""
         }
     }
 
     private static func fileTitle(of field: NamingField) -> String {
         switch field {
-        case .name: "File Name"
-        case .original: "Original File Name"
-        case .number: "Original Number Suffix"
-        case .ext: "Extension"
-        case .folder: "Folder Name"
-        case .version: "Version Name"
-        case .sequence: "Sequence"
-        case .total: "Total"
-        case .counter: "Counter"
-        case .text: "Custom Text"
+        case .name: String(localized: "File Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .original: String(localized: "Original File Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .number: String(localized: "Original Number Suffix", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .ext: String(localized: "Extension", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .folder: String(localized: "Folder Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .version: String(localized: "Version Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .sequence: String(localized: "Sequence", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .total: String(localized: "Total", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .counter: String(localized: "Counter", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .text: String(localized: "Custom Text", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         default: ""
         }
     }

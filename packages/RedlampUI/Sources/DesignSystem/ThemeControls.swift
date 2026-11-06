@@ -24,7 +24,7 @@ public struct ThemeControls: View {
             .pickerStyle(.segmented)
             .help(String(localized: "Dark or light half of the theme", table: "Design", bundle: DesignLocalization.bundle))
             VStack(alignment: .leading, spacing: 2) {
-                Text(String(localized: "Tint", table: "Design", bundle: DesignLocalization.bundle)).font(.callout)
+                Text(String(localized: "Tint", table: "Settings", bundle: RedlampLocalization.bundle)).font(.callout)
                 TintSlider(tint: $theme.tint)
             }
             if let transparency {

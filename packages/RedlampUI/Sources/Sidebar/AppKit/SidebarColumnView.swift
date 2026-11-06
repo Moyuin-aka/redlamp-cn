@@ -81,7 +81,8 @@ extension PanelSectionView {
                     menu.addItem(.separator())
                 }
                 for folder in hidden {
-                    menu.addItem(NSMenuItem(title: "Show “\(folder)”") {
+                    let title = model.recipes.builtInFolders(in: panel).contains(folder) ? auxiliaryText(folder) : folder
+                    menu.addItem(NSMenuItem(title: String(localized: "Show “\(title)”", table: "Develop", bundle: RedlampLocalization.bundle)) {
                         model.recipes.setHidden(folder, in: panel, false)
                     })
                 }

@@ -130,6 +130,23 @@ public enum BenchVerdict: String, Codable, Sendable, Hashable, Comparable, CaseI
 
 /// One check's result.
 public struct BenchCheck: Codable, Sendable, Hashable {
+    /// UI-only wording metadata; canonical reports encode only the original fields.
+    public struct Presentation: Sendable, Hashable {
+        public var key: String
+        public var template: String
+        public var arguments: [String]
+
+        public init(key: String, template: String, arguments: [String] = []) {
+            self.key = key
+            self.template = template
+            self.arguments = arguments
+        }
+
+        public var canonicalText: String {
+            arguments.isEmpty ? template : String(format: template, arguments: arguments.map { $0 as CVarArg })
+        }
+    }
+
     /// Such as "decode.black" or "preview.cast" (see `docs/camera-bench.md`).
     public var id: String
     /// Changes whenever the check's measurements or thresholds change.
@@ -141,10 +158,15 @@ public struct BenchCheck: Codable, Sendable, Hashable {
     public var summary: String
     /// A tracker row that already covers what was found, such as "CAM-12".
     public var tracker: String?
+    public var presentation: Presentation? = nil
+
+    private enum CodingKeys: String, CodingKey {
+        case id, version, verdict, measurements, summary, tracker
+    }
 
     public init(
         id: String, version: Int, verdict: BenchVerdict, measurements: [String: Double] = [:], summary: String,
-        tracker: String? = nil,
+        tracker: String? = nil, presentation: Presentation? = nil,
     ) {
         self.id = id
         self.version = version
@@ -152,7 +174,23 @@ public struct BenchCheck: Codable, Sendable, Hashable {
         self.measurements = measurements
         self.summary = summary
         self.tracker = tracker
+        self.presentation = presentation
     }
+
+    public static func == (lhs: Self, rhs: Self) -> Bool {
+        lhs.id == rhs.id && lhs.version == rhs.version && lhs.verdict == rhs.verdict
+            && lhs.measurements == rhs.measurements && lhs.summary == rhs.summary && lhs.tracker == rhs.tracker
+    }
+
+    public func hash(into hasher: inout Hasher) {
+        hasher.combine(id)
+        hasher.combine(version)
+        hasher.combine(verdict)
+        hasher.combine(measurements)
+        hasher.combine(summary)
+        hasher.combine(tracker)
+    }
+
 }
 
 /// The conditions the evidence checklist asks each camera mode to be tested in (DEC-28).

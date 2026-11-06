@@ -60,12 +60,12 @@ struct ShortcutsSheet: View {
 /// Zooming, panning and sizing brushes in the tools that draw over the photo (UX-15).
 private struct ToolGesturesGroup: View {
     private static let hints: [PaletteHint] = [
-        PaletteHint(String(localized: "Zoom around the pointer, in any tool", table: "Shell", bundle: RedlampLocalization.bundle), ["Scroll"]),
-        PaletteHint(String(localized: "Move the photo while a tool is active", table: "Shell", bundle: RedlampLocalization.bundle), ["Space", "Drag"]),
+        PaletteHint(String(localized: "Zoom around the pointer, in any tool", table: "Shell", bundle: RedlampLocalization.bundle), [String(localized: "Scroll", table: "Shell", bundle: RedlampLocalization.bundle)]),
+        PaletteHint(String(localized: "Move the photo while a tool is active", table: "Shell", bundle: RedlampLocalization.bundle), [String(localized: "Space", table: "Shell", bundle: RedlampLocalization.bundle), String(localized: "Drag", table: "Shell", bundle: RedlampLocalization.bundle)]),
         PaletteHint(String(localized: "Brush size, in any brush tool", table: "Shell", bundle: RedlampLocalization.bundle), ["[", "]"]),
         PaletteHint(String(localized: "Brush feather", table: "Shell", bundle: RedlampLocalization.bundle), ["⇧", "[", "]"]),
-        PaletteHint(String(localized: "Brush size from the pointer", table: "Shell", bundle: RedlampLocalization.bundle), ["⌘", "Scroll"]),
-        PaletteHint(String(localized: "Brush feather from the pointer", table: "Shell", bundle: RedlampLocalization.bundle), ["⌘", "⇧", "Scroll"]),
+        PaletteHint(String(localized: "Brush size from the pointer", table: "Shell", bundle: RedlampLocalization.bundle), ["⌘", String(localized: "Scroll", table: "Shell", bundle: RedlampLocalization.bundle)]),
+        PaletteHint(String(localized: "Brush feather from the pointer", table: "Shell", bundle: RedlampLocalization.bundle), ["⌘", "⇧", String(localized: "Scroll", table: "Shell", bundle: RedlampLocalization.bundle)]),
     ]
 
     var body: some View {

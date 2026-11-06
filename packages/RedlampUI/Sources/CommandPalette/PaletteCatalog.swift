@@ -260,7 +260,7 @@ enum PaletteCatalog {
         }
         if page == .recipes {
             return editor.recipes.sections.map { section in
-                PaletteSection(title: section.name, items: section.recipes.map(recipeItem))
+                PaletteSection(title: localizedRecipeSectionName(section.name, recipes: section.recipes), items: section.recipes.map(recipeItem))
             }
         }
         if page == .baseLook {
@@ -268,7 +268,7 @@ enum PaletteCatalog {
             var listed: Set<String> = []
             func sections(_ folder: LookFolder) -> [PaletteSection] {
                 let items = folder.entries.filter { listed.insert($0.look.id).inserted }.map(baseLookItem)
-                return (items.isEmpty ? [] : [PaletteSection(title: folder.name, items: items)])
+                return (items.isEmpty ? [] : [PaletteSection(title: folder.localizedName, items: items)])
                     + folder.subfolders.flatMap(sections)
             }
             return BaseLookFolders.folders(editor).flatMap(sections)
@@ -296,7 +296,7 @@ enum PaletteCatalog {
                 PaletteItem(
                     kind: .treatment(treatment), title: treatment == .color ? String(localized: "Color", table: "Palette", bundle: RedlampLocalization.bundle) : String(localized: "Black & White", table: "Palette", bundle: RedlampLocalization.bundle),
                     context: String(localized: "Treatment", table: "Palette", bundle: RedlampLocalization.bundle), symbol: treatment == .color ? "paintpalette" : "circle.lefthalf.filled",
-                    keywords: treatment == .color ? ["colour"] : ["b&w", "bw", "monochrome", "mono", "grayscale"],
+                    keywords: treatment == .color ? ["Color", "colour"] : ["Black & White", "black and white", "b&w", "bw", "monochrome", "mono", "grayscale"],
                 )
             }
         case .baseLook:
@@ -325,8 +325,8 @@ enum PaletteCatalog {
         case .filterPresets:
             return (editor.libraryFilters?.presets ?? []).map { preset in
                 PaletteItem(
-                    kind: .filterPreset(preset.id), title: preset.name, context: String(localized: "Filter Preset", table: "Palette", bundle: RedlampLocalization.bundle),
-                    symbol: "line.3.horizontal.decrease.circle", keywords: ["filter", "preset", "library"],
+                    kind: .filterPreset(preset.id), title: preset.localizedName, context: String(localized: "Filter Preset", table: "Palette", bundle: RedlampLocalization.bundle),
+                    symbol: "line.3.horizontal.decrease.circle", keywords: [preset.name, "filter", "preset", "library"],
                 )
             }
         case .history:
@@ -335,6 +335,7 @@ enum PaletteCatalog {
                     kind: .historyStep(index), title: editor.history[index].localizedName,
                     context: index == editor.historyIndex ? String(localized: "Current", table: "Palette", bundle: RedlampLocalization.bundle) : String(localized: "Step \(index + 1)", table: "Palette", bundle: RedlampLocalization.bundle),
                     symbol: index == editor.historyIndex ? "smallcircle.filled.circle" : "circle",
+                    keywords: [editor.history[index].name],
                 )
             }
         }
@@ -342,8 +343,8 @@ enum PaletteCatalog {
 
     private static func baseLookItem(_ entry: LookEntry) -> PaletteItem {
         PaletteItem(
-            kind: .baseLook(entry.look.id), title: entry.name, context: String(localized: "Base Look", table: "Palette", bundle: RedlampLocalization.bundle), symbol: "camera.filters",
-            keywords: ["base look", "profile", entry.folder.lowercased()],
+            kind: .baseLook(entry.look.id), title: entry.localizedName, context: String(localized: "Base Look", table: "Palette", bundle: RedlampLocalization.bundle), symbol: "camera.filters",
+            keywords: [entry.name, "base look", "profile", entry.folder.lowercased()],
         )
     }
 
@@ -416,8 +417,8 @@ enum PaletteCatalog {
 
     private static func recipeItem(_ recipe: Recipe) -> PaletteItem {
         PaletteItem(
-            kind: .recipe(recipe.id), title: recipe.name, context: String(localized: "Recipe · \(recipe.group)", table: "Palette", bundle: RedlampLocalization.bundle), symbol: "wand.and.stars",
-            keywords: ["recipe", "preset", recipe.group] + recipe.tags,
+            kind: .recipe(recipe.id), title: recipe.localizedName, context: String(localized: "Recipe · \(localizedRecipeSectionName(recipe.group, recipes: [recipe]))", table: "Palette", bundle: RedlampLocalization.bundle), symbol: "wand.and.stars",
+            keywords: [recipe.name, "recipe", "preset", recipe.group] + recipe.tags,
         )
     }
 }

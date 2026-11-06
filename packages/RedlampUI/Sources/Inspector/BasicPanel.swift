@@ -118,8 +118,7 @@ struct BaseLookMenu: View {
         .controlSize(.small)
         .accessibilityIdentifier("baseLook.menu")
         .help(
-            String(localized: "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks ", table: "Develop", bundle: RedlampLocalization.bundle)
-                + "panel, with search.",
+            String(localized: "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks panel, with search.", table: "Develop", bundle: RedlampLocalization.bundle),
         )
         .popover(isPresented: $browsing, arrowEdge: .leading) {
             BaseLookBrowser()
@@ -156,7 +155,7 @@ struct BaseLookMenu: View {
             }
         }
         ForEach(sections.filter { section in !creative.contains { $0.name == section.name } }, id: \.name) { section in
-            Section(section.name) {
+            Section(localizedCameraProfileSectionName(section.name, looks: section.looks)) {
                 ForEach(section.looks) { look in profileButton(look, current: current) }
             }
         }
@@ -181,7 +180,7 @@ struct BaseLookMenu: View {
                 Text(look.reference.localizedName)
             }
         }
-        .help(look.summary)
+        .help(look.localizedSummary)
     }
 }
 

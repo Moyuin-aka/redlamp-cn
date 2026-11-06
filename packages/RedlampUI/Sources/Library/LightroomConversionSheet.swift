@@ -13,32 +13,34 @@ struct LightroomConversionSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text("Convert Lightroom Edits").font(.headline)
+            Text(String(localized: "Convert Lightroom Edits", table: "LibraryUI", bundle: RedlampLocalization.bundle)).font(.headline)
             switch conversion.stage {
             case .reading:
-                ProgressView("Reading the Lightroom edits of \(conversion.subject)…")
+                ProgressView("Reading the Lightroom edits of \(conversion.localizedSubject)…")
                 buttons { cancel }
             case let .report(scan):
                 report(scan)
             case .converting:
                 let progress = model.settingsSync.progress
                 ProgressView(value: Double(progress?.done ?? 0), total: Double(max(progress?.total ?? 1, 1))) {
-                    Text("Converting…")
+                    Text(String(localized: "Converting…", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                 }
                 buttons {
-                    Button("Stop") { model.settingsSync.cancel() }
+                    Button(String(localized: "Stop", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.settingsSync.cancel() }
                 }
             case let .done(converted, report):
-                Text("\(converted) photo\(converted == 1 ? "’s" : "s’") Lightroom edit converted.")
+                Text(converted == 1
+                    ? String(localized: "1 photo’s Lightroom edit converted.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                    : String(localized: "\(converted) photos’ Lightroom edit converted.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                     .automationIdentifier("lightroomEdits.done")
                 if let report {
                     Text(report).foregroundStyle(.secondary).fixedSize(horizontal: false, vertical: true)
                 }
                 buttons {
-                    Button("Undo") { model.undoLightroomConversion() }
+                    Button(String(localized: "Undo", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.undoLightroomConversion() }
                         .disabled(!model.settingsSync.canUndo)
                         .automationIdentifier("lightroomEdits.undo")
-                    Button("Done") { model.closeLightroomConversion() }
+                    Button(String(localized: "Done", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.closeLightroomConversion() }
                         .keyboardShortcut(.defaultAction)
                         .automationIdentifier("lightroomEdits.close")
                 }
@@ -51,7 +53,7 @@ struct LightroomConversionSheet: View {
     }
 
     private var cancel: some View {
-        Button("Cancel", role: .cancel) { model.closeLightroomConversion() }
+        Button(String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle), role: .cancel) { model.closeLightroomConversion() }
             .keyboardShortcut(.cancelAction)
             .automationIdentifier("lightroomEdits.cancel")
     }
@@ -59,12 +61,12 @@ struct LightroomConversionSheet: View {
     @ViewBuilder
     private func report(_ scan: LightroomXMPScan) -> some View {
         if scan.found == 0 {
-            Text("None of \(conversion.subject) has a Lightroom edit in its XMP.")
+            Text(String(localized: "None of \(conversion.localizedSubject) has a Lightroom edit in its XMP.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                 .foregroundStyle(.secondary)
         } else {
             ScrollView {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("Of \(conversion.subject):").foregroundStyle(.secondary)
+                    Text(String(localized: "Of \(conversion.localizedSubject):", table: "LibraryUI", bundle: RedlampLocalization.bundle)).foregroundStyle(.secondary)
                     ForEach(Array(scan.lines.enumerated()), id: \.offset) { _, line in
                         Text(line).font(.system(size: 12)).fixedSize(horizontal: false, vertical: true)
                     }
@@ -74,7 +76,7 @@ struct LightroomConversionSheet: View {
                     if !scan.edited.isEmpty {
                         names("Already edited in Redlamp", scan.edited)
                     }
-                    Text("Nothing of Lightroom’s is written: the photos and their XMP stay as they are.")
+                    Text(String(localized: "Nothing of Lightroom’s is written: the photos and their XMP stay as they are.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                         .font(.system(size: 11)).foregroundStyle(.secondary)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -100,7 +102,7 @@ struct LightroomConversionSheet: View {
                     Text(photo.lastPathComponent).font(.system(size: 11)).foregroundStyle(.secondary)
                 }
                 if photos.count > 200 {
-                    Text("and \(photos.count - 200) more").font(.system(size: 11)).foregroundStyle(.secondary)
+                    Text(String(localized: "and \(photos.count - 200) more", table: "LibraryUI", bundle: RedlampLocalization.bundle)).font(.system(size: 11)).foregroundStyle(.secondary)
                 }
             }
             .frame(maxWidth: .infinity, alignment: .leading)

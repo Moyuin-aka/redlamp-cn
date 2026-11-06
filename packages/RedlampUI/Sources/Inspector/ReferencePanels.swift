@@ -161,7 +161,7 @@ enum LensPanelText {
         guard applies else {
             return String(localized: "Edits made before process \(String(describing: lens.process)) render without this lens correction", table: "Develop", bundle: RedlampLocalization.bundle)
         }
-        let folder = (lens.profileFolder ?? .redlamp).name
+        let folder = (lens.profileFolder ?? .redlamp).localizedName
         let correction: String
         switch (lens.source, lens.profileName) {
         case let (.profile, name?):
@@ -169,7 +169,7 @@ enum LensPanelText {
         case (.profile, nil):
             correction = String(localized: "Distortion and vignetting corrections from a lens profile in \(folder).", table: "Develop", bundle: RedlampLocalization.bundle)
         default:
-            correction = String(localized: "Distortion and vignetting corrections from the \(lens.source.name) file itself.", table: "Develop", bundle: RedlampLocalization.bundle)
+            correction = String(localized: "Distortion and vignetting corrections from the \(lens.source.localizedName) file itself.", table: "Develop", bundle: RedlampLocalization.bundle)
         }
         let fringes = lens.correctsColorFringes ? String(localized: " Colour fringe correction is included.", table: "Develop", bundle: RedlampLocalization.bundle) : ""
         return correction + fringes + madeOn(lens)
@@ -180,8 +180,8 @@ enum LensPanelText {
         guard let lens, lens.source == .profile, let name = lens.profileName else { return nil }
         let folder = lens.profileFolder ?? .redlamp
         return Note(
-            text: folder == .redlamp ? String(localized: "Profile: \(name)", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Profile: \(name) (\(folder.shortName))", table: "Develop", bundle: RedlampLocalization.bundle),
-            help: String(localized: "The lens profile in \(folder.name) for \(name).", table: "Develop", bundle: RedlampLocalization.bundle) + madeOn(lens)
+            text: folder == .redlamp ? String(localized: "Profile: \(name)", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Profile: \(name) (\(folder.localizedShortName))", table: "Develop", bundle: RedlampLocalization.bundle),
+            help: String(localized: "The lens profile in \(folder.localizedName) for \(name).", table: "Develop", bundle: RedlampLocalization.bundle) + madeOn(lens)
         )
     }
 
@@ -195,7 +195,7 @@ enum LensPanelText {
             let lensName = lens.profileName ?? String(localized: "its lens", table: "Develop", bundle: RedlampLocalization.bundle)
             replacement = String(localized: " The lens profile for \(lensName) is used instead.", table: "Develop", bundle: RedlampLocalization.bundle)
         case let lens?:
-            replacement = String(localized: " The lens correction carried by the \(lens.source.name) file is used instead.", table: "Develop", bundle: RedlampLocalization.bundle)
+            replacement = String(localized: " The lens correction carried by the \(lens.source.localizedName) file is used instead.", table: "Develop", bundle: RedlampLocalization.bundle)
         }
         return Note(
             text: onMac ? String(localized: "Profile can't be used: \(name)", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Profile not on this Mac: \(name)", table: "Develop", bundle: RedlampLocalization.bundle),

@@ -37,6 +37,19 @@ struct LocalizationResourceTests {
         #expect(!result.contains("%%"))
     }
 
+    @Test func `orientation and treatment words have distinct photographic meanings`() throws {
+        let zh = try localizedBundle(RedlampLocalization.bundle, language: "zh-Hans")
+        let en = try localizedBundle(RedlampLocalization.bundle, language: "en")
+        #expect(zh.localizedString(forKey: "Landscape", value: nil, table: "Develop") == "风景")
+        #expect(zh.localizedString(forKey: "border.orientation.landscape", value: nil, table: "Develop") == "横向")
+        #expect(en.localizedString(forKey: "border.orientation.landscape", value: nil, table: "Develop") == "Landscape")
+        #expect(zh.localizedString(forKey: "treatment.color", value: nil, table: "Develop") == "彩色")
+        #expect(en.localizedString(forKey: "treatment.color", value: nil, table: "Develop") == "Color")
+        #expect(zh.localizedString(forKey: "Tint", value: nil, table: "Settings") == "着色强度")
+        let design = try localizedBundle(DesignLocalization.bundle, language: "zh-Hans")
+        #expect(design.localizedString(forKey: "Tint", value: nil, table: "Design") == "色调")
+    }
+
     private func localizedBundle(_ owner: Bundle, language: String) throws -> Bundle {
         let path = try #require(owner.path(forResource: language, ofType: "lproj"))
         return try #require(Bundle(path: path))

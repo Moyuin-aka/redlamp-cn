@@ -54,7 +54,7 @@ struct ModelsSettings: View {
         HStack(alignment: .firstTextBaseline) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(model.name)
-                Text(model.purpose).font(.caption).foregroundStyle(.secondary)
+                Text(model.localizedPurpose).font(.caption).foregroundStyle(.secondary)
                 if let licence = model.licence {
                     HStack(spacing: 4) {
                         Text(String(localized: "Licence: \(licence)", table: "Settings", bundle: RedlampLocalization.bundle))
@@ -72,10 +72,10 @@ struct ModelsSettings: View {
                     Text(model.decision.map { String(localized: "Awaiting licence review (\($0)).", table: "Settings", bundle: RedlampLocalization.bundle) } ?? String(localized: "Awaiting licence review.", table: "Settings", bundle: RedlampLocalization.bundle))
                         .font(.caption).foregroundStyle(.orange)
                 }
-                if let note = model.memoryNote, model.state != .ready {
+                if let note = model.localizedMemoryNote, model.state != .ready {
                     Text(note).font(.caption).foregroundStyle(.secondary)
                 }
-                if let note = model.untestedNote {
+                if let note = model.localizedUntestedNote {
                     Text(note).font(.caption).foregroundStyle(.orange)
                 }
             }

@@ -41,7 +41,7 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
     /// The height of the line `text` saying what an empty section holds, wrapped to `width`, as its label lays out
     /// its lines: a label shorter than that leaves its last line out.
     static func placeholderHeight(_ text: String, width: CGFloat) -> CGFloat {
-        placeholderMeasure.stringValue = developText(text)
+        placeholderMeasure.stringValue = placeholderText(text)
         // A label draws its text inset by `labelPadding` on each side.
         let bounds = CGRect(
             x: 0, y: 0, width: max(width, 1) + Layout.labelPadding * 2, height: .greatestFiniteMagnitude,
@@ -50,6 +50,11 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
     }
 
     /// A label set up as those lines' labels are, to measure them.
+    private static func placeholderText(_ canonical: String) -> String {
+        let known = ["No snapshots", "No matching Base Looks", "No matching recipes", "Looks and film stocks are in Base Looks"]
+        return known.contains(canonical) ? developText(canonical) : canonical
+    }
+
     private static let placeholderMeasure: NSTextField = {
         let label = NSTextField(labelWithString: "")
         stylePlaceholder(label)
@@ -124,7 +129,7 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
         var symbol: String?
         switch node.kind {
         case let .group(name, count, panel):
-            label.stringValue = name
+            label.stringValue = node.displayTitle ?? name
             label.textColor = Palette.secondaryLabel.nsColor
             setAccessibilityIdentifier("\(panel.rawValue).folder.\(name)")
             showChevron()
@@ -170,7 +175,7 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
                 showLookIcon(image)
             }
             if showsFolder {
-                let folder = NSTextField(labelWithString: entry.folder)
+                let folder = NSTextField(labelWithString: entry.localizedFolder)
                 folder.font = Typography.caption.nsFont
                 folder.textColor = Palette.tertiaryLabel.nsColor
                 trailing = folder
@@ -182,13 +187,12 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
         case let .recipeAmount(title, amount):
             label.isHidden = true
             let row = SliderRowView(Self.recipeAmount(model, amount: amount), identifier: "recipes.amount")
-            row.toolTip = String(localized: "Strength of “\(String(describing: title))”. 0 leaves the photo as it was; 200 goes twice as far. ", table: "Develop", bundle: RedlampLocalization.bundle)
-                + "Double-click to reset."
+            row.toolTip = String(localized: "Strength of “\(title)”. 0 leaves the photo as it was; 200 goes twice as far. Double-click to reset.", table: "Develop", bundle: RedlampLocalization.bundle)
             row.setAccessibilityLabel(String(localized: "Recipe Amount", table: "Develop", bundle: RedlampLocalization.bundle))
             amountRow = row
             addSubview(row)
         case let .placeholder(text):
-            label.stringValue = developText(text)
+            label.stringValue = Self.placeholderText(text)
             if look == .sourceList {
                 Self.stylePlaceholder(label)
                 wraps = true
@@ -487,7 +491,7 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
             menu.addItem(NSMenuItem(title: String(localized: "Delete Snapshot", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in model.deleteSnapshot(snapshot) })
         case let .recipe(recipe):
             let favorite = model.recipes.isFavorite(recipe)
-            menu.addItem(NSMenuItem(title: favorite ? "Remove from Favorites" : "Add to Favorites") { [model] in
+            menu.addItem(NSMenuItem(title: favorite ? String(localized: "Remove from Favorites", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Add to Favorites", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in
                 model.recipes.setFavorite(recipe, !favorite)
             })
             if let item = Self.baseLookOnlyItem(recipe, model: model) {
@@ -511,7 +515,7 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
             }
         case let .look(entry, _, _):
             let favorite = model.recipes.isFavorite(id: entry.favoriteID)
-            menu.addItem(NSMenuItem(title: favorite ? "Remove from Favorites" : "Add to Favorites") { [model] in
+            menu.addItem(NSMenuItem(title: favorite ? String(localized: "Remove from Favorites", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Add to Favorites", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in
                 model.recipes.setFavorite(id: entry.favoriteID, !favorite)
             })
             if let item = Self.withoutFilmEffectsItem(entry, model: model) {
@@ -530,7 +534,7 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
                 })
             }
         case let .group(name, _, panel):
-            return Self.groupMenu(name, in: panel, model: model)
+            return Self.groupMenu(name, in: panel, model: model, displayName: node.displayTitle)
         case let .folder(row):
             return Self.folderMenu(row, model: model, anchor: self)
         case let .source(row):
@@ -547,14 +551,14 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
 
     /// A folder's menu in Base Looks or Recipes: Film Stocks' Open Film Looks, then Hide for a built-in
     /// folder (UX-55). Nil for a folder with neither, such as Favorites or one of your lists.
-    static func groupMenu(_ name: String, in panel: RecipePanel, model: EditorModel) -> NSMenu? {
+    static func groupMenu(_ name: String, in panel: RecipePanel, model: EditorModel, displayName: String? = nil) -> NSMenu? {
         let menu = panel == .baseLooks && name == FilmLookCatalog.group ? filmStocksMenu(model: model) : NSMenu()
         if model.recipes.builtInFolders(in: panel).contains(name),
            !model.recipes.hiddenFolders(in: panel).contains(name) {
             if !menu.items.isEmpty {
                 menu.addItem(.separator())
             }
-            menu.addItem(NSMenuItem(title: "Hide “\(name)”") { [model] in
+            menu.addItem(NSMenuItem(title: String(localized: "Hide “\(displayName ?? name)”", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in
                 model.recipes.setHidden(name, in: panel, true)
             })
         }
@@ -681,7 +685,7 @@ extension SidebarCellView {
             showChevron()
             showIcon("clock")
             let count = session.steps.count
-            let steps = NSTextField(labelWithString: String(localized: "\(String(count)) steps", table: "Develop", bundle: RedlampLocalization.bundle))
+            let steps = NSTextField(labelWithString: count == 1 ? String(localized: "1 step", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "\(String(count)) steps", table: "Develop", bundle: RedlampLocalization.bundle))
             steps.font = Typography.caption.nsFont
             steps.textColor = Palette.tertiaryLabel.nsColor
             trailing = steps

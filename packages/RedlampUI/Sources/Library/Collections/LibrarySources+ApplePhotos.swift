@@ -106,10 +106,10 @@ public enum ApplePhotosRemoval {
         }
         guard let window = EditorWindowController.frontWindow, window.attachedSheet == nil else { return false }
         let alert = NSAlert()
-        alert.messageText = "Remove “\(album.title)” from the library?"
+        alert.messageText = String(localized: "Remove “\(album.title)” from the library?", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         alert.informativeText = message(album, photos: photos)
-        alert.addButton(withTitle: "Remove from Library").setAccessibilityIdentifier("apple-photos.remove")
-        alert.addButton(withTitle: "Cancel")
+        alert.addButton(withTitle: String(localized: "Remove from Library", table: "LibraryUI", bundle: RedlampLocalization.bundle)).setAccessibilityIdentifier("apple-photos.remove")
+        alert.addButton(withTitle: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         model.isModalDialogOpen = true
         defer { model.isModalDialogOpen = false }
         return await alert.beginSheetModal(for: window) == .alertFirstButtonReturn
@@ -118,21 +118,15 @@ public enum ApplePhotosRemoval {
     /// What the question says becomes of `album` and its `photos` photos: they leave the lists, but for those another
     /// album kept holds (`ApplePhotosIndexer.stopKeeping(_:)`).
     static func message(_ album: ApplePhotosCollection, photos: Int?) -> String {
-        let again = "until Add Albums from Apple Photos… chooses"
-        let held = "but for those another album you've kept holds"
-        let leaving = switch (album.kind, photos) {
+        switch (album.kind, photos) {
         case (.folder, _):
-            "The albums kept in it leave Redlamp's lists \(again) them again, and their photos with them, \(held). "
-                + "Their edits stay on this Mac."
+            String(localized: "The albums kept in it leave Redlamp's lists until Add Albums from Apple Photos… chooses them again, and their photos with them, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case (_, 1?):
-            "Its photo leaves Redlamp's lists \(again) the album again, unless another album you've kept holds it. Its "
-                + "edits stay on this Mac."
+            String(localized: "Its photo leaves Redlamp's lists until Add Albums from Apple Photos… chooses the album again, unless another album you've kept holds it. Its edits stay on this Mac. Apple Photos isn't changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case let (_, count?) where count > 1:
-            "Its \(count.formatted()) photos leave Redlamp's lists \(again) it again, \(held). Their edits stay on "
-                + "this Mac."
+            String(localized: "Its \(count.formatted()) photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         default:
-            "Its photos leave Redlamp's lists \(again) it again, \(held). Their edits stay on this Mac."
+            String(localized: "Its photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
-        return leaving + " Apple Photos isn't changed."
     }
 }

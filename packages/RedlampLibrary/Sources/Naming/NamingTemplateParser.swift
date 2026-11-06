@@ -57,7 +57,7 @@ struct NamingTemplateParser {
         } catch {
             let lower = min(error.range.lowerBound, characters.count)
             throw NamingTemplateError(
-                range: lower ..< max(lower, min(error.range.upperBound, characters.count)), message: error.message,
+                range: lower ..< max(lower, min(error.range.upperBound, characters.count)), message: error.message, presentation: error.presentation,
             )
         }
     }
@@ -116,7 +116,7 @@ struct NamingTemplateParser {
         let checkToken = { (name: String, range: Range<Int>) throws(NamingTemplateError) in
             guard let found = NamingField(name: name) else {
                 let names = NamingField.allCases.map(\.rawValue) + NamingField.aliases.keys.sorted()
-                throw Self.failure(range, "\(name) isn't a token" + Self.suggestion(for: name, among: names))
+                throw Self.failure(range, Message("\(name) isn't a token", suggestion: Self.suggestedName(for: name, among: names)))
             }
             field = found
         }
@@ -138,7 +138,7 @@ struct NamingTemplateParser {
             let checkModifier = { (name: String, range: Range<Int>) throws(NamingTemplateError) in
                 guard NamingModifier.names.contains(name.lowercased()) else {
                     throw Self.failure(
-                        range, "\(name) isn't a modifier" + Self.suggestion(for: name, among: NamingModifier.names),
+                        range, Message("\(name) isn't a modifier", suggestion: Self.suggestedName(for: name, among: NamingModifier.names)),
                     )
                 }
             }
@@ -274,7 +274,7 @@ extension NamingTemplateParser {
     /// `call`'s values, once each is checked for `field`.
     private static func arguments(_ call: Call, for field: NamingField) throws(NamingTemplateError) -> [String] {
         let values = call.values
-        func most(_ count: Int, _ what: String) throws(NamingTemplateError) {
+        func most(_ count: Int, _ what: Message) throws(NamingTemplateError) {
             guard values.count > count else { return }
             throw failure(values[count].range.lowerBound - 1 ..< values[values.count - 1].range.upperBound, what)
         }
@@ -286,14 +286,13 @@ extension NamingTemplateParser {
                     _ = try NamingDateFormat(parsing: format.text)
                 } catch {
                     let at = format.textStart + error.offset
-                    throw failure(at ..< at + error.length, error.message)
+                    throw failure(at ..< at + error.length, Message(error.message, presentation: error.presentation))
                 }
             }
             if values.count > 1, NamingZone(parsing: values[1].text) == nil {
                 throw failure(
                     values[1].range,
-                    "\(values[1].text) isn't a zone: write camera, local, utc, an offset such as +05:30, "
-                        + "or a zone such as Europe/Lisbon",
+                    "\(values[1].text) isn't a zone: write camera, local, utc, an offset such as +05:30, or a zone such as Europe/Lisbon",
                 )
             }
         case .name, .original:
@@ -353,14 +352,14 @@ extension NamingTemplateParser {
         }
     }
 
-    private static func rangeMessage(_ text: String) -> String {
+    private static func rangeMessage(_ text: String) -> Message {
         "\(text) isn't a range: write 5..8, 5.., ..3 or -4.., counting from 1 at the start or from -1 at the end"
     }
 
     private static func modifier(_ call: Call) throws(NamingTemplateError) -> NamingModifier {
         let values = call.values
         let name = call.name.lowercased()
-        func count(_ allowed: ClosedRange<Int>, _ usage: String) throws(NamingTemplateError) {
+        func count(_ allowed: ClosedRange<Int>, _ usage: Message) throws(NamingTemplateError) {
             guard !allowed.contains(values.count) else { return }
             throw failure(call.range, usage)
         }
@@ -407,20 +406,24 @@ extension NamingTemplateParser {
         }
     }
 
-    private static func failure(_ range: Range<Int>, _ message: String) -> NamingTemplateError {
+    private static func failure(_ range: Range<Int>, _ message: Message) -> NamingTemplateError {
         NamingTemplateError(
             range: max(range.lowerBound, 0) ..< max(range.lowerBound, range.upperBound, 0),
-            message: message,
+            message: message.text, presentation: message.presentation,
         )
     }
 
     /// "; did you mean camera?" when one of `names` is a few edits from `word`.
     static func suggestion(for word: String, among names: [String]) -> String {
+        suggestedName(for: word, among: names).map { "; did you mean \($0)?" } ?? ""
+    }
+
+    static func suggestedName(for word: String, among names: [String]) -> String? {
         let lowered = Array(word.lowercased())
-        guard lowered.count >= 3 else { return "" }
+        guard lowered.count >= 3 else { return nil }
         let scored = names.filter { $0.count >= 3 }.map { name in (name, distance(lowered, Array(name))) }
-        guard let best = scored.min(by: { $0.1 < $1.1 }), best.1 <= min(2, lowered.count / 2) else { return "" }
-        return "; did you mean \(best.0)?"
+        guard let best = scored.min(by: { $0.1 < $1.1 }), best.1 <= min(2, lowered.count / 2) else { return nil }
+        return best.0
     }
 
     /// Levenshtein's edit distance.
@@ -475,6 +478,59 @@ enum NamingSequenceScope: Sendable, Hashable {
         case "folder": self = .folder
         case "ext", "extension": self = .fileExtension
         default: return nil
+        }
+    }
+}
+
+extension NamingTemplateParser {
+    struct Message: ExpressibleByStringLiteral, ExpressibleByStringInterpolation {
+        var text: String
+        var presentation: NamingTemplateError.Presentation?
+
+        init(stringLiteral value: String) {
+            text = value
+            presentation = .init(key: value)
+        }
+
+        init(stringInterpolation: StringInterpolation) {
+            text = stringInterpolation.text
+            presentation = .init(key: stringInterpolation.key, arguments: stringInterpolation.arguments)
+        }
+
+        init(_ text: String, presentation: NamingTemplateError.Presentation?) {
+            self.text = text
+            self.presentation = presentation
+        }
+
+        init(_ message: Message, suggestion: String?) {
+            text = message.text + (suggestion.map { "; did you mean \($0)?" } ?? "")
+            presentation = message.presentation.map {
+                .init(key: $0.key, arguments: $0.arguments, suggestion: suggestion)
+            }
+        }
+
+        struct StringInterpolation: StringInterpolationProtocol {
+            var text = ""
+            var key = ""
+            var arguments: [String] = []
+
+            init(literalCapacity: Int, interpolationCount: Int) {
+                text.reserveCapacity(literalCapacity)
+                key.reserveCapacity(literalCapacity)
+                arguments.reserveCapacity(interpolationCount)
+            }
+
+            mutating func appendLiteral(_ literal: String) {
+                text += literal
+                key += literal.replacingOccurrences(of: "%", with: "%%")
+            }
+
+            mutating func appendInterpolation(_ value: some CustomStringConvertible) {
+                let argument = value.description
+                text += argument
+                key += "%@"
+                arguments.append(argument)
+            }
         }
     }
 }

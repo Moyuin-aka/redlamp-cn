@@ -40,7 +40,7 @@ struct FilmstripView: View {
 
             if model.library.isOpenFolderUnavailable {
                 Label(
-                    "This folder isn't available. Is its disk connected?",
+                    String(localized: "This folder isn't available. Is its disk connected?", table: "LibraryUI", bundle: RedlampLocalization.bundle),
                     systemImage: "externaldrive.badge.questionmark",
                 )
                 .font(Theme.captionFont)
@@ -94,12 +94,12 @@ struct FilmstripMenuItems: View {
     var body: some View {
         @Bindable var model = model
         if floating {
-            Toggle("Hide Automatically", isOn: $model.filmstripHidesAutomatically)
+            Toggle(String(localized: "Hide Automatically", table: "LibraryUI", bundle: RedlampLocalization.bundle), isOn: $model.filmstripHidesAutomatically)
         }
-        Toggle("Show Info Line", isOn: $model.filmstripShowsInfoLine)
+        Toggle(String(localized: "Show Info Line", table: "LibraryUI", bundle: RedlampLocalization.bundle), isOn: $model.filmstripShowsInfoLine)
         Divider()
         ForEach(FilmstripSize.allCases, id: \.self) { size in
-            Toggle(size.title, isOn: Binding(
+            Toggle(RedlampLocalization.shellTitle(size.title), isOn: Binding(
                 get: { model.filmstripSize == size },
                 set: {
                     if $0 {
@@ -168,13 +168,13 @@ private struct FilmstripCount: View {
         Text(photoCount)
             .foregroundStyle(Theme.tertiaryLabel)
             .help(filteredTotal == nil ? "" :
-                "A filter hides some photos: \\ shows the filter bar in Library, ⌘L turns it off")
+                String(localized: "A filter hides some photos: \\ shows the filter bar in Library, ⌘L turns it off", table: "LibraryUI", bundle: RedlampLocalization.bundle))
     }
 
     private var photoCount: String {
-        let subfolders = model.library.includesSubfolders ? ", with subfolders" : ""
-        guard let total = filteredTotal else { return "\(model.library.count) photos\(subfolders)" }
-        return "\(model.library.count) of \(total) photos\(subfolders)"
+        let subfolders = model.library.includesSubfolders ? String(localized: ", with subfolders", table: "LibraryUI", bundle: RedlampLocalization.bundle) : ""
+        guard let total = filteredTotal else { return String(localized: "\(model.library.count) photos\(subfolders)", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+        return String(localized: "\(model.library.count) of \(total) photos\(subfolders)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
     }
 
     /// The source's photos while a filter leaves some out.
@@ -193,14 +193,14 @@ private struct FilmstripExport: View {
         if let progress = model.batchExport.progress {
             ProgressView(value: Double(progress.done), total: Double(max(progress.total, 1)))
                 .frame(width: 80)
-            Text("Exporting: \(progress.done) of \(progress.total)")
+            Text(String(localized: "Exporting: \(progress.done) of \(progress.total)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
             if let downloads = model.batchExport.downloads, downloads.done < downloads.total {
-                Text("Downloading \(downloads.done + 1) of \(downloads.total) from iCloud")
+                Text(String(localized: "Downloading \(downloads.done + 1) of \(downloads.total) from iCloud", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                     .automationIdentifier("filmstrip.export.downloads")
             }
-            Button("Cancel") { model.batchExport.cancel() }
+            Button(String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.batchExport.cancel() }
                 .buttonStyle(.link)
-                .help("Stop after the photo being written; the files written stay")
+                .help(String(localized: "Stop after the photo being written; the files written stay", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                 .automationIdentifier("filmstrip.export.cancel")
         } else if let summary = model.batchExport.summary {
             Text(summary)
@@ -219,11 +219,11 @@ private struct FilmstripDownloads: View {
         if count > 0 {
             ProgressView(value: model.downloads.fraction)
                 .frame(width: 80)
-            Text(count == 1 ? "Downloading 1 original from iCloud" : "Downloading \(count) originals from iCloud")
+            Text(count == 1 ? String(localized: "Downloading 1 original from iCloud", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Downloading \(count) originals from iCloud", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                 .automationIdentifier("filmstrip.downloads")
-            Button("Cancel All") { model.downloads.cancelAll() }
+            Button(String(localized: "Cancel All", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.downloads.cancelAll() }
                 .buttonStyle(.link)
-                .help("Stop downloading originals from iCloud; those downloaded stay")
+                .help(String(localized: "Stop downloading originals from iCloud; those downloaded stay", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                 .automationIdentifier("filmstrip.downloads.cancel")
         }
     }
@@ -237,20 +237,20 @@ private struct FilmstripSync: View {
         if let progress = model.settingsSync.progress {
             ProgressView(value: Double(progress.done), total: Double(max(progress.total, 1)))
                 .frame(width: 80)
-            Text("\(progress.title): \(progress.done) of \(progress.total)")
-            Button("Cancel") { model.settingsSync.cancel() }
+            Text(String(localized: "\(progress.title): \(progress.done) of \(progress.total)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            Button(String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.settingsSync.cancel() }
                 .buttonStyle(.link)
         } else if model.isMultiSelecting {
-            Text("\(model.photoSelection.count) selected")
-                .help("⌘-click adds or removes a photo, ⇧-click selects a range; ⌥⌘D keeps only this one")
-            Button("Sync…") { model.chooseSettingsToSync() }
+            Text(String(localized: "\(model.photoSelection.count) selected", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                .help(String(localized: "⌘-click adds or removes a photo, ⇧-click selects a range; ⌥⌘D keeps only this one", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            Button(String(localized: "Sync…", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.chooseSettingsToSync() }
                 .buttonStyle(.link)
-                .help("This photo's settings onto the other selected photos (⇧⌘S)")
+                .help(String(localized: "This photo's settings onto the other selected photos (⇧⌘S)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                 .automationIdentifier("filmstrip.sync")
-            Toggle("Auto Sync", isOn: Bindable(model.settingsSync).isAutoSyncing)
+            Toggle(String(localized: "Auto Sync", table: "LibraryUI", bundle: RedlampLocalization.bundle), isOn: Bindable(model.settingsSync).isAutoSyncing)
                 .toggleStyle(.checkbox)
                 .controlSize(.mini)
-                .help("Every change to this photo repeats on the other selected photos (⌥⇧⌘A)")
+                .help(String(localized: "Every change to this photo repeats on the other selected photos (⌥⇧⌘A)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         }
         if let report = model.settingsSync.report {
             Text(report)
@@ -278,9 +278,9 @@ private struct FilmstripStackButton: View {
 
     var body: some View {
         if let selection = model.selection, SupportedFormats.isStack(selection) {
-            Button("Stack…") { model.openStackWorkspace(selection) }
+            Button(String(localized: "Stack…", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.openStackWorkspace(selection) }
                 .buttonStyle(.link)
-                .help("Change the stack's frames or method")
+                .help(String(localized: "Change the stack's frames or method", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         }
     }
 }
@@ -293,26 +293,26 @@ private struct FilmstripVersions: View {
     var body: some View {
         if model.module == .develop, !model.versions.isEmpty {
             Menu {
-                Toggle(EditorModel.originalName, isOn: shown(nil))
+                Toggle(String(localized: "Original", table: "LibraryUI", bundle: RedlampLocalization.bundle), isOn: shown(nil))
                 ForEach(model.versions) { version in
                     Toggle(version.name, isOn: shown(version.id))
                 }
                 Divider()
-                Button("Create Version") { model.createVersion() }
+                Button(String(localized: "Create Version", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.createVersion() }
                     .disabled(!model.canChangeVersions)
                 if let open = model.openVersion {
-                    Button("Rename Version…") { model.chooseVersionName(open) }
+                    Button(String(localized: "Rename Version…", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.chooseVersionName(open) }
                         .disabled(!model.canChangeVersions)
-                    Button("Remove Version…") { model.confirmRemovingVersion(open) }
+                    Button(String(localized: "Remove Version…", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.confirmRemovingVersion(open) }
                         .disabled(!model.canChangeVersions)
                 }
             } label: {
-                Label(model.openEditName, systemImage: "square.on.square")
+                Label(model.openPhoto?.version == nil ? String(localized: "Original", table: "LibraryUI", bundle: RedlampLocalization.bundle) : model.openEditName, systemImage: "square.on.square")
             }
             .menuStyle(.borderlessButton)
             .fixedSize()
             .disabled(!model.canOpenVersions)
-            .help("The photo's versions: each is another edit of it, with its own history and snapshots")
+            .help(String(localized: "The photo's versions: each is another edit of it, with its own history and snapshots", table: "LibraryUI", bundle: RedlampLocalization.bundle))
             .automationIdentifier("filmstrip.versions")
         }
     }
@@ -333,10 +333,12 @@ private struct FilmstripPhotoInfo: View {
     var body: some View {
         if let info = model.info {
             Text(info.fileName)
-            Text("\(info.pixelSize.width) × \(info.pixelSize.height)  ·  \(info.sensorDescription)")
+            Text("\(info.pixelSize.width) × \(info.pixelSize.height)  ·  \(RedlampLocalization.sensorDescription(info.sensorDescription))")
                 .foregroundStyle(Theme.tertiaryLabel)
         }
     }
+
+
 }
 
 /// The pin that keeps the floating filmstrip shown (UX-43), filled while it does: a click turns Hide Automatically off
@@ -357,9 +359,9 @@ private struct FilmstripPin: View {
         }
         .toggleStyle(.button)
         .buttonStyle(.plain)
-        .help(pinned ? "Hide the filmstrip automatically, once the pointer leaves it"
-            : "Keep the filmstrip shown, with the photo fitted above it")
-        .accessibilityLabel("Pin Filmstrip")
+        .help(pinned ? String(localized: "Hide the filmstrip automatically, once the pointer leaves it", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            : String(localized: "Keep the filmstrip shown, with the photo fitted above it", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        .accessibilityLabel(String(localized: "Pin Filmstrip", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         .automationIdentifier("filmstrip.pin")
     }
 }
@@ -372,10 +374,10 @@ private struct StackSuggestionBanner: View {
     var body: some View {
         HStack(spacing: 6) {
             Image(systemName: "square.stack.3d.down.right")
-            Text("Focus stack detected: \(suggestion.frames.count) frames")
+            Text(String(localized: "Focus stack detected: \(suggestion.frames.count) frames", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                 .foregroundStyle(Theme.secondaryLabel)
                 .help(range)
-            Button("Merge") { model.mergeStack(suggestion) }
+            Button(String(localized: "Merge", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.mergeStack(suggestion) }
                 .buttonStyle(.link)
             Button {
                 model.dismissStack(suggestion)
@@ -383,7 +385,7 @@ private struct StackSuggestionBanner: View {
                 Image(systemName: "xmark")
             }
             .buttonStyle(.plain)
-            .help("Dismiss")
+            .help(String(localized: "Dismiss", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         }
         .padding(.horizontal, 8)
         .padding(.vertical, 2)

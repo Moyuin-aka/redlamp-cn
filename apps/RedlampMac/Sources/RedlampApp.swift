@@ -149,7 +149,7 @@ struct RedlampApp: App {
 
     /// The editor is an AppKit window (`EditorWindowController`), opened by `AppDelegate`.
     var body: some Scene {
-        Window(String(localized: "Film Looks", table: "Shell", bundle: RedlampLocalization.bundle), id: FilmCatalogView.windowID) {
+        Window(ShortcutAction.filmLooks.title, id: FilmCatalogView.windowID) {
             FilmCatalogView()
                 .environment(model)
                 .frame(minWidth: 760, minHeight: 520)

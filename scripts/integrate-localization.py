@@ -37,8 +37,11 @@ def main():
                 continue
             if not isinstance(value, str) or not value.strip():
                 raise ValueError(f"{batch}: empty translation for {key!r}")
-            if checks.placeholders(key) != checks.placeholders(value):
+            source = catalog["strings"][key].get("localizations", {}).get("en", {}).get("stringUnit", {}).get("value", key)
+            if checks.placeholders(source) != checks.placeholders(value):
                 raise ValueError(f"{batch}: placeholder mismatch for {key!r}")
+            if checks.placeholders(source) and checks.has_unescaped_percent(value):
+                raise ValueError(f"{batch}: unescaped literal percent for {key!r}")
             if key in translations and translations[key] != value:
                 raise ValueError(f"Conflicting translations for {key!r}")
             translations[key] = value
@@ -51,7 +54,9 @@ def main():
         if "zh-Hans" not in entry.get("localizations", {})
     ]
     if not args.dry_run:
-        args.catalog.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
+        temporary = args.catalog.with_name("." + args.catalog.name + ".tmp")
+        temporary.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n")
+        temporary.replace(args.catalog)
     print(f"{args.catalog}: {len(translations)} merged, {len(missing)} still missing"
           + (" (dry run)" if args.dry_run else ""))
 

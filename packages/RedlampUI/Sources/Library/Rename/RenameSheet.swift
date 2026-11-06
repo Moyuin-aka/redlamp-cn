@@ -16,11 +16,11 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
     private let heading = NSTextField(labelWithString: "")
     private lazy var template = NamingTemplateField(
         identifier: "rename.template", placeholder: "{text}-{sequence:3}",
-        presets: NamingPreset.builtIn.map { ($0.name, $0.template) }, store: model.presets,
+        presets: NamingPreset.builtIn.map { ($0.localizedName, $0.template) }, store: model.presets,
     )
     private let texts = NSStackView()
     /// The label of the texts' row: the first text the template uses.
-    private let textsLabel = RenameSheetController.label("Custom Text")
+    private let textsLabel = RenameSheetController.label(String(localized: "Custom Text", table: "LibraryUI", bundle: RedlampLocalization.bundle))
     /// The form's rows of the template's error and of the texts it uses, hidden while there's none.
     private var errorRow: NSGridRow?
     private var textsRow: NSGridRow?
@@ -31,10 +31,10 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
     private let summary = NSTextField(labelWithString: "")
     private let progress = NSProgressIndicator()
     private let status = NSTextField(labelWithString: "")
-    private let cancel = NSButton(title: "Cancel", target: nil, action: nil)
-    private let rename = NSButton(title: "Rename", target: nil, action: nil)
+    private let cancel = NSButton(title: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+    private let rename = NSButton(title: String(localized: "Rename", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
     /// In Cancel's place while the photos are renamed: stops the batch after the photo in hand.
-    private let stopButton = NSButton(title: "Stop", target: nil, action: nil)
+    private let stopButton = NSButton(title: String(localized: "Stop", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
     private var renaming: FileStop?
     private var isRenaming = false
 
@@ -61,7 +61,7 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
             contentRect: CGRect(x: 0, y: 0, width: size.width, height: height), styleMask: [.titled, .resizable],
             backing: .buffered, defer: false,
         )
-        sheet.title = "Rename Photos"
+        sheet.title = String(localized: "Rename Photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         sheet.contentViewController = controller
         sheet.setContentSize(CGSize(width: size.width, height: height))
         sheet.minSize = CGSize(width: 520, height: min(height, 420))
@@ -74,10 +74,9 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
 
     override func loadView() {
         heading.font = .boldSystemFont(ofSize: NSFont.systemFontSize)
-        heading.stringValue = "Rename \(RenameModel.count(model.photos)) Photo\(model.photos == 1 ? "" : "s")"
+        heading.stringValue = String(localized: "Rename \(RedlampLocalization.libraryCount(model.photos, "Photo"))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         let note = Self.note(
-            "Raw and JPEG pairs, sidecars and other apps' .xmp keep their names together. Each photo's name before "
-                + "Redlamp first renamed it stays in its sidecar, for {original}.",
+            String(localized: "Raw and JPEG pairs, sidecars and other apps' .xmp keep their names together. Each photo's name before Redlamp first renamed it stays in its sidecar, for {original}.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
         )
 
         template.text = model.text
@@ -95,21 +94,21 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
         start.setAccessibilityIdentifier("rename.start")
         start.widthAnchor.constraint(equalToConstant: 64).isActive = true
         extensions.addItems(withTitles: [
-            "Extensions As They Are",
-            "Extensions in Small Letters",
-            "Extensions in Capitals",
+            String(localized: "Extensions As They Are", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            String(localized: "Extensions in Small Letters", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            String(localized: "Extensions in Capitals", table: "LibraryUI", bundle: RedlampLocalization.bundle),
         ])
         extensions.target = self
         extensions.action = #selector(extensionsChosen)
         extensions.setAccessibilityIdentifier("rename.extensions")
         let (presets, field, error) = (template.rows[0], template.rows[1], template.rows[2])
         let form = NSGridView(views: [
-            [Self.label("Preset"), presets],
-            [Self.label("Template"), field],
+            [Self.label(String(localized: "Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle)), presets],
+            [Self.label(String(localized: "Template", table: "LibraryUI", bundle: RedlampLocalization.bundle)), field],
             [NSGridCell.emptyContentView, error],
             [textsLabel, texts],
-            [Self.label("Start Numbers At"), start],
-            [Self.label("Extensions"), extensions],
+            [Self.label(String(localized: "Start Numbers At", table: "LibraryUI", bundle: RedlampLocalization.bundle)), start],
+            [Self.label(String(localized: "Extensions", table: "LibraryUI", bundle: RedlampLocalization.bundle)), extensions],
         ])
         form.rowSpacing = 8
         form.columnSpacing = 8
@@ -129,9 +128,9 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
 
         // Cells drawn in the table's own layer: ten thousand names change at each key.
         for (identifier, title, width) in [
-            ("now", "Name Now", 190.0),
-            ("new", "New Name", 220.0),
-            ("notes", "Notes", 220.0),
+            ("now", String(localized: "Name Now", table: "LibraryUI", bundle: RedlampLocalization.bundle), 190.0),
+            ("new", String(localized: "New Name", table: "LibraryUI", bundle: RedlampLocalization.bundle), 220.0),
+            ("notes", String(localized: "Notes", table: "LibraryUI", bundle: RedlampLocalization.bundle), 220.0),
         ] {
             let column = NSTableColumn(identifier: NSUserInterfaceItemIdentifier(identifier))
             column.title = title
@@ -188,7 +187,7 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
         buttons.spacing = 12
 
         let stack = NSStackView(views: [
-            heading, note, form, Self.heading("New Names"), scroll, summary, progress, status, buttons,
+            heading, note, form, Self.heading(String(localized: "New Names", table: "LibraryUI", bundle: RedlampLocalization.bundle)), scroll, summary, progress, status, buttons,
         ])
         stack.orientation = .vertical
         stack.alignment = .leading
@@ -249,8 +248,8 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
             }
             progress.isHidden = false
             progress.doubleValue = total > 0 ? Double(done) / Double(total) : 0
-            status.stringValue = renaming?.isStopped == true ? "Stopping after the photo in hand…"
-                : total > 0 ? "Renaming: \(RenameModel.count(done)) of \(RenameModel.count(total)) steps" : "Renaming…"
+            status.stringValue = renaming?.isStopped == true ? String(localized: "Stopping after the photo in hand…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                : total > 0 ? String(localized: "Renaming: \(RenameModel.count(done)) of \(RenameModel.count(total)) steps", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Renaming…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         update()
     }
@@ -290,10 +289,10 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
         texts.arrangedSubviews.forEach { $0.removeFromSuperview() }
         textFields = [:]
         textsRow?.isHidden = wanted.isEmpty
-        textsLabel.stringValue = (wanted.first.map { $0.isEmpty ? "Custom Text" : $0.capitalized + " Name" } ?? "") + ":"
+        textsLabel.stringValue = (wanted.first.map { $0.isEmpty ? String(localized: "Custom Text", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "\($0.capitalized) Name", table: "LibraryUI", bundle: RedlampLocalization.bundle) } ?? "") + ":"
         for name in wanted {
             let field = NSTextField()
-            field.placeholderString = name.isEmpty ? "Custom Text" : name.capitalized + " Name"
+            field.placeholderString = name.isEmpty ? String(localized: "Custom Text", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "\(name.capitalized) Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             field.stringValue = model.texts[name] ?? ""
             field.delegate = self
             field.identifier = NSUserInterfaceItemIdentifier("rename.text." + name)
@@ -335,7 +334,7 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
     @objc private func stopClicked() {
         guard isRenaming, let renaming, !renaming.isStopped else { return }
         renaming.stop()
-        status.stringValue = "Stopping after the photo in hand…"
+        status.stringValue = String(localized: "Stopping after the photo in hand…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         update()
     }
 
@@ -344,7 +343,7 @@ final class RenameSheetController: NSViewController, NSTableViewDataSource, NSTe
         let stop = FileStop()
         renaming = stop
         isRenaming = true
-        status.stringValue = "Renaming…"
+        status.stringValue = String(localized: "Renaming…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         status.textColor = .secondaryLabelColor
         update()
         Task {

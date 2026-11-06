@@ -72,7 +72,7 @@ import Foundation
 @_spi(Harness) public enum PaletteTips {
     public static var all: [[PaletteTipPart]] {
         [
-            [.text(String(localized: "Type a value after a name:", table: "Palette", bundle: RedlampLocalization.bundle)), .keys(["exposure 0.7"])],
+            [.text(String(localized: "Type a value after a name:", table: "Palette", bundle: RedlampLocalization.bundle)), .keys([String(localized: "exposure 0.7", table: "Palette", bundle: RedlampLocalization.bundle)])],
             [.keys(ShortcutAction.findAdjustment.combos.first?.keys ?? ["⌘", "F"]), .text(String(localized: "searches sliders only", table: "Palette", bundle: RedlampLocalization.bundle))],
             [.text(String(localized: "In a slider, type a name to jump to another", table: "Palette", bundle: RedlampLocalization.bundle))],
             [.text(String(localized: "Arrow through looks and recipes to preview them", table: "Palette", bundle: RedlampLocalization.bundle))],

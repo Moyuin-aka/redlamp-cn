@@ -66,8 +66,8 @@ public extension EditorModel {
         activity.record(.error, message)
         guard let window = NSApp.keyWindow else { return }
         let alert = NSAlert()
-        alert.messageText = "The photos weren't put back"
-        alert.informativeText = message
+        alert.messageText = String(localized: "The photos weren't put back", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        alert.informativeText = Self.localizedPutBackFailure(error)
         alert.beginSheetModal(for: window) { _ in }
     }
 
@@ -84,6 +84,21 @@ public extension EditorModel {
             "\(path) couldn't be moved (\(message)). The next launch finishes or rolls back what was done."
         default:
             "Nothing moved: \(error)."
+        }
+    }
+
+    private static func localizedPutBackFailure(_ error: any Error) -> String {
+        switch error as? FileOperationError {
+        case let .conflicts(conflicts):
+            String(localized: "Nothing moved: \(conflicts.map(\.localizedDescription).joined(separator: "; ")).", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .unfinished:
+            String(localized: "Nothing moved: Redlamp is finishing the file operations a forced quit cut short. Try again in a moment.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case let .failed(path, message):
+            String(localized: "\(path) couldn't be moved (\(message)), so everything was put back as it was.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case let .stuck(_, path, message):
+            String(localized: "\(path) couldn't be moved (\(message)). The next launch finishes or rolls back what was done.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        default:
+            String(localized: "Nothing moved: \((error as? FileOperationError)?.localizedMessage ?? String(describing: error)).", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 

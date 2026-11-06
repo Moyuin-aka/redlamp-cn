@@ -49,7 +49,7 @@ final class RawHistogramView: NSView {
         layer?.backgroundColor = NSColor(white: 0.08, alpha: 0.82).cgColor
         setAccessibilityElement(true)
         setAccessibilityRole(.staticText)
-        setAccessibilityLabel("Raw Histogram")
+        setAccessibilityLabel(String(localized: "Raw Histogram", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         setAccessibilityValue(summary)
     }
 
@@ -70,21 +70,22 @@ final class RawHistogramView: NSView {
     /// VoiceOver and the regression suite read it.
     var summary: String {
         switch state {
-        case .reading: "Reading the raw"
-        case .notRaw: "No sensor data: not a raw file"
-        case .unreadable: "The raw couldn't be read"
+        case .reading: String(localized: "Reading the raw", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .notRaw: String(localized: "No sensor data: not a raw file", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .unreadable: String(localized: "The raw couldn't be read", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case let .read(reading): Self.summary(of: reading)
         }
     }
 
     private static func summary(of reading: Reading) -> String {
-        var parts: [String] = []
-        for (index, name) in ["red", "green", "blue"].enumerated() {
-            parts.append("\(name) \(percent(reading.clipped[index]))")
+        let red = percent(reading.clipped.x)
+        let green = percent(reading.clipped.y)
+        let blue = percent(reading.clipped.z)
+        let all = percent(reading.clippedInAll)
+        if let photosites = reading.photosites {
+            return String(localized: "Clipped on the sensor: \(percent(photosites)) of photosites; red \(red), green \(green), blue \(blue), all three \(all) of the photo", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
-        parts.append("all three \(percent(reading.clippedInAll)) of the photo")
-        let photosites = reading.photosites.map { "\(percent($0)) of photosites; " } ?? ""
-        return "Clipped on the sensor: \(photosites)\(parts.joined(separator: ", "))"
+        return String(localized: "Clipped on the sensor: red \(red), green \(green), blue \(blue), all three \(all) of the photo", table: "LibraryUI", bundle: RedlampLocalization.bundle)
     }
 
     static func percent(_ share: Double) -> String {
@@ -116,13 +117,13 @@ final class RawHistogramView: NSView {
             .font: Typography.caption.nsFont, .foregroundColor: Palette.secondaryLabel.nsColor,
         ]
         let worst = reading.photosites ?? max(reading.clipped.max(), reading.clippedInAll)
-        ("Clipped on the sensor" as NSString).draw(at: CGPoint(x: 8, y: curve.maxY + 5), withAttributes: title)
+        (String(localized: "Clipped on the sensor", table: "LibraryUI", bundle: RedlampLocalization.bundle) as NSString).draw(at: CGPoint(x: 8, y: curve.maxY + 5), withAttributes: title)
         let total = (Self.percent(worst) as NSString)
         let width = total.size(withAttributes: value).width
         total.draw(at: CGPoint(x: bounds.width - 8 - width, y: curve.maxY + 5), withAttributes: value)
         let rows: [(String, NSColor, Double)] = [
             ("R", .systemRed, reading.clipped.x), ("G", .systemGreen, reading.clipped.y),
-            ("B", .systemBlue, reading.clipped.z), ("All", .white, reading.clippedInAll),
+            ("B", .systemBlue, reading.clipped.z), (String(localized: "All", table: "LibraryUI", bundle: RedlampLocalization.bundle), .white, reading.clippedInAll),
         ]
         var x: CGFloat = 8
         let y = curve.maxY + 24

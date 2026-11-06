@@ -32,7 +32,7 @@ extension EditorModel {
                 regions = try await engine.landscapeFound()
             } catch {
                 guard currentVisit == visit, landscapePicker != nil else { return }
-                maskMessage = (error as? MaskComputationError)?.description ?? error.localizedDescription
+                maskMessage = (error as? MaskComputationError)?.localizedMessage ?? localizedEditingError(error)
                 regions = []
             }
             guard currentVisit == visit, landscapePicker?.regions == nil else { return }
@@ -81,11 +81,11 @@ extension EditorModel {
         }
         guard currentVisit == visit, landscapePicker != nil else { return }
         guard !made.isEmpty else {
-            maskMessage = MaskComputationError.notFound(regions[0]).description
+            maskMessage = MaskComputationError.notFound(regions[0]).localizedMessage
             return
         }
         if !missing.isEmpty {
-            maskMessage = "Not found: \(missing.map(\.name).joined(separator: ", "))."
+            maskMessage = String(localized: "Not found: \(missing.map { developText($0.name) }.joined(separator: ", ")).", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         }
 
         let title = made.count == 1 ? made[0].region.name : "Landscape"
@@ -98,13 +98,13 @@ extension EditorModel {
             commit(next, .mask(.landscape), "\(operation.name) \(title)")
         } else if picker.separate, made.count > 1 {
             for (region, component) in made where hasRoomForMask(next.masks) {
-                next.masks.append(MaskLayer(name: region.name, components: [component]))
+                next.masks.append(MaskLayer(name: developText(region.name), components: [component]))
             }
             selectedMaskID = next.masks.last?.id
             selectedComponentID = nil
             commit(next, .mask(.landscape), "New Landscape Masks")
         } else {
-            let mask = MaskLayer(name: title, components: components)
+            let mask = MaskLayer(name: developText(title), components: components)
             next.masks.append(mask)
             selectedMaskID = mask.id
             selectedComponentID = components.last?.id

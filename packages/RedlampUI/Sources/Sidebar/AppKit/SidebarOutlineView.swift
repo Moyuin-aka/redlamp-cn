@@ -37,10 +37,12 @@ final class SidebarNode: NSObject {
     /// Updated in place by lists that reload one row at a time (the Folders panel).
     var kind: Kind
     let children: [SidebarNode]
+    let displayTitle: String?
 
-    init(_ kind: Kind, children: [SidebarNode] = []) {
+    init(_ kind: Kind, children: [SidebarNode] = [], displayTitle: String? = nil) {
         self.kind = kind
         self.children = children
+        self.displayTitle = displayTitle
     }
 }
 

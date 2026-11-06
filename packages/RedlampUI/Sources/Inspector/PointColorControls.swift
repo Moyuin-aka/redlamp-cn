@@ -13,15 +13,15 @@ struct PointColorGroup: Identifiable {
 
     static let all = [
         PointColorGroup(
-            title: String(localized: "Shift", table: "Develop", bundle: RedlampLocalization.bundle),
+            title: "Shift",
             parameters: [.pointColorHueShift, .pointColorSaturationShift, .pointColorLuminanceShift],
         ),
         PointColorGroup(
-            title: String(localized: "Uniformity", table: "Develop", bundle: RedlampLocalization.bundle),
+            title: "Uniformity",
             parameters: [.pointColorHueUniformity, .pointColorSaturationUniformity, .pointColorLuminanceUniformity],
         ),
         PointColorGroup(
-            title: String(localized: "Range", table: "Develop", bundle: RedlampLocalization.bundle),
+            title: "Range",
             parameters: [
                 .pointColorHueRange, .pointColorSaturationRange, .pointColorLuminanceRange, .pointColorSmoothness,
             ],

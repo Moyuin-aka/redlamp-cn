@@ -22,10 +22,10 @@ public final class ImportWindowController: NSWindowController, NSWindowDelegate 
     let grid: ImportGridViewController
     let destinationView: ImportDestinationViewController
     private let status = NSTextField(wrappingLabelWithString: "")
-    private let importButton = NSButton(title: "Import", target: nil, action: nil)
-    private let cancelButton = NSButton(title: "Cancel Import", target: nil, action: nil)
-    private let resumeButton = NSButton(title: "Resume", target: nil, action: nil)
-    private let rollBackButton = NSButton(title: "Roll Back", target: nil, action: nil)
+    private let importButton = NSButton(title: String(localized: "Import", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+    private let cancelButton = NSButton(title: String(localized: "Cancel Import", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+    private let resumeButton = NSButton(title: String(localized: "Resume", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+    private let rollBackButton = NSButton(title: String(localized: "Roll Back", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
     private let progress = NSProgressIndicator()
 
     init(model: ImportWindowModel) {
@@ -94,8 +94,7 @@ public final class ImportWindowController: NSWindowController, NSWindowDelegate 
         rollBackButton.target = self
         rollBackButton.action = #selector(rollBack)
         rollBackButton.setAccessibilityIdentifier("import.roll-back")
-        rollBackButton.toolTip = "Moves the copies the import made to the Trash, takes its photos out of the library "
-            + "and removes the folders it made"
+        rollBackButton.toolTip = String(localized: "Moves the copies the import made to the Trash, takes its photos out of the library and removes the folders it made", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         for button in [rollBackButton, resumeButton, cancelButton, importButton] {
             button.widthAnchor.constraint(greaterThanOrEqualToConstant: PanelSheet.Layout.buttonWidth).isActive = true
         }
@@ -229,8 +228,8 @@ public final class ImportWindowController: NSWindowController, NSWindowDelegate 
         panel.canChooseDirectories = true
         panel.canChooseFiles = false
         panel.allowsMultipleSelection = true
-        panel.prompt = "Add"
-        panel.message = "Choose folders of photos to import from."
+        panel.prompt = String(localized: "Add", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = String(localized: "Choose folders of photos to import from.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         panel.beginSheetModal(for: window) { [weak self] response in
             guard response == .OK, let self else { return }
             for url in panel.urls {
@@ -246,7 +245,7 @@ public final class ImportWindowController: NSWindowController, NSWindowDelegate 
         panel.canChooseDirectories = true
         panel.canChooseFiles = false
         panel.canCreateDirectories = true
-        panel.prompt = "Choose"
+        panel.prompt = String(localized: "Choose", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         panel.message = backup ? "Choose where the backup copies go." : "Choose where the photos are copied to."
         panel.directoryURL = backup ? model.settings.backup : model.settings.destination
         panel.beginSheetModal(for: window) { [weak self] response in

@@ -13,11 +13,11 @@ enum CustomLabelsSheet {
     @discardableResult
     static func present(editor model: EditorModel, giving photo: PhotoAddress? = nil) -> Bool {
         guard model.module == .library, model.library.service?.isReady == true else { return false }
-        let sheet = PanelSheet(title: "Custom Labels", model: model)
+        let sheet = PanelSheet(title: String(localized: "Custom Labels", table: "LibraryUI", bundle: RedlampLocalization.bundle), model: model)
         var choices: [(label: CustomLabelCount, popUp: NSPopUpButton)] = []
         let labels = model.customLabelCounts
         if labels.isEmpty {
-            sheet.add(nil, NSTextField(labelWithString: "No photo has a custom label yet."))
+            sheet.add(nil, NSTextField(labelWithString: String(localized: "No photo has a custom label yet.", table: "LibraryUI", bundle: RedlampLocalization.bundle)))
         } else {
             let rows = NSStackView()
             rows.orientation = .vertical
@@ -33,14 +33,14 @@ enum CustomLabelsSheet {
                 rows.addArrangedSubview(NSStackView(views: [popUp, name, count]))
                 choices.append((label, popUp))
             }
-            sheet.add("Labels:", scrolled(rows, height: min(CGFloat(labels.count) * 30, 240)))
+            sheet.add(String(localized: "Labels:", table: "LibraryUI", bundle: RedlampLocalization.bundle), scrolled(rows, height: min(CGFloat(labels.count) * 30, 240)))
         }
         let name = NSTextField(string: "")
-        name.placeholderString = "Name"
+        name.placeholderString = String(localized: "Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         name.setAccessibilityIdentifier("labels.new.name")
         name.widthAnchor.constraint(equalToConstant: 180).isActive = true
         let color = colorPopUp(selecting: .orange, identifier: "labels.new.color")
-        sheet.add("New Label:", NSStackView(views: [name, color]))
+        sheet.add(String(localized: "New Label:", table: "LibraryUI", bundle: RedlampLocalization.bundle), NSStackView(views: [name, color]))
         let reached = reached(from: photo, in: model)
         let note = NSTextField(labelWithString: reached > 0
             ? "OK gives it to \(LibraryPanels.count(reached))." : "Select the photos to give it to.")
@@ -50,7 +50,7 @@ enum CustomLabelsSheet {
         problem.textColor = .systemRed
         problem.setAccessibilityIdentifier("labels.problem")
         sheet.add(nil, problem)
-        return sheet.begin(button: "OK", first: name) {
+        return sheet.begin(button: String(localized: "OK", table: "LibraryUI", bundle: RedlampLocalization.bundle), first: name) {
             let typed = name.stringValue.trimmingCharacters(in: .whitespacesAndNewlines)
             if !typed.isEmpty {
                 if let label = MetadataField.colorLabel(named: typed) {
@@ -83,7 +83,7 @@ enum CustomLabelsSheet {
     /// written.
     private static func colorPopUp(selecting color: LabelColor?, identifier: String) -> NSPopUpButton {
         let popUp = NSPopUpButton()
-        popUp.addItem(withTitle: "None")
+        popUp.addItem(withTitle: String(localized: "None", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         for choice in LabelColor.palette {
             popUp.addItem(withTitle: choice.name)
             popUp.lastItem?.image = GridBadges.swatch(choice.nsColor ?? GridBadges.neutral)

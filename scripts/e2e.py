@@ -663,10 +663,15 @@ def read_events(path: Path, start: int = 0) -> list[dict]:
     return events
 
 
+def language_arguments(language: str) -> list[str]:
+    """Choose this launch's UI language without changing the owner's preferences."""
+    return ["-AppleLanguages", f"({language})"]
+
+
 def launch(app: Path, run_dir: Path, group: str, scenarios: list[str], args) -> dict:
     """Runs `scenarios` in one launch of the app and returns what happened."""
     plan = {"scenarios": scenarios, "focus": args.focus, "seed": args.seed, "photos": str(run_dir / "photos"),
-            "steps": args.step, "knownIssues": known_issues(), "knownStalls": known_stalls()}
+            "steps": args.step, "language": getattr(args, "language", "en"), "knownIssues": known_issues(), "knownStalls": known_stalls()}
     (run_dir / f"plan-{group}.json").write_text(json.dumps(plan, indent=2))
     events_path = run_dir / f"events-{group}.jsonl"
     # Each launch of a group adds to the group's events; this one's begin here.
@@ -680,6 +685,7 @@ def launch(app: Path, run_dir: Path, group: str, scenarios: list[str], args) -> 
     command = [str(app / "Contents/MacOS/Redlamp")]
     if group != "relaunch":
         command.append(str(run_dir / "photos"))
+    command += language_arguments(getattr(args, "language", "en"))
     command += ["--e2e", str(run_dir), "--e2e-launch", group]
     started = time.time()
     with (run_dir / f"app-{group}.log").open("a") as output:
@@ -994,7 +1000,7 @@ def write_report(run_dir: Path, report: dict) -> None:
 
 # ---------------------------------------------------------------- the signed app, as a black box
 
-def blackbox(release: Path, run_dir: Path, update: bool) -> int:
+def blackbox(release: Path, run_dir: Path, update: bool, language: str = "en") -> int:
     """Checks the signed app as it ships, with no driver in it: it carries none of the
     driver's code, a copy of it opens photos and quits cleanly, its CLI renders, and Sparkle
     updates an older copy to it."""
@@ -1046,7 +1052,7 @@ def blackbox(release: Path, run_dir: Path, update: bool) -> int:
         prepare_photos(photos)
     started = time.time()
     with (run_dir / "app.log").open("w") as output:
-        process = subprocess.Popen([str(app / "Contents/MacOS/Redlamp"), str(photos)],
+        process = subprocess.Popen([str(app / "Contents/MacOS/Redlamp"), str(photos)] + language_arguments(language),
                                    env=dict(os.environ, CFFIXED_USER_HOME=str(home)),
                                    stdout=output, stderr=subprocess.STDOUT, start_new_session=True)
     time.sleep(20)
@@ -1118,7 +1124,7 @@ def crash_reports_for(since: float, bundle: str) -> list[Path]:
     return found
 
 
-def passing_report(commits: list[str], tier: str, focus: bool = False) -> Path | None:
+def passing_report(commits: list[str], tier: str, focus: bool = False, language: str = "en") -> Path | None:
     """A passing report for one of `commits` at `tier` or a tier that includes it; with `focus`, of a run
     that let the scenarios needing the app in front take focus."""
     includes = {"smoke": {"smoke", "full", "release"}, "full": {"full", "release"}, "release": {"release"}}
@@ -1129,6 +1135,7 @@ def passing_report(commits: list[str], tier: str, focus: bool = False) -> Path |
             continue
         if data.get("verdict") == "Passed" and not data.get("dirty") and data.get("tier") in includes.get(tier, {tier}) \
                 and (data.get("focus") or not focus) \
+                and data.get("language", "en") == language \
                 and any(c.startswith(data.get("commit", "-")) or data.get("commit", "-").startswith(c[:7]) for c in commits):
             return report
     return None
@@ -1139,6 +1146,8 @@ def passing_report(commits: list[str], tier: str, focus: bool = False) -> Path |
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--tier", default="smoke", choices=["smoke", "full", "soak", "performance", "release"])
+    parser.add_argument("--language", default="en", choices=["en", "zh-Hans"],
+                        help="UI language; zh-Hans defaults to its dedicated localization smoke scenario")
     parser.add_argument("--scenario", action="append", default=[], help="run only these scenarios")
     parser.add_argument("--step", action="append", default=[], help="within them, only steps whose names contain this")
     parser.add_argument("--app", type=Path, help="a test app already built (with the driver compiled in)")
@@ -1160,13 +1169,15 @@ def main() -> int:
     parser.add_argument("--passing-report", nargs="+", metavar="COMMIT",
                         help="print a passing report for one of these commits at --tier, if there is one, and exit 0")
     args = parser.parse_args()
+    if args.language == "zh-Hans" and not args.scenario:
+        args.scenario = ["localization.zh-hans"]
     # The app and its driver are handed paths in the run directory: a relative one becomes a URL relative to the
     # working directory, which isn't equal to the absolute URL the app has elsewhere for the same folder or photo.
     if args.out:
         args.out = args.out.resolve()
 
     if args.passing_report:
-        report = passing_report(args.passing_report, args.tier, args.focus)
+        report = passing_report(args.passing_report, args.tier, args.focus, args.language)
         if report:
             print(report)
             return 0
@@ -1174,7 +1185,7 @@ def main() -> int:
     if args.blackbox:
         sha, _ = commit()
         out = args.out or ROOT / "build/e2e" / f"{sha}-blackbox-{dt.datetime.now():%Y%m%d-%H%M%S}"
-        return blackbox(args.blackbox.resolve(), out, args.update)
+        return blackbox(args.blackbox.resolve(), out, args.update, args.language)
     if args.focus and screen_locked():
         sys.exit("The screen is locked, and the app can't come to the front until it's unlocked: unlock it, "
                  "then leave the Mac alone while the run takes focus")
@@ -1234,6 +1245,8 @@ def main() -> int:
         tiers = set()
     chosen = [s for s in catalogue["scenarios"]
               if (s["id"] in args.scenario if args.scenario else tiers & set(s["tiers"]))]
+    if args.language == "en" and not args.scenario:
+        chosen = [scenario for scenario in chosen if scenario["id"] != "localization.zh-hans"]
     if not chosen and not performance_ids:
         sys.exit("no scenarios chosen")
     log(f"{len(chosen)} scenarios, {len(photos)} photos, seed {args.seed}, run directory {run_dir}")
@@ -1339,7 +1352,7 @@ def main() -> int:
     passed = len([s for s in scenarios if s["status"] == "passed"])
     summary = f"{passed} passed, {len(flaky)} flaky, {len(skipped)} skipped, {len(failed)} failed of {len(scenarios)}."
     report = {
-        "format": "app.redlamp.e2e-report", "tier": tier, "commit": sha, "dirty": dirty, "focus": args.focus,
+        "format": "app.redlamp.e2e-report", "tier": tier, "commit": sha, "dirty": dirty, "focus": args.focus, "language": args.language,
         "started": started.isoformat(timespec="seconds"), "seconds": (dt.datetime.now().astimezone() - started).total_seconds(),
         "machine": machine(), "load": {"before": load_before, "after": load_after},
         "noisy": max(load_before, load_after) > QUIET_LOAD, "app": str(built), "seed": args.seed,

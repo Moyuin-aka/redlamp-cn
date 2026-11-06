@@ -221,28 +221,28 @@ extension EditorModel {
     /// What Undo would take back of `kind`, as its step is titled.
     private func undoTitle(of kind: UndoKind) -> String? {
         switch kind {
-        case .develop: history.indices.contains(historyIndex) ? history[historyIndex].title : nil
-        case .culling: cullingUndo.last?.title
-        case .panels: libraryPanels.undoSteps.last?.title
-        case .files: fileSteps.undo.last?.title
-        case .versionNames: versionNameSteps.undo.last?.title
-        case .putBack: putBackSteps.undo.last?.title
-        case .health: healthSteps.undo.last?.title
-        case .lightroom: lightroomSteps.undo.last?.title
-        case .lightroomConversion: lightroomConversionStep?.title
+        case .develop: history.indices.contains(historyIndex) ? history[historyIndex].localizedTitle : nil
+        case .culling: cullingUndo.last.map { CullingProblem.localizedTitle($0.title) }
+        case .panels: libraryPanels.undoSteps.last?.localizedTitle
+        case .files: fileSteps.undo.last?.localizedTitle
+        case .versionNames: versionNameSteps.undo.last?.localizedTitle
+        case .putBack: putBackSteps.undo.last?.localizedTitle
+        case .health: healthSteps.undo.last?.localizedTitle
+        case .lightroom: lightroomSteps.undo.last?.localizedTitle
+        case .lightroomConversion: lightroomConversionStep?.localizedTitle
         }
     }
 
     /// What Redo would make again of `kind`, as its step is titled.
     private func redoTitle(of kind: UndoKind) -> String? {
         switch kind {
-        case .develop: history.indices.contains(historyIndex + 1) ? history[historyIndex + 1].title : nil
-        case .culling: cullingRedo.last?.title
-        case .panels: libraryPanels.redoSteps.last?.title
-        case .files: fileSteps.redo.last?.title
-        case .versionNames: versionNameSteps.redo.last?.title
-        case .putBack: putBackSteps.redo.last?.title
-        case .health: healthSteps.redo.last?.title
+        case .develop: history.indices.contains(historyIndex + 1) ? history[historyIndex + 1].localizedTitle : nil
+        case .culling: cullingRedo.last.map { CullingProblem.localizedTitle($0.title) }
+        case .panels: libraryPanels.redoSteps.last?.localizedTitle
+        case .files: fileSteps.redo.last?.localizedTitle
+        case .versionNames: versionNameSteps.redo.last?.localizedTitle
+        case .putBack: putBackSteps.redo.last?.localizedTitle
+        case .health: healthSteps.redo.last?.localizedTitle
         case .lightroom, .lightroomConversion: nil
         }
     }

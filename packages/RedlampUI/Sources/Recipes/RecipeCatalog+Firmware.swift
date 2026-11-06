@@ -59,17 +59,17 @@ public extension RecipeCatalog {
             case nil:
                 firmwareStatus = nil
             case .unavailable?:
-                firmwareStatus = "This build has no hosted model, and the folder doesn't hold the model's files."
+                firmwareStatus = String(localized: "This build has no hosted model, and the folder doesn't hold the model's files.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
             case let .folder(folder)?:
                 do {
                     let model = try FirmwareFilmModel.shared(at: folder)
                     library.firmwareModel = model
-                    firmwareStatus = "\(model.simulationNames.count) simulations read from \(folder.path)"
+                    firmwareStatus = String(localized: "\(String(model.simulationNames.count)) simulations read from \(folder.path)", table: "Auxiliary", bundle: RedlampLocalization.bundle)
                 } catch {
-                    firmwareStatus = "\(error)"
+                    firmwareStatus = (error as? FirmwareFilmModel.LoadError)?.localizedMessage ?? "\(error)"
                 }
             case let .hosted(addresses)?:
-                firmwareStatus = "Downloading the model…"
+                firmwareStatus = String(localized: "Downloading the model…", table: "Auxiliary", bundle: RedlampLocalization.bundle)
                 let host = FirmwareModelHost(addresses: addresses)
                 firmwareTask = Task { [weak self] in
                     let result = await host.open()
@@ -77,9 +77,9 @@ public extension RecipeCatalog {
                     switch result {
                     case let .success(model):
                         library.firmwareModel = model
-                        firmwareStatus = "Ready: \(model.simulationNames.count) simulations."
+                        firmwareStatus = String(localized: "Ready: \(String(model.simulationNames.count)) simulations.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
                     case let .failure(failure):
-                        firmwareStatus = failure.description
+                        firmwareStatus = failure.localizedMessage
                     }
                     changed()
                 }

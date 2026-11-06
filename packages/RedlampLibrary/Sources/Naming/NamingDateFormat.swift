@@ -40,6 +40,7 @@ struct NamingDateFormat: Sendable, Hashable {
         let offset: Int
         let length: Int
         let message: String
+        var presentation: NamingTemplateError.Presentation? = nil
     }
 
     init(parsing format: String) throws(Failure) {
@@ -65,7 +66,10 @@ struct NamingDateFormat: Sendable, Hashable {
                 index += 1
                 while true {
                     guard index < characters.count else {
-                        throw Failure(offset: start, length: 1, message: "this ' isn't closed: end the text with '")
+                        throw Failure(
+                            offset: start, length: 1, message: "this ' isn't closed: end the text with '",
+                            presentation: .init(key: "this ' isn't closed: end the text with '"),
+                        )
                     }
                     if characters[index] == "'" {
                         if index + 1 < characters.count, characters[index + 1] == "'" {
@@ -92,10 +96,10 @@ struct NamingDateFormat: Sendable, Hashable {
             }
             let count = end - index
             guard let piece = Self.piece(character, count: count) else {
-                let message = character == "S"
+                let message: NamingTemplateParser.Message = character == "S"
                     ? "a second's fraction has at most 9 digits"
                     : "\(character) isn't part of a date: use yyyy, MM, dd, HH, mm, ss or SSS, and put text in 'quotes'"
-                throw Failure(offset: index, length: count, message: message)
+                throw Failure(offset: index, length: count, message: message.text, presentation: message.presentation)
             }
             flush()
             pieces.append(piece)

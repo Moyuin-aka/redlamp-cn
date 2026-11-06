@@ -21,12 +21,12 @@ extension EditorModel {
         found.isEnabled = false
         found.setAccessibilityIdentifier("library.menu.unreadableFinding")
         let proposed = unreadableActedOn(from: photo).count { !$0.isForbidden }
-        let trash = NSMenuItem(title: HealthWords.menuTitle(.damaged, count: max(proposed, 1))) { [weak self] in
+        let trash = NSMenuItem(title: LocalizedHealthWords.menuTitle(.damaged, count: max(proposed, 1))) { [weak self] in
             self?.trashUnreadable(photo)
         }
         trash.isEnabled = proposed > 0 && library.service?.isReady == true
         trash.setAccessibilityIdentifier("library.menu.trashUnreadable")
-        let show = NSMenuItem(title: "Show in Library Health") { [weak self] in self?.showInLibraryHealth(photo) }
+        let show = NSMenuItem(title: String(localized: "Show in Library Health", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { [weak self] in self?.showInLibraryHealth(photo) }
         show.isEnabled = librarySources.canShow(.health(.damaged))
         show.setAccessibilityIdentifier("library.menu.showInLibraryHealth")
         return [found, trash, show]

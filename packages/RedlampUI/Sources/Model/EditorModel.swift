@@ -1093,7 +1093,7 @@ public final class EditorModel {
                 guard selection == url else { return }
                 isLoading = false
                 activity.record(.photo, "\(activity.alias(for: url)) (\(url.pathExtension.uppercased())) didn't open")
-                errorMessage = error.localizedDescription
+                errorMessage = localizedEditingError(error)
                 formatNotSupportedYet = (error as? EngineError)?.notSupportedYetTracker != nil
             }
         }

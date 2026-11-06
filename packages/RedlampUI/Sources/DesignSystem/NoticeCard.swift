@@ -39,7 +39,7 @@ import SwiftUI
                         .buttonStyle(.plain)
                         .font(.system(size: 9, weight: .semibold))
                         .foregroundStyle(Theme.secondaryLabel)
-                        .help("Dismiss")
+                        .help(String(localized: "Dismiss", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                 }
             }
             actions

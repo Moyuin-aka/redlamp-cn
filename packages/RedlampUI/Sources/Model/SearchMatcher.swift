@@ -1,3 +1,5 @@
+import Foundation
+
 /// Word matching for the ⌘F adjustment search and the command palette: every word typed
 /// must match one of an item's terms, and the item scores the sum of its best matches.
 enum SearchMatcher {
@@ -27,7 +29,18 @@ enum SearchMatcher {
         if termWords.contains(where: { $0.hasPrefix(word) }) {
             return 2
         }
-        return word.count >= 3 && term.contains(word) ? 1 : 0
+        return (word.count >= 3 || isShortHanQuery(word)) && term.contains(word) ? 1 : 0
+    }
+
+    private static func isShortHanQuery(_ word: String) -> Bool {
+        guard word.count == 2 else { return false }
+        return word.unicodeScalars.allSatisfy { scalar in
+            (0x3400 ... 0x4DBF).contains(scalar.value)
+                || (0x4E00 ... 0x9FFF).contains(scalar.value)
+                || (0xF900 ... 0xFAFF).contains(scalar.value)
+                || (0x20000 ... 0x2EE5F).contains(scalar.value)
+                || (0x30000 ... 0x323AF).contains(scalar.value)
+        }
     }
 
     static func normalized(_ text: String) -> String {

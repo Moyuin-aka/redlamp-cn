@@ -39,7 +39,7 @@ extension SidebarCellView {
 /// with their count and Import. A click on the row opens Add Albums from Apple Photos… with Copy into a Folder chosen.
 extension SidebarCellView {
     static func applePhotosDecoration(_ count: Int) -> FolderDecoration {
-        let photos = ProgressText.count(count, "new photo")
+        let photos = count == 1 ? String(localized: "1 new photo", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "\(ProgressText.count(count)) new photos", table: "Develop", bundle: RedlampLocalization.bundle)
         return FolderDecoration(
             name: String(localized: "From Apple Photos", table: "Develop", bundle: RedlampLocalization.bundle), nameTone: .primary,
             help: String(localized: "\(photos) in the Apple Photos albums your imports follow, not those kept in Photos. Import brings them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with Copy into a Folder chosen.", table: "Develop", bundle: RedlampLocalization.bundle),
@@ -54,7 +54,7 @@ extension SidebarCellView {
 
     static func applePhotosMenu(_ count: Int, model: EditorModel) -> NSMenu {
         let menu = NSMenu()
-        menu.addItem(NSMenuItem(title: "Import \(ProgressText.count(count, "New Photo"))") {
+        menu.addItem(NSMenuItem(title: count == 1 ? String(localized: "Import 1 New Photo", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Import \(ProgressText.count(count)) New Photos", table: "Develop", bundle: RedlampLocalization.bundle)) {
             ApplePhotosActions.importNew(model: model)
         })
         menu.addItem(NSMenuItem(title: ShortcutAction.importFromApplePhotos.title) {

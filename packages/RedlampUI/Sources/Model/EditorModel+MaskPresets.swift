@@ -69,7 +69,7 @@ public extension EditorModel {
             made = try await Self.mask(of: preset, engine: engine)
         } catch {
             guard currentVisit == visit else { return }
-            maskMessage = "\(preset.name): \((error as? MaskComputationError)?.description ?? "\(error)")"
+            maskMessage = "\(preset.localizedName): \((error as? MaskComputationError)?.localizedMessage ?? "\(error)")"
             return
         }
         guard currentVisit == visit, let mask = made, hasRoomForMask(recipe.masks) else { return }
@@ -109,7 +109,7 @@ public extension EditorModel {
         }
         guard !components.isEmpty else { return nil }
         var mask = MaskLayer(
-            name: preset.name, components: components, amount: preset.amount, adjustments: preset.localAdjustments,
+            name: preset.localizedName, components: components, amount: preset.amount, adjustments: preset.localAdjustments,
         )
         mask.inverted = preset.inverted ?? false
         mask.detail = preset.detail
@@ -139,7 +139,7 @@ public extension EditorModel {
             updateComponent(componentID, in: maskID, shape: .ai(mask), name: "Refine Edges")
         } catch {
             guard currentVisit == visit else { return }
-            maskMessage = "The edges couldn't be refined: \(error)"
+            maskMessage = String(localized: "The edges couldn't be refined: \(String(describing: error))", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         }
     }
 }

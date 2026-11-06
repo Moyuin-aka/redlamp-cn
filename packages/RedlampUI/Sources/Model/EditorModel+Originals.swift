@@ -33,15 +33,15 @@ public struct OriginalDownload: Hashable, Sendable {
     public var text: String {
         switch state {
         case let .downloading(progress):
-            guard let progress, progress.fraction > 0 else { return "Downloading from iCloud" }
+            guard let progress, progress.fraction > 0 else { return String(localized: "Downloading from iCloud", table: "Auxiliary", bundle: RedlampLocalization.bundle) }
             guard let total = progress.total, let received = progress.received, total > 0 else {
-                return "Downloading from iCloud, \(Int((progress.fraction * 100).rounded()))%"
+                return String(localized: "Downloading from iCloud, \(String(Int((progress.fraction * 100).rounded())))%", table: "Auxiliary", bundle: RedlampLocalization.bundle)
             }
-            return "Downloading from iCloud, \(Self.megabytes(received, of: total)) of \(Self.megabytes(total, of: total)) MB"
+            return String(localized: "Downloading from iCloud, \(Self.megabytes(received, of: total)) of \(Self.megabytes(total, of: total)) MB", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         case .cancelled:
-            return "Not downloaded: this photo's original is only in iCloud"
+            return String(localized: "Not downloaded: this photo's original is only in iCloud", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         case let .failed(failure):
-            return failure.description
+            return failure.localizedMessage
         }
     }
 

@@ -4,6 +4,11 @@ import SwiftUI
 protocol MenuChoice: Hashable {
     var name: String { get }
     var symbol: String { get }
+    var localizedName: String { get }
+}
+
+extension MenuChoice {
+    var localizedName: String { developText(name) }
 }
 
 /// A choice among a few options, as a pop-up menu showing each option's glyph beside its name:
@@ -22,7 +27,7 @@ struct ChoiceMenu<Choice: MenuChoice>: View {
     var body: some View {
         Picker(title, selection: $selection) {
             ForEach(choices, id: \.self) { choice in
-                Label(developText(choice.name), systemImage: choice.symbol).tag(choice)
+                Label(choice.localizedName, systemImage: choice.symbol).tag(choice)
             }
         }
         .pickerStyle(.menu)

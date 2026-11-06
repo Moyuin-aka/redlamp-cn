@@ -26,7 +26,12 @@ public extension EditorModel {
     /// like this one, for the Healing tool's Fill choice.
     func loadGenerativeFill() async {
         generativeAvailability = await engine.generativeFillAvailability()
-        generativeCaution = await engine.generativeFillCaution()
+        let caution = await engine.generativeFillCaution()
+        if caution != nil, let model = await engine.models().first(where: { $0.id == "flux2-klein-4b-fill" }) {
+            generativeCaution = model.localizedUntestedCaution(for: String(localized: "Generative fill", table: "Auxiliary", bundle: RedlampLocalization.bundle)) ?? caution
+        } else {
+            generativeCaution = caution
+        }
     }
 
     /// Downloads the generative model, then asks again.
@@ -44,7 +49,7 @@ public extension EditorModel {
                 }
             }
         } catch {
-            generativeMessage = "\(model.name) couldn't be downloaded: \(error.localizedDescription)"
+            generativeMessage = String(localized: "\(model.name) couldn't be downloaded: \(localizedEditingError(error))", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         }
         await loadGenerativeFill()
     }
@@ -93,7 +98,7 @@ public extension EditorModel {
                         }
                     } catch {
                         guard !Task.isCancelled, currentVisit == visit else { return }
-                        generativeMessage = "The spot couldn't be filled: \(error.localizedDescription)"
+                        generativeMessage = String(localized: "The spot couldn't be filled: \(localizedEditingError(error))", table: "Auxiliary", bundle: RedlampLocalization.bundle)
                             + (generativeCaution.map { " \($0)" } ?? "")
                         generating = nil
                         return

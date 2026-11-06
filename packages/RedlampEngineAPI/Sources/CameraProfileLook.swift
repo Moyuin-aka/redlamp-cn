@@ -47,6 +47,12 @@ public struct CameraProfileLook: Sendable, Hashable, Identifiable {
         case own(String?)
     }
 
+    /// UI-only provenance fields. They are not part of a profile reference or its rendering identity.
+    public enum Presentation: Sendable, Hashable {
+        case cameraProfile(isAdobe: Bool, cameraModel: String, folder: String, embedPolicy: Int?)
+        case look(isAdobe: Bool, baseName: String, folder: String, leftOut: [String])
+    }
+
     public var reference: BaseLookReference
     public var group: Group
     /// Where it came from, and what of it Redlamp leaves out, for the menu's help.
@@ -55,6 +61,7 @@ public struct CameraProfileLook: Sendable, Hashable, Identifiable {
     /// The develop settings an XMP look carries besides its tables, which Redlamp leaves out
     /// (`Clarity +8`).
     public var leftOut: [String]
+    public var presentation: Presentation?
 
     public var id: String {
         reference.id
@@ -66,12 +73,27 @@ public struct CameraProfileLook: Sendable, Hashable, Identifiable {
         summary: String,
         isMonochrome: Bool = false,
         leftOut: [String] = [],
+        presentation: Presentation? = nil,
     ) {
         self.reference = reference
         self.group = group
         self.summary = summary
         self.isMonochrome = isMonochrome
         self.leftOut = leftOut
+        self.presentation = presentation
+    }
+
+    public static func == (lhs: Self, rhs: Self) -> Bool {
+        lhs.reference == rhs.reference && lhs.group == rhs.group && lhs.summary == rhs.summary
+            && lhs.isMonochrome == rhs.isMonochrome && lhs.leftOut == rhs.leftOut
+    }
+
+    public func hash(into hasher: inout Hasher) {
+        hasher.combine(reference)
+        hasher.combine(group)
+        hasher.combine(summary)
+        hasher.combine(isMonochrome)
+        hasher.combine(leftOut)
     }
 }
 

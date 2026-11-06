@@ -209,12 +209,12 @@ struct PlannedToolCard: View {
             Label(developText(tool.title), systemImage: tool.symbol)
                 .font(.system(size: 13, weight: .semibold))
                 .foregroundStyle(Theme.value)
-            Text(tool.summary)
+            Text(auxiliaryText(tool.summary))
                 .font(Theme.labelFont)
                 .foregroundStyle(Theme.label)
                 .fixedSize(horizontal: false, vertical: true)
             if let phase = tool.plannedPhase {
-                Text(String(localized: "Arrives in \(String(describing: phase)).", table: "Develop", bundle: RedlampLocalization.bundle))
+                Text(String(localized: "Arrives in \(auxiliaryText(phase)).", table: "Develop", bundle: RedlampLocalization.bundle))
                     .font(Theme.captionFont)
                     .foregroundStyle(Theme.secondaryLabel)
             }

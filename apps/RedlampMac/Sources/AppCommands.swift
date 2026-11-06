@@ -156,7 +156,7 @@ struct AppCommands: Commands {
         let shown = menu.shown
         Menu(String(localized: "Versions", table: "Shell", bundle: RedlampLocalization.bundle)) {
             if shown.canOpenVersions {
-                Toggle(EditorModel.originalName, isOn: Binding(
+                Toggle(String(localized: "Original", table: "Shell", bundle: RedlampLocalization.bundle), isOn: Binding(
                     get: { menu.shown.openVersion == nil },
                     set: {
                         if $0 {
@@ -335,7 +335,7 @@ struct AppCommands: Commands {
         toggle(.lockFilters)
         Menu(String(localized: "Filter Presets", table: "Shell", bundle: RedlampLocalization.bundle)) {
             ForEach(shown.filterPresets) { preset in
-                Toggle(preset.name, isOn: Binding(
+                Toggle(preset.localizedName, isOn: Binding(
                     get: { menu.shown.filterPreset == preset },
                     set: { _ in model.libraryFilters?.choose(preset) },
                 ))

@@ -67,7 +67,7 @@ public extension EditorModel {
             staying.append(other)
         }
         return makeStackChange(
-            .remove(photos.ids), title: "Remove \(LibraryPanels.count(photos.ids.count)) from Stack", photos: photos,
+            .remove(photos.ids), title: "Remove \(LibraryPanels.count(photos.ids.count)) from Stack", displayTitle: String(localized: "Remove \(LibraryPanels.localizedCount(photos.ids.count)) from Stack", table: "LibraryUI", bundle: RedlampLocalization.bundle), photos: photos,
             opening: staying,
         )
     }
@@ -82,7 +82,7 @@ public extension EditorModel {
         let members = stacked.stacks.allPhotos(of: open.stack)
         guard hasRead(members, then: { [weak self] in self?.splitStack() }) else { return true }
         return makeStackChange(
-            .split(before: id), title: "Split Stack", photos: stackPhotos(members), opening: [open.frames[0], own],
+            .split(before: id), title: "Split Stack", displayTitle: String(localized: "Split Stack", table: "LibraryUI", bundle: RedlampLocalization.bundle), photos: stackPhotos(members), opening: [open.frames[0], own],
         )
     }
 
@@ -100,6 +100,9 @@ public extension EditorModel {
         let name = selection?.lastPathComponent ?? "a photo"
         return makeStackChange(
             .move(id, by: offset, among: shown), title: "Move \(name) \(offset < 0 ? "Up" : "Down") in Stack",
+            displayTitle: offset < 0
+                ? String(localized: "Move \(name) Up in Stack", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                : String(localized: "Move \(name) Down in Stack", table: "LibraryUI", bundle: RedlampLocalization.bundle),
             photos: stackPhotos(members), opening: [own],
         )
     }
@@ -117,7 +120,7 @@ public extension EditorModel {
         }
         let moving = stackPhotos(photos)
         return makeStackChange(
-            .place(moving.ids, at: id), title: "Move \(LibraryPanels.count(moving.ids.count)) in Stack",
+            .place(moving.ids, at: id), title: "Move \(LibraryPanels.count(moving.ids.count)) in Stack", displayTitle: String(localized: "Move \(LibraryPanels.localizedCount(moving.ids.count)) in Stack", table: "LibraryUI", bundle: RedlampLocalization.bundle),
             photos: stackPhotos(members), opening: [target],
         )
     }

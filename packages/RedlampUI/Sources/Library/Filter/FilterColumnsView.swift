@@ -19,7 +19,7 @@ final class FilterColumnsView: NSView, ThemeFollowing {
         layer?.backgroundColor = LibraryLook.background
         setAccessibilityElement(true)
         setAccessibilityRole(.group)
-        setAccessibilityLabel("Metadata")
+        setAccessibilityLabel(String(localized: "Metadata", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         setAccessibilityIdentifier("library.filter.columns")
     }
 
@@ -87,7 +87,7 @@ final class FilterColumnView: NSView, NSOutlineViewDataSource, NSOutlineViewDele
     private let header: FilterPopUp
     private let scroll = OverlayScrollView()
     let outline = FilterColumnOutline()
-    private let all = FilterColumnRow(key: "\u{0}all", title: "All", count: 0, value: nil)
+    private let all = FilterColumnRow(key: "\u{0}all", title: String(localized: "All", table: "LibraryUI", bundle: RedlampLocalization.bundle), count: 0, value: nil)
     private(set) var rows: [FilterColumnRow] = []
     private var kind: FacetColumn?
     private var counts: FacetColumnCounts?
@@ -98,7 +98,7 @@ final class FilterColumnView: NSView, NSOutlineViewDataSource, NSOutlineViewDele
     init(model: EditorModel, index: Int) {
         self.model = model
         self.index = index
-        header = FilterPopUp(identifier: "library.filter.column.\(index)", tip: "Column \(index + 1)")
+        header = FilterPopUp(identifier: "library.filter.column.\(index)", tip: String(localized: "Column \(index + 1)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         super.init(frame: .zero)
         wantsLayer = true
         layer?.backgroundColor = LibraryLook.raised
@@ -153,10 +153,10 @@ final class FilterColumnView: NSView, NSOutlineViewDataSource, NSOutlineViewDele
         var items: [(title: String?, tag: Int)] = FacetColumn.allCases.enumerated().map { ($1.title, $0) }
         items.append((nil, 0))
         if canAdd {
-            items.append(("Add Column", -1))
+            items.append((String(localized: "Add Column", table: "LibraryUI", bundle: RedlampLocalization.bundle), -1))
         }
         if canRemove {
-            items.append(("Remove This Column", -2))
+            items.append((String(localized: "Remove This Column", table: "LibraryUI", bundle: RedlampLocalization.bundle), -2))
         }
         header.set(items, chosen: FacetColumn.allCases.firstIndex(of: kind))
         if kind != self.kind || counts != self.counts {
@@ -389,7 +389,7 @@ final class FilterColumnCell: NSTableCellView, ThemeFollowing {
         self.isUnknown = isUnknown
         followTheme()
         number.stringValue = count.formatted()
-        setAccessibilityLabel("\(title), \(count)")
+        setAccessibilityLabel(String(localized: "\(title), \(count)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         CATransaction.begin()
         CATransaction.setDisableActions(true)
         swatch.isHidden = color == nil

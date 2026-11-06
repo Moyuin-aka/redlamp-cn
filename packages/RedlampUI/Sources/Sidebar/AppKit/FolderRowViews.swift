@@ -89,7 +89,7 @@ extension SidebarCellView {
 
     /// "1 photo", "1,204 photos".
     static func photos(_ count: Int) -> String {
-        String(localized: "\(String(count.formatted())) photos", table: "Develop", bundle: RedlampLocalization.bundle)
+        count == 1 ? String(localized: "1 photo", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "\(String(count.formatted())) photos", table: "Develop", bundle: RedlampLocalization.bundle)
     }
 
     /// Show in Finder, Show Summary… (beside `anchor`, its row), Show Photos in Subfolders, and for a root, Move Edits

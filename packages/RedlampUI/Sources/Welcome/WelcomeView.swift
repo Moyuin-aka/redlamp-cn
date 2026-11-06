@@ -20,8 +20,7 @@ struct WelcomeView: View {
                     .animation(.easeInOut(duration: 0.3), value: model.filmOpacity)
                     .accessibilityElement()
                     .accessibilityLabel(
-                        "In the darkroom, there's one light you can work by. It shows you everything, and harms nothing. "
-                            + "Redlamp: a raw photo editor for the Mac.",
+                        String(localized: "In the darkroom, there's one light you can work by. It shows you everything, and harms nothing. Redlamp: a raw photo editor for the Mac.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
                     )
             }
             Group {
@@ -47,28 +46,28 @@ private struct AboutPage: View {
     var body: some View {
         VStack(spacing: 0) {
             Develop {
-                PageTitle("Welcome to Redlamp")
+                PageTitle(String(localized: "Welcome to Redlamp", table: "Auxiliary", bundle: RedlampLocalization.bundle))
             }
             VStack(alignment: .leading, spacing: 20) {
                 Develop(delay: 0.2) {
                     Feature(
                         symbol: "slider.horizontal.3",
-                        title: "Everything you know",
-                        text: "The Develop panels, sliders and shortcuts, as in Lightroom.",
+                        title: String(localized: "Everything you know", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        text: String(localized: "The Develop panels, sliders and shortcuts, as in Lightroom.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
                     )
                 }
                 Develop(delay: 0.35) {
                     Feature(
                         symbol: "photo.badge.checkmark",
-                        title: "Your originals stay untouched",
-                        text: "Each edit is kept in a small file beside its photo. There's nothing to import, and nothing leaves your Mac.",
+                        title: String(localized: "Your originals stay untouched", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        text: String(localized: "Each edit is kept in a small file beside its photo. There's nothing to import, and nothing leaves your Mac.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
                     )
                 }
                 Develop(delay: 0.5) {
                     Feature(
                         symbol: "chevron.left.forwardslash.chevron.right",
-                        title: "Free and open source",
-                        text: "No subscription and no cloud, and the code is open for anyone to read and improve.",
+                        title: String(localized: "Free and open source", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        text: String(localized: "No subscription and no cloud, and the code is open for anyone to read and improve.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
                     )
                 }
             }
@@ -76,7 +75,7 @@ private struct AboutPage: View {
             .padding(.top, 30)
             Spacer(minLength: 0)
             Develop(delay: 0.8) {
-                PageButton("Continue", action: onContinue)
+                PageButton(String(localized: "Continue", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: onContinue)
             }
         }
         .padding(.top, WelcomeView.pageTop)
@@ -91,18 +90,14 @@ private struct HelpPage: View {
     var body: some View {
         VStack(spacing: 0) {
             Develop(delay: 0.3) {
-                PageTitle("It's early, and you can help")
+                PageTitle(String(localized: "It's early, and you can help", table: "Auxiliary", bundle: RedlampLocalization.bundle))
             }
             Develop(delay: 0.5) {
                 VStack(alignment: .leading, spacing: 12) {
-                    Text("""
-                    Redlamp is an alpha, and only a handful of cameras have been checked properly, so your \
-                    photos are the best test it can have. Edit them the way you normally would, and tell me what \
-                    breaks, what looks wrong and what you miss.
-                    """)
-                    Text("I read every report. It's how Redlamp gets better.")
+                    Text(String(localized: "Redlamp is an alpha, and only a handful of cameras have been checked properly, so your photos are the best test it can have. Edit them the way you normally would, and tell me what breaks, what looks wrong and what you miss.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    Text(String(localized: "I read every report. It's how Redlamp gets better.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Thank you for trying it,")
+                        Text(String(localized: "Thank you for trying it,", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                         Text("Pedro").foregroundStyle(Brand.paper.color)
                     }
                     .padding(.top, 6)
@@ -116,7 +111,7 @@ private struct HelpPage: View {
             .padding(.top, 24)
             Spacer(minLength: 0)
             Develop(delay: 0.9) {
-                PageButton("Start Editing", action: onStart)
+                PageButton(String(localized: "Start Editing", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: onStart)
             }
         }
         .padding(.top, WelcomeView.pageTop)
@@ -131,7 +126,7 @@ private struct SkipButton: View {
 
     var body: some View {
         Develop(delay: 1.5) {
-            Button("Skip", action: action)
+            Button(String(localized: "Skip", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: action)
                 .buttonStyle(.plain)
                 .font(.system(size: 13))
                 .foregroundStyle(Brand.paper.opacity(hovering ? 0.8 : 0.45).color)

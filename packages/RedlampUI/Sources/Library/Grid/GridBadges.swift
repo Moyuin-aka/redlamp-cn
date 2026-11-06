@@ -71,8 +71,8 @@ enum GridBadges {
     static func softness(_ entry: SoftFrames.Entry, width: CGFloat) -> Kind? {
         guard entry.verdict == .soft else { return nil }
         let softer = entry.relative.map { Int(((1 - Double($0)) * 100).rounded()) }
-        let full = Kind.softness(softer.map { "\($0)% softer" } ?? "Soft", compact: false)
-        return full.size.width <= width - 6 ? full : .softness("Soft", compact: true)
+        let full = Kind.softness(softer.map { String(localized: "\($0)% softer", table: "LibraryUI", bundle: RedlampLocalization.bundle) } ?? String(localized: "Soft", table: "LibraryUI", bundle: RedlampLocalization.bundle), compact: false)
+        return full.size.width <= width - 6 ? full : .softness(String(localized: "Soft", table: "LibraryUI", bundle: RedlampLocalization.bundle), compact: true)
     }
 
     /// The dashed frame around a frame the soft-frame check proposes: a pick's green, a soft frame's amber.

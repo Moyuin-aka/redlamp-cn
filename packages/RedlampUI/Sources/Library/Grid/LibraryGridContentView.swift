@@ -21,7 +21,7 @@ final class LibraryGridContentView: NSView {
         layerContentsRedrawPolicy = .never
         setAccessibilityElement(true)
         setAccessibilityRole(.grid)
-        setAccessibilityLabel("Grid")
+        setAccessibilityLabel(String(localized: "Grid", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         setAccessibilityIdentifier("library.grid")
         registerForDraggedTypes([LibraryDrags.keyword, LibraryDrags.photos])
     }

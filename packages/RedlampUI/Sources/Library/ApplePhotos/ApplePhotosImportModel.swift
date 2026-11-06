@@ -79,7 +79,11 @@ final class ApplePhotosImportModel {
     /// Started from the Library panel's From Apple Photos: the new photos in the albums followed (LIB-55).
     private(set) var isFollowUp = false
     /// What went wrong last, in words.
-    private(set) var problem: String?
+    private(set) var problem: String? {
+        didSet { presentationProblem = nil }
+    }
+    private var presentationProblem: String?
+    var localizedProblem: String? { problem == nil ? nil : (presentationProblem ?? problem) }
     private var work: Task<Void, Never>?
     private(set) var started: ContinuousClock.Instant?
     private(set) var elapsed: Duration?
@@ -212,6 +216,7 @@ final class ApplePhotosImportModel {
                 phase = .access
             } else {
                 problem = "Photos' albums couldn't be read: \(error)"
+                presentationProblem = String(localized: "Photos' albums couldn't be read: \(String(describing: error))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
                 phase = .choosing
             }
         }
@@ -324,6 +329,7 @@ final class ApplePhotosImportModel {
         guard phase == .choosing, !ids.isEmpty, let first = chosenAlbums.first, let editor else { return false }
         guard let service = editor.library.service, service.applePhotosIndexer != nil else {
             problem = "Albums can be added once the library has opened."
+            presentationProblem = String(localized: "Albums can be added once the library has opened.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             changed()
             return false
         }
@@ -374,6 +380,7 @@ final class ApplePhotosImportModel {
             phase = .reviewing
         case let .failure(error):
             problem = "The albums couldn't be counted: \(error)"
+            presentationProblem = String(localized: "The albums couldn't be counted: \(String(describing: error))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             phase = .choosing
         }
         destination.updateExample()
@@ -513,6 +520,7 @@ final class ApplePhotosImportModel {
             }
         case let .failure(error):
             problem = "The import stopped: \(error)"
+            presentationProblem = String(localized: "The import stopped: \(String(describing: error))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             editor?.activity.record(.error, problem ?? "")
         }
         progress = nil
@@ -563,6 +571,7 @@ final class ApplePhotosImportModel {
             phase = .undone
         case let .failure(error):
             problem = "Undo Import stopped: \(error)"
+            presentationProblem = String(localized: "Undo Import stopped: \(String(describing: error))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             editor?.activity.record(.error, problem ?? "")
             phase = .imported
         }

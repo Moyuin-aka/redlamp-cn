@@ -45,7 +45,7 @@ struct LensProfilePicker: View {
         case .profile:
             options.filter { $0.make == shown?.make && $0.model == shown?.model }.map { option in
                 let sameName = options.filter { $0.name == option.name && $0.model == option.model }.count > 1
-                return (option.fileName, option.name + (sameName ? " (\(option.folder.shortName))" : ""))
+                return (option.fileName, option.name + (sameName ? " (\(option.folder.localizedShortName))" : ""))
             }
         }
         return shown == nil ? [("", developText("None"))] + items : items
@@ -101,7 +101,34 @@ struct LensProfilePicker: View {
         return switch level {
         case .make: String(localized: "The lens's maker", table: "Develop", bundle: RedlampLocalization.bundle)
         case .model: String(localized: "The lens", table: "Develop", bundle: RedlampLocalization.bundle)
-        case .profile: model.shownLensProfile.map { String(localized: "\($0.fileName), in \($0.folder.name)", table: "Develop", bundle: RedlampLocalization.bundle) } ?? String(localized: "The lens profile", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .profile: model.shownLensProfile.map { String(localized: "\($0.fileName), in \($0.folder.localizedName)", table: "Develop", bundle: RedlampLocalization.bundle) } ?? String(localized: "The lens profile", table: "Develop", bundle: RedlampLocalization.bundle)
+        }
+    }
+}
+
+extension LensProfileFolder {
+    var localizedName: String {
+        switch self {
+        case .redlamp: String(localized: "your Lens Profiles folder", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .cameraRawUser: String(localized: "your Camera Raw lens profiles", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .cameraRaw: String(localized: "Camera Raw's lens profiles", table: "Develop", bundle: RedlampLocalization.bundle)
+        }
+    }
+
+    var localizedShortName: String {
+        switch self {
+        case .cameraRawUser: String(localized: "your Camera Raw", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .redlamp, .cameraRaw: shortName
+        }
+    }
+}
+
+extension LensCorrection.Source {
+    var localizedName: String {
+        switch self {
+        case .measured: String(localized: "Measured", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .profile: String(localized: "lens profile", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .dng, .sony, .fujifilm, .panasonic, .omSystem: name
         }
     }
 }

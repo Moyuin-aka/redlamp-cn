@@ -85,13 +85,12 @@ final class SidebarListView: PanelColumnScrollView, NSSearchFieldDelegate {
         )
 
         Self.setUp(
-            searchField, placeholder: "Search recipes", identifier: "recipes.search",
+            searchField, placeholder: String(localized: "Search recipes", table: "Develop", bundle: RedlampLocalization.bundle), identifier: "recipes.search",
             help: String(localized: "Search recipes by name or tag. Lightroom's words work too: preset, profile, LUT.", table: "Develop", bundle: RedlampLocalization.bundle),
         )
         Self.setUp(
-            lookSearchField, placeholder: "Search Base Looks", identifier: "baseLooks.search",
-            help: String(localized: "Search Base Looks by name, maker or kind: kodak, slide, black and white. ", table: "Develop", bundle: RedlampLocalization.bundle)
-                + String(localized: "Profile, film, simulation and LUT list a whole kind.", table: "Develop", bundle: RedlampLocalization.bundle),
+            lookSearchField, placeholder: String(localized: "Search Base Looks", table: "Develop", bundle: RedlampLocalization.bundle), identifier: "baseLooks.search",
+            help: String(localized: "Search Base Looks by name, maker or kind: kodak, slide, black and white. Profile, film, simulation and LUT list a whole kind.", table: "Develop", bundle: RedlampLocalization.bundle),
         )
         searchField.delegate = self
         lookSearchField.delegate = self
@@ -199,6 +198,7 @@ final class SidebarListView: PanelColumnScrollView, NSSearchFieldDelegate {
             .group(folder.name, count: folder.count, panel: .baseLooks),
             children: folder.subfolders.map { lookNode($0, look: look) }
                 + folder.entries.map { SidebarNode(.look($0, current: $0.isLook(of: look), showsFolder: false)) },
+            displayTitle: folder.localizedName,
         )
     }
 
@@ -216,6 +216,7 @@ final class SidebarListView: PanelColumnScrollView, NSSearchFieldDelegate {
                 SidebarNode(
                     .group(section.name, count: section.recipes.count, panel: .recipes),
                     children: section.recipes.map { SidebarNode(.recipe($0)) },
+                    displayTitle: localizedRecipeSectionName(section.name, recipes: section.recipes),
                 )
             }
         } else {

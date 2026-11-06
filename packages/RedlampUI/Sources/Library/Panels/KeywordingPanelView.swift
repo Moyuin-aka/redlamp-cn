@@ -14,7 +14,7 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
     private let tokens = KeywordTokensView()
     /// Below the tokens, how many keywords they leave out.
     private let more = PanelControls.note("")
-    private let entry = PanelControls.field(placeholder: "Add Keywords")
+    private let entry = PanelControls.field(placeholder: String(localized: "Add Keywords", table: "LibraryUI", bundle: RedlampLocalization.bundle))
     private let completions = KeywordCompletionList()
     private let sets = NSPopUpButton()
     private let setButtons: [ActionButton]
@@ -51,7 +51,7 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
         tokens.onHeightChange = { [weak self] delta in self?.rowsChanged(by: delta) }
         entry.delegate = self
         entry.setAccessibilityIdentifier("keywording.entry")
-        entry.toolTip = "Keywords separated by commas; a keyword inside another as Places > Portugal"
+        entry.toolTip = String(localized: "Keywords separated by commas; a keyword inside another as Places > Portugal", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         completions.isHidden = true
         completions.onChoose = { [weak self] place in
             guard let self, matches.indices.contains(place) else { return }
@@ -82,7 +82,7 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
         sets.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         painter.setContentCompressionResistancePriority(.required, for: .horizontal)
         painter.setContentHuggingPriority(.required, for: .horizontal)
-        addFullWidth(PanelControls.form([("Keyword Set", PanelControls.row([sets, painter]))]))
+        addFullWidth(PanelControls.form([(String(localized: "Keyword Set", table: "LibraryUI", bundle: RedlampLocalization.bundle), PanelControls.row([sets, painter]))]))
         addFullWidth(grid)
         stack.setCustomSpacing(4, after: progress)
         stack.setCustomSpacing(4, after: tokens)
@@ -135,7 +135,7 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
         guard rows != shown.rows else { return }
         shown.rows = rows
         tokens.show(ordered, of: selection.ids.count)
-        more.stringValue = "and \(all.count - ordered.count) more, in the Keyword List"
+        more.stringValue = String(localized: "and \(String(all.count - ordered.count)) more, in the Keyword List", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         let hidesMore = all.count <= ordered.count
         if more.isHidden != hidesMore {
             more.isHidden = hidesMore
@@ -148,13 +148,13 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
 
     static func summary(of selection: PanelSelection) -> String {
         if !selection.isAvailable {
-            return selection.count == 0 ? "No photo selected" : "Keywords need the folder in the library"
+            return selection.count == 0 ? String(localized: "No photo selected", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Keywords need the folder in the library", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         let count = selection.ids.count
         switch count {
-        case 0: return "No photo selected"
-        case 1: return selection.count > 1 ? "On 1 of \(selection.count) selected photos" : "On the active photo"
-        default: return "On \(count.formatted(.number.locale(Locale(identifier: "en_US")))) selected photos"
+        case 0: return String(localized: "No photo selected", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case 1: return selection.count > 1 ? String(localized: "On 1 of \(String(selection.count)) selected photos", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "On the active photo", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        default: return String(localized: "On \(count.formatted()) selected photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 
@@ -204,7 +204,7 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
         if let shown {
             progress.maxValue = Double(max(shown.total, 1))
             progress.doubleValue = Double(shown.done)
-            progress.toolTip = "\(shown.title): \(shown.done) of \(shown.total)"
+            progress.toolTip = String(localized: "\(shown.title): \(shown.done) of \(shown.total)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 
@@ -216,12 +216,14 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
     // MARK: - The field and its completions
 
     func controlTextDidChange(_: Notification) {
+        guard (entry.currentEditor() as? NSTextView)?.hasMarkedText() != true else { return }
         matches = panels.completions(entry.stringValue)
         highlighted = nil
         showCompletions()
     }
 
-    func control(_: NSControl, textView _: NSTextView, doCommandBy selector: Selector) -> Bool {
+    func control(_: NSControl, textView: NSTextView, doCommandBy selector: Selector) -> Bool {
+        guard !textView.hasMarkedText() else { return false }
         switch selector {
         case #selector(NSResponder.moveDown(_:)) where !matches.isEmpty:
             highlighted = min((highlighted ?? -1) + 1, matches.count - 1)
@@ -251,6 +253,7 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
 
     /// The term being typed replaced by `match`'s path, written as the field reads it.
     private func complete(with match: KeywordCompletion.Match) {
+        guard (entry.currentEditor() as? NSTextView)?.hasMarkedText() != true else { return }
         var terms = entry.stringValue.split(separator: ",", omittingEmptySubsequences: false).map(String.init)
         let path = match.path.names.joined(separator: " > ")
         if terms.isEmpty {
@@ -265,6 +268,7 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
     }
 
     private func commit() {
+        guard (entry.currentEditor() as? NSTextView)?.hasMarkedText() != true else { return }
         let text = entry.stringValue
         guard !text.trimmingCharacters(in: .whitespaces).isEmpty else { return }
         if panels.addKeywords(text) || panels.hasEverywhere(entered: text) {

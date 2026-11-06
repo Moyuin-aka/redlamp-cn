@@ -171,7 +171,7 @@ public final class ShortcutEditor {
         case let .taken(other): String(localized: "\(combo.display) is \(other.title)’s key.", table: "Settings", bundle: RedlampLocalization.bundle)
         case let .shiftVariant(other):
             String(localized: "\(combo.display) also runs \(other.title), as its key with ⇧ held; taking it ends that.", table: "Settings", bundle: RedlampLocalization.bundle)
-        case let .reserved(use): String(localized: "\(combo.display) is the Mac’s or Redlamp’s own key for \(use).", table: "Settings", bundle: RedlampLocalization.bundle)
+        case let .reserved(use): String(localized: "\(combo.display) is the Mac’s or Redlamp’s own key for \(RedlampLocalization.shellTitle(use)).", table: "Settings", bundle: RedlampLocalization.bundle)
         }
     }
 }

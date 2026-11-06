@@ -58,7 +58,7 @@ extension EditorModel {
     /// their progress in the sheet. True once it's over with nothing more to say, so the sheet can close.
     func moveEdits(_ sheet: MoveEditsModel) async -> Bool {
         guard let service = library.service, let core = service.core else {
-            sheet.setPhase(.failed("The library isn't open"))
+            sheet.setPhase(.failed(String(localized: "The library isn't open", table: "LibraryUI", bundle: RedlampLocalization.bundle)))
             return false
         }
         let root = sheet.root
@@ -162,9 +162,15 @@ extension EditorModel {
         let root = sheet.root
         let title = "Move Edits and Metadata of \(root.name)"
         let (here, there) = (MoveEditsModel.place(sheet.source), MoveEditsModel.place(sheet.destination))
+        let (shownHere, shownThere) = (
+            MoveEditsModel.localizedPlace(sheet.source), MoveEditsModel.localizedPlace(sheet.destination)
+        )
+        let shownTo = sheet.destination == .onThisMac
+            ? String(localized: "to Redlamp on this Mac", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            : String(localized: "beside the photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         guard let result else {
             activity.record(.error, "\(title) wasn't done: the folder isn't in the library any more")
-            sheet.setPhase(.failed("“\(root.name)” isn't in the library any more, so nothing was moved"))
+            sheet.setPhase(.failed(String(localized: "“\(root.name)” isn't in the library any more, so nothing was moved", table: "LibraryUI", bundle: RedlampLocalization.bundle)))
             return false
         }
         let settled = result.outcome.settled
@@ -179,7 +185,7 @@ extension EditorModel {
         if let error = result.error {
             activity.record(.error, "\(title) stopped: \(error)")
             sheet.setPhase(.failed(
-                "The move stopped: \(error). What it moved is \(there), the rest \(here), and Redlamp reads both.",
+                String(localized: "The move stopped: \(String(describing: error)). What it moved is \(shownThere), the rest \(shownHere), and Redlamp reads both.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
             ))
             return false
         }
@@ -188,10 +194,10 @@ extension EditorModel {
                 .action,
                 "\(title) cancelled: \(MoveEditsModel.photos(putBack.moved)) put back \(here)",
             )
-            let settling = settled.isEmpty ? "" : " " + MoveEditsModel.settled(settled.count, keptIn: sheet.source)
+            let settling = settled.isEmpty ? "" : " " + MoveEditsModel.localizedSettled(settled.count, keptIn: sheet.source)
             guard !putBack.failed.isEmpty else {
                 guard !settled.isEmpty else { return true }
-                sheet.setPhase(.settled("Cancel put back \(MoveEditsModel.photos(putBack.moved)).\(settling)"))
+                sheet.setPhase(.settled(String(localized: "Cancel put back \(MoveEditsModel.localizedPhotos(putBack.moved)).\(settling)", table: "LibraryUI", bundle: RedlampLocalization.bundle)))
                 return false
             }
             let failed = putBack.failed.keys.sorted()
@@ -200,9 +206,7 @@ extension EditorModel {
                 "\(title) couldn't put back \(who(failed, in: root)): \(reasons(putBack.failed)); they stay \(there)",
             )
             sheet.setPhase(.done(
-                "Cancel put back \(MoveEditsModel.photos(putBack.moved)), but \(failed.count) couldn't be put back "
-                    + "and stay \(there), where Redlamp still reads them: \(reasons(putBack.failed)).\(settling) The "
-                    + "activity log names them.",
+                String(localized: "Cancel put back \(MoveEditsModel.localizedPhotos(putBack.moved)), but \(failed.count) couldn't be put back and stay \(shownThere), where Redlamp still reads them: \(reasons(putBack.failed)).\(settling) The activity log names them.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
             ))
             return false
         }
@@ -213,7 +217,7 @@ extension EditorModel {
                 "\(title) moved nothing: \(who(failed, in: root)): \(reasons(result.outcome.failed))",
             )
             sheet.setPhase(.done(
-                "Nothing was moved: \(reasons(result.outcome.failed)). The edits and metadata stay \(here).",
+                String(localized: "Nothing was moved: \(reasons(result.outcome.failed)). The edits and metadata stay \(shownHere).", table: "LibraryUI", bundle: RedlampLocalization.bundle),
             ))
             return false
         }
@@ -233,8 +237,7 @@ extension EditorModel {
                 "\(title) couldn't move \(who(failed, in: root)): \(reasons(result.outcome.failed)); they stay \(here)",
             )
             problems.append(
-                "\(failed.count) couldn't be moved and stay \(here), where Redlamp still reads them: "
-                    + "\(reasons(result.outcome.failed)).",
+                String(localized: "\(failed.count) couldn't be moved and stay \(shownHere), where Redlamp still reads them: \(reasons(result.outcome.failed)).", table: "LibraryUI", bundle: RedlampLocalization.bundle),
             )
         }
         if !result.outcome.conflicts.isEmpty {
@@ -244,7 +247,7 @@ extension EditorModel {
                     + "turned up in both places while they moved",
             )
             problems.append(
-                "\(result.outcome.conflicts.count) turned up in both places while they moved and were left as they are.",
+                String(localized: "\(result.outcome.conflicts.count) turned up in both places while they moved and were left as they are.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
             )
         }
         if result.outcome.gone > 0 {
@@ -253,8 +256,8 @@ extension EditorModel {
                 "\(title): \(MoveEditsModel.photos(result.outcome.gone))' edits and metadata were gone before they moved",
             )
         }
-        let movedSentence = "Moved \(MoveEditsModel.photos(moved))' edits and metadata \(sheet.destination == .onThisMac ? "to Redlamp on this Mac" : "beside the photos")."
-        let settledSentence = MoveEditsModel.settled(settled.count, keptIn: sheet.destination)
+        let movedSentence = String(localized: "Moved \(MoveEditsModel.localizedPhotos(moved))' edits and metadata \(shownTo).", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        let settledSentence = MoveEditsModel.localizedSettled(settled.count, keptIn: sheet.destination)
         guard !problems.isEmpty else {
             guard !settled.isEmpty else { return true }
             sheet.setPhase(.settled((moved > 0 ? movedSentence + " " : "") + settledSentence))
@@ -262,7 +265,7 @@ extension EditorModel {
         }
         sheet.setPhase(.done(
             ([movedSentence] + (settled.isEmpty ? [] : [settledSentence]) + problems).joined(separator: " ")
-                + " The activity log names them.",
+                + String(localized: " The activity log names them.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
         ))
         return false
     }

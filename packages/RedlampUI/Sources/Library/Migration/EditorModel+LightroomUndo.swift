@@ -175,4 +175,8 @@ final class LightroomStep {
     var title: String {
         "Import from Lightroom Classic of \(LightroomImportModel.count(photos, "photo"))"
     }
+
+    var localizedTitle: String {
+        String(localized: "Import from Lightroom Classic of \(RedlampLocalization.libraryCount(photos, "photo"))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+    }
 }

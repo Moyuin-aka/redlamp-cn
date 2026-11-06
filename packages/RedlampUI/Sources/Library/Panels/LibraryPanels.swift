@@ -64,10 +64,10 @@ public final class LibraryPanels {
 
         public var title: String {
             switch self {
-            case .photo: "Photo"
-            case .keywording: "Keywording"
-            case .keywordList: "Keyword List"
-            case .metadata: "Metadata"
+            case .photo: String(localized: "Photo", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            case .keywording: String(localized: "Keywording", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            case .keywordList: String(localized: "Keyword List", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            case .metadata: String(localized: "Metadata", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             }
         }
 
@@ -97,7 +97,12 @@ public final class LibraryPanels {
     public internal(set) var codes = CodeReplacements()
     public internal(set) var progress: PanelProgress?
     /// What went wrong with the last change, in words, until the next one.
-    public internal(set) var problem: String?
+    public internal(set) var problem: String? {
+        didSet { presentationProblem = nil }
+    }
+
+    var presentationProblem: String?
+    public var localizedProblem: String? { problem == nil ? nil : (presentationProblem ?? problem) }
     /// The panels' changes, newest last, for Undo; and those Undo took back, for Redo.
     var undoSteps: [PanelStep] = []
     var redoSteps: [PanelStep] = []

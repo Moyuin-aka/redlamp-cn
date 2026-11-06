@@ -33,8 +33,8 @@ enum FillChoice: CaseIterable, MenuChoice {
 
     var name: String {
         switch self {
-        case .contentAware: String(localized: "Content-Aware", table: "Develop", bundle: RedlampLocalization.bundle)
-        case .generative: String(localized: "Generative", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .contentAware: "Content-Aware"
+        case .generative: "Generative"
         }
     }
 
@@ -57,7 +57,7 @@ extension ObjectSelection: MenuChoice {
 
 extension BrushChoice: MenuChoice {
     var name: String {
-        developText(rawValue)
+        rawValue
     }
 
     var symbol: String {
@@ -81,6 +81,15 @@ extension CurveChannel: MenuChoice {
 }
 
 extension Treatment: MenuChoice {
+    var localizedName: String {
+        switch self {
+        case .color:
+            String(localized: "treatment.color", defaultValue: "Color", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .blackAndWhite:
+            developText(name)
+        }
+    }
+
     var symbol: String {
         switch self {
         case .color: "paintpalette"
@@ -91,7 +100,7 @@ extension Treatment: MenuChoice {
 
 extension ToneCurvePanel.Mode: MenuChoice {
     var name: String {
-        developText(rawValue)
+        rawValue
     }
 
     var symbol: String {
@@ -104,7 +113,7 @@ extension ToneCurvePanel.Mode: MenuChoice {
 
 extension ColorMixerPanel.Mixer: MenuChoice {
     var name: String {
-        developText(rawValue)
+        rawValue
     }
 
     var symbol: String {
@@ -118,7 +127,7 @@ extension ColorMixerPanel.Mixer: MenuChoice {
 
 extension ColorMixerPanel.Attribute: MenuChoice {
     var name: String {
-        developText(rawValue)
+        rawValue
     }
 
     var symbol: String {

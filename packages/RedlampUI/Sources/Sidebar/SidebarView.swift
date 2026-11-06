@@ -47,7 +47,7 @@ import SwiftUI
                             RecipeRow(recipe: recipe)
                         }
                     } label: {
-                        Label(group.name, systemImage: "folder")
+                        Label(localizedRecipeSectionName(group.name, recipes: group.recipes), systemImage: "folder")
                     }
                 }
             }

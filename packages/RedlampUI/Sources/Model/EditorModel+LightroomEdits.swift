@@ -18,6 +18,8 @@ public struct LightroomConversion: Identifiable {
     public let id = UUID()
     /// "the 12 selected photos", "the 240 photos in Shoot".
     public var subject: String
+    public var presentationSubject: String?
+    public var localizedSubject: String { presentationSubject ?? subject }
     public var stage: Stage = .reading
 
     /// What was found, once the photos are read.
@@ -41,6 +43,11 @@ struct LightroomConversionStep {
     var title: String {
         "\(EditorModel.conversionTitle) of \(photos) photo\(photos == 1 ? "" : "s")"
     }
+
+    var localizedTitle: String {
+        photos == 1 ? String(localized: "Convert Lightroom Edits of 1 photo", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "Convert Lightroom Edits of \(String(photos)) photos", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+    }
+
 }
 
 /// Develop's notice on an edit converted from Lightroom (`EditRecipe.provenance`): where it came from and how
@@ -54,19 +61,19 @@ public struct ProvenanceNotice: Equatable {
 
     init(_ provenance: EditProvenance) {
         let origin = switch provenance.source {
-        case .lightroomCatalog: "From Lightroom Classic"
-        case .xmpSidecar: "From Lightroom’s XMP sidecar"
-        case .embeddedXMP: "From Lightroom’s XMP in the photo"
-        default: "From another app"
+        case .lightroomCatalog: String(localized: "From Lightroom Classic", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        case .xmpSidecar: String(localized: "From Lightroom’s XMP sidecar", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        case .embeddedXMP: String(localized: "From Lightroom’s XMP in the photo", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        default: String(localized: "From another app", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         }
         func settings(_ count: Int) -> String {
-            "\(count) setting\(count == 1 ? "" : "s")"
+            count == 1 ? String(localized: "1 setting", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "\(String(count)) settings", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         }
         let parts = [
-            provenance.leftOut.isEmpty ? nil : "\(settings(provenance.leftOut.count)) left out",
-            provenance.approximated.isEmpty ? nil : "\(settings(provenance.approximated.count)) approximated",
+            provenance.leftOut.isEmpty ? nil : String(localized: "\(settings(provenance.leftOut.count)) left out", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+            provenance.approximated.isEmpty ? nil : String(localized: "\(settings(provenance.approximated.count)) approximated", table: "Auxiliary", bundle: RedlampLocalization.bundle),
         ].compactMap(\.self)
-        title = "\(origin): \(parts.isEmpty ? "every setting converted" : parts.joined(separator: ", "))"
+        title = "\(origin): \(parts.isEmpty ? String(localized: "every setting converted", table: "Auxiliary", bundle: RedlampLocalization.bundle) : parts.joined(separator: ", "))"
         leftOut = provenance.leftOut
         approximated = provenance.approximated
         canConvertAgain = [.xmpSidecar, .embeddedXMP].contains(provenance.source)
@@ -96,16 +103,23 @@ public extension EditorModel {
         guard canConvertLightroomEdits else { return }
         let photos: SelectedPhotos
         let subject: String
+        let shownSubject: String
         if isMultiSelecting {
             photos = selectionForAction()
             subject = "the \(photos.count) selected photos"
+            shownSubject = String(localized: "the \(String(photos.count)) selected photos", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         } else {
             photos = SelectedPhotos(library.items.allRows.map(\.address))
             let place = folder.map { " in \($0.lastPathComponent)" } ?? ""
             subject = photos.count == 1 ? "the photo\(place)" : "the \(photos.count) photos\(place)"
+            if let folder {
+                shownSubject = photos.count == 1 ? String(localized: "the photo in \(folder.lastPathComponent)", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "the \(String(photos.count)) photos in \(folder.lastPathComponent)", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            } else {
+                shownSubject = photos.count == 1 ? String(localized: "the photo", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "the \(String(photos.count)) photos", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            }
         }
         saveNow()
-        let conversion = LightroomConversion(subject: subject)
+        let conversion = LightroomConversion(subject: subject, presentationSubject: shownSubject)
         lightroomConversion = conversion
         activity.record(.action, "Convert Lightroom Edits…: reading \(subject)")
         let placement = library.sidecars
@@ -235,24 +249,24 @@ public extension LightroomXMPScan {
     /// What the report says of each reason settings are left out.
     static func title(of reason: LightroomImportReport.Reason) -> String {
         switch reason {
-        case .notYetChecked: "Not yet checked against Lightroom: masks, spots, Upright, panel switches, Point Color"
-        case .earlierProcess: "Process 2003 or 2010 tone, kept at Redlamp’s defaults until EDT-31"
-        case let .notInRedlamp(row): "Not in Redlamp yet" + (row.map { " (\($0))" } ?? "")
-        case .unreadable: "Values that can’t be read"
-        case .unknown: "Settings Redlamp doesn’t know"
+        case .notYetChecked: String(localized: "Not yet checked against Lightroom: masks, spots, Upright, panel switches, Point Color", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        case .earlierProcess: String(localized: "Process 2003 or 2010 tone, kept at Redlamp’s defaults until EDT-31", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        case let .notInRedlamp(row): String(localized: "Not in Redlamp yet", table: "Auxiliary", bundle: RedlampLocalization.bundle) + (row.map { " (\($0))" } ?? "")
+        case .unreadable: String(localized: "Values that can’t be read", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        case .unknown: String(localized: "Settings Redlamp doesn’t know", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         }
     }
 
     /// The report's lines, as the sheet shows them.
     var lines: [String] {
         func number(_ count: Int) -> String {
-            "\(count) photo\(count == 1 ? "" : "s")"
+            count == 1 ? String(localized: "1 photo", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "\(String(count)) photos", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         }
         var lines = [
-            "\(number(found)) with a Lightroom edit; \(number(conversions.count)) to convert",
-            "Convert fully: \(number(photos(.full).count))",
-            "With approximations: \(number(photos(.approximated).count))",
-            "With settings left out: \(number(photos(.leftOut).count))",
+            String(localized: "\(number(found)) with a Lightroom edit; \(number(conversions.count)) to convert", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+            String(localized: "Convert fully: \(number(photos(.full).count))", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+            String(localized: "With approximations: \(number(photos(.approximated).count))", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+            String(localized: "With settings left out: \(number(photos(.leftOut).count))", table: "Auxiliary", bundle: RedlampLocalization.bundle),
         ]
         lines += reasons.map { "  \(Self.title(of: $0.reason)): \(number($0.photos.count))" }
         let profiles = conversions.compactMap(\.imported.report.profile)
@@ -264,22 +278,22 @@ public extension LightroomXMPScan {
             }
         }
         if profiles.count > standIns {
-            lines.append("With the Adobe profile Lightroom used, from this Mac: \(number(profiles.count - standIns))")
+            lines.append(String(localized: "With the Adobe profile Lightroom used, from this Mac: \(number(profiles.count - standIns))", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         }
         if standIns > 0 {
-            lines.append("With Redlamp’s look for an Adobe profile not on this Mac: \(number(standIns))")
+            lines.append(String(localized: "With Redlamp’s look for an Adobe profile not on this Mac: \(number(standIns))", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         }
         if !edited.isEmpty {
-            lines.append("Already edited in Redlamp, keeping their edit: \(number(edited.count))")
+            lines.append(String(localized: "Already edited in Redlamp, keeping their edit: \(number(edited.count))", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         }
         if !converted.isEmpty {
-            lines.append("Converted before, not converted again: \(number(converted.count))")
+            lines.append(String(localized: "Converted before, not converted again: \(number(converted.count))", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         }
         if !unsized.isEmpty {
-            lines.append("Converted when opened, as their size can’t be read before: \(number(unsized.count))")
+            lines.append(String(localized: "Converted when opened, as their size can’t be read before: \(number(unsized.count))", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         }
         if !unreadable.isEmpty {
-            lines.append("Left alone, as their edit can’t be read: \(number(unreadable.count))")
+            lines.append(String(localized: "Left alone, as their edit can’t be read: \(number(unreadable.count))", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         }
         return lines
     }

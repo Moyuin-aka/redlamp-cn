@@ -255,11 +255,13 @@ struct ValueField: View {
 @_spi(Harness) public struct SubsectionHeader<Accessory: View>: View {
     let title: String
     let parameters: [ParameterID]
+    let localizesTitle: Bool
     @ViewBuilder var accessory: Accessory
 
-    public init(title: String, parameters: [ParameterID], @ViewBuilder accessory: () -> Accessory) {
+    public init(title: String, parameters: [ParameterID], localizesTitle: Bool = true, @ViewBuilder accessory: () -> Accessory) {
         self.title = title
         self.parameters = parameters
+        self.localizesTitle = localizesTitle
         self.accessory = accessory()
     }
 
@@ -268,8 +270,9 @@ struct ValueField: View {
     public var body: some View {
         // Holding Option turns the title into a one-click "Reset …", as in Lightroom.
         let resetMode = model.optionKeyHeld && !parameters.isEmpty
+        let shownTitle = localizesTitle ? developText(title) : title
         HStack {
-            Text(resetMode ? String(localized: "RESET \(developText(title).uppercased())", table: "Develop", bundle: RedlampLocalization.bundle) : developText(title).uppercased())
+            Text(resetMode ? String(localized: "RESET \(shownTitle.uppercased())", table: "Develop", bundle: RedlampLocalization.bundle) : shownTitle.uppercased())
                 .font(Theme.sectionFont)
                 .tracking(0.6)
                 .foregroundStyle(resetMode ? Theme.accent : Theme.secondaryLabel)
@@ -280,7 +283,7 @@ struct ValueField: View {
                         model.resetParameters(parameters, name: "Reset \(title)")
                     }
                 }
-                .help(String(localized: "Double-click, or Option-click, to reset \(developText(title))", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(String(localized: "Double-click, or Option-click, to reset \(shownTitle)", table: "Develop", bundle: RedlampLocalization.bundle))
             Spacer()
             accessory
         }
@@ -290,8 +293,8 @@ struct ValueField: View {
 }
 
 @_spi(Harness) public extension SubsectionHeader where Accessory == EmptyView {
-    init(title: String, parameters: [ParameterID]) {
-        self.init(title: title, parameters: parameters) { EmptyView() }
+    init(title: String, parameters: [ParameterID], localizesTitle: Bool = true) {
+        self.init(title: title, parameters: parameters, localizesTitle: localizesTitle) { EmptyView() }
     }
 }
 

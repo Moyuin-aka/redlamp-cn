@@ -103,7 +103,7 @@ public final class NamingPresetStore {
 
     func setLastRename(_ template: NamingTemplate, options: NamingOptions) {
         guard lastRename?.template != template || lastRename?.options != options else { return }
-        lastRename = NamingPreset(id: "last-rename", name: "Last Rename", template: template, options: options)
+        lastRename = NamingPreset(id: "last-rename", name: String(localized: "Last Rename", table: "Settings", bundle: RedlampLocalization.bundle), template: template, options: options)
         write()
     }
 
@@ -143,5 +143,12 @@ public final class NamingPresetStore {
 
     private nonisolated static func failed(_ error: any Error) {
         log.error("The naming presets weren't saved: \(String(describing: error), privacy: .public)")
+    }
+}
+
+extension NamingPreset {
+    var localizedName: String {
+        guard id == "last-rename", name == "Last Rename" else { return name }
+        return String(localized: "Last Rename", table: "Settings", bundle: RedlampLocalization.bundle)
     }
 }

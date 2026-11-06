@@ -16,6 +16,7 @@ def main():
     root = Path(__file__).resolve().parents[1]
     pattern = re.compile(
         r'String\(\s*localized:\s*(""".*?"""|"(?:\\.|[^"\\])*")'
+        r'(?:\s*,\s*defaultValue:\s*(?:""".*?"""|"(?:\\.|[^"\\])*"))?'
         r'\s*,\s*table:\s*"([^"\n]+)"', re.DOTALL
     )
     rows = []

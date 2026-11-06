@@ -198,8 +198,8 @@ extension EditorModel {
         let part = parts.count == 1 && parts[0] != .entirePerson ? parts[0].name : nil
         let title = part ?? "People"
         func name(of person: PersonFound) -> String {
-            let name = picker.name(of: person)
-            return part.map { "\($0) · \(name)" } ?? name
+            let name = picker.localizedName(of: person)
+            return part.map { "\(developText($0)) · \(name)" } ?? name
         }
         var next = recipe
         if let target, let index = next.masks.firstIndex(where: { $0.id == target }) {
@@ -222,7 +222,7 @@ extension EditorModel {
         } else {
             let components = people.flatMap { byPerson[$0.id] ?? [] }
             let mask = MaskLayer(
-                name: people.count == 1 && found.count > 1 ? name(of: people[0]) : title, components: components,
+                name: people.count == 1 && found.count > 1 ? name(of: people[0]) : developText(title), components: components,
             )
             next.masks.append(mask)
             selectedMaskID = mask.id

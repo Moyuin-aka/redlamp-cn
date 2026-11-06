@@ -44,7 +44,12 @@ public extension EditorModel {
         guard canChangeVersions, editStart == nil, let url = selection else { return }
         openSidecar[edit: openVersion] = currentEdit
         let source = openEditName
-        guard let version = openSidecar.addVersion(of: openVersion) else { return }
+        let number = GeneratedNames.nextNumber(
+            among: versions.map(\.name), englishPrefix: "Copy ", translatedPrefix: GeneratedNames.versionPrefix
+        )
+        guard let version = openSidecar.addVersion(
+            of: openVersion, named: GeneratedNames.versionPrefix + String(number)
+        ) else { return }
         activity.record(.edit, "Created version “\(version.name)” of \(activity.alias(for: url)) from \(source)")
         switchEdit(to: version.id, title: "Created from \(source)")
     }
@@ -195,10 +200,10 @@ public extension EditorModel {
               let window = EditorWindowController.frontWindow
         else { return }
         let alert = NSAlert()
-        alert.messageText = "Remove “\(version.name)”?"
-        alert.informativeText = "Its edit, snapshots and history are removed. The photo and its other versions stay."
-        alert.addButton(withTitle: "Remove")
-        alert.addButton(withTitle: "Cancel")
+        alert.messageText = String(localized: "Remove “\(version.name)”?", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        alert.informativeText = String(localized: "Its edit, snapshots and history are removed. The photo and its other versions stay.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        alert.addButton(withTitle: String(localized: "Remove", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+        alert.addButton(withTitle: String(localized: "Cancel", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         isModalDialogOpen = true
         alert.beginSheetModal(for: window) { [weak self] response in
             MainActor.assumeIsolated {

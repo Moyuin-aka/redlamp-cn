@@ -190,3 +190,18 @@ public enum ModelLicence: Equatable {
         return "Weights: \(weights). Code: \(code)."
     }
 }
+
+public extension ModelLicence {
+    static func localizedSummary(_ model: ModelInfo) -> String {
+        let weights = model.licence ?? String(localized: "Not stated", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        guard let code = model.codeLicence, code != weights else { return weights }
+        return String(localized: "Weights: \(weights). Code: \(code).", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+    }
+}
+
+extension Acknowledgements.LicenceText {
+    var localizedTitle: String {
+        let descriptors = ["LibRaw's copyright notice", "MIT License, and the licences it includes"]
+        return descriptors.contains(title) ? auxiliaryText(title) : title
+    }
+}

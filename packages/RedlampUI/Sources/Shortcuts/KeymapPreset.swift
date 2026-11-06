@@ -22,15 +22,11 @@ public enum KeymapPreset: String, CaseIterable, Sendable, Identifiable {
     public var summary: String {
         switch self {
         case .lightroomClassic:
-            "Redlamp's own keys, which are Lightroom Classic's."
+            String(localized: "Redlamp's own keys, which are Lightroom Classic's.", table: "Shell", bundle: RedlampLocalization.bundle)
         case .photoMechanic:
-            "Stars on ⌃0 to ⌃5 as well as 0 to 5, labels on ⌘1 to ⌘5 and ⌘0, T for the mark, ⌘G to import, ⌘Y "
-                + "to copy, ⌘B to add to the target collection, ⌃⌘X to export and ⌘F for the filter bar. The "
-                + "Develop panels move to ⌃⌘1 to ⌃⌘9."
+            String(localized: "Stars on ⌃0 to ⌃5 as well as 0 to 5, labels on ⌘1 to ⌘5 and ⌘0, T for the mark, ⌘G to import, ⌘Y to copy, ⌘B to add to the target collection, ⌃⌘X to export and ⌘F for the filter bar. The Develop panels move to ⌃⌘1 to ⌃⌘9.", table: "Shell", bundle: RedlampLocalization.bundle)
         case .bridge:
-            "Stars on ⌘0 to ⌘5 and labels on ⌘6 to ⌘9 as well as the single keys, ⌥⌫ to reject, ⌘R to open "
-                + "in Develop, ⇧⌘R to rename, ⌘B for Survey, Space for full screen, ⌘= and ⌘- for the "
-                + "thumbnails and ⌘\\ for the grid's style. The Develop panels move to ⌃⌘1 to ⌃⌘9."
+            String(localized: "Stars on ⌘0 to ⌘5 and labels on ⌘6 to ⌘9 as well as the single keys, ⌥⌫ to reject, ⌘R to open in Develop, ⇧⌘R to rename, ⌘B for Survey, Space for full screen, ⌘= and ⌘- for the thumbnails and ⌘\\ for the grid's style. The Develop panels move to ⌃⌘1 to ⌃⌘9.", table: "Shell", bundle: RedlampLocalization.bundle)
         }
     }
 

@@ -323,14 +323,14 @@ public extension GroupKey {
     /// Its name in the grid's toolbar.
     var title: String {
         switch self {
-        case .ungrouped: "None"
-        case .moment: "Moment"
-        case .day: "Day"
-        case .folder: "Folder"
-        case .camera: "Camera"
-        case .lens: "Lens"
-        case .orientation: "Orientation"
-        case .momentCamera: "Moment, then Camera"
+        case .ungrouped: String(localized: "None", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .moment: String(localized: "Moment", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .day: String(localized: "Day", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .folder: String(localized: "Folder", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .camera: String(localized: "Camera", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .lens: String(localized: "Lens", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .orientation: String(localized: "Orientation", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .momentCamera: String(localized: "Moment, then Camera", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 

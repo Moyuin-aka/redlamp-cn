@@ -22,8 +22,8 @@ struct PanelRows {
         parameters.map { slider($0) }
     }
 
-    func header(_ title: String, _ parameters: [ParameterID], accessory: NSView? = nil) -> SubsectionHeaderView {
-        SubsectionHeaderView(title: title, parameters: parameters, editor: model, accessory: accessory)
+    func header(_ title: String, _ parameters: [ParameterID], localizesTitle: Bool = true, accessory: NSView? = nil) -> SubsectionHeaderView {
+        SubsectionHeaderView(title: title, parameters: parameters, editor: model, localizesTitle: localizesTitle, accessory: accessory)
     }
 
     func gap(_ height: CGFloat = Metrics.groupGap) -> GapView {

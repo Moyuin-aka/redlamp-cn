@@ -262,7 +262,8 @@ public final class ValueFieldView: LayerDrawnView, NSTextFieldDelegate {
         setNeedsContentDisplay()
     }
 
-    public func control(_: NSControl, textView _: NSTextView, doCommandBy selector: Selector) -> Bool {
+    public func control(_: NSControl, textView: NSTextView, doCommandBy selector: Selector) -> Bool {
+        guard !textView.hasMarkedText() else { return false }
         switch selector {
         case #selector(NSResponder.insertNewline(_:)):
             window?.makeFirstResponder(nil)

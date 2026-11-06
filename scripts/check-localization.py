@@ -35,6 +35,20 @@ def placeholders(value):
     return Counter(result)
 
 
+def has_unescaped_percent(value):
+    index = 0
+    while index < len(value):
+        if value[index] != '%':
+            index += 1
+        elif value.startswith('%%', index):
+            index += 2
+        elif match := PLACEHOLDER.match(value, index):
+            index = match.end()
+        else:
+            return True
+    return False
+
+
 def units(node):
     if isinstance(node, dict):
         if 'stringUnit' in node:
@@ -60,6 +74,9 @@ def validate(path):
             errors.append(f'{path}: empty source key')
         if entry.get('shouldTranslate') is False:
             continue
+        source = entry.get('localizations', {}).get('en', {}).get('stringUnit', {}).get('value', key)
+        if placeholders(key) and placeholders(key) != placeholders(source):
+            errors.append(f'{path}: {key!r}: English source placeholder mismatch')
         for language in ('en', 'zh-Hans'):
             translated = list(units(entry.get('localizations', {}).get(language, {})))
             if not translated:
@@ -70,8 +87,10 @@ def validate(path):
                     errors.append(f'{path}: {key!r}: empty {language} translation')
                 if unit.get('state') != 'translated':
                     errors.append(f'{path}: {key!r}: {language} state is not translated')
-                if placeholders(key) != placeholders(value):
+                if placeholders(source) != placeholders(value):
                     errors.append(f'{path}: {key!r}: {language} placeholder mismatch: {value!r}')
+                if placeholders(source) and has_unescaped_percent(value):
+                    errors.append(f'{path}: {key!r}: {language} has an unescaped literal percent')
     return errors, len(catalog.get('strings', {}))
 
 
@@ -88,12 +107,20 @@ def main():
         count += entries
     if args.source_report:
         candidates = []
-        pattern = re.compile(r'(?:Text|Button|Menu|CommandMenu|Toggle|Picker|Window|\.help|\.accessibilityLabel|\.accessibilityHint)\(\s*"([^"\n]+)"')
+        patterns = [
+            re.compile(r'(?:\b(?:Text|Button|Label|TextField|SecureField|LabeledContent|Section|Menu|CommandMenu|Toggle|Picker|Window)|\.help|\.accessibilityLabel|\.accessibilityHint|\.setAccessibilityLabel)\(\s*"([^"\n]+)"'),
+            re.compile(r'\b(?:NSMenuItem|NSButton)\(\s*title:\s*"([^"\n]+)"'),
+            re.compile(r'\bNSTextField\(\s*(?:labelWithString|string):\s*"([^"\n]+)"'),
+            re.compile(r'\.(?:messageText|informativeText|toolTip)\s*=\s*"([^"\n]+)"'),
+        ]
         for base in (Path('apps/RedlampMac/Sources'), Path('packages/RedlampUI/Sources')):
             for source in sorted(base.rglob('*.swift')):
                 for number, line in enumerate(source.read_text().splitlines(), 1):
-                    for match in pattern.finditer(line):
-                        candidates.append({'path': str(source), 'line': number, 'literal': match.group(1)})
+                    if line.lstrip().startswith('//'):
+                        continue
+                    for pattern in patterns:
+                        for match in pattern.finditer(line):
+                            candidates.append({'path': str(source), 'line': number, 'literal': match.group(1)})
         args.source_report.write_text(json.dumps({'scope': 'Heuristic direct UI literals; excludes dynamic labels and manual bundle lookups. Each candidate needs review.', 'candidates': candidates}, ensure_ascii=False, indent=2) + '\n')
         print(f'Source audit: {len(candidates)} unresolved direct literal candidates written to {args.source_report}.')
     for error in errors:

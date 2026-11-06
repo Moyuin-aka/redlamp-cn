@@ -90,7 +90,7 @@ public struct LibraryItem: Identifiable, Hashable, Sendable {
     /// file's (`Copy 1, a version of IMG_0001.CR3`).
     public var title: String {
         guard version != nil else { return name }
-        return "\(versionName ?? "A version"), a version of \(name)"
+        return String(localized: "\(versionName ?? String(localized: "A version", table: "Auxiliary", bundle: RedlampLocalization.bundle)), a version of \(name)", table: "Auxiliary", bundle: RedlampLocalization.bundle)
     }
 
     /// The end of its cell's accessibility identifier, apart from its file's and its other versions' cells: its file's

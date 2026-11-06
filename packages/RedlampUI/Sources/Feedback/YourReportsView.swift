@@ -19,28 +19,28 @@ struct YourReportsView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack {
-                Text("Your Reports").font(.title3.weight(.semibold))
+                Text(String(localized: "Your Reports", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.title3.weight(.semibold))
                 Spacer()
                 if history.isRefreshing {
                     ProgressView().controlSize(.small)
                 }
-                Button("Check Now") { Task { await history.refresh(force: true) } }
+                Button(String(localized: "Check Now", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { Task { await history.refresh(force: true) } }
                     .disabled(history.reports.isEmpty || history.isRefreshing)
             }
             Text(
-                "Reports sent from this Mac. Each opens on GitHub, where anyone can read it and its replies, with or without an account.",
+                String(localized: "Reports sent from this Mac. Each opens on GitHub, where anyone can read it and its replies, with or without an account.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
             )
             .font(.callout)
             .foregroundStyle(.secondary)
             .fixedSize(horizontal: false, vertical: true)
             if history.reports.isEmpty, history.queued.isEmpty, history.incidents.isEmpty {
-                Text("Nothing sent from this Mac yet. Reports you send appear here.")
+                Text(String(localized: "Nothing sent from this Mac yet. Reports you send appear here.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                     .foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
             } else {
                 List {
                     if !history.incidents.isEmpty {
-                        Section("Not reported yet") {
+                        Section(String(localized: "Not reported yet", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
                             ForEach(history.incidents) { pending in
                                 IncidentRow(pending: pending, review: { review(pending) }, remove: {
                                     history.forgetIncident(pending.id)
@@ -49,28 +49,28 @@ struct YourReportsView: View {
                         }
                     }
                     if !history.queued.isEmpty {
-                        Section("Waiting to send") {
+                        Section(String(localized: "Waiting to send", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
                             ForEach(history.queued) { item in
                                 HStack {
                                     VStack(alignment: .leading, spacing: 2) {
                                         Text(item.submission.title).lineLimit(2)
                                         Text(
-                                            "Saved \(item.queued.formatted(date: .abbreviated, time: .shortened)); sends when redlamp.app can be reached",
+                                            String(localized: "Saved \(item.queued.formatted(date: .abbreviated, time: .shortened)); sends when redlamp.app can be reached", table: "Auxiliary", bundle: RedlampLocalization.bundle),
                                         )
                                         .font(.caption)
                                         .foregroundStyle(.secondary)
                                     }
                                     Spacer()
-                                    Button("Send Now") { Task { await history.sendQueued() } }
+                                    Button(String(localized: "Send Now", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { Task { await history.sendQueued() } }
                                 }
                                 .contextMenu {
-                                    Button("Delete", role: .destructive) { history.forget(item.id) }
+                                    Button(String(localized: "Delete", table: "Auxiliary", bundle: RedlampLocalization.bundle), role: .destructive) { history.forget(item.id) }
                                 }
                             }
                         }
                     }
                     if !history.reports.isEmpty {
-                        Section("Sent") {
+                        Section(String(localized: "Sent", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
                             ForEach(history.reports) { report in
                                 Button {
                                     openURL(report.status?.url ?? report.url)
@@ -79,8 +79,8 @@ struct YourReportsView: View {
                                 }
                                 .buttonStyle(.plain)
                                 .contextMenu {
-                                    Button("Open on GitHub") { openURL(report.status?.url ?? report.url) }
-                                    Button("Copy Link") {
+                                    Button(String(localized: "Open on GitHub", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { openURL(report.status?.url ?? report.url) }
+                                    Button(String(localized: "Copy Link", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
                                         NSPasteboard.general.clearContents()
                                         NSPasteboard.general.setString(
                                             (report.status?.url ?? report.url).absoluteString,
@@ -88,7 +88,7 @@ struct YourReportsView: View {
                                         )
                                     }
                                     Divider()
-                                    Button("Remove from List") { history.forget(report.id) }
+                                    Button(String(localized: "Remove from List", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { history.forget(report.id) }
                                 }
                             }
                         }
@@ -97,10 +97,10 @@ struct YourReportsView: View {
                 .overlayScrollers()
             }
             HStack {
-                Toggle("Check for replies and changes", isOn: $history.checksForReplies)
-                    .help("Asks redlamp.app every few hours how your reports are doing")
+                Toggle(String(localized: "Check for replies and changes", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $history.checksForReplies)
+                    .help(String(localized: "Asks redlamp.app every few hours how your reports are doing", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                 Spacer()
-                Button("Done", action: dismiss).keyboardShortcut(.defaultAction)
+                Button(String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: dismiss).keyboardShortcut(.defaultAction)
             }
         }
         .padding(20)
@@ -127,20 +127,20 @@ private struct IncidentRow: View {
                 .foregroundStyle(.secondary)
                 .frame(width: 18)
             VStack(alignment: .leading, spacing: 3) {
-                Text(pending.incident.headline).lineLimit(2)
+                Text(auxiliaryText(pending.incident.headline)).lineLimit(2)
                 Text(details).font(.caption).foregroundStyle(.secondary)
             }
             Spacer()
-            Button("Remove", action: remove)
-                .help("Removes it from this list. Nothing is sent.")
+            Button(String(localized: "Remove", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: remove)
+                .help(String(localized: "Removes it from this list. Nothing is sent.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                 .automationIdentifier("reports.incident.\(pending.id.uuidString).remove")
-            Button("Review Report…", action: review)
+            Button(String(localized: "Review Report…", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: review)
                 .automationIdentifier("reports.incident.\(pending.id.uuidString).review")
         }
         .contextMenu {
-            Button("Review Report…", action: review)
+            Button(String(localized: "Review Report…", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: review)
             Divider()
-            Button("Remove from List", action: remove)
+            Button(String(localized: "Remove from List", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: remove)
         }
     }
 
@@ -150,8 +150,8 @@ private struct IncidentRow: View {
         let kept = pending.found.addingTimeInterval(TimeInterval(FeedbackHistory.incidentDays) * 86400)
         return [
             incident.time.formatted(date: .abbreviated, time: .shortened),
-            incident.kind == .crash ? incident.exception : incident.duration.map { "for \(Incident.seconds($0))" },
-            "kept until \(kept.formatted(date: .abbreviated, time: .omitted))",
+            incident.kind == .crash ? incident.exception : incident.duration.map { String(localized: "for \(Incident.seconds($0))", table: "Auxiliary", bundle: RedlampLocalization.bundle) },
+            String(localized: "kept until \(kept.formatted(date: .abbreviated, time: .omitted))", table: "Auxiliary", bundle: RedlampLocalization.bundle),
         ].compactMap(\.self).joined(separator: " · ")
     }
 }
@@ -171,7 +171,7 @@ private struct ReportRow: View {
             }
             Spacer()
             if isNew {
-                Text("New")
+                Text(String(localized: "New", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                     .font(.caption.weight(.semibold))
                     .padding(.horizontal, 7)
                     .padding(.vertical, 2)
@@ -180,11 +180,11 @@ private struct ReportRow: View {
             if let status = report.status {
                 HStack(spacing: 4) {
                     Image(systemName: status.symbol).foregroundStyle(colour(status))
-                    Text(status.badge).foregroundStyle(.secondary)
+                    Text(auxiliaryText(status.badge)).foregroundStyle(.secondary)
                 }
                 .font(.caption.weight(.medium))
                 .frame(minWidth: 96, alignment: .leading)
-                .help(status.summary)
+                .help(auxiliaryText(status.summary))
             }
         }
         .contentShape(Rectangle())
@@ -212,16 +212,16 @@ private struct ReportRow: View {
         var parts = ["#\(report.number)"]
         if let status = report.status {
             if status.comments > 0 {
-                parts.append(status.comments == 1 ? "1 reply" : "\(status.comments) replies")
+                parts.append(status.comments == 1 ? String(localized: "1 reply", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "\(String(status.comments)) replies", table: "Auxiliary", bundle: RedlampLocalization.bundle))
             }
             if let tracker = status.trackerID {
-                parts.append("Tracked as \(tracker)")
+                parts.append(String(localized: "Tracked as \(tracker)", table: "Auxiliary", bundle: RedlampLocalization.bundle))
             }
             if let milestone = status.milestone {
                 parts.append(milestone)
             }
         }
-        parts.append("sent \(report.sent.formatted(date: .abbreviated, time: .omitted))")
+        parts.append(String(localized: "sent \(report.sent.formatted(date: .abbreviated, time: .omitted))", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         return parts.joined(separator: " · ")
     }
 }

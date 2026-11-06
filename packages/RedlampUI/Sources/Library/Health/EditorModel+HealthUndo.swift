@@ -266,14 +266,24 @@ final class HealthStep {
     var kind: Kind
     /// As Undo and the activity log name it: "Move 14 copies to the Trash".
     var title: String
+    var displayTitle: String?
+    var localizedTitle: String {
+        if let displayTitle { return displayTitle }
+        switch kind {
+        case .keptAnyway: return ShortcutAction.keepAnyway.title
+        case .listedAgain: return ShortcutAction.listAgain.title
+        default: return title
+        }
+    }
     /// The batch that made it last, for its Undo.
     var batch: UUID?
     /// Its turn in Library's Undo and Redo (`EditorModel+LibraryUndo`).
     var turn = 0
 
-    init(_ kind: Kind, title: String) {
+    init(_ kind: Kind, title: String, displayTitle: String? = nil) {
         self.kind = kind
         self.title = title
+        self.displayTitle = displayTitle
     }
 }
 

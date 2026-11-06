@@ -128,7 +128,7 @@ public final class CameraBenchModel {
             bench = try self.bench ?? makeBench()
             self.bench = bench
         } catch {
-            sending = .failed("The bench couldn't start: \(error.localizedDescription)")
+            sending = .failed(String(localized: "The bench couldn't start: \(error.localizedDescription)", table: "Auxiliary", bundle: RedlampLocalization.bundle))
             phase = .start
             return
         }

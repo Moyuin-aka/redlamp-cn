@@ -45,7 +45,7 @@ public extension EditorModel {
             if (try? url.resourceValues(forKeys: [.isDirectoryKey]))?.isDirectory == true {
                 accepted.append(url)
             } else if let issue = await engine.cameraProfileIssue(url) {
-                issues.append("“\(url.lastPathComponent)” \(issue).")
+                issues.append("“\(url.lastPathComponent)” \(CameraProfileIssueText.localized(issue)).")
             } else {
                 accepted.append(url)
             }

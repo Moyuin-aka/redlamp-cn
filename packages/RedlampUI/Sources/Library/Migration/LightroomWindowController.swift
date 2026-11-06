@@ -23,8 +23,8 @@ public final class LightroomWindowController: NSWindowController, NSWindowDelega
 
     let model: LightroomImportModel
     let setup: LightroomSetupScreen
-    private let catalogLabel = NSTextField(labelWithString: "No catalog chosen")
-    private let chooseButton = NSButton(title: "Choose…", target: nil, action: nil)
+    private let catalogLabel = NSTextField(labelWithString: String(localized: "No catalog chosen", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+    private let chooseButton = NSButton(title: String(localized: "Choose…", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
     private let shown: LightroomImportScreenBox
     private let status = NSTextField(wrappingLabelWithString: "")
     /// The bottom bar's buttons by what they do, left to right as every screen lists them.
@@ -61,7 +61,7 @@ public final class LightroomWindowController: NSWindowController, NSWindowDelega
     }
 
     private func makeContent() -> NSView {
-        let heading = NSTextField(labelWithString: "Catalog:")
+        let heading = NSTextField(labelWithString: String(localized: "Catalog:", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         catalogLabel.lineBreakMode = .byTruncatingMiddle
         catalogLabel.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         catalogLabel.setContentHuggingPriority(.init(1), for: .horizontal)
@@ -104,8 +104,8 @@ public final class LightroomWindowController: NSWindowController, NSWindowDelega
             button.isHidden = true
             return (kind, button)
         }
-        buttons.first { $0.kind == .stop }?.button.toolTip = "Ends once the part being written is done"
-        buttons.first { $0.kind == .done }?.button.toolTip = "Back to what Redlamp found of Lightroom Classic"
+        buttons.first { $0.kind == .stop }?.button.toolTip = String(localized: "Ends once the part being written is done", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        buttons.first { $0.kind == .done }?.button.toolTip = String(localized: "Back to what Redlamp found of Lightroom Classic", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         let bar = Self.row([status] + buttons.map(\.button), spacing: 10)
 
         let line = NSBox()
@@ -214,8 +214,8 @@ public final class LightroomWindowController: NSWindowController, NSWindowDelega
         panel.canChooseFiles = true
         panel.allowsMultipleSelection = false
         panel.allowedContentTypes = [UTType(filenameExtension: "lrcat") ?? .data]
-        panel.prompt = "Choose"
-        panel.message = "Choose a Lightroom Classic catalog, or a copy of one. It's read, never changed."
+        panel.prompt = String(localized: "Choose", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = String(localized: "Choose a Lightroom Classic catalog, or a copy of one. It's read, never changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         panel.beginSheetModal(for: window) { [weak self] response in
             guard response == .OK, let url = panel.url else { return }
             self?.model.choose(url)
@@ -236,8 +236,8 @@ public final class LightroomWindowController: NSWindowController, NSWindowDelega
         let panel = NSOpenPanel()
         panel.canChooseDirectories = true
         panel.canChooseFiles = false
-        panel.prompt = "Locate"
-        panel.message = "Where is this folder now? Lightroom Classic had it at \(path)."
+        panel.prompt = String(localized: "Locate", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = String(localized: "Where is this folder now? Lightroom Classic had it at \(path).", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         panel.beginSheetModal(for: window) { [weak self] response in
             guard response == .OK, let url = panel.url else { return }
             self?.model.locate(path, at: url)
@@ -251,8 +251,8 @@ public final class LightroomWindowController: NSWindowController, NSWindowDelega
         let panel = NSOpenPanel()
         panel.canChooseDirectories = true
         panel.canChooseFiles = false
-        panel.prompt = "Allow Access"
-        panel.message = "Lightroom Classic's photos are in this folder. Choose it to let Redlamp read it."
+        panel.prompt = String(localized: "Allow Access", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = String(localized: "Lightroom Classic's photos are in this folder. Choose it to let Redlamp read it.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         panel.directoryURL = URL(fileURLWithPath: path, isDirectory: true)
         panel.beginSheetModal(for: window) { [weak self] response in
             guard response == .OK, let url = panel.url else { return }

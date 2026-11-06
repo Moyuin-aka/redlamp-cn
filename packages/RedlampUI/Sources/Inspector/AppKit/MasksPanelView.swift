@@ -150,7 +150,7 @@ final class MasksPanelView: ColumnView {
     /// the adjustments.
     private func editorColumn(_ mask: MaskOutline, tools: MaskKind?, rows: PanelRows) -> ColumnView {
         var views: [NSView] = [
-            rows.header(mask.name, [], accessory: rows.native(HStack { MaskHeaderControls(mask: mask) })),
+            rows.header(mask.name, [], localizesTitle: false, accessory: rows.native(HStack { MaskHeaderControls(mask: mask) })),
             rows.slider(.maskAmount),
             rows.gap(6),
             rows.header("Components, applied top to bottom", []),

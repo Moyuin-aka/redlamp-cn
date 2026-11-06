@@ -15,7 +15,7 @@ public final class CameraBenchWindowController: NSWindowController, NSWindowDele
             styleMask: [.titled, .closable, .miniaturizable, .resizable],
             backing: .buffered, defer: false,
         )
-        window.title = "Camera Bench"
+        window.title = String(localized: "Camera Bench", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         window.isReleasedWhenClosed = false
         window.tabbingMode = .disallowed
         super.init(window: window)
@@ -38,7 +38,7 @@ public final class CameraBenchWindowController: NSWindowController, NSWindowDele
         panel.canChooseDirectories = true
         panel.canChooseFiles = true
         panel.allowsMultipleSelection = true
-        panel.prompt = "Test"
+        panel.prompt = String(localized: "Test", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         panel.message = "Choose raw photos from your camera, or a folder of them."
         panel.beginSheetModal(for: window) { [weak self] response in
             guard response == .OK, let urls = self.map({ _ in panel.urls }) else { return }

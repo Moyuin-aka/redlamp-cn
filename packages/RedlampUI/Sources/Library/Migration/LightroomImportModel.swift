@@ -32,7 +32,11 @@ final class LightroomImportModel {
     private(set) var indexedRoots: [String: Int] = [:]
     private(set) var outcome: LightroomImport.Outcome?
     /// What went wrong last, in words.
-    private(set) var problem: String?
+    private(set) var problem: String? {
+        didSet { problemPresentation = nil }
+    }
+    private var problemPresentation: String?
+    var displayProblem: String? { problemPresentation ?? problem }
     /// The newest import not taken back, which Undo Import takes back.
     private(set) var lastImport: LightroomImportRecord?
     var onChange: (@MainActor () -> Void)?
@@ -110,6 +114,7 @@ final class LightroomImportModel {
         guard let url = catalogURL else { return }
         guard let core else {
             problem = "The library isn't open yet"
+            problemPresentation = String(localized: "The library isn't open yet", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             changed()
             return
         }
@@ -158,6 +163,7 @@ final class LightroomImportModel {
             catalog = nil
             plan = nil
             problem = String(describing: error)
+            problemPresentation = (error as? LightroomCatalogError)?.localizedMessage
             phase = .choosing
         }
         changed()
@@ -317,6 +323,8 @@ final class LightroomImportModel {
             }
         case let .failure(error):
             problem = "The import stopped: \(error)"
+            let message = (error as? LightroomCatalogError)?.localizedMessage ?? String(describing: error)
+            problemPresentation = String(localized: "The import stopped: \(message)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             editor?.activity.record(.error, problem ?? "")
         }
         finish(stoppedBeforeImport: false)
@@ -402,40 +410,53 @@ final class LightroomImportModel {
 
     /// What the window says under the report: how the import is going, or what it did.
     var status: String {
-        if let problem {
-            return problem
+        if let displayProblem {
+            return displayProblem
         }
         switch phase {
-        case .choosing: return "Choose a Lightroom Classic catalog, or a copy of one: it's read, never changed."
-        case .reading: return "Reading the catalog…"
+        case .choosing: return String(localized: "Choose a Lightroom Classic catalog, or a copy of one: it's read, never changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .reading: return String(localized: "Reading the catalog…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .reported:
             guard let report else { return "" }
             if report.isEmpty, plan?.foldersToAdd.isEmpty != false {
-                return "Nothing in the catalog would change the library."
+                return String(localized: "Nothing in the catalog would change the library.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             }
+            let photos = RedlampLocalization.libraryCount(report.changing, "photo")
             let adding = plan?.foldersToAdd.count ?? 0
-            return "Importing changes \(Self.count(report.changing, "photo")) in the library"
-                + (adding > 0 ? ", adding \(Self.count(adding, "folder")) to Folders first" : "")
-                + ". Lightroom’s value replaces the library’s where Lightroom has one."
+            if adding > 0 {
+                let folders = RedlampLocalization.libraryCount(adding, "folder")
+                return String(localized: "Importing changes \(photos) in the library, adding \(folders) to Folders first. Lightroom’s value replaces the library’s where Lightroom has one.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            }
+            return String(localized: "Importing changes \(photos) in the library. Lightroom’s value replaces the library’s where Lightroom has one.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .adding:
-            guard let indexed else { return "Adding the catalog’s folders to Folders…" }
-            return "Adding the catalog’s folders: \(Self.number(indexed.done)) of \(Self.number(indexed.total)) photos "
-                + "indexed…"
+            guard let indexed else { return String(localized: "Adding the catalog’s folders to Folders…", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+            return String(localized: "Adding the catalog’s folders: \(Self.number(indexed.done)) of \(Self.number(indexed.total)) photos indexed…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .importing, .stopping:
-            guard let progress else { return "Importing…" }
-            return (phase == .stopping ? "Stopping after this part: " : "Importing: ")
-                + "\(Self.number(progress.done)) of \(Self.number(progress.total)) photos"
-                + (progress.parts > 1 ? ", part \(progress.part + 1) of \(progress.parts)" : "")
+            guard let progress else { return String(localized: "Importing…", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+            if phase == .stopping {
+                if progress.parts > 1 {
+                    return String(localized: "Stopping after this part: \(Self.number(progress.done)) of \(Self.number(progress.total)) photos, part \(progress.part + 1) of \(progress.parts)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                }
+                return String(localized: "Stopping after this part: \(Self.number(progress.done)) of \(Self.number(progress.total)) photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            }
+            if progress.parts > 1 {
+                return String(localized: "Importing: \(Self.number(progress.done)) of \(Self.number(progress.total)) photos, part \(progress.part + 1) of \(progress.parts)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            }
+            return String(localized: "Importing: \(Self.number(progress.done)) of \(Self.number(progress.total)) photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .imported:
-            guard let outcome else { return "Imported." }
-            return "Imported \(Self.count(outcome.record.photos, "photo"))"
-                + (outcome.record.stopped ? ", stopped before the end" : "")
-                +
-                (outcome.skipped
-                    .isEmpty ? "" : "; \(Self.count(outcome.skipped.count, "sidecar")) couldn’t be written")
-                + ". Undo Import takes it back."
-        case .undoing: return "Taking the import back…"
-        case .undone: return "The import is taken back."
+            guard let outcome else { return String(localized: "Imported.", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+            let photos = RedlampLocalization.libraryCount(outcome.record.photos, "photo")
+            if !outcome.skipped.isEmpty {
+                let sidecars = RedlampLocalization.libraryCount(outcome.skipped.count, "sidecar")
+                return outcome.record.stopped
+                    ? String(localized: "Imported \(photos), stopped before the end; \(sidecars) couldn’t be written. Undo Import takes it back.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                    : String(localized: "Imported \(photos); \(sidecars) couldn’t be written. Undo Import takes it back.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            }
+            return outcome.record.stopped
+                ? String(localized: "Imported \(photos), stopped before the end. Undo Import takes it back.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                : String(localized: "Imported \(photos). Undo Import takes it back.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .undoing: return String(localized: "Taking the import back…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .undone: return String(localized: "The import is taken back.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 

@@ -251,12 +251,33 @@ public struct CullingProblem: Sendable, Hashable {
     /// "3 Stars wasn't saved to 4 photos (A.ARW, B.ARW, C.ARW and 1 more): its sidecar can't be read."
     public var message: String {
         let names = photos.prefix(3).map(\.url.lastPathComponent)
-        let who = switch photos.count {
-        case 1: names[0]
-        case 2, 3: names.dropLast().joined(separator: ", ") + " and " + (names.last ?? "")
-        default: "\(photos.count) photos (\(names.joined(separator: ", ")) and \(photos.count - names.count) more)"
+        let who: String
+        switch photos.count {
+        case 1: who = names[0]
+        case 2, 3:
+            who = String(localized: "\(names.dropLast().joined(separator: ", ")) and \(names.last ?? "")", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        default:
+            who = String(localized: "\(String(photos.count)) photos (\(names.joined(separator: ", ")) and \(String(photos.count - names.count)) more)", table: "Auxiliary", bundle: RedlampLocalization.bundle)
         }
-        let why = reasons.isEmpty ? "" : ": " + reasons.joined(separator: "; ")
-        return "\(title) wasn't saved to \(who)\(why)."
+        let shownTitle = Self.localizedTitle(title)
+        guard !reasons.isEmpty else { return String(localized: "\(shownTitle) wasn't saved to \(who).", table: "Auxiliary", bundle: RedlampLocalization.bundle) }
+        return String(localized: "\(shownTitle) wasn't saved to \(who): \(reasons.map(localizedDiagnosticReason).joined(separator: "; ")).", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+    }
+
+    static func localizedTitle(_ canonical: String) -> String {
+        for prefix in ["Undo ", "Redo "] where canonical.hasPrefix(prefix) {
+            let rest = String(canonical.dropFirst(prefix.count))
+            let localized = localizedTitle(rest)
+            guard localized != rest else { return canonical }
+            return prefix == "Undo " ? String(localized: "Undo \(localized)", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "Redo \(localized)", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        }
+        if canonical.hasPrefix("Label “"), canonical.hasSuffix("”") {
+            return String(localized: "Label “\(String(canonical.dropFirst(7).dropLast()))”", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        }
+        let known = ["Clear Rating", "1 Star", "2 Stars", "3 Stars", "4 Stars", "5 Stars", "Increase Rating",
+                     "Decrease Rating", "Unflag", "Flag as Pick", "Flag as Rejected", "Red Label", "Yellow Label",
+                     "Green Label", "Blue Label", "Purple Label", "No Label", "Mark / Unmark", "Mark", "Unmark",
+                     "Accept Proposals"]
+        return known.contains(canonical) ? auxiliaryText(canonical) : canonical
     }
 }

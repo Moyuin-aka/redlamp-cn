@@ -168,7 +168,9 @@ final class LibraryLoupeView: NSView, ThemeFollowing {
                 guard let self else { return }
                 let on = model.autoAdvance(in: .loupe)
                 autoAdvance.isOn = on
-                autoAdvance.toolTip = "Auto Advance in the Loupe: \(on ? "on" : "off")"
+                autoAdvance.toolTip = on
+                    ? String(localized: "Auto Advance in the Loupe: on", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                    : String(localized: "Auto Advance in the Loupe: off", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             },
             Tracker { [weak self] in
                 guard let self else { return }

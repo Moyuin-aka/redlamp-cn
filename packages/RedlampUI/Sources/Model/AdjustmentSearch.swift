@@ -11,6 +11,24 @@ public enum AdjustmentSearch {
             parameter
         }
 
+        /// The original context remains an exact English search alias.
+        public var englishContext: String {
+            if let band = ColorBand.allCases.first(where: {
+                [$0.hueParameter, $0.saturationParameter, $0.luminanceParameter].contains(parameter)
+            }) {
+                return "\(panel.title), \(band.name)"
+            }
+            if let range = GradingRange.allCases.first(where: {
+                [$0.hueParameter, $0.saturationParameter, $0.luminanceParameter].contains(parameter)
+            }) {
+                return "\(panel.title), \(range.name)"
+            }
+            if let group = AdjustmentSearch.groups[parameter] {
+                return "\(panel.title), \(group)"
+            }
+            return panel.title
+        }
+
         /// Where the slider lives, for the second line.
         public var context: String {
             if let band = ColorBand.allCases.first(where: {
@@ -36,10 +54,9 @@ public enum AdjustmentSearch {
     }
 
     static func searchTerms(_ result: Result) -> [String] {
-        [result.parameter.spec.label, result.parameter.displayName, result.context,
-         result.parameter.localizedDisplayName, developText(result.parameter.spec.label),
-         developText(result.panel.title)]
+        [result.parameter.spec.label, result.parameter.displayName, result.englishContext]
             + (synonyms[result.parameter] ?? [])
+            + [result.parameter.localizedDisplayName, developText(result.parameter.spec.label), result.context]
     }
 
     /// Groups within a panel, for the context line.

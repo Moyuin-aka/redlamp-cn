@@ -82,11 +82,11 @@ import SwiftUI
                 Text(String(localized: "None", table: "Develop", bundle: RedlampLocalization.bundle)).tag(FirmwareSimulation?.none)
                 Divider()
                 ForEach(FirmwareSimulation.allCases.filter { $0.slot != nil }, id: \.self) {
-                    Text(developText($0.name)).tag(FirmwareSimulation?.some($0))
+                    Text($0.localizedName).tag(FirmwareSimulation?.some($0))
                 }
                 Divider()
                 ForEach(FirmwareSimulation.allCases.filter { $0.slot == nil }, id: \.self) {
-                    Text(developText($0.name)).tag(FirmwareSimulation?.some($0))
+                    Text($0.localizedName).tag(FirmwareSimulation?.some($0))
                 }
             }
             .labelsHidden()

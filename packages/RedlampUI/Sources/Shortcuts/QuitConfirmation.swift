@@ -43,11 +43,11 @@ import AppKit
         isAsking = true
         defer { isAsking = false }
         let alert = NSAlert()
-        alert.messageText = "Quit Redlamp?"
-        alert.addButton(withTitle: "Quit")
-        alert.addButton(withTitle: "Cancel")
+        alert.messageText = String(localized: "Quit Redlamp?", table: "Shell", bundle: RedlampLocalization.bundle)
+        alert.addButton(withTitle: String(localized: "Quit", table: "Shell", bundle: RedlampLocalization.bundle))
+        alert.addButton(withTitle: String(localized: "Cancel", table: "Shell", bundle: RedlampLocalization.bundle))
         alert.showsSuppressionButton = true
-        alert.suppressionButton?.title = "Don't ask again"
+        alert.suppressionButton?.title = String(localized: "Don't ask again", table: "Shell", bundle: RedlampLocalization.bundle)
         let quits = alert.runModal() == .alertFirstButtonReturn
         if alert.suppressionButton?.state == .on {
             asks = false

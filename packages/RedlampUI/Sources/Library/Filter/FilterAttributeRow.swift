@@ -13,54 +13,56 @@ final class FilterAttributeRow: NSView {
     private var tracker: Tracker?
     private var groups: [(label: NSTextField, controls: [NSView])] = []
     private let flags: [FilterAttributes.FlagChoice: FilterToggle]
-    private let comparison = FilterPopUp(identifier: "library.filter.rating-comparison", tip: "Rating Comparison")
+    private let comparison = FilterPopUp(identifier: "library.filter.rating-comparison", tip: String(localized: "Rating Comparison", table: "LibraryUI", bundle: RedlampLocalization.bundle))
     private let stars: [FilterToggle]
     private let labels: [FilterAttributes.LabelChoice: FilterToggle]
     private let edited: FilterToggle
     private let unedited: FilterToggle
-    private let original = FilterToggle(symbol: "photo", identifier: "library.filter.original", tip: "Originals")
+    private let original = FilterToggle(symbol: "photo", identifier: "library.filter.original", tip: String(localized: "Originals", table: "LibraryUI", bundle: RedlampLocalization.bundle))
     private let version = FilterToggle(
-        symbol: "square.on.square", identifier: "library.filter.version", tip: "Versions, as virtual copies",
+        symbol: "square.on.square", identifier: "library.filter.version", tip: String(localized: "Versions, as virtual copies", table: "LibraryUI", bundle: RedlampLocalization.bundle),
     )
     private let kinds: [PhotoRecord.Kind: FilterToggle]
     private let marked: FilterToggle
     private let offline: FilterToggle
     private let damaged = FilterToggle(
-        title: "Damaged", identifier: "library.filter.damaged",
-        tip: "Damaged files, as Library Health lists them: those that can't be read, are empty or end early",
+        title: String(localized: "Damaged", table: "LibraryUI", bundle: RedlampLocalization.bundle), identifier: "library.filter.damaged",
+        tip: String(localized: "Damaged files, as Library Health lists them: those that can't be read, are empty or end early", table: "LibraryUI", bundle: RedlampLocalization.bundle),
     )
     private let unpicked = FilterToggle(
-        symbol: "flag.slash", identifier: "library.filter.unpicked-moments", tip: "Only Moments without a Pick",
+        symbol: "flag.slash", identifier: "library.filter.unpicked-moments", tip: String(localized: "Only Moments without a Pick", table: "LibraryUI", bundle: RedlampLocalization.bundle),
     )
     private let proposals = FilterProposalsMenu()
 
     init(model: EditorModel) {
         self.model = model
         flags = [
-            .pick: FilterToggle(symbol: "flag.fill", identifier: "library.filter.flag.pick", tip: "Picked"),
-            .unflagged: FilterToggle(symbol: "flag", identifier: "library.filter.flag.none", tip: "Unflagged"),
-            .reject: FilterToggle(symbol: "xmark.circle", identifier: "library.filter.flag.reject", tip: "Rejected"),
+            .pick: FilterToggle(symbol: "flag.fill", identifier: "library.filter.flag.pick", tip: String(localized: "Picked", table: "LibraryUI", bundle: RedlampLocalization.bundle)),
+            .unflagged: FilterToggle(symbol: "flag", identifier: "library.filter.flag.none", tip: String(localized: "Unflagged", table: "LibraryUI", bundle: RedlampLocalization.bundle)),
+            .reject: FilterToggle(symbol: "xmark.circle", identifier: "library.filter.flag.reject", tip: String(localized: "Rejected", table: "LibraryUI", bundle: RedlampLocalization.bundle)),
         ]
         stars = (1 ... 5).map { stars in
             FilterToggle(
                 symbol: "star", identifier: "library.filter.star.\(stars)",
-                tip: "\(stars) Star\(stars == 1 ? "" : "s") (again to clear)",
+                tip: stars == 1
+                    ? String(localized: "1 Star (again to clear)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                    : String(localized: "\(stars) Stars (again to clear)", table: "LibraryUI", bundle: RedlampLocalization.bundle),
             )
         }
         labels = Self.labelToggles()
-        edited = FilterToggle(title: "Edited", identifier: "library.filter.edited", tip: "Edited")
-        unedited = FilterToggle(title: "Unedited", identifier: "library.filter.unedited", tip: "Unedited")
+        edited = FilterToggle(title: String(localized: "Edited", table: "LibraryUI", bundle: RedlampLocalization.bundle), identifier: "library.filter.edited", tip: String(localized: "Edited", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        unedited = FilterToggle(title: String(localized: "Unedited", table: "LibraryUI", bundle: RedlampLocalization.bundle), identifier: "library.filter.unedited", tip: String(localized: "Unedited", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         var kinds: [PhotoRecord.Kind: FilterToggle] = [:]
         for (kind, title) in zip(FilterAttributes.offeredKinds, ["Raw", "JPEG", "HEIC"]) {
             kinds[kind] = FilterToggle(
-                title: title,
+                title: RedlampLocalization.libraryTitle(title),
                 identifier: "library.filter.kind.\(title.lowercased())",
-                tip: title,
+                tip: RedlampLocalization.libraryTitle(title),
             )
         }
         self.kinds = kinds
-        marked = FilterToggle(title: "Marked", identifier: "library.filter.marked", tip: "Marked (B)")
-        offline = FilterToggle(title: "Offline", identifier: "library.filter.offline", tip: "On volumes not connected")
+        marked = FilterToggle(title: String(localized: "Marked", table: "LibraryUI", bundle: RedlampLocalization.bundle), identifier: "library.filter.marked", tip: String(localized: "Marked (B)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        offline = FilterToggle(title: String(localized: "Offline", table: "LibraryUI", bundle: RedlampLocalization.bundle), identifier: "library.filter.offline", tip: String(localized: "On volumes not connected", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         super.init(frame: .zero)
         for (choice, toggle) in flags {
             toggle.onPress = { [weak self] _ in self?.model.libraryFilters?.toggle(choice) }
@@ -100,13 +102,13 @@ final class FilterAttributeRow: NSView {
             [("≥", 0), ("≤", 1), ("=", 2)], chosen: 0,
         )
         groups = [
-            (filterLabel("Flag"), FilterAttributes.FlagChoice.allCases.compactMap { flags[$0] }),
-            (filterLabel("Rating"), [comparison] + stars),
-            (filterLabel("Label"), FilterAttributes.LabelChoice.all.compactMap { labels[$0] }),
-            (filterLabel("Edit"), [edited, unedited]),
-            (filterLabel("Kind"), FilterAttributes.offeredKinds.compactMap { kinds[$0] } + [original, version]),
-            (filterLabel("Status"), [marked, offline, damaged]),
-            (filterLabel("Moment"), [unpicked, proposals]),
+            (filterLabel(String(localized: "Flag", table: "LibraryUI", bundle: RedlampLocalization.bundle)), FilterAttributes.FlagChoice.allCases.compactMap { flags[$0] }),
+            (filterLabel(String(localized: "Rating", table: "LibraryUI", bundle: RedlampLocalization.bundle)), [comparison] + stars),
+            (filterLabel(String(localized: "Label", table: "LibraryUI", bundle: RedlampLocalization.bundle)), FilterAttributes.LabelChoice.all.compactMap { labels[$0] }),
+            (filterLabel(String(localized: "Edit", table: "LibraryUI", bundle: RedlampLocalization.bundle)), [edited, unedited]),
+            (filterLabel(String(localized: "Kind", table: "LibraryUI", bundle: RedlampLocalization.bundle)), FilterAttributes.offeredKinds.compactMap { kinds[$0] } + [original, version]),
+            (filterLabel(String(localized: "Status", table: "LibraryUI", bundle: RedlampLocalization.bundle)), [marked, offline, damaged]),
+            (filterLabel(String(localized: "Moment", table: "LibraryUI", bundle: RedlampLocalization.bundle)), [unpicked, proposals]),
         ]
         for group in groups {
             addSubview(group.label)
@@ -114,7 +116,7 @@ final class FilterAttributeRow: NSView {
         }
         setAccessibilityElement(true)
         setAccessibilityRole(.group)
-        setAccessibilityLabel("Attribute")
+        setAccessibilityLabel(String(localized: "Attribute", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         setAccessibilityIdentifier("library.filter.attributes")
     }
 
@@ -129,10 +131,10 @@ final class FilterAttributeRow: NSView {
         for label in ColorLabel.allCases {
             labels[.color(label)] = FilterToggle(
                 symbol: "circle.fill", color: label.nsColor, identifier: "library.filter.label.\(label.rawValue)",
-                tip: label.rawValue.capitalized,
+                tip: RedlampLocalization.libraryTitle(label.rawValue.capitalized),
             )
         }
-        labels[.none] = FilterToggle(symbol: "circle.slash", identifier: "library.filter.label.none", tip: "No Label")
+        labels[.none] = FilterToggle(symbol: "circle.slash", identifier: "library.filter.label.none", tip: String(localized: "No Label", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         return labels
     }
 

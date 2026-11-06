@@ -127,7 +127,11 @@ final class ImportWindowModel {
     var rollback: ImportRollback?
     var rollbackProgress: ImportRollback.Progress?
     /// What went wrong, as a sentence.
-    var failure: String?
+    var failure: String? {
+        didSet { presentationFailure = nil }
+    }
+    var presentationFailure: String?
+    var localizedFailure: String? { failure == nil ? nil : (presentationFailure ?? failure) }
     /// Imports a forced quit cut short, waiting to be resumed or rolled back, and rollbacks waiting to be finished.
     var interrupted: [ImportJournal.Entry] = []
     /// The library's keywords, for completing those typed.
@@ -586,44 +590,39 @@ extension ImportWindowModel {
     var summary: String {
         if let entry = interrupted.first, !isBusy {
             if entry.state == .rollingBack {
-                return "\(entry.title) was being rolled back when it was interrupted, with "
-                    + "\(Self.count(entry.rolledBack, "photo")) taken back. Resume finishes rolling it back."
+                return String(localized: "\(entry.title) was being rolled back when it was interrupted, with \(RedlampLocalization.libraryCount(entry.rolledBack, "photo")) taken back. Resume finishes rolling it back.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             }
-            return "\(entry.title) was interrupted with \(entry.done) of \(entry.photos) photos copied. "
-                + "Resume copies the rest from their cards or folders, which have to be there; Roll Back moves "
-                + "those copied to the Trash."
+            return String(localized: "\(entry.title) was interrupted with \(entry.done) of \(entry.photos) photos copied. Resume copies the rest from their cards or folders, which have to be there; Roll Back moves those copied to the Trash.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         switch phase {
         case .choosing:
             let (photos, bytes) = chosen
-            var text = "\(Self.count(photos, "photo")) chosen, \(ImportFormat.size(bytes))"
+            var text = String(localized: "\(RedlampLocalization.libraryCount(photos, "photo")) chosen, \(ImportFormat.size(bytes))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             let imported = alreadyImported
             if imported > 0 {
-                text += "; \(Self.count(imported, "photo")) already in the library, left out"
+                text += String(localized: "; \(RedlampLocalization.libraryCount(imported, "photo")) already in the library, left out", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             }
             return text + "."
         case .planning:
-            return "Working out where each photo goes…"
+            return String(localized: "Working out where each photo goes…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .copying:
-            guard let progress else { return "Copying…" }
-            return "Copied and verified \(progress.done) of \(Self.count(progress.photos, "photo")), "
-                + "\(ImportFormat.size(progress.copied)) of \(ImportFormat.size(progress.bytes))"
-                + (progress.failed > 0 ? "; \(progress.failed) couldn't be copied" : "") + "."
+            guard let progress else { return String(localized: "Copying…", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+            return String(localized: "Copied and verified \(progress.done) of \(RedlampLocalization.libraryCount(progress.photos, "photo")), \(ImportFormat.size(progress.copied)) of \(ImportFormat.size(progress.bytes))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                + (progress.failed > 0 ? String(localized: "; \(progress.failed) couldn't be copied", table: "LibraryUI", bundle: RedlampLocalization.bundle) : "") + "."
         case .rollingBack:
-            guard let rollbackProgress else { return "Rolling back…" }
-            return "Moving the copies to the Trash: \(rollbackProgress.done) of "
-                + "\(Self.count(rollbackProgress.photos, "photo")) taken back."
+            guard let rollbackProgress else { return String(localized: "Rolling back…", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+            return String(localized: "Moving the copies to the Trash: \(rollbackProgress.done) of \(RedlampLocalization.libraryCount(rollbackProgress.photos, "photo")) taken back.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .finished:
             if let rollback {
-                return Self.describe(rollback) + (failure.map { " " + $0 } ?? "")
+                return Self.describe(rollback) + (localizedFailure.map { " " + $0 } ?? "")
             }
-            guard let outcome else { return failure ?? "" }
-            var text = "Copied and verified \(outcome.verified) of \(Self.count(outcome.photos, "photo"))"
+            guard let outcome else { return localizedFailure ?? "" }
+            var text = String(localized: "Copied and verified \(outcome.verified) of \(RedlampLocalization.libraryCount(outcome.photos, "photo"))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             if settings.backup != nil {
-                text += " at the destination and the backup"
+                text += String(localized: " at the destination and the backup", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             }
-            text += String(format: " in %.0f s.", outcome.elapsed / .seconds(1))
-            if let failure {
+            text += String(format: String(localized: " in %.0f s.", table: "LibraryUI", bundle: RedlampLocalization.bundle), outcome.elapsed / .seconds(1))
+            if let failure = localizedFailure {
                 text += " " + failure
             }
             return text
@@ -634,27 +633,27 @@ extension ImportWindowModel {
     func detail(of source: Source) -> String {
         if let outcome = source.outcome {
             if source.isEjected {
-                return "Ejected. \(outcome.verified) of \(Self.count(outcome.photos, "photo")) copied and verified."
+                return String(localized: "Ejected. \(outcome.verified) of \(RedlampLocalization.libraryCount(outcome.photos, "photo")) copied and verified.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             }
             return outcome.isSafeToErase
-                ? "Safe to erase: every photo copied from it is verified at every destination."
-                : "Not safe to erase: \(outcome.verified) of \(outcome.photos) photos verified"
-                + (outcome.failed > 0 ? ", \(outcome.failed) not copied." : ".")
+                ? String(localized: "Safe to erase: every photo copied from it is verified at every destination.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                : String(localized: "Not safe to erase: \(outcome.verified) of \(outcome.photos) photos verified", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                + (outcome.failed > 0 ? String(localized: ", \(outcome.failed) not copied.", table: "LibraryUI", bundle: RedlampLocalization.bundle) : ".")
         }
         if let progress = source.progress {
-            return "Copying: \(progress.done) of \(progress.photos)"
-                + (progress.failed > 0 ? ", \(progress.failed) failed" : "")
+            return String(localized: "Copying: \(progress.done) of \(progress.photos)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                + (progress.failed > 0 ? String(localized: ", \(progress.failed) failed", table: "LibraryUI", bundle: RedlampLocalization.bundle) : "")
         }
         if let problem = source.problem {
-            return source.isEjected ? "Ejected." : problem
+            return source.isEjected ? String(localized: "Ejected.", table: "LibraryUI", bundle: RedlampLocalization.bundle) : problem
         }
-        guard source.isListed else { return "Listing…" }
-        var text = Self.count(source.photos.count, "photo")
+        guard source.isListed else { return String(localized: "Listing…", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+        var text = RedlampLocalization.libraryCount(source.photos.count, "photo")
         if source.imported > 0 {
-            text += ", \(source.imported) already in the library"
+            text += String(localized: ", \(source.imported) already in the library", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         if source.unreadable > 0 {
-            text += ", \(source.unreadable) unreadable"
+            text += String(localized: ", \(source.unreadable) unreadable", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         return text
     }
@@ -667,20 +666,18 @@ extension ImportWindowModel {
     static func describe(_ rollback: ImportRollback) -> String {
         let taken = rollback.rolledBack.count
         guard rollback.state == .rolledBack else {
-            return "Rolling back stopped with \(taken) of \(count(rollback.photos, "photo")) taken back. "
-                + "Resume finishes rolling it back."
+            return String(localized: "Rolling back stopped with \(taken) of \(RedlampLocalization.libraryCount(rollback.photos, "photo")) taken back. Resume finishes rolling it back.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         var text = taken == 0 && rollback.left.isEmpty
-            ? "Rolled back: the import had no copies to take back."
-            : "Rolled back: the copies of \(count(taken, "photo")) are in the Trash and out of the library."
+            ? String(localized: "Rolled back: the import had no copies to take back.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            : String(localized: "Rolled back: the copies of \(RedlampLocalization.libraryCount(taken, "photo")) are in the Trash and out of the library.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         let folders = rollback.removedFolders.count
         if folders > 0 {
-            text += " \(count(folders, "empty folder")) the import made \(folders == 1 ? "is" : "are") removed."
+            text += String(localized: " \(RedlampLocalization.libraryCount(folders, "empty folder")) the import made \(folders == 1 ? String(localized: "is", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "are", table: "LibraryUI", bundle: RedlampLocalization.bundle)) removed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         if let first = rollback.left.first {
             let photos = Set(rollback.left.map(\.photo)).count
-            text += " " + (photos == 1 ? "1 photo is left where it was copied to" : "\(count(photos, "photo")) are "
-                + "left where they were copied to") + ": \((first.path as NSString).lastPathComponent): \(first.message)."
+            text += " " + (photos == 1 ? String(localized: "1 photo is left where it was copied to", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "\(RedlampLocalization.libraryCount(photos, "photo")) are left where they were copied to", table: "LibraryUI", bundle: RedlampLocalization.bundle)) + ": \((first.path as NSString).lastPathComponent): \(first.message)."
         }
         return text
     }
@@ -716,7 +713,7 @@ extension ImportWindowModel {
             folderError = nil
             preferences.update { $0.folders = template }
         } catch {
-            folderError = error.message
+            folderError = error.localizedMessage
         }
         settingsChanged()
     }
@@ -728,7 +725,7 @@ extension ImportWindowModel {
             namesError = nil
             preferences.update { $0.names = template }
         } catch {
-            namesError = error.message
+            namesError = error.localizedMessage
         }
         settingsChanged()
     }

@@ -22,8 +22,8 @@ struct RecipeImportSheet: View {
         let presets = presets
         VStack(alignment: .leading, spacing: 14) {
             VStack(alignment: .leading, spacing: 4) {
-                Text(summary.headline).font(.headline)
-                if let placement = summary.placement {
+                Text(summary.localizedHeadline).font(.headline)
+                if let placement = summary.localizedPlacement {
                     Text(placement).font(.subheadline).foregroundStyle(.secondary)
                 }
             }
@@ -32,9 +32,9 @@ struct RecipeImportSheet: View {
                     ForEach(Array(presets.enumerated()), id: \.offset) { _, preset in
                         PresetReportRow(file: preset.file, imported: preset.imported, isExpanded: presets.count == 1)
                     }
-                    if !summary.failures.isEmpty {
-                        Text("Couldn't import").font(.subheadline).foregroundStyle(.secondary).padding(.top, 6)
-                        ForEach(Array(summary.failures.enumerated()), id: \.offset) { _, failure in
+                    if !summary.localizedFailures.isEmpty {
+                        Text(String(localized: "Couldn't import", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.subheadline).foregroundStyle(.secondary).padding(.top, 6)
+                        ForEach(Array(summary.localizedFailures.enumerated()), id: \.offset) { _, failure in
                             Label(failure, systemImage: "exclamationmark.triangle").font(.caption)
                         }
                     }
@@ -45,7 +45,7 @@ struct RecipeImportSheet: View {
             .overlayScrollers()
             HStack {
                 Spacer()
-                Button("OK", action: dismiss).keyboardShortcut(.defaultAction)
+                Button(String(localized: "OK", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: dismiss).keyboardShortcut(.defaultAction)
             }
         }
         .padding(20)
@@ -65,10 +65,10 @@ private struct PresetReportRow: View {
         DisclosureGroup(isExpanded: $isExpanded) {
             VStack(alignment: .leading, spacing: 6) {
                 if !imported.issues.isEmpty {
-                    section("Notes", lines: imported.issues.map(\.message))
+                    section("Notes", lines: imported.issues.map(\.localizedMessage))
                 }
                 ForEach(report?.sections ?? [], id: \.title) { section in
-                    self.section(section.title, lines: section.lines)
+                    self.section(section.title, lines: imported.report?.entries(section.outcome).map(\.localizedLine) ?? section.lines)
                 }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -78,7 +78,7 @@ private struct PresetReportRow: View {
             HStack(alignment: .firstTextBaseline) {
                 Text(imported.recipe.name).lineLimit(1)
                 Spacer(minLength: 8)
-                Text(report?.tally ?? "").font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                Text(imported.report?.localizedTally ?? "").font(.caption).foregroundStyle(.secondary).lineLimit(1)
             }
             .help(file.lastPathComponent)
         }
@@ -86,7 +86,7 @@ private struct PresetReportRow: View {
 
     private func section(_ title: String, lines: [String]) -> some View {
         VStack(alignment: .leading, spacing: 2) {
-            Text(title).font(.caption.weight(.semibold))
+            Text(auxiliaryText(title)).font(.caption.weight(.semibold))
             ForEach(Array(lines.enumerated()), id: \.offset) { _, line in
                 Text(line).font(.caption).foregroundStyle(.secondary)
             }

@@ -75,6 +75,7 @@ public extension EditorModel {
                 let groups = Set(chosen.compactMap(\.group)).count
                 step.kind = .keptAnyway(entries)
                 step.title = HealthWords.keptAnyway(findings.check.kind, photos: chosen.count, groups: groups)
+                step.displayTitle = LocalizedHealthWords.keptAnyway(findings.check.kind, photos: chosen.count, groups: groups)
                 activity.record(.action, step.title)
             case .success:
                 dropHealthStep(step)
@@ -117,6 +118,7 @@ public extension EditorModel {
             case let .success(entries) where !entries.isEmpty:
                 step.kind = .listedAgain(entries)
                 step.title = HealthWords.listedAgain(photos: ids.count)
+                step.displayTitle = LocalizedHealthWords.listedAgain(photos: ids.count)
                 activity.record(.action, step.title)
             case .success:
                 dropHealthStep(step)
@@ -159,6 +161,7 @@ extension EditorModel {
         case let .success(outcome):
             let step = HealthStep(
                 .batch(check: plan.check, photos: plan.photos, chosen: sheet.chosen), title: outcome.title,
+                displayTitle: localizedHealthTitle(plan),
             )
             step.batch = outcome.batch
             pushHealthStep(step)
@@ -167,7 +170,7 @@ extension EditorModel {
             return true
         case let .failure(error):
             let message = HealthWords.failure(error)
-            sheet.failed(message)
+            sheet.failed(LocalizedHealthWords.failure(error))
             activity.record(.error, "\(plan.batch.title) wasn't done: \(message)")
             return false
         }
@@ -204,4 +207,30 @@ extension EditorModel {
             await saves.wait(for: photo)
         }
     }
+    private func localizedHealthTitle(_ plan: HealthPlan) -> String {
+        let count = plan.batch.steps.count
+        switch plan.check {
+        case .duplicates:
+            let copies = Set(plan.photos).count
+            return copies == 1
+                ? String(localized: "Move 1 duplicate to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                : String(localized: "Move \(copies) duplicates to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .pairs:
+            return count == 1
+                ? String(localized: "Move 1 half of raw and JPEG pairs to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                : String(localized: "Move \(count) halves of raw and JPEG pairs to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .damaged:
+            return count == 1
+                ? String(localized: "Move 1 damaged file to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                : String(localized: "Move \(count) damaged files to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .extensions:
+            let photos = plan.findings.filter { $0.proposal?.renamed != nil }.count
+            return photos == 1
+                ? String(localized: "Rename 1 photo to its format's extension", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                : String(localized: "Rename \(photos) photos to their formats' extensions", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .missing:
+            return plan.batch.title
+        }
+    }
+
 }

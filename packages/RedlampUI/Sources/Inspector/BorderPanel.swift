@@ -115,7 +115,7 @@ struct BorderOrientationPicker: View {
         )) {
             Text(String(localized: "Photo", table: "Develop", bundle: RedlampLocalization.bundle)).tag(BorderOrientation.matchPhoto.rawValue)
             Text(String(localized: "Portrait", table: "Develop", bundle: RedlampLocalization.bundle)).tag(BorderOrientation.portrait.rawValue)
-            Text(String(localized: "Landscape", table: "Develop", bundle: RedlampLocalization.bundle)).tag(BorderOrientation.landscape.rawValue)
+            Text(String(localized: "border.orientation.landscape", defaultValue: "Landscape", table: "Develop", bundle: RedlampLocalization.bundle)).tag(BorderOrientation.landscape.rawValue)
         }
         .pickerStyle(.segmented)
         .labelsHidden()

@@ -145,7 +145,7 @@ extension EditorModel {
             sheet.renamed(batch)
         }
         record(run, of: step)
-        return run.error
+        return run.localizedError(operationTitle: step.localizedTitle)
     }
 
     /// Says in the activity log what `run` made of `step`, asked for now.
@@ -188,7 +188,7 @@ extension EditorModel {
                 }
                 return
             }
-            let run = await showingProgress("Undo " + step.title) { relay, stop in
+            let run = await showingProgress(String(localized: "Undo \(step.localizedTitle)", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { relay, stop in
                 await self.perform(step, undoing: true) {
                     await service.undoFiles(batch, photos: ids, progress: { relay.send($0) }, stop: stop)
                 }
@@ -231,7 +231,7 @@ extension EditorModel {
             if step.isTrash, step.photos.isEmpty {
                 return
             }
-            let run = await showingProgress("Redo " + step.title) { relay, stop in
+            let run = await showingProgress(String(localized: "Redo \(step.localizedTitle)", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { relay, stop in
                 await self.perform(step, undoing: false) {
                     let progress: @Sendable (FileProgress) -> Void = { relay.send($0) }
                     return switch step.kind {
@@ -580,6 +580,26 @@ final class LibraryFileStep {
                 count == 0 ? nil : "Move \(photos) to the Trash",
                 "Remove \(versions.count) Version\(versions.count == 1 ? "" : "s")",
             ].compactMap(\.self).joined(separator: " and ")
+        }
+    }
+
+    var localizedTitle: String {
+        let count = Set(photos.map(\.id)).count
+        let photos = RedlampLocalization.libraryCount(count, "Photo")
+        switch kind {
+        case .rename:
+            return String(localized: "Rename \(photos)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case let .move(_, folder):
+            return String(localized: "Move \(photos) to \(folder.lastPathComponent)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case let .copy(_, folder):
+            return String(localized: "Copy \(photos) to \(folder.lastPathComponent)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .trash where versions.isEmpty:
+            return String(localized: "Move \(photos) to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .trash:
+            let removed = String(localized: "Remove \(RedlampLocalization.libraryCount(versions.count, "Version"))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            guard count > 0 else { return removed }
+            let moved = String(localized: "Move \(photos) to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(localized: "\(moved) and \(removed)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 

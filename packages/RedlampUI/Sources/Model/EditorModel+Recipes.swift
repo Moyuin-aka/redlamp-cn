@@ -124,7 +124,7 @@ public extension EditorModel {
 
     var recipeAmountTitle: String? {
         guard recipeAmount != nil else { return nil }
-        return recipeApplication?.recipe.name
+        return recipeApplication?.recipe.localizedName
     }
 
     /// Re-applies the last recipe at another strength. During a drag (between `beginEdit`

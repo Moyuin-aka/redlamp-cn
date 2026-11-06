@@ -30,6 +30,28 @@ public final class BatchExport {
     public struct Failure: Equatable, Sendable {
         public var photo: URL
         public var reason: String
+        var presentationReason: String? = nil
+
+        public static func == (lhs: Self, rhs: Self) -> Bool {
+            lhs.photo == rhs.photo && lhs.reason == rhs.reason
+        }
+
+        public var localizedReason: String {
+            if let presentationReason { return presentationReason }
+            guard Self.presentationReasons.contains(reason) else { return reason }
+            return RedlampLocalization.exportTitle(reason)
+        }
+
+        private static let presentationReasons: Set<String> = [
+            "Redlamp couldn't start its export engine.",
+            "Its edit couldn't be read.",
+            "Its edit is damaged. Open it in Develop, where Start Over sets the edit aside.",
+            "Its edit couldn't be read: a newer Redlamp may have written it.",
+            "Its version was removed.",
+            "It isn't there any more: it was moved, renamed or deleted while it waited.",
+            "Its masks changed while it waited. Export it again.",
+            "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog.",
+        ]
     }
 
     /// How a batch went.
@@ -181,7 +203,10 @@ public final class BatchExport {
                 report.cancelled = photos.count - index
                 break
             } catch {
-                report.failures.append(Failure(photo: target.photo, reason: Self.reason(error)))
+                report.failures.append(Failure(
+                    photo: target.photo, reason: Self.reason(error),
+                    presentationReason: (error as? Problem)?.presentationReason,
+                ))
             }
             afterExporting(target.photo)
             if waiting.contains(target.photo) {
@@ -192,7 +217,7 @@ public final class BatchExport {
         }
         downloading = []
         downloads = nil
-        show(Self.summary(of: report))
+        show(Self.localizedSummary(of: report))
         job.done(report)
     }
 
@@ -204,6 +229,23 @@ public final class BatchExport {
             return "Export cancelled: \(written) of \(report.total) \(photos) exported"
         }
         return written == report.total ? "Exported \(written) \(photos)" : "Exported \(written) of \(report.total) \(photos)"
+    }
+
+    private static func localizedSummary(of report: Report) -> String {
+        let written = report.written.count
+        if report.cancelled > 0 {
+            return report.total == 1
+                ? String(localized: "Export cancelled: \(written) of \(report.total) photo exported", table: "Export", bundle: RedlampLocalization.bundle)
+                : String(localized: "Export cancelled: \(written) of \(report.total) photos exported", table: "Export", bundle: RedlampLocalization.bundle)
+        }
+        if written == report.total {
+            return report.total == 1
+                ? String(localized: "Exported \(written) photo", table: "Export", bundle: RedlampLocalization.bundle)
+                : String(localized: "Exported \(written) photos", table: "Export", bundle: RedlampLocalization.bundle)
+        }
+        return report.total == 1
+            ? String(localized: "Exported \(written) of \(report.total) photo", table: "Export", bundle: RedlampLocalization.bundle)
+            : String(localized: "Exported \(written) of \(report.total) photos", table: "Export", bundle: RedlampLocalization.bundle)
     }
 
     private func show(_ line: String) {
@@ -303,7 +345,10 @@ public final class BatchExport {
             engine.registerBaseLook(look)
         }
         guard engine.canRender(recipe.baseLook) else {
-            throw Problem("Its Base Look, “\(recipe.baseLook.name)”, isn't installed.")
+            throw Problem(
+                "Its Base Look, “\(recipe.baseLook.name)”, isn't installed.",
+                presentation: String(localized: "Its Base Look, “\(recipe.baseLook.name)”, isn't installed.", table: "Export", bundle: RedlampLocalization.bundle),
+            )
         }
         let request = settings.stillRequest(recipe: EditorModel.asShot(recipe, info), source: url, size: info.pixelSize)
         let image = try await engine.renderStill(request)
@@ -327,9 +372,11 @@ public final class BatchExport {
     /// Why a photo wasn't exported, in words.
     private struct Problem: LocalizedError {
         let errorDescription: String?
+        let presentationReason: String?
 
-        init(_ reason: String) {
+        init(_ reason: String, presentation: String? = nil) {
             errorDescription = reason
+            presentationReason = presentation
         }
     }
 

@@ -270,7 +270,7 @@ struct ModelDownloadNotice: View {
     var body: some View {
         if let pending = model.pendingModel {
             NoticeCard(
-                String(localized: "\(String(describing: pending.kind.name)) masks use \(String(describing: pending.model.name)), a \(String(describing: pending.model.formattedSize)) download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.", table: "Develop", bundle: RedlampLocalization.bundle)
+                String(localized: "\(developText(pending.kind.name)) masks use \(String(describing: pending.model.name)), a \(String(describing: pending.model.formattedSize)) download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.", table: "Develop", bundle: RedlampLocalization.bundle)
                     + (pending.model.licence.map { String(localized: " Its licence: \($0).", table: "Develop", bundle: RedlampLocalization.bundle) } ?? ""),
                 tone: .info, symbol: "arrow.down.circle.fill",
             ) {
@@ -576,7 +576,7 @@ struct SelectedMaskEditor: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 3) {
-            SubsectionHeader(title: mask.name, parameters: []) {
+            SubsectionHeader(title: mask.name, parameters: [], localizesTitle: false) {
                 MaskHeaderControls(mask: mask)
             }
             ParameterSlider(parameter: .maskAmount)

@@ -31,17 +31,17 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
     private let texts = NSStackView()
     private let example = NSTextField(wrappingLabelWithString: "")
     private let backupBox = NSButton(
-        checkboxWithTitle: "Make a second copy in a backup folder",
+        checkboxWithTitle: String(localized: "Make a second copy in a backup folder", table: "LibraryUI", bundle: RedlampLocalization.bundle),
         target: nil,
         action: nil,
     )
     private let backup = NSTextField(labelWithString: "")
-    private let backupChoose = NSButton(title: "Choose…", target: nil, action: nil)
-    private let rawOnly = NSButton(checkboxWithTitle: "Raw files only", target: nil, action: nil)
+    private let backupChoose = NSButton(title: String(localized: "Choose…", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+    private let rawOnly = NSButton(checkboxWithTitle: String(localized: "Raw files only", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
     private let keywords = NSTokenField()
     private let presets = NSPopUpButton()
     private let presetNote = ImportDestinationViewController.note("")
-    private let ejects = NSButton(checkboxWithTitle: "Eject cards after importing", target: nil, action: nil)
+    private let ejects = NSButton(checkboxWithTitle: String(localized: "Eject cards after importing", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
     private let destinations = NSTextField(wrappingLabelWithString: "")
     /// The backup's folder and its Choose…, shown while there's a backup.
     private var backupRow: NSView?
@@ -49,8 +49,8 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
     private var shownPhase: ImportWindowModel.Phase?
 
     init(
-        model: ImportWindowModel, showsCard: Bool = true, noExample: String = "Choose a photo to see where it goes.",
-        noDestination: String = "Not chosen yet: Import asks for it",
+        model: ImportWindowModel, showsCard: Bool = true, noExample: String = String(localized: "Choose a photo to see where it goes.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        noDestination: String = String(localized: "Not chosen yet: Import asks for it", table: "LibraryUI", bundle: RedlampLocalization.bundle),
     ) {
         self.model = model
         self.showsCard = showsCard
@@ -65,13 +65,13 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
     }
 
     override func loadView() {
-        let title = NSTextField(labelWithString: "To")
+        let title = NSTextField(labelWithString: String(localized: "To", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         title.font = .systemFont(ofSize: NSFont.smallSystemFontSize, weight: .semibold)
         title.textColor = .secondaryLabelColor
         destination.lineBreakMode = .byTruncatingMiddle
         destination.textColor = .secondaryLabelColor
         destination.setAccessibilityIdentifier("import.destination")
-        let choose = NSButton(title: "Choose…", target: self, action: #selector(chooseDestination))
+        let choose = NSButton(title: String(localized: "Choose…", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: self, action: #selector(chooseDestination))
         choose.setAccessibilityIdentifier("import.destination.choose")
 
         folders.onChange = { [weak self] text, _ in self?.model.setFolders(text) }
@@ -92,11 +92,11 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
         rawOnly.target = self
         rawOnly.action = #selector(rawOnlyToggled)
         rawOnly.setAccessibilityIdentifier("import.raw-only")
-        let rawNote = Self.note("A raw's JPEG, and photos that aren't raws, stay where they are.")
+        let rawNote = Self.note(String(localized: "A raw's JPEG, and photos that aren't raws, stay where they are.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
 
         keywords.delegate = self
         keywords.tokenizingCharacterSet = CharacterSet(charactersIn: ",")
-        keywords.placeholderString = "Keywords, separated by commas"
+        keywords.placeholderString = String(localized: "Keywords, separated by commas", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         keywords.setAccessibilityIdentifier("import.keywords")
         presets.target = self
         presets.action = #selector(presetChosen)
@@ -116,17 +116,17 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
         let backupRow = Self.row([backup, backupChoose])
         self.backupRow = backupRow
         var sections: [[NSView]] = [
-            [title, Self.heading("Destination"), destinationRow],
-            [Self.heading("Folders")] + folderRows,
-            [Self.heading("Names")] + nameRows + [texts],
-            [Self.heading("Example"), example],
-            [Self.heading("Backup"), backupBox, backupRow],
-            [Self.heading("Files"), rawOnly, rawNote],
-            [Self.heading("Keywords"), keywords],
-            [Self.heading("Metadata Preset"), presets, presetNote],
+            [title, Self.heading(String(localized: "Destination", table: "LibraryUI", bundle: RedlampLocalization.bundle)), destinationRow],
+            [Self.heading(String(localized: "Folders", table: "LibraryUI", bundle: RedlampLocalization.bundle))] + folderRows,
+            [Self.heading(String(localized: "Names", table: "LibraryUI", bundle: RedlampLocalization.bundle))] + nameRows + [texts],
+            [Self.heading(String(localized: "Example", table: "LibraryUI", bundle: RedlampLocalization.bundle)), example],
+            [Self.heading(String(localized: "Backup", table: "LibraryUI", bundle: RedlampLocalization.bundle)), backupBox, backupRow],
+            [Self.heading(String(localized: "Files", table: "LibraryUI", bundle: RedlampLocalization.bundle)), rawOnly, rawNote],
+            [Self.heading(String(localized: "Keywords", table: "LibraryUI", bundle: RedlampLocalization.bundle)), keywords],
+            [Self.heading(String(localized: "Metadata Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle)), presets, presetNote],
         ]
         if showsCard {
-            sections.append([Self.heading("Card"), ejects, destinations])
+            sections.append([Self.heading(String(localized: "Card", table: "LibraryUI", bundle: RedlampLocalization.bundle)), ejects, destinations])
         }
         let stack = NSStackView(views: sections.flatMap(\.self))
         stack.orientation = .vertical
@@ -244,7 +244,7 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
         let names = model.metadataPresets.map(\.name)
         if presets.numberOfItems == 0 || presets.itemArray.compactMap({ $0.representedObject as? String }) != names {
             presets.removeAllItems()
-            presets.addItem(withTitle: "None")
+            presets.addItem(withTitle: String(localized: "None", table: "LibraryUI", bundle: RedlampLocalization.bundle))
             for name in names {
                 let item = NSMenuItem(title: name, action: nil, keyEquivalent: "")
                 item.representedObject = name
@@ -258,7 +258,7 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
             presets.selectItem(at: 0)
         }
         presetNote.stringValue = chosen.map(Self.describe)
-            ?? (names.isEmpty ? "Presets are made in Library's Metadata panel." : "Only the keywords above are added.")
+            ?? (names.isEmpty ? String(localized: "Presets are made in Library's Metadata panel.", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Only the keywords above are added.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
     }
 
     /// `Fills in Title, Caption (Append) and City.`
@@ -268,13 +268,13 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
             let title = MetadataPanelView.title(of: field)
             return switch entry.mode {
             case .replace: title
-            case .append: title + " (Append)"
-            case .prefix: title + " (Prefix)"
+            case .append: String(localized: "\(title) (Append)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            case .prefix: String(localized: "\(title) (Prefix)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             }
         }
-        guard let last = fields.last else { return "Fills in nothing." }
-        let listed = fields.count == 1 ? last : fields.dropLast().joined(separator: ", ") + " and " + last
-        return "Fills in \(listed)."
+        guard let last = fields.last else { return String(localized: "Fills in nothing.", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+        let listed = fields.count == 1 ? last : String(localized: "\(fields.dropLast().joined(separator: ", ")) and \(last)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        return String(localized: "Fills in \(listed).", table: "LibraryUI", bundle: RedlampLocalization.bundle)
     }
 
     /// A field for each text the templates use: Shoot Name for `{text:shoot}`, Text for `{text}`.
@@ -285,7 +285,7 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
         textFields = [:]
         for name in wanted {
             let field = NSTextField()
-            field.placeholderString = name.isEmpty ? "Text" : name.capitalized + " Name"
+            field.placeholderString = name.isEmpty ? String(localized: "Text", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "\(name.capitalized) Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             field.stringValue = model.settings.texts[name] ?? ""
             field.delegate = self
             field.identifier = NSUserInterfaceItemIdentifier("import.text." + name)

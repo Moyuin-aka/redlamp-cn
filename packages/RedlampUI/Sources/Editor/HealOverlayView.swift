@@ -151,11 +151,11 @@ private struct FoundOutline: View {
             .contentShape(outline)
             .onHover { isHovered = $0 }
             .onTapGesture { Task { await model.removeFound(found) } }
-            .help(String(localized: "Remove this \(String(describing: found.thing))", table: "Develop", bundle: RedlampLocalization.bundle))
+            .help(String(localized: "Remove this \(FoundThingText.display(found.thing))", table: "Develop", bundle: RedlampLocalization.bundle))
         Color.clear
             .frame(width: 1, height: 1)
             .overlay(alignment: .bottomLeading) {
-                Text(String(localized: "\(String(describing: found.thing)) \(String(describing: Int((found.score * 100).rounded())))%", table: "Develop", bundle: RedlampLocalization.bundle))
+                Text(String(localized: "\(FoundThingText.display(found.thing)) \(String(describing: Int((found.score * 100).rounded())))%", table: "Develop", bundle: RedlampLocalization.bundle))
                     .font(.system(size: 10, weight: .medium))
                     .foregroundStyle(Color.yellow)
                     .padding(.horizontal, 4)
