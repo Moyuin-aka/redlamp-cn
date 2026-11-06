@@ -26,24 +26,24 @@ import Foundation
         switch level {
         case let .slider(_, typed):
             return [
-                PaletteHint("×10", ["⇧"], isActive: heldModifiers.contains(.shift)),
-                PaletteHint("Fine", ["⌥"], isActive: heldModifiers.contains(.option)),
-                PaletteHint("Reset", ["⌘", "⌫"]),
-                PaletteHint(typed.isEmpty ? "Done" : "Set", ["↵"]),
-                PaletteHint("Back", ["Esc"]),
+                PaletteHint(String(localized: "×10", table: "Palette", bundle: RedlampLocalization.bundle), ["⇧"], isActive: heldModifiers.contains(.shift)),
+                PaletteHint(String(localized: "Fine", table: "Palette", bundle: RedlampLocalization.bundle), ["⌥"], isActive: heldModifiers.contains(.option)),
+                PaletteHint(String(localized: "Reset", table: "Palette", bundle: RedlampLocalization.bundle), ["⌘", "⌫"]),
+                PaletteHint(typed.isEmpty ? String(localized: "Done", table: "Palette", bundle: RedlampLocalization.bundle) : String(localized: "Set", table: "Palette", bundle: RedlampLocalization.bundle), ["↵"]),
+                PaletteHint(String(localized: "Back", table: "Palette", bundle: RedlampLocalization.bundle), ["Esc"]),
             ]
         case let .list(page, _, _):
             var hints: [PaletteHint] = []
             if let page, page.previews, !rows.isEmpty {
-                hints.append(PaletteHint("Preview", ["↑", "↓"]))
+                hints.append(PaletteHint(String(localized: "Preview", table: "Palette", bundle: RedlampLocalization.bundle), ["↑", "↓"]))
             }
             if let item = selectedItem {
                 hints.append(PaletteHint(item.kind.verb, ["↵"]))
                 if page != .actions, rowActions(for: item).count > 1 {
-                    hints.append(PaletteHint("Actions", ["⌘", "↵"]))
+                    hints.append(PaletteHint(String(localized: "Actions", table: "Palette", bundle: RedlampLocalization.bundle), ["⌘", "↵"]))
                 }
             }
-            hints.append(PaletteHint(isNested ? "Back" : "Close", ["Esc"]))
+            hints.append(PaletteHint(isNested ? String(localized: "Back", table: "Palette", bundle: RedlampLocalization.bundle) : String(localized: "Close", table: "Palette", bundle: RedlampLocalization.bundle), ["Esc"]))
             return hints
         }
     }
@@ -55,12 +55,12 @@ import Foundation
             return []
         case let .list(page?, _, _):
             if let title = previewingTitle {
-                return [.text("\(page.title) · Previewing \(title)")]
+                return [.text(String(localized: "\(page.title) · Previewing \(title)", table: "Palette", bundle: RedlampLocalization.bundle))]
             }
             return [.text(page.title)]
         case let .list(nil, query, _):
             if scope == .sliders, query.isEmpty {
-                return [.text("Sliders only ·"), .keys(["⌫"]), .text("searches everything")]
+                return [.text(String(localized: "Sliders only ·", table: "Palette", bundle: RedlampLocalization.bundle)), .keys(["⌫"]), .text(String(localized: "searches everything", table: "Palette", bundle: RedlampLocalization.bundle))]
             }
             return PaletteTips.all[tip % PaletteTips.all.count]
         }
@@ -72,13 +72,13 @@ import Foundation
 @_spi(Harness) public enum PaletteTips {
     public static var all: [[PaletteTipPart]] {
         [
-            [.text("Type a value after a name:"), .keys(["exposure 0.7"])],
-            [.keys(ShortcutAction.findAdjustment.combos.first?.keys ?? ["⌘", "F"]), .text("searches sliders only")],
-            [.text("In a slider, type a name to jump to another")],
-            [.text("Arrow through looks and recipes to preview them")],
-            [.text("The keys beside a command work without the palette")],
-            [.text("Hold"), .keys(["⇧"]), .text("or"), .keys(["⌥"]), .text("for bigger or finer steps")],
-            [.keys(["⌘", "↵"]), .text("shows what else a row can do")],
+            [.text(String(localized: "Type a value after a name:", table: "Palette", bundle: RedlampLocalization.bundle)), .keys(["exposure 0.7"])],
+            [.keys(ShortcutAction.findAdjustment.combos.first?.keys ?? ["⌘", "F"]), .text(String(localized: "searches sliders only", table: "Palette", bundle: RedlampLocalization.bundle))],
+            [.text(String(localized: "In a slider, type a name to jump to another", table: "Palette", bundle: RedlampLocalization.bundle))],
+            [.text(String(localized: "Arrow through looks and recipes to preview them", table: "Palette", bundle: RedlampLocalization.bundle))],
+            [.text(String(localized: "The keys beside a command work without the palette", table: "Palette", bundle: RedlampLocalization.bundle))],
+            [.text(String(localized: "Hold", table: "Palette", bundle: RedlampLocalization.bundle)), .keys(["⇧"]), .text(String(localized: "or", table: "Palette", bundle: RedlampLocalization.bundle)), .keys(["⌥"]), .text(String(localized: "for bigger or finer steps", table: "Palette", bundle: RedlampLocalization.bundle))],
+            [.keys(["⌘", "↵"]), .text(String(localized: "shows what else a row can do", table: "Palette", bundle: RedlampLocalization.bundle))],
         ]
     }
 
@@ -101,20 +101,20 @@ import Foundation
 @_spi(Harness) public enum PaletteKeyReference {
     public static var keys: [PaletteHint] {
         [
-            PaletteHint("Open the command palette", ShortcutAction.commandPalette.combos.first?.keys ?? []),
-            PaletteHint("Search sliders only", ShortcutAction.findAdjustment.combos.first?.keys ?? []),
+            PaletteHint(String(localized: "Open the command palette", table: "Palette", bundle: RedlampLocalization.bundle), ShortcutAction.commandPalette.combos.first?.keys ?? []),
+            PaletteHint(String(localized: "Search sliders only", table: "Palette", bundle: RedlampLocalization.bundle), ShortcutAction.findAdjustment.combos.first?.keys ?? []),
         ].filter { !$0.keys.isEmpty } + fixed
     }
 
     private static let fixed: [PaletteHint] = [
-        PaletteHint("Move the highlight, or preview a choice", ["↑", "↓"]),
-        PaletteHint("Adjust, run, open or apply", ["↵"]),
-        PaletteHint("What else the row can do", ["⌘", "↵"]),
-        PaletteHint("Back, or close", ["Esc"]),
-        PaletteHint("Slider: step", ["←", "→"]),
-        PaletteHint("Slider: ×10 or finer steps", ["⇧", "⌥"]),
-        PaletteHint("Slider: previous or next slider", ["↑", "↓"]),
-        PaletteHint("Slider: reset", ["⌘", "⌫"]),
-        PaletteHint("Slider: done", ["↵"]),
+        PaletteHint(String(localized: "Move the highlight, or preview a choice", table: "Palette", bundle: RedlampLocalization.bundle), ["↑", "↓"]),
+        PaletteHint(String(localized: "Adjust, run, open or apply", table: "Palette", bundle: RedlampLocalization.bundle), ["↵"]),
+        PaletteHint(String(localized: "What else the row can do", table: "Palette", bundle: RedlampLocalization.bundle), ["⌘", "↵"]),
+        PaletteHint(String(localized: "Back, or close", table: "Palette", bundle: RedlampLocalization.bundle), ["Esc"]),
+        PaletteHint(String(localized: "Slider: step", table: "Palette", bundle: RedlampLocalization.bundle), ["←", "→"]),
+        PaletteHint(String(localized: "Slider: ×10 or finer steps", table: "Palette", bundle: RedlampLocalization.bundle), ["⇧", "⌥"]),
+        PaletteHint(String(localized: "Slider: previous or next slider", table: "Palette", bundle: RedlampLocalization.bundle), ["↑", "↓"]),
+        PaletteHint(String(localized: "Slider: reset", table: "Palette", bundle: RedlampLocalization.bundle), ["⌘", "⌫"]),
+        PaletteHint(String(localized: "Slider: done", table: "Palette", bundle: RedlampLocalization.bundle), ["↵"]),
     ]
 }

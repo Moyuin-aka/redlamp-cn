@@ -10,11 +10,11 @@ import SwiftUI
     public var body: some View {
         let supported = model.info?.supportsWhiteBalance ?? false
         PanelSection(panel: .basic) {
-            ControlRow(label: "Treatment") { TreatmentPicker() }
-            ControlRow(label: "Base Look") { BaseLookMenu() }
+            ControlRow(label: String(localized: "Treatment", table: "Develop", bundle: RedlampLocalization.bundle)) { TreatmentPicker() }
+            ControlRow(label: String(localized: "Base Look", table: "Develop", bundle: RedlampLocalization.bundle)) { BaseLookMenu() }
             BaseLookAmountRow()
             ReproductionStatusRow()
-            ControlRow(label: "White Balance") { WhiteBalanceControls() }
+            ControlRow(label: String(localized: "White Balance", table: "Develop", bundle: RedlampLocalization.bundle)) { WhiteBalanceControls() }
             ParameterSlider(parameter: .temperature, enabled: supported)
             ParameterSlider(parameter: .tint, enabled: supported)
 
@@ -50,7 +50,7 @@ struct TreatmentPicker: View {
     @Environment(EditorModel.self) private var model
 
     var body: some View {
-        ChoiceMenu("Treatment", selection: Binding(
+        ChoiceMenu(String(localized: "Treatment", table: "Develop", bundle: RedlampLocalization.bundle), selection: Binding(
             get: { model.treatment },
             set: { model.setTreatment($0) },
         ))
@@ -76,7 +76,7 @@ struct BaseLookMenu: View {
         let sections = BaseLookGroups.shown(in: model.recipes, photoLook: current)
         Menu {
             if let embedded = Self.embeddedLook(in: model) {
-                Section("In This Photo") {
+                Section(String(localized: "In This Photo", table: "Develop", bundle: RedlampLocalization.bundle)) {
                     Button {
                         model.setBaseLook(embedded)
                     } label: {
@@ -86,39 +86,39 @@ struct BaseLookMenu: View {
                             Text(embedded.name)
                         }
                     }
-                    .help("The look of the camera profile embedded in this file")
+                    .help(String(localized: "The look of the camera profile embedded in this file", table: "Develop", bundle: RedlampLocalization.bundle))
                 }
             }
             cameraProfiles(current: current)
             ForEach(sections, id: \.name) { section in
-                Section(section.name) {
+                Section(auxiliaryText(section.name)) {
                     ForEach(section.looks, id: \.self) { look in
                         Button {
                             model.setBaseLook(look.reference)
                         } label: {
                             if look.matches(current) {
-                                Label(look.name, systemImage: "checkmark")
+                                Label(look.localizedName, systemImage: "checkmark")
                             } else if let icon = LookIconImage.image(for: look.id, points: 18) {
-                                Label { Text(look.name) } icon: { Image(nsImage: icon) }
+                                Label { Text(look.localizedName) } icon: { Image(nsImage: icon) }
                             } else {
-                                Text(look.name)
+                                Text(look.localizedName)
                             }
                         }
                     }
                 }
             }
             Divider()
-            Button("Browse Base Looks…") { browsing = true }
-            Button("Choose Camera Profiles…") { CameraProfileChooser.choose(model: model) }
-                .help("Adobe .dcp and .xmp profiles, or folders of them, read where they are on this Mac")
+            Button(String(localized: "Browse Base Looks…", table: "Develop", bundle: RedlampLocalization.bundle)) { browsing = true }
+            Button(String(localized: "Choose Camera Profiles…", table: "Develop", bundle: RedlampLocalization.bundle)) { CameraProfileChooser.choose(model: model) }
+                .help(String(localized: "Adobe .dcp and .xmp profiles, or folders of them, read where they are on this Mac", table: "Develop", bundle: RedlampLocalization.bundle))
         } label: {
-            Text(current.name).font(Theme.labelFont)
+            Text(current.localizedName).font(Theme.labelFont)
         }
         .menuStyle(.button)
         .controlSize(.small)
         .accessibilityIdentifier("baseLook.menu")
         .help(
-            "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks "
+            String(localized: "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks ", table: "Develop", bundle: RedlampLocalization.bundle)
                 + "panel, with search.",
         )
         .popover(isPresented: $browsing, arrowEdge: .leading) {
@@ -126,7 +126,7 @@ struct BaseLookMenu: View {
                 .environment(model)
         }
         .alert(
-            "Some files can't be used as camera profiles",
+            String(localized: "Some files can't be used as camera profiles", table: "Develop", bundle: RedlampLocalization.bundle),
             isPresented: Binding(
                 get: { !model.cameraProfileIssues.isEmpty },
                 set: {
@@ -136,7 +136,7 @@ struct BaseLookMenu: View {
                 },
             ),
         ) {
-            Button("OK") { model.cameraProfileIssues = [] }
+            Button(String(localized: "OK", table: "Develop", bundle: RedlampLocalization.bundle)) { model.cameraProfileIssues = [] }
         } message: {
             Text(model.cameraProfileIssues.joined(separator: "\n"))
         }
@@ -161,7 +161,7 @@ struct BaseLookMenu: View {
             }
         }
         if !creative.isEmpty {
-            Section("Creative") {
+            Section(String(localized: "Creative", table: "Develop", bundle: RedlampLocalization.bundle)) {
                 ForEach(creative, id: \.name) { section in
                     Menu(section.name) {
                         ForEach(section.looks) { look in profileButton(look, current: current) }
@@ -176,9 +176,9 @@ struct BaseLookMenu: View {
             model.setBaseLook(look.reference)
         } label: {
             if look.reference.isSameAdobeLook(as: current) {
-                Label(look.reference.name, systemImage: "checkmark")
+                Label(look.reference.localizedName, systemImage: "checkmark")
             } else {
-                Text(look.reference.name)
+                Text(look.reference.localizedName)
             }
         }
         .help(look.summary)
@@ -190,7 +190,7 @@ struct BaseLookMenu: View {
 struct BaseLookAmountRow: View {
     static let amountSpec = FieldSpec(range: BaseLookReference.amountRange)
     static let defaultAmount: Double = 100
-    static let help = "Base Look Amount: 0 turns the look off, 200 doubles it. Double-click to reset."
+    static let help = String(localized: "Base Look Amount: 0 turns the look off, 200 doubles it. Double-click to reset.", table: "Develop", bundle: RedlampLocalization.bundle)
 
     @Environment(EditorModel.self) private var model
     @Environment(\.valueColumnWidth) private var column
@@ -204,7 +204,7 @@ struct BaseLookAmountRow: View {
     var body: some View {
         let amount = model.baseLook.amount
         HStack(spacing: 6) {
-            Text("Amount")
+            Text(String(localized: "Amount", table: "Develop", bundle: RedlampLocalization.bundle))
                 .font(Theme.labelFont)
                 .foregroundStyle(isHovering ? Theme.labelHover : Theme.label)
                 .lineLimit(1)
@@ -252,19 +252,19 @@ struct ReproductionStatusRow: View {
                     Text(message).foregroundStyle(Theme.label)
                 }
                 HStack(spacing: 6) {
-                    Button("Calibrate from Target…") { _ = model.perform(.calibrateFromTarget) }
+                    Button(String(localized: "Calibrate from Target…", table: "Develop", bundle: RedlampLocalization.bundle)) { _ = model.perform(.calibrateFromTarget) }
                         .disabled(!model.canCalibrateFromTarget)
                         .accessibilityIdentifier("reproduction.calibrate")
                         .help(
-                            "Click a target's grey patch to calibrate this camera's exposure, after white balancing on it",
+                            String(localized: "Click a target's grey patch to calibrate this camera's exposure, after white balancing on it", table: "Develop", bundle: RedlampLocalization.bundle),
                         )
                     if model.canUpdateCalibration {
-                        Button("Update Calibration") { model.updateCalibration() }
-                            .help("Give this photo the camera's calibration as it is now")
+                        Button(String(localized: "Update Calibration", table: "Develop", bundle: RedlampLocalization.bundle)) { model.updateCalibration() }
+                            .help(String(localized: "Give this photo the camera's calibration as it is now", table: "Develop", bundle: RedlampLocalization.bundle))
                     }
                     if let entry = model.cameraCalibration {
-                        Button("Forget") { model.forgetCalibration() }
-                            .help("Forget the calibration for \(entry.camera); edits keep the exposure they have")
+                        Button(String(localized: "Forget", table: "Develop", bundle: RedlampLocalization.bundle)) { model.forgetCalibration() }
+                            .help(String(localized: "Forget the calibration for \(String(describing: entry.camera)); edits keep the exposure they have", table: "Develop", bundle: RedlampLocalization.bundle))
                     }
                 }
                 .controlSize(.small)
@@ -297,13 +297,13 @@ struct WhiteBalanceControls: View {
             }
             .buttonStyle(.plain)
             .disabled(!supported)
-            .help("White Balance Selector (W): click a neutral area of the photo")
+            .help(String(localized: "White Balance Selector (W): click a neutral area of the photo", table: "Develop", bundle: RedlampLocalization.bundle))
 
-            Picker("White Balance", selection: Binding(
+            Picker(String(localized: "White Balance", table: "Develop", bundle: RedlampLocalization.bundle), selection: Binding(
                 get: { model.whiteBalanceMode },
                 set: { model.setWhiteBalanceMode($0) },
             )) {
-                ForEach(WhiteBalanceMode.allCases, id: \.self) { Text($0.name).tag($0) }
+                ForEach(WhiteBalanceMode.allCases, id: \.self) { Text(developText($0.name)).tag($0) }
             }
             .labelsHidden()
             .controlSize(.small)
@@ -316,9 +316,9 @@ struct AutoToneButton: View {
     @Environment(EditorModel.self) private var model
 
     var body: some View {
-        Button("Auto") { model.autoTone() }
+        Button(String(localized: "Auto", table: "Develop", bundle: RedlampLocalization.bundle)) { model.autoTone() }
             .controlSize(.mini)
             .disabled(model.info == nil)
-            .help("Auto tone (⌘U)")
+            .help(String(localized: "Auto tone (⌘U)", table: "Develop", bundle: RedlampLocalization.bundle))
     }
 }

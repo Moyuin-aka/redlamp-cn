@@ -322,14 +322,13 @@ final class PanelHeaderView: NSView, NSViewToolTipOwner {
     /// What VoiceOver hears: "Detail has 2 edited settings: Sharpening, Noise Reduction".
     static func editedHelp(_ title: String, isEdited: Bool, items: [String]) -> String? {
         guard isEdited else { return nil }
-        guard !items.isEmpty else { return "\(title) has edits" }
-        let count = items.count == 1 ? "1 edited setting" : "\(items.count) edited settings"
-        return "\(title) has \(count): \(items.joined(separator: ", "))"
+        guard !items.isEmpty else { return String(localized: "\(DesignLocalization.text(title)) has edits", table: "Design", bundle: DesignLocalization.bundle) }
+        return String(localized: "\(DesignLocalization.text(title)) has \(String(items.count)) edited settings: \(items.map(DesignLocalization.text).joined(separator: ", "))", table: "Design", bundle: DesignLocalization.bundle)
     }
 
     /// The chip's text: "Edited · 2", with thin spaces around the dot.
     var editedChipTitle: String {
-        editedItems.isEmpty ? "Edited" : "Edited\u{2009}·\u{2009}\(editedItems.count)"
+        editedItems.isEmpty ? String(localized: "Edited", table: "Design", bundle: DesignLocalization.bundle) : String(localized: "Edited · \(String(editedItems.count))", table: "Design", bundle: DesignLocalization.bundle)
     }
 
     /// The chip's place: its right edge where the dot's was, so the chips of a column line up
@@ -354,7 +353,7 @@ final class PanelHeaderView: NSView, NSViewToolTipOwner {
 
     func view(_: NSView, stringForToolTip _: NSView.ToolTipTag, point _: NSPoint, userData _: UnsafeMutableRawPointer?)
         -> String {
-        editedItems.joined(separator: ", ")
+        editedItems.map(DesignLocalization.text).joined(separator: ", ")
     }
 
     var isOn = true {
@@ -461,11 +460,11 @@ final class PanelHeaderView: NSView, NSViewToolTipOwner {
             x += slot + 6
         }
 
-        let titleWidth = TextLine.width(title, font: Typography.panelTitle)
+        let titleWidth = TextLine.width(DesignLocalization.text(title), font: Typography.panelTitle)
         let titleColor = isOn ? (isHovering ? Palette.labelHover : Palette.value)
             : (isHovering ? Palette.secondaryLabel : Palette.tertiaryLabel)
         TextLine.draw(
-            title, font: Typography.panelTitle,
+            DesignLocalization.text(title), font: Typography.panelTitle,
             color: titleColor.nsColor,
             in: CGRect(x: x, y: 0, width: titleWidth, height: bounds.height), scale: scale,
         )
@@ -567,7 +566,7 @@ final class PanelEyeView: NSView {
     }
 
     static func toolTip(_ title: String, on: Bool) -> String {
-        "Turn \(title) \(on ? "off" : "on")"
+        on ? String(localized: "Turn \(DesignLocalization.text(title)) off", table: "Design", bundle: DesignLocalization.bundle) : String(localized: "Turn \(DesignLocalization.text(title)) on", table: "Design", bundle: DesignLocalization.bundle)
     }
 
     override var isFlipped: Bool {

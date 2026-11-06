@@ -1,0 +1,5446 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "A report on a crash or a hang is a bug": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A report on a crash or a hang is a bug"
+          }
+        }
+      }
+    },
+    "About what I was doing just now": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About what I was doing just now"
+          }
+        }
+      }
+    },
+    "Acknowledgements": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acknowledgements"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        }
+      }
+    },
+    "Add Image…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Image…"
+          }
+        }
+      }
+    },
+    "Adds the last things you did, from the activity this report includes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adds the last things you did, from the activity this report includes"
+          }
+        }
+      }
+    },
+    "Anything to add (optional)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anything to add (optional)"
+          }
+        }
+      }
+    },
+    "Apart from your camera's picture style, do these look like the same photos?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apart from your camera's picture style, do these look like the same photos?"
+          }
+        }
+      }
+    },
+    "Applied to this photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applied to this photo"
+          }
+        }
+      }
+    },
+    "Asks redlamp.app every few hours how your reports are doing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asks redlamp.app every few hours how your reports are doing"
+          }
+        }
+      }
+    },
+    "Auto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto"
+          }
+        }
+      }
+    },
+    "Auto: detail from the sharpest frames near the depth map · Smooth: clean surfaces · Detail: hair and bristles, more halos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto: detail from the sharpest frames near the depth map · Smooth: clean surfaces · Detail: hair and bristles, more halos"
+          }
+        }
+      }
+    },
+    "Back": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back"
+          }
+        }
+      }
+    },
+    "Before": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before"
+          }
+        }
+      }
+    },
+    "Before you send a report": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before you send a report"
+          }
+        }
+      }
+    },
+    "Built In": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built In"
+          }
+        }
+      }
+    },
+    "Camera Bench": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera Bench"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "Check Now": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check Now"
+          }
+        }
+      }
+    },
+    "Check for replies and changes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for replies and changes"
+          }
+        }
+      }
+    },
+    "Choose Photos or a Folder…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose Photos or a Folder…"
+          }
+        }
+      }
+    },
+    "Choose an answer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose an answer"
+          }
+        }
+      }
+    },
+    "Clear": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clear"
+          }
+        }
+      }
+    },
+    "Click a card's star to keep it here.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click a card's star to keep it here."
+          }
+        }
+      }
+    },
+    "Continue": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        }
+      }
+    },
+    "Copy": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        }
+      }
+    },
+    "Copy Link": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Link"
+          }
+        }
+      }
+    },
+    "Couldn't import": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn't import"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "Depth": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depth"
+          }
+        }
+      }
+    },
+    "Detail": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detail"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "Downloadable Models": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloadable Models"
+          }
+        }
+      }
+    },
+    "Dry run: nothing was filed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dry run: nothing was filed"
+          }
+        }
+      }
+    },
+    "Each edit is kept in a small file beside its photo. There's nothing to import, and nothing leaves your Mac.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each edit is kept in a small file beside its photo. There's nothing to import, and nothing leaves your Mac."
+          }
+        }
+      }
+    },
+    "Everything you know": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everything you know"
+          }
+        }
+      }
+    },
+    "File names (otherwise Photo A, Photo B)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File names (otherwise Photo A, Photo B)"
+          }
+        }
+      }
+    },
+    "File on GitHub Instead…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File on GitHub Instead…"
+          }
+        }
+      }
+    },
+    "Film Looks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Film Looks"
+          }
+        }
+      }
+    },
+    "Frame under cursor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frame under cursor"
+          }
+        }
+      }
+    },
+    "Free and open source": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free and open source"
+          }
+        }
+      }
+    },
+    "GitHub username": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GitHub username"
+          }
+        }
+      }
+    },
+    "Give a sample on raw.pixls.us": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Give a sample on raw.pixls.us"
+          }
+        }
+      }
+    },
+    "Hardness": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hardness"
+          }
+        }
+      }
+    },
+    "Hearing back": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hearing back"
+          }
+        }
+      }
+    },
+    "Help › Your Reports lists it with its status, and links to it. You don't need a GitHub account to read it or its replies.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Help › Your Reports lists it with its status, and links to it. You don't need a GitHub account to read it or its replies."
+          }
+        }
+      }
+    },
+    "How often?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How often?"
+          }
+        }
+      }
+    },
+    "I read every report. It's how Redlamp gets better.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I read every report. It's how Redlamp gets better."
+          }
+        }
+      }
+    },
+    "Images lose their metadata, location included, before they're sent. To show a video, add it to the report on GitHub once it's sent.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Images lose their metadata, location included, before they're sent. To show a video, add it to the report on GitHub once it's sent."
+          }
+        }
+      }
+    },
+    "Include this screenshot of Redlamp's window": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Include this screenshot of Redlamp's window"
+          }
+        }
+      }
+    },
+    "Included with your report": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Included with your report"
+          }
+        }
+      }
+    },
+    "Insert Recent Steps": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insert Recent Steps"
+          }
+        }
+      }
+    },
+    "It shows your photo and its file name, as they were when you opened this, and it will be public.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It shows your photo and its file name, as they were when you opened this, and it will be public."
+          }
+        }
+      }
+    },
+    "It's early, and you can help": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It's early, and you can help"
+          }
+        }
+      }
+    },
+    "Its licence comes with its files when it downloads.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its licence comes with its files when it downloads."
+          }
+        }
+      }
+    },
+    "Its licence, which came with its files:": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its licence, which came with its files:"
+          }
+        }
+      }
+    },
+    "Its source code, as built": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its source code, as built"
+          }
+        }
+      }
+    },
+    "Keep the report and send it the next time Redlamp can reach redlamp.app": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep the report and send it the next time Redlamp can reach redlamp.app"
+          }
+        }
+      }
+    },
+    "Keeps it in Help › Your Reports for 30 days": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keeps it in Help › Your Reports for 30 days"
+          }
+        }
+      }
+    },
+    "Kind": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kind"
+          }
+        }
+      }
+    },
+    "Licence and Source Code": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence and Source Code"
+          }
+        }
+      }
+    },
+    "Measurements only: no pixels, file names, paths, GPS, serial numbers, owner fields or capture times. The contributor ID is random, kept on this Mac, and only counts contributors.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Measurements only: no pixels, file names, paths, GPS, serial numbers, owner fields or capture times. The contributor ID is random, kept on this Mac, and only counts contributors."
+          }
+        }
+      }
+    },
+    "Merge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merge"
+          }
+        }
+      }
+    },
+    "Method": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Method"
+          }
+        }
+      }
+    },
+    "Name to credit (optional)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name to credit (optional)"
+          }
+        }
+      }
+    },
+    "New": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New"
+          }
+        }
+      }
+    },
+    "No raw files found.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No raw files found."
+          }
+        }
+      }
+    },
+    "No subscription and no cloud, and the code is open for anyone to read and improve.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No subscription and no cloud, and the code is open for anyone to read and improve."
+          }
+        }
+      }
+    },
+    "None in this build": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None in this build"
+          }
+        }
+      }
+    },
+    "Not Now": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Now"
+          }
+        }
+      }
+    },
+    "Not reported yet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not reported yet"
+          }
+        }
+      }
+    },
+    "Not sure": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not sure"
+          }
+        }
+      }
+    },
+    "Nothing sent from this Mac yet. Reports you send appear here.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing sent from this Mac yet. Reports you send appear here."
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Opacity": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opacity"
+          }
+        }
+      }
+    },
+    "Open on GitHub": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open on GitHub"
+          }
+        }
+      }
+    },
+    "Opens GitHub's new-issue page and copies the whole report; needs a GitHub account": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens GitHub's new-issue page and copies the whole report; needs a GitHub account"
+          }
+        }
+      }
+    },
+    "Opens the report, to read before you send it": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the report, to read before you send it"
+          }
+        }
+      }
+    },
+    "Optional": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional"
+          }
+        }
+      }
+    },
+    "Or click a frame below to paint from it": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Or click a frame below to paint from it"
+          }
+        }
+      }
+    },
+    "Other photos too?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other photos too?"
+          }
+        }
+      }
+    },
+    "Paint a frame, or another method's result, over the merge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paint a frame, or another method's result, over the merge"
+          }
+        }
+      }
+    },
+    "Paint from": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paint from"
+          }
+        }
+      }
+    },
+    "Paste": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste"
+          }
+        }
+      }
+    },
+    "Paths, folder names, location and serial numbers are never included.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paths, folder names, location and serial numbers are never included."
+          }
+        }
+      }
+    },
+    "Photos are named Photo A, Photo B. Paths, folder names, location and serial numbers are never included.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos are named Photo A, Photo B. Paths, folder names, location and serial numbers are never included."
+          }
+        }
+      }
+    },
+    "Photos that help most": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos that help most"
+          }
+        }
+      }
+    },
+    "Please keep it friendly and constructive. Saying what you saw, and what you expected instead, helps most.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please keep it friendly and constructive. Saying what you saw, and what you expected instead, helps most."
+          }
+        }
+      }
+    },
+    "Preview the Report…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview the Report…"
+          }
+        }
+      }
+    },
+    "Read its licence": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read its licence"
+          }
+        }
+      }
+    },
+    "Redlamp is made by one person, and every report is read by that person. Bugs get looked into, and ideas shape what comes next.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp is made by one person, and every report is read by that person. Bugs get looked into, and ideas shape what comes next."
+          }
+        }
+      }
+    },
+    "Redlamp sends it the next time it can reach redlamp.app. Until then it waits in Your Reports.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp sends it the next time it can reach redlamp.app. Until then it waits in Your Reports."
+          }
+        }
+      }
+    },
+    "Redlamp's log": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp's log"
+          }
+        }
+      }
+    },
+    "Redlamp's rendering, left, and your camera's JPEG": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp's rendering, left, and your camera's JPEG"
+          }
+        }
+      }
+    },
+    "Redlamp's source code on GitHub": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp's source code on GitHub"
+          }
+        }
+      }
+    },
+    "Redlamp's tests have no sample of this camera yet. If you're willing to give one photo to the public domain, raw.pixls.us collects them, and it can join the tests.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp's tests have no sample of this camera yet. If you're willing to give one photo to the public domain, raw.pixls.us collects them, and it can join the tests."
+          }
+        }
+      }
+    },
+    "Reference frame: the narrowest view, which sets the framing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reference frame: the narrowest view, which sets the framing"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        }
+      }
+    },
+    "Remove from List": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove from List"
+          }
+        }
+      }
+    },
+    "Removes it from this list. Nothing is sent.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removes it from this list. Nothing is sent."
+          }
+        }
+      }
+    },
+    "Report This Problem…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Report This Problem…"
+          }
+        }
+      }
+    },
+    "Reports sent from this Mac. Each opens on GitHub, where anyone can read it and its replies, with or without an account.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reports sent from this Mac. Each opens on GitHub, where anyone can read it and its replies, with or without an account."
+          }
+        }
+      }
+    },
+    "Reset Contributor ID": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset Contributor ID"
+          }
+        }
+      }
+    },
+    "Retouch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retouch"
+          }
+        }
+      }
+    },
+    "Review Report…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review Report…"
+          }
+        }
+      }
+    },
+    "Save Report…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save Report…"
+          }
+        }
+      }
+    },
+    "Saved, to send later": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved, to send later"
+          }
+        }
+      }
+    },
+    "Screenshots": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Screenshots"
+          }
+        }
+      }
+    },
+    "Search, for example “object selector” or “export”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search, for example “object selector” or “export”"
+          }
+        }
+      }
+    },
+    "Send Now": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send Now"
+          }
+        }
+      }
+    },
+    "Send Results": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send Results"
+          }
+        }
+      }
+    },
+    "Send When Online": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send When Online"
+          }
+        }
+      }
+    },
+    "Sent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sent"
+          }
+        }
+      }
+    },
+    "Show": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show"
+          }
+        }
+      }
+    },
+    "Show which frame is sharpest where (dark: first frame, light: last)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show which frame is sharpest where (dark: first frame, light: last)"
+          }
+        }
+      }
+    },
+    "Size": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size"
+          }
+        }
+      }
+    },
+    "Skip": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        }
+      }
+    },
+    "Smooth": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smooth"
+          }
+        }
+      }
+    },
+    "Source": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source"
+          }
+        }
+      }
+    },
+    "Start Editing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start Editing"
+          }
+        }
+      }
+    },
+    "Start Over": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start Over"
+          }
+        }
+      }
+    },
+    "Steps to reproduce": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steps to reproduce"
+          }
+        }
+      }
+    },
+    "Suggested from what you were doing. Change it if it's about something else.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested from what you were doing. Change it if it's about something else."
+          }
+        }
+      }
+    },
+    "Test": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test"
+          }
+        }
+      }
+    },
+    "Test Other Photos…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test Other Photos…"
+          }
+        }
+      }
+    },
+    "Test Your Camera": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test Your Camera"
+          }
+        }
+      }
+    },
+    "Thank you for helping make Redlamp better.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you for helping make Redlamp better."
+          }
+        }
+      }
+    },
+    "Thank you for trying it,": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you for trying it,"
+          }
+        }
+      }
+    },
+    "The Base Look's Amount, as in Basic": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Base Look's Amount, as in Basic"
+          }
+        }
+      }
+    },
+    "The Develop panels, sliders and shortcuts, as in Lightroom.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Develop panels, sliders and shortcuts, as in Lightroom."
+          }
+        }
+      }
+    },
+    "The Mac and the Redlamp build": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Mac and the Redlamp build"
+          }
+        }
+      }
+    },
+    "The model's page": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The model's page"
+          }
+        }
+      }
+    },
+    "The photo, its edit and its history": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The photo, its edit and its history"
+          }
+        }
+      }
+    },
+    "The report, as it will appear on GitHub": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The report, as it will appear on GitHub"
+          }
+        }
+      }
+    },
+    "This build doesn't bundle the film stock tables.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This build doesn't bundle the film stock tables."
+          }
+        }
+      }
+    },
+    "This camera still needs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This camera still needs"
+          }
+        }
+      }
+    },
+    "Title": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Title"
+          }
+        }
+      }
+    },
+    "To add a video, open the report on GitHub and drag the video into a comment. That needs a GitHub account.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To add a video, open the report on GitHub and drag the video into a comment. That needs a GitHub account."
+          }
+        }
+      }
+    },
+    "Trademarks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trademarks"
+          }
+        }
+      }
+    },
+    "Try another word, or choose Something Else › Not Sure.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try another word, or choose Something Else › Not Sure."
+          }
+        }
+      }
+    },
+    "Undo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "Waiting to send": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting to send"
+          }
+        }
+      }
+    },
+    "Warning": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warning"
+          }
+        }
+      }
+    },
+    "Welcome to Redlamp": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Welcome to Redlamp"
+          }
+        }
+      }
+    },
+    "What I did in the 15 minutes before it": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What I did in the 15 minutes before it"
+          }
+        }
+      }
+    },
+    "What happened, with the threads' stacks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What happened, with the threads' stacks"
+          }
+        }
+      }
+    },
+    "What went wrong, in a line": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What went wrong, in a line"
+          }
+        }
+      }
+    },
+    "What were you doing?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What were you doing?"
+          }
+        }
+      }
+    },
+    "What's New in Redlamp": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What's New in Redlamp"
+          }
+        }
+      }
+    },
+    "What's Sent…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What's Sent…"
+          }
+        }
+      }
+    },
+    "What's sent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What's sent"
+          }
+        }
+      }
+    },
+    "With a GitHub account, you're mentioned in the report and notified of replies. Either way, Help › Your Reports lists what you've sent, with a link to each report.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With a GitHub account, you're mentioned in the report and notified of replies. Either way, Help › Your Reports lists what you've sent, with a link to each report."
+          }
+        }
+      }
+    },
+    "Your Reports": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Reports"
+          }
+        }
+      }
+    },
+    "Your Reports…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Reports…"
+          }
+        }
+      }
+    },
+    "Your originals stay untouched": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your originals stay untouched"
+          }
+        }
+      }
+    },
+    "Your photos stay on this Mac. Only measurements are sent, and only when you choose to, after you've seen exactly what they are.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your photos stay on this Mac. Only measurements are sent, and only when you choose to, after you've seen exactly what they are."
+          }
+        }
+      }
+    },
+    "Your unsent report is back as you left it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your unsent report is back as you left it."
+          }
+        }
+      }
+    },
+    "• Each raw mode your camera offers, such as compressed, uncompressed or a crop mode": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "• Each raw mode your camera offers, such as compressed, uncompressed or a crop mode"
+          }
+        }
+      }
+    },
+    "Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo."
+          }
+        }
+      }
+    },
+    "Get Them from Fujifilm…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Them from Fujifilm…"
+          }
+        }
+      }
+    },
+    "Recipe Cards": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recipe Cards"
+          }
+        }
+      }
+    },
+    "Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look."
+          }
+        }
+      }
+    },
+    "New Recipe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Recipe"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        }
+      }
+    },
+    "List": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "List"
+          }
+        }
+      }
+    },
+    "Settings to include": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings to include"
+          }
+        }
+      }
+    },
+    "Check All": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check All"
+          }
+        }
+      }
+    },
+    "Check None": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check None"
+          }
+        }
+      }
+    },
+    "Create": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create"
+          }
+        }
+      }
+    },
+    "Look tables are for": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Look tables are for"
+          }
+        }
+      }
+    },
+    "sRGB (most LUTs)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sRGB (most LUTs)"
+          }
+        }
+      }
+    },
+    "Redlamp display (Rec.2020)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp display (Rec.2020)"
+          }
+        }
+      }
+    },
+    "Output": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Output"
+          }
+        }
+      }
+    },
+    "Fujifilm's own LUTs are recognised and set up for you: choose the unzipped folder you downloaded.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fujifilm's own LUTs are recognised and set up for you: choose the unzipped folder you downloaded."
+          }
+        }
+      }
+    },
+    "What's New in Redlamp %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What's New in Redlamp %@"
+          }
+        }
+      }
+    },
+    "And %@ more": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "And %@ more"
+          }
+        }
+      }
+    },
+    "New in %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New in %@"
+          }
+        }
+      }
+    },
+    "Page %@ of %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Page %@ of %@"
+          }
+        }
+      }
+    },
+    "Next": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "%@ of %@ frames": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ of %@ frames"
+          }
+        }
+      }
+    },
+    "%@ merge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ merge"
+          }
+        }
+      }
+    },
+    "%@ strokes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ strokes"
+          }
+        }
+      }
+    },
+    "Hardness %@%%": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hardness %@%%"
+          }
+        }
+      }
+    },
+    "Aligning frames…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aligning frames…"
+          }
+        }
+      }
+    },
+    "Merging…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merging…"
+          }
+        }
+      }
+    },
+    "Developing…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Developing…"
+          }
+        }
+      }
+    },
+    "1 stroke": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 stroke"
+          }
+        }
+      }
+    },
+    "%@ couldn't be read, so the merge left it out — click to leave it out of the stack": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ couldn't be read, so the merge left it out — click to leave it out of the stack"
+          }
+        }
+      }
+    },
+    "%@ — click to leave out": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — click to leave out"
+          }
+        }
+      }
+    },
+    "%@ — click to include": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ — click to include"
+          }
+        }
+      }
+    },
+    "Version %@ (%@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@ (%@)"
+          }
+        }
+      }
+    },
+    "Version %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@"
+          }
+        }
+      }
+    },
+    "Acknowledgements…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acknowledgements…"
+          }
+        }
+      }
+    },
+    "In the darkroom, there's one light you can work by. It shows you everything, and harms nothing. Redlamp: a raw photo editor for the Mac.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In the darkroom, there's one light you can work by. It shows you everything, and harms nothing. Redlamp: a raw photo editor for the Mac."
+          }
+        }
+      }
+    },
+    "Something else in %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something else in %@"
+          }
+        }
+      }
+    },
+    "What you'd like, in a line": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you'd like, in a line"
+          }
+        }
+      }
+    },
+    "Your question, in a line": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your question, in a line"
+          }
+        }
+      }
+    },
+    "What happened?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What happened?"
+          }
+        }
+      }
+    },
+    "What would you like to do?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What would you like to do?"
+          }
+        }
+      }
+    },
+    "Your question or message": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your question or message"
+          }
+        }
+      }
+    },
+    "What did you expect?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What did you expect?"
+          }
+        }
+      }
+    },
+    "How could it work?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How could it work?"
+          }
+        }
+      }
+    },
+    "Send Report": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send Report"
+          }
+        }
+      }
+    },
+    "Try Again": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        }
+      }
+    },
+    "What I did in the last 15 minutes, and the editor's state": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What I did in the last 15 minutes, and the editor's state"
+          }
+        }
+      }
+    },
+    "The editor's state and the messages on screen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The editor's state and the messages on screen"
+          }
+        }
+      }
+    },
+    "Debug build: sending is a dry run, and files nothing.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debug build: sending is a dry run, and files nothing."
+          }
+        }
+      }
+    },
+    "Reports are public. Please be kind: a person reads every one.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reports are public. Please be kind: a person reads every one."
+          }
+        }
+      }
+    },
+    "Optional. Anything you remember about what led to it helps.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional. Anything you remember about what led to it helps."
+          }
+        }
+      }
+    },
+    "Without what happened, the report needs your own words.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Without what happened, the report needs your own words."
+          }
+        }
+      }
+    },
+    "Choose an area…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose an area…"
+          }
+        }
+      }
+    },
+    "Up to %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Up to %@"
+          }
+        }
+      }
+    },
+    "Thank you. Report #%@ is on GitHub.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you. Report #%@ is on GitHub."
+          }
+        }
+      }
+    },
+    "The report couldn't be saved: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The report couldn't be saved: %@"
+          }
+        }
+      }
+    },
+    "Saves the report as a folder: report.md, its screenshots and diagnostics.json.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saves the report as a folder: report.md, its screenshots and diagnostics.json."
+          }
+        }
+      }
+    },
+    "Attached: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attached: %@"
+          }
+        }
+      }
+    },
+    "Reports are posted on GitHub, in Redlamp's public issues, where anyone can read them. You'll see everything a report holds before you send it, and nothing that names you, your files or where they are goes with it unless you add it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reports are posted on GitHub, in Redlamp's public issues, where anyone can read them. You'll see everything a report holds before you send it, and nothing that names you, your files or where they are goes with it unless you add it."
+          }
+        }
+      }
+    },
+    "What you did comes from Redlamp's activity log: the tools, panels and edits you used, the messages Redlamp showed and the photos you opened, named Photo A, Photo B. The log stays on this Mac and leaves it only in a report you send. Settings › Privacy turns it off.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you did comes from Redlamp's activity log: the tools, panels and edits you used, the messages Redlamp showed and the photos you opened, named Photo A, Photo B. The log stays on this Mac and leaves it only in a report you send. Settings › Privacy turns it off."
+          }
+        }
+      }
+    },
+    "The activity log is off in Settings › Privacy, so nothing you did goes with this report.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The activity log is off in Settings › Privacy, so nothing you did goes with this report."
+          }
+        }
+      }
+    },
+    "Redlamp is an alpha, and only a handful of cameras have been checked properly, so your photos are the best test it can have. Edit them the way you normally would, and tell me what breaks, what looks wrong and what you miss.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp is an alpha, and only a handful of cameras have been checked properly, so your photos are the best test it can have. Edit them the way you normally would, and tell me what breaks, what looks wrong and what you miss."
+          }
+        }
+      }
+    },
+    "Develop": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Develop"
+          }
+        }
+      }
+    },
+    "White Balance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "White Balance"
+          }
+        }
+      }
+    },
+    "Treatment and Base Looks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treatment and Base Looks"
+          }
+        }
+      }
+    },
+    "Adobe Camera Profiles": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adobe Camera Profiles"
+          }
+        }
+      }
+    },
+    "Redlamp Reproduction and Calibrate from Target": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp Reproduction and Calibrate from Target"
+          }
+        }
+      }
+    },
+    "Tone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tone"
+          }
+        }
+      }
+    },
+    "Presence": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Presence"
+          }
+        }
+      }
+    },
+    "Auto Settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto Settings"
+          }
+        }
+      }
+    },
+    "Tone Curve": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tone Curve"
+          }
+        }
+      }
+    },
+    "Color Mixer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color Mixer"
+          }
+        }
+      }
+    },
+    "Point Color": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Point Color"
+          }
+        }
+      }
+    },
+    "Color Grading": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color Grading"
+          }
+        }
+      }
+    },
+    "Sharpening": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sharpening"
+          }
+        }
+      }
+    },
+    "Noise Reduction": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noise Reduction"
+          }
+        }
+      }
+    },
+    "Lens Corrections": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lens Corrections"
+          }
+        }
+      }
+    },
+    "Transform and Upright": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transform and Upright"
+          }
+        }
+      }
+    },
+    "Effects": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Effects"
+          }
+        }
+      }
+    },
+    "Border": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Border"
+          }
+        }
+      }
+    },
+    "Camera Recipe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera Recipe"
+          }
+        }
+      }
+    },
+    "Firmware Film Model": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Firmware Film Model"
+          }
+        }
+      }
+    },
+    "Calibration and Process Version": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibration and Process Version"
+          }
+        }
+      }
+    },
+    "Histogram": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histogram"
+          }
+        }
+      }
+    },
+    "Masking": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masking"
+          }
+        }
+      }
+    },
+    "Subject": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subject"
+          }
+        }
+      }
+    },
+    "Sky": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sky"
+          }
+        }
+      }
+    },
+    "Background": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Background"
+          }
+        }
+      }
+    },
+    "Objects": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Objects"
+          }
+        }
+      }
+    },
+    "People": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "People"
+          }
+        }
+      }
+    },
+    "Landscape": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Landscape"
+          }
+        }
+      }
+    },
+    "Depth Range": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depth Range"
+          }
+        }
+      }
+    },
+    "Brush": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brush"
+          }
+        }
+      }
+    },
+    "Linear Gradient": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linear Gradient"
+          }
+        }
+      }
+    },
+    "Radial Gradient": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Radial Gradient"
+          }
+        }
+      }
+    },
+    "Color Range": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color Range"
+          }
+        }
+      }
+    },
+    "Luminance Range": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Luminance Range"
+          }
+        }
+      }
+    },
+    "Combining Masks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Combining Masks"
+          }
+        }
+      }
+    },
+    "Refine Edges and Edge Brush": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refine Edges and Edge Brush"
+          }
+        }
+      }
+    },
+    "Overlay and Mask List": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overlay and Mask List"
+          }
+        }
+      }
+    },
+    "Local Adjustments": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Local Adjustments"
+          }
+        }
+      }
+    },
+    "Point Color in Masks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Point Color in Masks"
+          }
+        }
+      }
+    },
+    "Mask Presets": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mask Presets"
+          }
+        }
+      }
+    },
+    "Update AI Masks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update AI Masks"
+          }
+        }
+      }
+    },
+    "AI Model Downloads": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI Model Downloads"
+          }
+        }
+      }
+    },
+    "Crop & Straighten": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crop & Straighten"
+          }
+        }
+      }
+    },
+    "Crop and Aspect Ratio": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crop and Aspect Ratio"
+          }
+        }
+      }
+    },
+    "Straighten and Angle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Straighten and Angle"
+          }
+        }
+      }
+    },
+    "Rotate and Flip": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rotate and Flip"
+          }
+        }
+      }
+    },
+    "Overlays and Guides": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overlays and Guides"
+          }
+        }
+      }
+    },
+    "Healing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Healing"
+          }
+        }
+      }
+    },
+    "Generative Remove": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Generative Remove"
+          }
+        }
+      }
+    },
+    "Heal": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heal"
+          }
+        }
+      }
+    },
+    "Clone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clone"
+          }
+        }
+      }
+    },
+    "Person and Object Picks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Person and Object Picks"
+          }
+        }
+      }
+    },
+    "Find and Remove All": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find and Remove All"
+          }
+        }
+      }
+    },
+    "Remove Dust": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove Dust"
+          }
+        }
+      }
+    },
+    "Visualize Spots": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visualize Spots"
+          }
+        }
+      }
+    },
+    "Red Eye Correction": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red Eye Correction"
+          }
+        }
+      }
+    },
+    "Recipes & Looks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recipes & Looks"
+          }
+        }
+      }
+    },
+    "Base Looks Panel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Base Looks Panel"
+          }
+        }
+      }
+    },
+    "Applying Recipes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Applying Recipes"
+          }
+        }
+      }
+    },
+    "Creating and Exporting Recipes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Creating and Exporting Recipes"
+          }
+        }
+      }
+    },
+    "Importing Presets and LUTs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importing Presets and LUTs"
+          }
+        }
+      }
+    },
+    "Film Looks Window": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Film Looks Window"
+          }
+        }
+      }
+    },
+    "Favorites and Search": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favorites and Search"
+          }
+        }
+      }
+    },
+    "History & Snapshots": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History & Snapshots"
+          }
+        }
+      }
+    },
+    "Undo and Redo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo and Redo"
+          }
+        }
+      }
+    },
+    "History Panel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History Panel"
+          }
+        }
+      }
+    },
+    "Earlier Sessions": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Earlier Sessions"
+          }
+        }
+      }
+    },
+    "Snapshots": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshots"
+          }
+        }
+      }
+    },
+    "Previous and Reset": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous and Reset"
+          }
+        }
+      }
+    },
+    "Copy, Paste & Sync": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy, Paste & Sync"
+          }
+        }
+      }
+    },
+    "Copy Settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Settings"
+          }
+        }
+      }
+    },
+    "Paste and Paste from Previous": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste and Paste from Previous"
+          }
+        }
+      }
+    },
+    "Sync Settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sync Settings"
+          }
+        }
+      }
+    },
+    "Auto Sync": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auto Sync"
+          }
+        }
+      }
+    },
+    "Library": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Library"
+          }
+        }
+      }
+    },
+    "Library and Develop Modules": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Library and Develop Modules"
+          }
+        }
+      }
+    },
+    "Grid": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grid"
+          }
+        }
+      }
+    },
+    "Loupe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loupe"
+          }
+        }
+      }
+    },
+    "Filter Bar and Sorting": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter Bar and Sorting"
+          }
+        }
+      }
+    },
+    "Library Panel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Library Panel"
+          }
+        }
+      }
+    },
+    "Library Health": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Library Health"
+          }
+        }
+      }
+    },
+    "Folders Panel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folders Panel"
+          }
+        }
+      }
+    },
+    "Show Photos in Subfolders": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show Photos in Subfolders"
+          }
+        }
+      }
+    },
+    "Collections and Smart Collections": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collections and Smart Collections"
+          }
+        }
+      }
+    },
+    "Filmstrip and Selecting Photos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filmstrip and Selecting Photos"
+          }
+        }
+      }
+    },
+    "Stacks, Bursts and Raw and JPEG Pairs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stacks, Bursts and Raw and JPEG Pairs"
+          }
+        }
+      }
+    },
+    "Thumbnails": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thumbnails"
+          }
+        }
+      }
+    },
+    "Ratings, Flags, Labels and Marks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ratings, Flags, Labels and Marks"
+          }
+        }
+      }
+    },
+    "Changes on Disk": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changes on Disk"
+          }
+        }
+      }
+    },
+    "Import Photos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import Photos"
+          }
+        }
+      }
+    },
+    "Keywords and the Keyword List": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keywords and the Keyword List"
+          }
+        }
+      }
+    },
+    "Metadata, Presets and Capture Time": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metadata, Presets and Capture Time"
+          }
+        }
+      }
+    },
+    "Rename and Move": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rename and Move"
+          }
+        }
+      }
+    },
+    "Where Edits and Metadata Are Kept": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where Edits and Metadata Are Kept"
+          }
+        }
+      }
+    },
+    "Viewing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viewing"
+          }
+        }
+      }
+    },
+    "Zoom and Pan": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom and Pan"
+          }
+        }
+      }
+    },
+    "Navigator": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navigator"
+          }
+        }
+      }
+    },
+    "Before / After": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before / After"
+          }
+        }
+      }
+    },
+    "Clipping and Sensor Clipping": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clipping and Sensor Clipping"
+          }
+        }
+      }
+    },
+    "Color Assessment View": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color Assessment View"
+          }
+        }
+      }
+    },
+    "Info Overlay": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info Overlay"
+          }
+        }
+      }
+    },
+    "Lights Out and Full Screen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lights Out and Full Screen"
+          }
+        }
+      }
+    },
+    "Display Colour and HDR": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Display Colour and HDR"
+          }
+        }
+      }
+    },
+    "Export": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export"
+          }
+        }
+      }
+    },
+    "Export Dialog": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Dialog"
+          }
+        }
+      }
+    },
+    "Exporting Several Photos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting Several Photos"
+          }
+        }
+      }
+    },
+    "Formats and Quality": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Formats and Quality"
+          }
+        }
+      }
+    },
+    "Size and Resizing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Size and Resizing"
+          }
+        }
+      }
+    },
+    "Metadata": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metadata"
+          }
+        }
+      }
+    },
+    "Export Presets and Export with Previous": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Presets and Export with Previous"
+          }
+        }
+      }
+    },
+    "Export Looks Different from the Editor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export Looks Different from the Editor"
+          }
+        }
+      }
+    },
+    "Focus Stacking": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus Stacking"
+          }
+        }
+      }
+    },
+    "Stack Detection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stack Detection"
+          }
+        }
+      }
+    },
+    "Merging": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merging"
+          }
+        }
+      }
+    },
+    "Stack Workspace and Retouch": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stack Workspace and Retouch"
+          }
+        }
+      }
+    },
+    "Depth Map": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depth Map"
+          }
+        }
+      }
+    },
+    "Alignment": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alignment"
+          }
+        }
+      }
+    },
+    "Photos & Cameras": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos & Cameras"
+          }
+        }
+      }
+    },
+    "A Photo Won't Open": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Photo Won't Open"
+          }
+        }
+      }
+    },
+    "Unsupported Camera or Format": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsupported Camera or Format"
+          }
+        }
+      }
+    },
+    "Colours Look Wrong When a Photo Opens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colours Look Wrong When a Photo Opens"
+          }
+        }
+      }
+    },
+    "Demosaic Artefacts": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demosaic Artefacts"
+          }
+        }
+      }
+    },
+    "Highlights and Clipped Areas": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Highlights and Clipped Areas"
+          }
+        }
+      }
+    },
+    "Hot Pixels and Banding": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hot Pixels and Banding"
+          }
+        }
+      }
+    },
+    "Phone DNGs and ProRAW": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phone DNGs and ProRAW"
+          }
+        }
+      }
+    },
+    "JPEG, HEIC, TIFF and PNG": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JPEG, HEIC, TIFF and PNG"
+          }
+        }
+      }
+    },
+    "Saving & Files": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving & Files"
+          }
+        }
+      }
+    },
+    "Edits Not Saved": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edits Not Saved"
+          }
+        }
+      }
+    },
+    "Sidecar Files": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sidecar Files"
+          }
+        }
+      }
+    },
+    "Read-Only or Conflicting Edits": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read-Only or Conflicting Edits"
+          }
+        }
+      }
+    },
+    "iCloud Drive and External or Network Disks": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud Drive and External or Network Disks"
+          }
+        }
+      }
+    },
+    "Workspace": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Workspace"
+          }
+        }
+      }
+    },
+    "Panels and Layout": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panels and Layout"
+          }
+        }
+      }
+    },
+    "Sliders and Value Fields": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sliders and Value Fields"
+          }
+        }
+      }
+    },
+    "Keyboard Shortcuts": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keyboard Shortcuts"
+          }
+        }
+      }
+    },
+    "Command Palette": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Command Palette"
+          }
+        }
+      }
+    },
+    "Find Adjustment": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find Adjustment"
+          }
+        }
+      }
+    },
+    "Toolbar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toolbar"
+          }
+        }
+      }
+    },
+    "Themes and Appearance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Themes and Appearance"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "Updates": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updates"
+          }
+        }
+      }
+    },
+    "Performance & Stability": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Performance & Stability"
+          }
+        }
+      }
+    },
+    "Slow or Laggy Editing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slow or Laggy Editing"
+          }
+        }
+      }
+    },
+    "Crashes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crashes"
+          }
+        }
+      }
+    },
+    "Freezes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Freezes"
+          }
+        }
+      }
+    },
+    "Memory, Heat and Battery": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memory, Heat and Battery"
+          }
+        }
+      }
+    },
+    "Slow Folders and Thumbnails": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slow Folders and Thumbnails"
+          }
+        }
+      }
+    },
+    "General Feedback": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General Feedback"
+          }
+        }
+      }
+    },
+    "Website and Documentation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website and Documentation"
+          }
+        }
+      }
+    },
+    "Command-Line Tool": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Command-Line Tool"
+          }
+        }
+      }
+    },
+    "Not Sure": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Sure"
+          }
+        }
+      }
+    },
+    "The Develop panels: white balance, tone, colour, detail, lens, transform and effects.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Develop panels: white balance, tone, colour, detail, lens, transform and effects."
+          }
+        }
+      }
+    },
+    "Masks and local adjustments: AI masks, brushes, gradients and ranges.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masks and local adjustments: AI masks, brushes, gradients and ranges."
+          }
+        }
+      }
+    },
+    "Crop, straighten, rotate and flip.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crop, straighten, rotate and flip."
+          }
+        }
+      }
+    },
+    "Remove, Heal and Clone, person and object picks, Find, and Remove Dust.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove, Heal and Clone, person and object picks, Find, and Remove Dust."
+          }
+        }
+      }
+    },
+    "Base Looks and Recipes: profiles, film stocks, LUTs, presets and the Film Looks window.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Base Looks and Recipes: profiles, film stocks, LUTs, presets and the Film Looks window."
+          }
+        }
+      }
+    },
+    "Undo, the History panel, earlier sessions and snapshots.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo, the History panel, earlier sessions and snapshots."
+          }
+        }
+      }
+    },
+    "Copying, pasting and syncing settings between photos.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copying, pasting and syncing settings between photos."
+          }
+        }
+      }
+    },
+    "The Library module: the grid, the loupe, folders, the filmstrip, thumbnails, ratings and flags.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Library module: the grid, the loupe, folders, the filmstrip, thumbnails, ratings and flags."
+          }
+        }
+      }
+    },
+    "Zoom, Before / After, clipping, overlays and the display.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zoom, Before / After, clipping, overlays and the display."
+          }
+        }
+      }
+    },
+    "The Export dialog: formats, sizes, metadata and presets, for one photo or several.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Export dialog: formats, sizes, metadata and presets, for one photo or several."
+          }
+        }
+      }
+    },
+    "Stack detection, merging and the Stack workspace.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stack detection, merging and the Stack workspace."
+          }
+        }
+      }
+    },
+    "Opening photos: camera support, colours on open, and raw artefacts.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening photos: camera support, colours on open, and raw artefacts."
+          }
+        }
+      }
+    },
+    "Saving edits: sidecar files, conflicts, iCloud Drive and other disks.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving edits: sidecar files, conflicts, iCloud Drive and other disks."
+          }
+        }
+      }
+    },
+    "Panels, sliders, shortcuts, the command palette, themes, settings and updates.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Panels, sliders, shortcuts, the command palette, themes, settings and updates."
+          }
+        }
+      }
+    },
+    "Speed, crashes, freezes, memory and heat.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Speed, crashes, freezes, memory and heat."
+          }
+        }
+      }
+    },
+    "General feedback, the website and docs, and the command-line tool.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General feedback, the website and docs, and the command-line tool."
+          }
+        }
+      }
+    },
+    "Open": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        }
+      }
+    },
+    "Closed as completed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Closed as completed"
+          }
+        }
+      }
+    },
+    "Closed as not planned": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Closed as not planned"
+          }
+        }
+      }
+    },
+    "Closed as a duplicate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Closed as a duplicate"
+          }
+        }
+      }
+    },
+    "Closed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Closed"
+          }
+        }
+      }
+    },
+    "Removed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removed"
+          }
+        }
+      }
+    },
+    "Completed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed"
+          }
+        }
+      }
+    },
+    "Not planned": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not planned"
+          }
+        }
+      }
+    },
+    "Duplicate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate"
+          }
+        }
+      }
+    },
+    "Bug": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bug"
+          }
+        }
+      }
+    },
+    "Idea": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Idea"
+          }
+        }
+      }
+    },
+    "Question": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Question"
+          }
+        }
+      }
+    },
+    "Every time": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every time"
+          }
+        }
+      }
+    },
+    "Sometimes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sometimes"
+          }
+        }
+      }
+    },
+    "Once": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Once"
+          }
+        }
+      }
+    },
+    "Yes, those too": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yes, those too"
+          }
+        }
+      }
+    },
+    "No, only this one": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No, only this one"
+          }
+        }
+      }
+    },
+    "Haven't tried": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haven't tried"
+          }
+        }
+      }
+    },
+    "Opens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens"
+          }
+        }
+      }
+    },
+    "Black level": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black level"
+          }
+        }
+      }
+    },
+    "White level": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "White level"
+          }
+        }
+      }
+    },
+    "Colour matrix": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour matrix"
+          }
+        }
+      }
+    },
+    "Edges": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edges"
+          }
+        }
+      }
+    },
+    "Default rendering": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Default rendering"
+          }
+        }
+      }
+    },
+    "Orientation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orientation"
+          }
+        }
+      }
+    },
+    "Framing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Framing"
+          }
+        }
+      }
+    },
+    "Exposure": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exposure"
+          }
+        }
+      }
+    },
+    "Neutrals": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neutrals"
+          }
+        }
+      }
+    },
+    "Highlights": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Highlights"
+          }
+        }
+      }
+    },
+    "Colours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colours"
+          }
+        }
+      }
+    },
+    "Base ISO (200 or lower)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Base ISO (200 or lower)"
+          }
+        }
+      }
+    },
+    "High ISO (3200 or higher)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "High ISO (3200 or higher)"
+          }
+        }
+      }
+    },
+    "A portrait frame": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A portrait frame"
+          }
+        }
+      }
+    },
+    "Clipped highlights (a bright sky or a lamp)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clipped highlights (a bright sky or a lamp)"
+          }
+        }
+      }
+    },
+    "Warm light (indoors, under 4000 K)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm light (indoors, under 4000 K)"
+          }
+        }
+      }
+    },
+    "They look the same": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "They look the same"
+          }
+        }
+      }
+    },
+    "The colours differ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The colours differ"
+          }
+        }
+      }
+    },
+    "The brightness differs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The brightness differs"
+          }
+        }
+      }
+    },
+    "The framing differs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The framing differs"
+          }
+        }
+      }
+    },
+    "Redlamp's has artefacts": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp's has artefacts"
+          }
+        }
+      }
+    },
+    "All": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "Favourites": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favourites"
+          }
+        }
+      }
+    },
+    "Colour Negative": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour Negative"
+          }
+        }
+      }
+    },
+    "Cinema": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema"
+          }
+        }
+      }
+    },
+    "Slide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide"
+          }
+        }
+      }
+    },
+    "Black & White": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black & White"
+          }
+        }
+      }
+    },
+    "Not found: %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not found: %@."
+          }
+        }
+      }
+    },
+    "%@ couldn't be downloaded: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ couldn't be downloaded: %@"
+          }
+        }
+      }
+    },
+    "The edges couldn't be refined: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The edges couldn't be refined: %@"
+          }
+        }
+      }
+    },
+    "The edge couldn't be refined: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The edge couldn't be refined: %@"
+          }
+        }
+      }
+    },
+    "The spot couldn't be filled: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The spot couldn't be filled: %@"
+          }
+        }
+      }
+    },
+    "The calibration couldn't be kept: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The calibration couldn't be kept: %@"
+          }
+        }
+      }
+    },
+    "The calibration couldn't be forgotten: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The calibration couldn't be forgotten: %@"
+          }
+        }
+      }
+    },
+    "%@ AI masks couldn't be updated and kept their previous result.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ AI masks couldn't be updated and kept their previous result."
+          }
+        }
+      }
+    },
+    "Downloading from iCloud": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloading from iCloud"
+          }
+        }
+      }
+    },
+    "Not downloaded: this photo's original is only in iCloud": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not downloaded: this photo's original is only in iCloud"
+          }
+        }
+      }
+    },
+    "Downloading from iCloud, %@%%": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloading from iCloud, %@%%"
+          }
+        }
+      }
+    },
+    "Downloading from iCloud, %@ of %@ MB": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloading from iCloud, %@ of %@ MB"
+          }
+        }
+      }
+    },
+    "Not a raw photo: shown in its file's own light": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not a raw photo: shown in its file's own light"
+          }
+        }
+      }
+    },
+    "Not calibrated: typical exposure": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not calibrated: typical exposure"
+          }
+        }
+      }
+    },
+    "this camera": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "this camera"
+          }
+        }
+      }
+    },
+    "Not calibrated: exposure estimated for %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not calibrated: exposure estimated for %@"
+          }
+        }
+      }
+    },
+    "Calibrated for %@ from a target": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibrated for %@ from a target"
+          }
+        }
+      }
+    },
+    "Calibrated for %@ from a target, %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calibrated for %@ from a target, %@"
+          }
+        }
+      }
+    },
+    "%@ more": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ more"
+          }
+        }
+      }
+    },
+    "%@ changed: tones no longer as measured": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ changed: tones no longer as measured"
+          }
+        }
+      }
+    },
+    "Edits to %@ can't be saved: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edits to %@ can't be saved: %@"
+          }
+        }
+      }
+    },
+    "%@ can't start over: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ can't start over: %@"
+          }
+        }
+      }
+    },
+    "Edited in a newer version of Redlamp  ·  Changes won't be saved": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edited in a newer version of Redlamp  ·  Changes won't be saved"
+          }
+        }
+      }
+    },
+    "This photo's edit file is damaged  ·  Changes won't be saved": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This photo's edit file is damaged  ·  Changes won't be saved"
+          }
+        }
+      }
+    },
+    "This photo's edit file can't be read  ·  Changes won't be saved": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This photo's edit file can't be read  ·  Changes won't be saved"
+          }
+        }
+      }
+    },
+    "This edit has settings this version doesn't know  ·  Changes won't be saved": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This edit has settings this version doesn't know  ·  Changes won't be saved"
+          }
+        }
+      }
+    },
+    "a newer version of Redlamp changed it since it opened": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a newer version of Redlamp changed it since it opened"
+          }
+        }
+      }
+    },
+    "its edit file changed and is damaged": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "its edit file changed and is damaged"
+          }
+        }
+      }
+    },
+    "its edit file changed and can't be read": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "its edit file changed and can't be read"
+          }
+        }
+      }
+    },
+    "it now has settings this version doesn't know": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "it now has settings this version doesn't know"
+          }
+        }
+      }
+    },
+    "a newer version of Redlamp edited it": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a newer version of Redlamp edited it"
+          }
+        }
+      }
+    },
+    "its edit file is damaged": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "its edit file is damaged"
+          }
+        }
+      }
+    },
+    "its edit can't be read": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "its edit can't be read"
+          }
+        }
+      }
+    },
+    "it has settings this version doesn't know": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "it has settings this version doesn't know"
+          }
+        }
+      }
+    },
+    "permission denied": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "permission denied"
+          }
+        }
+      }
+    },
+    "the disk is read-only": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the disk is read-only"
+          }
+        }
+      }
+    },
+    "the disk is full": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the disk is full"
+          }
+        }
+      }
+    },
+    "its folder can't be found": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "its folder can't be found"
+          }
+        }
+      }
+    },
+    "Edits from another Mac couldn't be merged here  ·  They're kept as they are": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edits from another Mac couldn't be merged here  ·  They're kept as they are"
+          }
+        }
+      }
+    },
+    "Remove “%@”?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove “%@”?"
+          }
+        }
+      }
+    },
+    "Its edit, snapshots and history are removed. The photo and its other versions stay.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its edit, snapshots and history are removed. The photo and its other versions stay."
+          }
+        }
+      }
+    },
+    "No dust found in the same place in two or more photos.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No dust found in the same place in two or more photos."
+          }
+        }
+      }
+    },
+    "The dust found couldn't be healed.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The dust found couldn't be healed."
+          }
+        }
+      }
+    },
+    "Healed %@ specks of dust in %@ photos.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Healed %@ specks of dust in %@ photos."
+          }
+        }
+      }
+    },
+    "Reading %@ of %@ files…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading %@ of %@ files…"
+          }
+        }
+      }
+    },
+    "Testing %@ of %@ photos…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Testing %@ of %@ photos…"
+          }
+        }
+      }
+    },
+    "Use %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use %@"
+          }
+        }
+      }
+    },
+    "%@ of %@ tested": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ of %@ tested"
+          }
+        }
+      }
+    },
+    "Sent. Thank you (%@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sent. Thank you (%@)."
+          }
+        }
+      }
+    },
+    "Not rendered": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not rendered"
+          }
+        }
+      }
+    },
+    "No JPEG in the file": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No JPEG in the file"
+          }
+        }
+      }
+    },
+    "Checked by redlamp.app (a dry run; nothing kept).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checked by redlamp.app (a dry run; nothing kept)."
+          }
+        }
+      }
+    },
+    "The bench checks how Redlamp opens your camera's raw files, and compares Redlamp's rendering of each with the JPEG your camera saved inside it. It picks up to eight photos for each camera and raw mode it finds.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The bench checks how Redlamp opens your camera's raw files, and compares Redlamp's rendering of each with the JPEG your camera saved inside it. It picks up to eight photos for each camera and raw mode it finds."
+          }
+        }
+      }
+    },
+    "Choose recipes, Lightroom presets, or folders of them": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose recipes, Lightroom presets, or folders of them"
+          }
+        }
+      }
+    },
+    "Choose .cube or .3dl look tables, graded HaldCLUT images, or the folder of Fujifilm's LUTs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose .cube or .3dl look tables, graded HaldCLUT images, or the folder of Fujifilm's LUTs"
+          }
+        }
+      }
+    },
+    "Fujifilm's LUTs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fujifilm's LUTs"
+          }
+        }
+      }
+    },
+    "%@ footage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ footage"
+          }
+        }
+      }
+    },
+    "No favourites yet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No favourites yet"
+          }
+        }
+      }
+    },
+    "Film stock tables are missing": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Film stock tables are missing"
+          }
+        }
+      }
+    },
+    "Open a photo to see it in each film.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open a photo to see it in each film."
+          }
+        }
+      }
+    },
+    "Hover to preview in the editor, click to apply, hold ⌥ to compare with the photo before.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hover to preview in the editor, click to apply, hold ⌥ to compare with the photo before."
+          }
+        }
+      }
+    },
+    "Remove from Favourites": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove from Favourites"
+          }
+        }
+      }
+    },
+    "Add to Favourites": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add to Favourites"
+          }
+        }
+      }
+    },
+    "Click to apply %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click to apply %@"
+          }
+        }
+      }
+    },
+    "Grain": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grain"
+          }
+        }
+      }
+    },
+    "Halation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halation"
+          }
+        }
+      }
+    },
+    "Bloom": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bloom"
+          }
+        }
+      }
+    },
+    " · merged in %.0f s": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · merged in %.0f s"
+          }
+        }
+      }
+    },
+    " · focus breathing %.1f%%": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · focus breathing %.1f%%"
+          }
+        }
+      }
+    },
+    " · depth confident over %.0f%%": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · depth confident over %.0f%%"
+          }
+        }
+      }
+    },
+    " · 1 frame couldn't be read, left out": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · 1 frame couldn't be read, left out"
+          }
+        }
+      }
+    },
+    " · %@ frames couldn't be read, left out": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " · %@ frames couldn't be read, left out"
+          }
+        }
+      }
+    },
+    "%@, for %@. You can read the report before you send it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, for %@. You can read the report before you send it."
+          }
+        }
+      }
+    },
+    "%@. You can read the report before you send it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@. You can read the report before you send it."
+          }
+        }
+      }
+    },
+    "Saved %@; sends when redlamp.app can be reached": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved %@; sends when redlamp.app can be reached"
+          }
+        }
+      }
+    },
+    "for %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "for %@"
+          }
+        }
+      }
+    },
+    "kept until %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kept until %@"
+          }
+        }
+      }
+    },
+    "1 reply": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 reply"
+          }
+        }
+      }
+    },
+    "%@ replies": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ replies"
+          }
+        }
+      }
+    },
+    "Tracked as %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracked as %@"
+          }
+        }
+      }
+    },
+    "sent %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sent %@"
+          }
+        }
+      }
+    },
+    "The relay would have filed this issue, labelled %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The relay would have filed this issue, labelled %@."
+          }
+        }
+      }
+    },
+    "Redlamp quit unexpectedly": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp quit unexpectedly"
+          }
+        }
+      }
+    },
+    "Redlamp stopped responding": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp stopped responding"
+          }
+        }
+      }
+    },
+    "Apps and services": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apps and services"
+          }
+        }
+      }
+    },
+    "Films and papers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Films and papers"
+          }
+        }
+      }
+    },
+    "Cameras and their log formats": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cameras and their log formats"
+          }
+        }
+      }
+    },
+    "Notes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes"
+          }
+        }
+      }
+    },
+    "This build has no hosted model, and the folder doesn't hold the model's files.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This build has no hosted model, and the folder doesn't hold the model's files."
+          }
+        }
+      }
+    },
+    "Downloading the model…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloading the model…"
+          }
+        }
+      }
+    },
+    "%@ simulations read from %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ simulations read from %@"
+          }
+        }
+      }
+    },
+    "Ready: %@ simulations.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ready: %@ simulations."
+          }
+        }
+      }
+    },
+    "The bench couldn't start: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The bench couldn't start: %@"
+          }
+        }
+      }
+    },
+    "%@ masks aren't available on this device yet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ masks aren't available on this device yet."
+          }
+        }
+      }
+    },
+    "No people were found in this photo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No people were found in this photo."
+          }
+        }
+      }
+    },
+    "Nothing was found to select there.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing was found to select there."
+          }
+        }
+      }
+    },
+    "No %@ was found in this photo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No %@ was found in this photo."
+          }
+        }
+      }
+    },
+    "No %@ were found in this photo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No %@ were found in this photo."
+          }
+        }
+      }
+    },
+    "Hair masks need a photo with its own hair matte, such as an iPhone portrait.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hair masks need a photo with its own hair matte, such as an iPhone portrait."
+          }
+        }
+      }
+    },
+    "%@ masks need the SAM 3 evaluation model.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ masks need the SAM 3 evaluation model."
+          }
+        }
+      }
+    },
+    "Exporting %@…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporting %@…"
+          }
+        }
+      }
+    },
+    "Exported %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exported %@"
+          }
+        }
+      }
+    },
+    "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog."
+          }
+        }
+      }
+    },
+    "Film Styles": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Film Styles"
+          }
+        }
+      }
+    },
+    "Installed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installed"
+          }
+        }
+      }
+    },
+    "Reproduction": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduction"
+          }
+        }
+      }
+    },
+    "In Use": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Use"
+          }
+        }
+      }
+    },
+    "Treatment": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treatment"
+          }
+        }
+      }
+    },
+    "Base Look": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Base Look"
+          }
+        }
+      }
+    },
+    "Color Chrome": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color Chrome"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

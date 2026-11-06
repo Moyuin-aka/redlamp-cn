@@ -108,6 +108,9 @@ struct BaseLooksPanelTests {
         #expect(monochrome.contains("Tri-X 400") && monochrome.contains("Redlamp Monochrome"))
         #expect(Set(found("profile").map(\.folder)) == [BaseLookGroups.redlamp, BaseLookGroups.reproduction])
         #expect(Set(found("film").map(\.folder)) == [BaseLookGroups.filmStyles, FilmLookCatalog.group])
+        #expect(found("配置文件").map(\.look.id) == found("profile").map(\.look.id))
+        #expect(found("胶片").map(\.look.id) == found("film").map(\.look.id))
+        #expect(found("胶片模拟").map(\.look.id) == found("simulation").map(\.look.id))
         #expect(found("lut").isEmpty, "nothing is imported")
         #expect(found("").isEmpty && found("polaroid sx-70").isEmpty)
     }

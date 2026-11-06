@@ -8,16 +8,16 @@ struct LensProfileSetupPicker: View {
     @Environment(EditorModel.self) private var model
 
     var body: some View {
-        Picker("Setup", selection: Binding(
+        Picker(String(localized: "Setup", table: "Develop", bundle: RedlampLocalization.bundle), selection: Binding(
             get: { model.lensProfileSetup },
             set: { model.setLensProfileSetup($0) },
         )) {
-            ForEach(LensProfileChoice.Setup.allCases, id: \.self) { Text($0.name).tag($0) }
+            ForEach(LensProfileChoice.Setup.allCases, id: \.self) { Text(developText($0.name)).tag($0) }
         }
         .labelsHidden()
         .controlSize(.small)
         .disabled(model.info?.isRaw != true)
-        .help("Default and Auto use the lens profile matched to the photo's lens; Custom, the one chosen below")
+        .help(String(localized: "Default and Auto use the lens profile matched to the photo's lens; Custom, the one chosen below", table: "Develop", bundle: RedlampLocalization.bundle))
     }
 }
 
@@ -48,7 +48,7 @@ struct LensProfilePicker: View {
                 return (option.fileName, option.name + (sameName ? " (\(option.folder.shortName))" : ""))
             }
         }
-        return shown == nil ? [("", "None")] + items : items
+        return shown == nil ? [("", developText("None"))] + items : items
     }
 
     static func selection(_ level: Level, in model: EditorModel) -> String {
@@ -88,21 +88,20 @@ struct LensProfilePicker: View {
 
     static func label(_ level: Level) -> String {
         switch level {
-        case .make: "Make"
-        case .model: "Model"
-        case .profile: "Profile"
+        case .make: developText("Make")
+        case .model: developText("Model")
+        case .profile: developText("Profile")
         }
     }
 
     static func help(_ level: Level, in model: EditorModel) -> String {
         guard !(model.lensProfileOptions ?? []).isEmpty else {
-            return "No lens profile on this Mac fits this photo. Put LCP files in your Lens Profiles folder, or "
-                + "install Lightroom Classic or Camera Raw"
+            return String(localized: "No lens profile on this Mac fits this photo. Put LCP files in your Lens Profiles folder, or install Lightroom Classic or Camera Raw", table: "Develop", bundle: RedlampLocalization.bundle)
         }
         return switch level {
-        case .make: "The lens's maker"
-        case .model: "The lens"
-        case .profile: model.shownLensProfile.map { "\($0.fileName), in \($0.folder.name)" } ?? "The lens profile"
+        case .make: String(localized: "The lens's maker", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .model: String(localized: "The lens", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .profile: model.shownLensProfile.map { String(localized: "\($0.fileName), in \($0.folder.name)", table: "Develop", bundle: RedlampLocalization.bundle) } ?? String(localized: "The lens profile", table: "Develop", bundle: RedlampLocalization.bundle)
         }
     }
 }

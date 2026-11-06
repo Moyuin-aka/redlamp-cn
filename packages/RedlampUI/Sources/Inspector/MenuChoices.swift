@@ -1,3 +1,4 @@
+import Foundation
 import RedlampEngineAPI
 
 /// The glyphs the inspector's choice menus show beside each option.
@@ -32,8 +33,8 @@ enum FillChoice: CaseIterable, MenuChoice {
 
     var name: String {
         switch self {
-        case .contentAware: "Content-Aware"
-        case .generative: "Generative"
+        case .contentAware: String(localized: "Content-Aware", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .generative: String(localized: "Generative", table: "Develop", bundle: RedlampLocalization.bundle)
         }
     }
 
@@ -56,7 +57,7 @@ extension ObjectSelection: MenuChoice {
 
 extension BrushChoice: MenuChoice {
     var name: String {
-        rawValue
+        developText(rawValue)
     }
 
     var symbol: String {
@@ -90,7 +91,7 @@ extension Treatment: MenuChoice {
 
 extension ToneCurvePanel.Mode: MenuChoice {
     var name: String {
-        rawValue
+        developText(rawValue)
     }
 
     var symbol: String {
@@ -103,7 +104,7 @@ extension ToneCurvePanel.Mode: MenuChoice {
 
 extension ColorMixerPanel.Mixer: MenuChoice {
     var name: String {
-        rawValue
+        developText(rawValue)
     }
 
     var symbol: String {
@@ -117,7 +118,7 @@ extension ColorMixerPanel.Mixer: MenuChoice {
 
 extension ColorMixerPanel.Attribute: MenuChoice {
     var name: String {
-        rawValue
+        developText(rawValue)
     }
 
     var symbol: String {

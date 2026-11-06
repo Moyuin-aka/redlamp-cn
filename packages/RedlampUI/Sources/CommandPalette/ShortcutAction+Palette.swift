@@ -1,3 +1,4 @@
+import Foundation
 import RedlampEngineAPI
 
 /// How actions appear in the command palette: their symbols and the words that find them.
@@ -374,6 +375,30 @@ extension ShortcutAction {
         case .testCamera: "camera.badge.ellipsis"
         case .sendFeedback: "exclamationmark.bubble"
         default: "command"
+        }
+    }
+}
+
+extension ShortcutAction {
+    /// Short translated aliases let two-character Han queries find words inside longer titles.
+    var localizedPaletteKeywords: [String] {
+        switch self {
+        case .newSnapshot:
+            [String(localized: "Snapshot", table: "Palette", bundle: RedlampLocalization.bundle)]
+        case .newCollection, .newSmartCollection, .newCollectionSet, .addToCollection,
+             .addToTargetCollection, .removeFromCollection:
+            [String(localized: "Collection", table: "Palette", bundle: RedlampLocalization.bundle)]
+        case .sortByFolder, .sortByCaptureTime, .sortByName, .sortByRating, .sortByEditTime,
+             .sortByModified, .sortByFileSize, .reverseSort:
+            [String(localized: "Sort", table: "Shell", bundle: RedlampLocalization.bundle)]
+        case .groupByNone, .groupByMoment, .groupByDay, .groupByFolder, .groupByCamera,
+             .groupByLens, .groupByOrientation, .groupByMomentCamera:
+            [String(localized: "Group By", table: "Shell", bundle: RedlampLocalization.bundle)]
+        case .toggleStack, .stackPhotos, .unstackPhotos, .moveToStackTop, .openAllStacks,
+             .closeAllStacks, .removeFromStack, .splitStack, .moveUpInStack, .moveDownInStack:
+            [String(localized: "Stacking", table: "Shell", bundle: RedlampLocalization.bundle)]
+        default:
+            []
         }
     }
 }

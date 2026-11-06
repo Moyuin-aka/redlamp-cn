@@ -57,6 +57,8 @@ public struct ThemeFamily: Identifiable, Sendable, Hashable {
     public var dark: ThemeSource
     public var light: ThemeSource
 
+    public var localizedDisplayName: String { DesignLocalization.text(displayName) }
+
     public func source(for appearance: ThemeAppearance) -> ThemeSource {
         appearance == .dark ? dark : light
     }

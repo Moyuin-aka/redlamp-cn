@@ -23,6 +23,16 @@ struct LookEntry {
     /// and kind.
     var text: String
 
+    var localizedName: String {
+        if let recipe, recipe.name == name { return recipe.localizedName }
+        return look.name == name ? look.localizedName : name
+    }
+
+    var localizedSummary: String? {
+        guard let recipe, recipe.summary == summary else { return summary }
+        return recipe.localizedSummary
+    }
+
     /// What its favourite is kept by: its recipe's id for a look a recipe stands for, so a film stock
     /// keeps the favourite the Film Looks window gave it, and the look's own id otherwise.
     var favoriteID: String {
@@ -143,11 +153,14 @@ enum BaseLookFolders {
         return folders.filter { $0.name != favorites }.flatMap(\.allEntries).filter { entry in
             terms.allSatisfy { term in
                 switch term {
-                case "profile", "profiles": entry.kinds.contains(.profile)
-                case "film", "films": entry.kinds.contains(.film)
-                case "simulation", "simulations": entry.kinds.contains(.simulation)
+                case "profile", "profiles", "配置文件": entry.kinds.contains(.profile)
+                case "film", "films", "胶片": entry.kinds.contains(.film)
+                case "simulation", "simulations", "胶片模拟": entry.kinds.contains(.simulation)
                 case "lut", "luts", "cube": entry.kinds.contains(.lut)
-                default: entry.text.contains(term)
+                default:
+                    entry.text.contains(term)
+                        || entry.localizedName.lowercased().contains(term)
+                        || (entry.localizedSummary?.lowercased().contains(term) ?? false)
                 }
             }
         }

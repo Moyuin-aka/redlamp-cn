@@ -190,7 +190,7 @@ private struct BrushCanvas: View {
                 watched: refining ? [model.edgeBrushSize] : [settings.size, settings.feather],
                 label: refining
                     ? "Size \(Int(model.edgeBrushSize.rounded()))"
-                    : "Size \(Int(settings.size.rounded()))  ·  Feather \(Int(settings.feather.rounded()))",
+                    : String(localized: "Size \(String(describing: Int(settings.size.rounded())))  ·  Feather \(String(describing: Int(settings.feather.rounded())))", table: "Develop", bundle: RedlampLocalization.bundle),
                 radius: radius,
             ) {
                 ZStack {
@@ -711,7 +711,7 @@ private struct ComponentHandles: View {
             Handle(size: 7)
                 .position(CGPoint(x: center.x - axisY.x * (ry + 18), y: center.y - axisY.y * (ry + 18)))
                 .gesture(rotationDrag(center: center))
-                .help("Drag to rotate")
+                .help(String(localized: "Drag to rotate", table: "Develop", bundle: RedlampLocalization.bundle))
         }
         Pin(selected: isSelected)
             .position(center)

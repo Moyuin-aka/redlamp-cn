@@ -19,13 +19,13 @@ struct CopySettingsSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            Text(chooser.purpose == .sync ? "Synchronize Settings" : "Copy Settings")
+            Text(chooser.purpose == .sync ? String(localized: "Synchronize Settings", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Copy Settings", table: "Develop", bundle: RedlampLocalization.bundle))
                 .font(.headline)
             if chooser.purpose == .sync {
-                Text("From this photo onto the \(model.selectedCount - 1) other selected photos.")
+                Text(String(localized: "From this photo onto the \(String(describing: model.selectedCount - 1)) other selected photos.", table: "Develop", bundle: RedlampLocalization.bundle))
                     .foregroundStyle(.secondary)
             } else if let source = chooser.sourceURL, source != model.selection {
-                Text("From \(source.lastPathComponent).")
+                Text(String(localized: "From \(String(describing: source.lastPathComponent)).", table: "Develop", bundle: RedlampLocalization.bundle))
                     .foregroundStyle(.secondary)
             }
             ScrollView {
@@ -43,12 +43,12 @@ struct CopySettingsSheet: View {
             .overlayScrollers()
             .frame(minHeight: 380)
             HStack {
-                Button("Check All") { selection = .everything }
-                Button("Check None") { selection = .nothing }
+                Button(String(localized: "Check All", table: "Develop", bundle: RedlampLocalization.bundle)) { selection = .everything }
+                Button(String(localized: "Check None", table: "Develop", bundle: RedlampLocalization.bundle)) { selection = .nothing }
                 Spacer()
-                Button("Cancel", role: .cancel) { model.settingsChooser = nil }
+                Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle), role: .cancel) { model.settingsChooser = nil }
                     .keyboardShortcut(.cancelAction)
-                Button(chooser.purpose == .sync ? "Synchronize" : "Copy") { model.confirmSettingsChoice(selection) }
+                Button(chooser.purpose == .sync ? String(localized: "Synchronize", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Copy", table: "Develop", bundle: RedlampLocalization.bundle)) { model.confirmSettingsChoice(selection) }
                     .keyboardShortcut(.defaultAction)
             }
         }
@@ -59,11 +59,11 @@ struct CopySettingsSheet: View {
     private func groupChecklist(_ group: SettingsGroup) -> some View {
         VStack(alignment: .leading, spacing: 4) {
             if group.items.count == 1 {
-                Toggle(group.name, isOn: ticked(group.items[0]))
+                Toggle(developText(developText(group.name)), isOn: ticked(group.items[0]))
             } else {
-                Toggle(sources: group.items.map(ticked), isOn: \.self) { Text(group.name) }
+                Toggle(sources: group.items.map(ticked), isOn: \.self) { Text(developText(group.name)) }
                 ForEach(group.items) { item in
-                    Toggle(item.name, isOn: ticked(item))
+                    Toggle(developText(item.name), isOn: ticked(item))
                         .padding(.leading, 18)
                 }
             }
@@ -73,7 +73,7 @@ struct CopySettingsSheet: View {
     private var masksChecklist: some View {
         let masks = chooser.source.masks
         return VStack(alignment: .leading, spacing: 4) {
-            Toggle(sources: masks.map { ticked($0, of: masks) }, isOn: \.self) { Text("Masks") }
+            Toggle(sources: masks.map { ticked($0, of: masks) }, isOn: \.self) { Text(String(localized: "Masks", table: "Develop", bundle: RedlampLocalization.bundle)) }
             ForEach(masks) { mask in
                 Toggle(mask.name, isOn: ticked(mask, of: masks))
                     .padding(.leading, 18)

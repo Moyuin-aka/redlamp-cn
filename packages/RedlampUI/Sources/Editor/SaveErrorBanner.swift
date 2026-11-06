@@ -14,17 +14,17 @@ struct SaveErrorBanner: View {
                 Label(error.message, systemImage: "exclamationmark.triangle.fill")
                     .symbolRenderingMode(.multicolor)
                 if error.canRetry {
-                    Button("Retry") { model.retrySave() }
+                    Button(String(localized: "Retry", table: "Develop", bundle: RedlampLocalization.bundle)) { model.retrySave() }
                         .buttonStyle(.borderless)
                         .automationIdentifier("saving.banner.retry")
                 }
-                Button("Show in Finder") { NSWorkspace.shared.activateFileViewerSelecting([error.url]) }
+                Button(String(localized: "Show in Finder", table: "Develop", bundle: RedlampLocalization.bundle)) { NSWorkspace.shared.activateFileViewerSelecting([error.url]) }
                     .buttonStyle(.borderless)
-                Button("Report…") {
+                Button(String(localized: "Report…", table: "Develop", bundle: RedlampLocalization.bundle)) {
                     model.sendFeedback(FeedbackPrefill(featureID: "saving.not-saved", message: error.message))
                 }
                 .buttonStyle(.borderless)
-                .help("Report a Bug about edits not saving")
+                .help(String(localized: "Report a Bug about edits not saving", table: "Develop", bundle: RedlampLocalization.bundle))
             }
             .font(.system(size: 12, weight: .medium))
             .padding(.horizontal, 14)

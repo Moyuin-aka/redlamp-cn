@@ -22,7 +22,7 @@ struct ChoiceMenu<Choice: MenuChoice>: View {
     var body: some View {
         Picker(title, selection: $selection) {
             ForEach(choices, id: \.self) { choice in
-                Label(choice.name, systemImage: choice.symbol).tag(choice)
+                Label(developText(choice.name), systemImage: choice.symbol).tag(choice)
             }
         }
         .pickerStyle(.menu)

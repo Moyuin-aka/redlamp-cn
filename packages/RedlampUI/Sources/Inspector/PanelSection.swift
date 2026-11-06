@@ -29,7 +29,7 @@ struct PanelSection<Content: View>: View {
                     .foregroundStyle(Theme.secondaryLabel)
                     .frame(width: Theme.panelSymbolSlot)
                     .padding(.trailing, -2)
-                Text(panel.title)
+                Text(developText(panel.title))
                     .font(Theme.panelTitleFont)
                     .foregroundStyle(
                         on ? (hovering ? Theme.labelHover : Theme.value)
@@ -63,14 +63,14 @@ struct PanelSection<Content: View>: View {
                 }
             }
             .contextMenu {
-                Button("Reset \(panel.title)") { model.resetPanel(panel) }
+                Button(String(localized: "Reset \(developText(developText(panel.title)))", table: "Develop", bundle: RedlampLocalization.bundle)) { model.resetPanel(panel) }
                 if panel.switchable != nil {
-                    Button("Turn \(panel.title) \(on ? "Off" : "On")") { model.setPanel(panel, on: !on) }
+                    Button(String(localized: "Turn \(developText(developText(panel.title))) \(developText(on ? "Off" : "On"))", table: "Develop", bundle: RedlampLocalization.bundle)) { model.setPanel(panel, on: !on) }
                 }
                 Divider()
-                Toggle("Solo Mode", isOn: Bindable(model).soloMode)
-                Button("Expand All Panels") { model.expandedPanels = Set(PanelID.allCases) }
-                Button("Collapse All Panels") { model.expandedPanels = [] }
+                Toggle(String(localized: "Solo Mode", table: "Develop", bundle: RedlampLocalization.bundle), isOn: Bindable(model).soloMode)
+                Button(String(localized: "Expand All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) { model.expandedPanels = Set(PanelID.allCases) }
+                Button(String(localized: "Collapse All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) { model.expandedPanels = [] }
             }
 
             if expanded {
@@ -115,9 +115,9 @@ private struct PanelEye: View {
                 .contentShape(Rectangle())
                 .onHover { hovering = $0 }
                 .onTapGesture { model.setPanel(panel, on: !on) }
-                .help("Turn \(panel.title) \(on ? "off" : "on")")
+                .help(String(localized: "Turn \(developText(developText(panel.title))) \(developText(on ? "off" : "on"))", table: "Develop", bundle: RedlampLocalization.bundle))
                 .accessibilityElement()
-                .accessibilityLabel(panel.title)
+                .accessibilityLabel(developText(panel.title))
                 .accessibilityValue(on ? "1" : "0")
                 .accessibilityAddTraits(.isToggle)
                 .accessibilityAction { model.setPanel(panel, on: !on) }
@@ -136,9 +136,9 @@ private struct EditedChip: View {
     @Environment(EditorModel.self) private var model
 
     var body: some View {
-        let items = model.editedItems(panel).map(\.name)
+        let items = model.editedItems(panel).map { developText($0.name) }
         if !items.isEmpty {
-            Text("Edited\u{2009}·\u{2009}\(items.count)")
+            Text(String(localized: "Edited\u{2009}·\u{2009}\(String(describing: items.count))", table: "Develop", bundle: RedlampLocalization.bundle))
                 .font(Typography.badge.font)
                 .foregroundStyle(Theme.editedChipText)
                 .padding(.horizontal, Theme.editedChipPadding)
@@ -147,8 +147,7 @@ private struct EditedChip: View {
                 .opacity(on ? 1 : Theme.switchedOffOpacity)
                 .help(items.joined(separator: ", "))
                 .accessibilityLabel(
-                    "\(panel.title) has \(items.count == 1 ? "1 edited setting" : "\(items.count) edited settings"): "
-                        + items.joined(separator: ", "),
+                    String(localized: "\(developText(developText(panel.title))) has \(String(items.count)) edited settings: \(items.joined(separator: ", "))", table: "Develop", bundle: RedlampLocalization.bundle),
                 )
         }
     }

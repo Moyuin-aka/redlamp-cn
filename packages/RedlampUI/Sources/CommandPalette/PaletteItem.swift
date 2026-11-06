@@ -15,6 +15,20 @@ import RedlampLibrary
 
     public var title: String {
         switch self {
+        case .whiteBalance: String(localized: "White Balance", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .treatment: String(localized: "Treatment", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .baseLook: String(localized: "Base Look", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .recipes: String(localized: "Recipes", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .compare: String(localized: "Before / After", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .snapshots: String(localized: "Snapshots", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .history: String(localized: "History", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .filterPresets: String(localized: "Filter Presets", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .actions: String(localized: "Actions", table: "Palette", bundle: RedlampLocalization.bundle)
+        }
+    }
+
+    var englishTitle: String {
+        switch self {
         case .whiteBalance: "White Balance"
         case .treatment: "Treatment"
         case .baseLook: "Base Look"
@@ -26,6 +40,7 @@ import RedlampLibrary
         case .actions: "Actions"
         }
     }
+
 
     var symbol: String {
         switch self {
@@ -102,15 +117,15 @@ import RedlampLibrary
     var verb: String {
         switch self {
         case let .rowAction(action): action.verb
-        case .action: "Run"
-        case .slider: "Adjust"
-        case .page: "Open"
-        case .setValue: "Set"
-        case .historyStep, .snapshot: "Go"
-        case .libraryName(.folder, _), .photo: "Show"
-        case .libraryName, .photosNamed, .queryTerm: "Filter"
-        case .queryField: "Type"
-        default: "Apply"
+        case .action: String(localized: "Run", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .slider: String(localized: "Adjust", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .page: String(localized: "Open", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .setValue: String(localized: "Set", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .historyStep, .snapshot: String(localized: "Go", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .libraryName(.folder, _), .photo: String(localized: "Show", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .libraryName, .photosNamed, .queryTerm: String(localized: "Filter", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .queryField: String(localized: "Type", table: "Palette", bundle: RedlampLocalization.bundle)
+        default: String(localized: "Apply", table: "Palette", bundle: RedlampLocalization.bundle)
         }
     }
 

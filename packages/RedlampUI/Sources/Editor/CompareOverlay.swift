@@ -39,7 +39,7 @@ struct CompareOverlay: View {
             Color.clear
                 .frame(width: frame.width, height: frame.height)
                 .overlay(alignment: alignment) {
-                    Text(text)
+                    Text(developText(text))
                         .font(.system(size: 11, weight: .medium))
                         .padding(.horizontal, 10)
                         .padding(.vertical, 5)
@@ -88,6 +88,6 @@ private struct SplitHandle: View {
                 .onChanged { drag in model.splitPosition = model.canvas.splitPosition(through: drag.location) },
         )
         .simultaneousGesture(TapGesture(count: 2).onEnded { model.splitPosition = 0.5 })
-        .help("Drag to move the split; double-click to centre it")
+        .help(String(localized: "Drag to move the split; double-click to centre it", table: "Develop", bundle: RedlampLocalization.bundle))
     }
 }

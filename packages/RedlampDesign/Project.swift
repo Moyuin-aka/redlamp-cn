@@ -5,6 +5,6 @@ let project = Project(
     name: Module.design.name,
     settings: .redlampProject,
     targets: [
-        .frameworkTarget(module: .design),
+        .frameworkTarget(module: .design, resources: ["Resources/**"]),
     ],
 )

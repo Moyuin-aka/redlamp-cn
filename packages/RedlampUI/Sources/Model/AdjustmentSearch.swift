@@ -16,17 +16,17 @@ public enum AdjustmentSearch {
             if let band = ColorBand.allCases.first(where: {
                 [$0.hueParameter, $0.saturationParameter, $0.luminanceParameter].contains(parameter)
             }) {
-                return "\(panel.title), \(band.name)"
+                return "\(developText(panel.title)), \(developText(band.name))"
             }
             if let range = GradingRange.allCases.first(where: {
                 [$0.hueParameter, $0.saturationParameter, $0.luminanceParameter].contains(parameter)
             }) {
-                return "\(panel.title), \(range.name)"
+                return "\(developText(panel.title)), \(developText(range.name))"
             }
             if let group = AdjustmentSearch.groups[parameter] {
-                return "\(panel.title), \(group)"
+                return "\(developText(panel.title)), \(developText(group))"
             }
-            return panel.title
+            return developText(panel.title)
         }
     }
 
@@ -36,7 +36,9 @@ public enum AdjustmentSearch {
     }
 
     static func searchTerms(_ result: Result) -> [String] {
-        [result.parameter.spec.label, result.parameter.displayName, result.context]
+        [result.parameter.spec.label, result.parameter.displayName, result.context,
+         result.parameter.localizedDisplayName, developText(result.parameter.spec.label),
+         developText(result.panel.title)]
             + (synonyms[result.parameter] ?? [])
     }
 

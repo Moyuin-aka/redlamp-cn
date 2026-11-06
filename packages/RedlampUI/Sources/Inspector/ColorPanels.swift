@@ -33,12 +33,12 @@ import SwiftUI
 
     public var body: some View {
         PanelSection(panel: .colorMixer) {
-            ControlRow(label: "Mixer") { MixerPicker(state: state) }
+            ControlRow(label: String(localized: "Mixer", table: "Develop", bundle: RedlampLocalization.bundle)) { MixerPicker(state: state) }
                 .padding(.bottom, 4)
 
             switch state.mixer {
             case .hsl:
-                ControlRow(label: "Adjust") { AttributePicker(state: state) }
+                ControlRow(label: String(localized: "Adjust", table: "Develop", bundle: RedlampLocalization.bundle)) { AttributePicker(state: state) }
                     .padding(.bottom, 4)
 
                 if state.attribute == .all {
@@ -60,9 +60,9 @@ import SwiftUI
             case .color:
                 BandSwatches(state: state)
                     .padding(.bottom, 6)
-                ParameterSlider(parameter: state.band.hueParameter, label: "Hue")
-                ParameterSlider(parameter: state.band.saturationParameter, label: "Saturation")
-                ParameterSlider(parameter: state.band.luminanceParameter, label: "Luminance")
+                ParameterSlider(parameter: state.band.hueParameter, label: String(localized: "Hue", table: "Develop", bundle: RedlampLocalization.bundle))
+                ParameterSlider(parameter: state.band.saturationParameter, label: String(localized: "Saturation", table: "Develop", bundle: RedlampLocalization.bundle))
+                ParameterSlider(parameter: state.band.luminanceParameter, label: String(localized: "Luminance", table: "Develop", bundle: RedlampLocalization.bundle))
 
             case .pointColor:
                 let picked = model.selectedPointColorSwatch != nil
@@ -125,7 +125,7 @@ struct MixerPicker: View {
     @Bindable var state: ColorMixerState
 
     var body: some View {
-        ChoiceMenu("Mixer", selection: $state.mixer)
+        ChoiceMenu(String(localized: "Mixer", table: "Develop", bundle: RedlampLocalization.bundle), selection: $state.mixer)
             .controlSize(.small)
     }
 }
@@ -134,7 +134,7 @@ struct AttributePicker: View {
     @Bindable var state: ColorMixerState
 
     var body: some View {
-        ChoiceMenu("Adjust", selection: $state.attribute)
+        ChoiceMenu(String(localized: "Adjust", table: "Develop", bundle: RedlampLocalization.bundle), selection: $state.attribute)
             .controlSize(.small)
     }
 }
@@ -160,7 +160,7 @@ struct BandSwatches: View {
                         .frame(maxWidth: .infinity, minHeight: 26)
                 }
                 .buttonStyle(.plain)
-                .help(candidate.name)
+                .help(developText(candidate.name))
             }
         }
     }
@@ -232,7 +232,7 @@ struct BandSwatches: View {
 
     private func wheel(_ range: GradingRange, diameter: CGFloat) -> some View {
         VStack(spacing: 4) {
-            Text(range.name)
+            Text(developText(range.name))
                 .font(Theme.captionFont)
                 .foregroundStyle(Theme.secondaryLabel)
             ColorWheel(range: range, diameter: diameter)
@@ -261,9 +261,9 @@ struct GradingViewPicker: View {
     @Bindable var state: ColorGradingState
 
     var body: some View {
-        Picker("Grading", selection: $state.view) {
+        Picker(String(localized: "Grading", table: "Develop", bundle: RedlampLocalization.bundle), selection: $state.view) {
             ForEach(ColorGradingPanel.View3.allCases, id: \.self) { option in
-                Image(systemName: option.symbol).help(option.rawValue).tag(option)
+                Image(systemName: option.symbol).help(developText(option.rawValue)).tag(option)
             }
         }
         .pickerStyle(.segmented)
@@ -287,7 +287,7 @@ struct ColorWheel: View {
 
     init(range: GradingRange, diameter: CGFloat) {
         self.init(
-            hue: range.hueParameter, saturation: range.saturationParameter, label: range.name,
+            hue: range.hueParameter, saturation: range.saturationParameter, label: developText(range.name),
             stepName: "\(range.name) Grading", diameter: diameter,
         )
     }
@@ -372,7 +372,7 @@ struct ColorWheel: View {
                 model.resetParameters([hueParameter, saturationParameter], name: "Reset \(stepName)")
             }
         })
-        .help("\(label): hue \(Int(hue))°, saturation \(Int(saturation)). Double-click to reset.")
+        .help(String(localized: "\(String(describing: label)): hue \(String(describing: Int(hue)))°, saturation \(String(describing: Int(saturation))). Double-click to reset.", table: "Develop", bundle: RedlampLocalization.bundle))
     }
 }
 
@@ -390,6 +390,6 @@ struct CompactLuminanceSlider: View {
             onEnd: { model.endEdit() },
             onReset: { model.reset(parameter) },
         )
-        .help("Luminance \(parameter.spec.formatted(model.value(parameter)))")
+        .help(String(localized: "Luminance \(String(describing: parameter.spec.formatted(model.value(parameter))))", table: "Develop", bundle: RedlampLocalization.bundle))
     }
 }

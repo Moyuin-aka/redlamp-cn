@@ -87,3 +87,9 @@
 新增 `LocalizationResourceTests` 检查真实编译产物中的 en/zh-Hans framework 资源及百分号插值。2026-11-07 执行 build-mac-first 命令，远端 DNS 不通，回退本机后因缺少 mise 在生成项目阶段退出；测试未运行。源文件语法解析通过。
 
 当前继续处理：图库/导出动态屏幕文案、辅助界面和内置预设的 ID 显示映射；翻译按固定批次进行，Develop/Design 资源由主 Agent 单独集成，Library/Auxiliary/BuiltIns 的提取 Worker 尚未交出资源写权限。
+
+第二个本地提交：`f028e1a0`，保存资源校验、Swift 原生字面量键检查、集成脚本及验收记录。
+
+编辑器接入阶段检查：Develop/Design/Shell/Palette 共 1,105 条资源通过校验（Settings/Shortcuts/InfoPlist 另有 331 条）。内置名称映射及 Auxiliary/BuiltIns 资源结构已接入，但这些批次翻译仍在队列中，不能视为模块翻译完成。历史的 Treatment/WhiteBalance/Upright 已知枚举值也只在显示层转换；配方、自定义名称、未知历史及数值保持原值。Base Looks 中文类型关键词与英文关键词并存，新增对应回归断言；运行仍受工具链阻塞。
+
+剩余工作细分：Library/Export 的命名模板错误增加结构化显示元数据以保留原错误文本；辅助 Model 计数/错误/同步报告仍在补齐。Metadata/Keywording/PhotoPanel/RawHistogram 五个显示文件移交 inspector_engineering，其他 Library 文件仍归 shell_engineering。新键使用各自 delta，避免写入共享 catalog 的冲突。

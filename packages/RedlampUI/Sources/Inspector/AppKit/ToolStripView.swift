@@ -119,7 +119,7 @@ final class ToolStripView: LayerDrawnView, HeightProviding, NSViewToolTipOwner {
             self.press = press
             super.init()
             setAccessibilityRole(.button)
-            setAccessibilityLabel(tool.title)
+            setAccessibilityLabel(developText(tool.title))
             setAccessibilityIdentifier("tool.\(tool.rawValue)")
             setAccessibilityValue(selected)
         }
@@ -137,6 +137,6 @@ final class ToolStripView: LayerDrawnView, HeightProviding, NSViewToolTipOwner {
         userData: UnsafeMutableRawPointer?,
     ) -> String {
         let tool = Self.tools[max(0, min(Int(bitPattern: userData) - 1, Self.tools.count - 1))]
-        return tool.shortcut.isEmpty ? tool.title : "\(tool.title) (\(tool.shortcut))"
+        return tool.shortcut.isEmpty ? developText(tool.title) : "\(developText(tool.title)) (\(tool.shortcut))"
     }
 }

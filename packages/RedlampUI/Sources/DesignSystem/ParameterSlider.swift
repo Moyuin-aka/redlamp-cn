@@ -35,7 +35,7 @@ import SwiftUI
         let live = spec.availability.isLive && enabled
         let focused = model.focusedParameter == parameter
         HStack(spacing: 6) {
-            Text(label ?? spec.label)
+            Text(label ?? developText(spec.label))
                 .font(focused ? Theme.labelFont.weight(.semibold) : Theme.labelFont)
                 .foregroundStyle(focused ? Theme.accent : (isHovering && live ? Theme.labelHover : Theme.label))
                 .lineLimit(1)
@@ -82,9 +82,9 @@ import SwiftUI
 
     private func helpText(_ spec: ParameterSpec) -> String {
         if case let .planned(phase) = spec.availability {
-            return "\(spec.label) is laid out for reference and renders in \(phase)."
+            return String(localized: "\(developText(spec.label)) is laid out for reference and renders in \(phase).", table: "Develop", bundle: RedlampLocalization.bundle)
         }
-        return "Double-click to reset. Shift-drag for fine control."
+        return String(localized: "Double-click to reset. Shift-drag for fine control.", table: "Develop", bundle: RedlampLocalization.bundle)
     }
 }
 
@@ -269,7 +269,7 @@ struct ValueField: View {
         // Holding Option turns the title into a one-click "Reset …", as in Lightroom.
         let resetMode = model.optionKeyHeld && !parameters.isEmpty
         HStack {
-            Text(resetMode ? "RESET \(title.uppercased())" : title.uppercased())
+            Text(resetMode ? String(localized: "RESET \(developText(title).uppercased())", table: "Develop", bundle: RedlampLocalization.bundle) : developText(title).uppercased())
                 .font(Theme.sectionFont)
                 .tracking(0.6)
                 .foregroundStyle(resetMode ? Theme.accent : Theme.secondaryLabel)
@@ -280,7 +280,7 @@ struct ValueField: View {
                         model.resetParameters(parameters, name: "Reset \(title)")
                     }
                 }
-                .help("Double-click, or Option-click, to reset \(title)")
+                .help(String(localized: "Double-click, or Option-click, to reset \(developText(title))", table: "Develop", bundle: RedlampLocalization.bundle))
             Spacer()
             accessory
         }

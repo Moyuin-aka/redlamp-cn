@@ -15,7 +15,7 @@ struct PanelRows {
         label: String? = nil,
         enabled: @escaping @MainActor () -> Bool = { true },
     ) -> SliderRowView {
-        SliderRowView(parameter: parameter, label: label, editor: model, enabled: enabled)
+        SliderRowView(parameter: parameter, label: label.map(developText), editor: model, enabled: enabled)
     }
 
     func sliders(_ parameters: [ParameterID]) -> [NSView] {

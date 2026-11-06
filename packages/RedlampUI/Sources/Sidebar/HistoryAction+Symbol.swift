@@ -48,3 +48,40 @@ extension HistorySession {
         return formatter
     }()
 }
+
+public extension HistoryStep {
+    var localizedTitle: String {
+        switch action {
+        case let .adjustment(parameter) where title == parameter.displayName:
+            parameter.localizedDisplayName
+        case .open, .clear, .reset, .auto, .treatment, .baseLook, .whiteBalance,
+             .toneCurve, .paste, .crop, .rotate, .flip, .straighten, .upright, .retouch:
+            developText(title)
+        default:
+            title
+        }
+    }
+
+    var localizedName: String {
+        switch (localizedBefore, localizedAfter) {
+        case let (before?, after?): "\(localizedTitle): \(before) → \(after)"
+        case let (nil, after?): "\(localizedTitle): \(after)"
+        default: localizedTitle
+        }
+    }
+
+    var localizedBefore: String? { before.map(localizedValue) }
+
+    var localizedAfter: String? { after.map(localizedValue) }
+
+    private func localizedValue(_ value: String) -> String {
+        let choices: [String]
+        switch action {
+        case .treatment: choices = Treatment.allCases.map(\.name)
+        case .whiteBalance: choices = WhiteBalanceMode.allCases.map(\.name)
+        case .upright: choices = UprightMode.allCases.map(\.name) + ["Off"]
+        default: return value
+        }
+        return choices.contains(value) ? developText(value) : value
+    }
+}

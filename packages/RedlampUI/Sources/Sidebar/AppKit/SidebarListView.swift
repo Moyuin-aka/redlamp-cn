@@ -47,9 +47,9 @@ final class SidebarListView: PanelColumnScrollView, NSSearchFieldDelegate {
         let recipes = SidebarOutlineView(model: model)
         let snapshots = SidebarOutlineView(model: model)
         let history = SidebarOutlineView(model: model)
-        let addFolder = Self.headerButton("plus", help: "Add Folder…") { FolderActions.add(model: model) }
-        let createSnapshot = Self.headerButton("plus", help: "Create Snapshot (⌘N)") { model.createSnapshot() }
-        let clearHistory = Self.headerButton("xmark", help: "Clear History") { model.clearHistory() }
+        let addFolder = Self.headerButton("plus", help: String(localized: "Add Folder…", table: "Develop", bundle: RedlampLocalization.bundle)) { FolderActions.add(model: model) }
+        let createSnapshot = Self.headerButton("plus", help: String(localized: "Create Snapshot (⌘N)", table: "Develop", bundle: RedlampLocalization.bundle)) { model.createSnapshot() }
+        let clearHistory = Self.headerButton("xmark", help: String(localized: "Clear History", table: "Develop", bundle: RedlampLocalization.bundle)) { model.clearHistory() }
         let panels: [SidebarSection: PanelSectionView] = [
             .folders: PanelSectionView(
                 section: .folders, model: model, accessory: addFolder, insets: Self.listInsets, rows: [folders],
@@ -86,12 +86,12 @@ final class SidebarListView: PanelColumnScrollView, NSSearchFieldDelegate {
 
         Self.setUp(
             searchField, placeholder: "Search recipes", identifier: "recipes.search",
-            help: "Search recipes by name or tag. Lightroom's words work too: preset, profile, LUT.",
+            help: String(localized: "Search recipes by name or tag. Lightroom's words work too: preset, profile, LUT.", table: "Develop", bundle: RedlampLocalization.bundle),
         )
         Self.setUp(
             lookSearchField, placeholder: "Search Base Looks", identifier: "baseLooks.search",
-            help: "Search Base Looks by name, maker or kind: kodak, slide, black and white. "
-                + "Profile, film, simulation and LUT list a whole kind.",
+            help: String(localized: "Search Base Looks by name, maker or kind: kodak, slide, black and white. ", table: "Develop", bundle: RedlampLocalization.bundle)
+                + String(localized: "Profile, film, simulation and LUT list a whole kind.", table: "Develop", bundle: RedlampLocalization.bundle),
         )
         searchField.delegate = self
         lookSearchField.delegate = self
@@ -223,7 +223,7 @@ final class SidebarListView: PanelColumnScrollView, NSSearchFieldDelegate {
             rows += found.map { SidebarNode(.recipe($0)) }
             if found.isEmpty {
                 rows.append(SidebarNode(.placeholder("No matching recipes")))
-                rows.append(SidebarNode(.placeholder("Looks and film stocks are in Base Looks")))
+                rows.append(SidebarNode(.placeholder(String(localized: "Looks and film stocks are in Base Looks", table: "Develop", bundle: RedlampLocalization.bundle))))
             }
         }
         return rows
@@ -285,19 +285,19 @@ final class SidebarListView: PanelColumnScrollView, NSSearchFieldDelegate {
     /// Importing works without a photo; creating a recipe is disabled in the menu instead. LUTs import
     /// from Base Looks.
     private static func recipesButton(model: EditorModel) -> SymbolImageView {
-        let control = headerButton("plus", help: "Create or Import a Recipe") {}
+        let control = headerButton("plus", help: String(localized: "Create or Import a Recipe", table: "Develop", bundle: RedlampLocalization.bundle)) {}
         control.onClick = { [weak control] in
             guard let control else { return }
             let menu = NSMenu()
             menu.autoenablesItems = false
-            let create = NSMenuItem(title: "Create Recipe from Current Edit…") {
+            let create = NSMenuItem(title: String(localized: "Create Recipe from Current Edit…", table: "Develop", bundle: RedlampLocalization.bundle)) {
                 RecipeActions.createRecipe(model: model)
             }
             create.keyEquivalent = "n"
             create.keyEquivalentModifierMask = [.command, .shift]
             create.isEnabled = model.info != nil
             menu.addItem(create)
-            menu.addItem(NSMenuItem(title: "Import Recipe or Lightroom Preset…") {
+            menu.addItem(NSMenuItem(title: String(localized: "Import Recipe or Lightroom Preset…", table: "Develop", bundle: RedlampLocalization.bundle)) {
                 RecipeActions.importRecipes(model: model)
             })
             menu.popUp(positioning: nil, at: CGPoint(x: 0, y: control.bounds.height + 4), in: control)
@@ -307,16 +307,16 @@ final class SidebarListView: PanelColumnScrollView, NSSearchFieldDelegate {
 
     /// LUTs, the photographer's Adobe camera profiles and Fujifilm's LUTs, none of which needs a photo.
     private static func baseLooksButton(model: EditorModel) -> SymbolImageView {
-        let control = headerButton("plus", help: "Import a LUT or Choose Camera Profiles") {}
+        let control = headerButton("plus", help: String(localized: "Import a LUT or Choose Camera Profiles", table: "Develop", bundle: RedlampLocalization.bundle)) {}
         control.onClick = { [weak control] in
             guard let control else { return }
             let menu = NSMenu()
-            menu.addItem(NSMenuItem(title: "Import LUT (.cube, .3dl or HaldCLUT)…") {
+            menu.addItem(NSMenuItem(title: String(localized: "Import LUT (.cube, .3dl or HaldCLUT)…", table: "Develop", bundle: RedlampLocalization.bundle)) {
                 RecipeActions.importLooks(model: model)
             })
-            menu.addItem(NSMenuItem(title: "Choose Camera Profiles…") { CameraProfileChooser.choose(model: model) })
+            menu.addItem(NSMenuItem(title: String(localized: "Choose Camera Profiles…", table: "Develop", bundle: RedlampLocalization.bundle)) { CameraProfileChooser.choose(model: model) })
             menu.addItem(.separator())
-            menu.addItem(NSMenuItem(title: "Get Fujifilm's LUTs…") {
+            menu.addItem(NSMenuItem(title: String(localized: "Get Fujifilm's LUTs…", table: "Develop", bundle: RedlampLocalization.bundle)) {
                 NSWorkspace.shared.open(FujifilmLUT.downloadPage)
             })
             menu.popUp(positioning: nil, at: CGPoint(x: 0, y: control.bounds.height + 4), in: control)

@@ -1,0 +1,3566 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "35 mm Film": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "35 mm Film"
+          }
+        }
+      }
+    },
+    "A balanced black-and-white conversion.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A balanced black-and-white conversion."
+          }
+        }
+      }
+    },
+    "A black border that fits any photo to a 4:5 portrait post": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A black border that fits any photo to a 4:5 portrait post"
+          }
+        }
+      }
+    },
+    "A black border that fits any photo to a square": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A black border that fits any photo to a square"
+          }
+        }
+      }
+    },
+    "A card slide mount around the photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A card slide mount around the photo"
+          }
+        }
+      }
+    },
+    "A forgotten roll of Gold: leaks, dust, scratches and the film's rebate": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A forgotten roll of Gold: leaks, dust, scratches and the film's rebate"
+          }
+        }
+      }
+    },
+    "A gentle lift in color and depth that suits almost anything.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A gentle lift in color and depth that suits almost anything."
+          }
+        }
+      }
+    },
+    "A hard Tri-X print with darkroom dust": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A hard Tri-X print with darkroom dust"
+          }
+        }
+      }
+    },
+    "A paper mat with a fine black line around the photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A paper mat with a fine black line around the photo"
+          }
+        }
+      }
+    },
+    "A thin black border, the same all round": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A thin black border, the same all round"
+          }
+        }
+      }
+    },
+    "A thin white border, the same all round": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A thin white border, the same all round"
+          }
+        }
+      }
+    },
+    "A white border for a 3:4 portrait post, as the profile grid shows it": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A white border for a 3:4 portrait post, as the profile grid shows it"
+          }
+        }
+      }
+    },
+    "A white border for a full-screen story": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A white border for a full-screen story"
+          }
+        }
+      }
+    },
+    "A white border that fits any photo to a 4:5 portrait post": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A white border that fits any photo to a 4:5 portrait post"
+          }
+        }
+      }
+    },
+    "A white border that fits any photo to a square": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A white border that fits any photo to a square"
+          }
+        }
+      }
+    },
+    "A white margin around the photo on 8 × 10 paper, turned with the photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A white margin around the photo on 8 × 10 paper, turned with the photo"
+          }
+        }
+      }
+    },
+    "A wide paper mat with a heavier bottom, as a framer cuts one": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A wide paper mat with a heavier bottom, as a framer cuts one"
+          }
+        }
+      }
+    },
+    "Add Detail": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Detail"
+          }
+        }
+      }
+    },
+    "Amber-tinted negative with muted blues.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amber-tinted negative with muted blues."
+          }
+        }
+      }
+    },
+    "An instant mini card": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An instant mini card"
+          }
+        }
+      }
+    },
+    "An instant square card with its wide bottom": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An instant square card with its wide bottom"
+          }
+        }
+      }
+    },
+    "An instant wide card": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An instant wide card"
+          }
+        }
+      }
+    },
+    "Autumn Glow": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autumn Glow"
+          }
+        }
+      }
+    },
+    "Balanced slide-film color, the everyday default.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balanced slide-film color, the everyday default."
+          }
+        }
+      }
+    },
+    "Balanced slide-film color, the everyday default. Measured from 28 cameras' own renderings.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balanced slide-film color, the everyday default. Measured from 28 cameras' own renderings."
+          }
+        }
+      }
+    },
+    "Balanced slide-film color, the everyday default. Measured from 50 cameras' own renderings.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Balanced slide-film color, the everyday default. Measured from 50 cameras' own renderings."
+          }
+        }
+      }
+    },
+    "Black 4:5": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black 4:5"
+          }
+        }
+      }
+    },
+    "Black Square": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black Square"
+          }
+        }
+      }
+    },
+    "Black and white negative · ISO 100": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white negative · ISO 100"
+          }
+        }
+      }
+    },
+    "Black and white negative · ISO 125": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white negative · ISO 125"
+          }
+        }
+      }
+    },
+    "Black and white negative · ISO 3200": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white negative · ISO 3200"
+          }
+        }
+      }
+    },
+    "Black and white negative · ISO 400": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white negative · ISO 400"
+          }
+        }
+      }
+    },
+    "Black and white negative · ISO 400 pushed to 1600": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white negative · ISO 400 pushed to 1600"
+          }
+        }
+      }
+    },
+    "Black and white negative · ISO 50": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white negative · ISO 50"
+          }
+        }
+      }
+    },
+    "Black and white print · grade 1": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white print · grade 1"
+          }
+        }
+      }
+    },
+    "Black and white print · grade 2": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white print · grade 2"
+          }
+        }
+      }
+    },
+    "Black and white print · grade 4": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white print · grade 4"
+          }
+        }
+      }
+    },
+    "Black and white through a green filter: lighter foliage, fuller skin.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white through a green filter: lighter foliage, fuller skin."
+          }
+        }
+      }
+    },
+    "Black and white through a red filter: dramatic skies, pale skin.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white through a red filter: dramatic skies, pale skin."
+          }
+        }
+      }
+    },
+    "Black and white through a yellow filter: darker skies.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black and white through a yellow filter: darker skies."
+          }
+        }
+      }
+    },
+    "Bleach": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bleach"
+          }
+        }
+      }
+    },
+    "Bleach bypass: silvery, desaturated and contrasty.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bleach bypass: silvery, desaturated and contrasty."
+          }
+        }
+      }
+    },
+    "Blue Hour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blue Hour"
+          }
+        }
+      }
+    },
+    "Blue Sky": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blue Sky"
+          }
+        }
+      }
+    },
+    "Bright HP5 with deep blacks, for documentary work": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bright HP5 with deep blacks, for documentary work"
+          }
+        }
+      }
+    },
+    "Bright Kodachrome with cool shadows, like old family slides": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bright Kodachrome with cool shadows, like old family slides"
+          }
+        }
+      }
+    },
+    "Bright Slide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bright Slide"
+          }
+        }
+      }
+    },
+    "Bright, airy Portra, as photographers share their scans": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bright, airy Portra, as photographers share their scans"
+          }
+        }
+      }
+    },
+    "Bright, airy and clean.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bright, airy and clean."
+          }
+        }
+      }
+    },
+    "Brighten Snow": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brighten Snow"
+          }
+        }
+      }
+    },
+    "Brighten Subject": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brighten Subject"
+          }
+        }
+      }
+    },
+    "Burn": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Burn"
+          }
+        }
+      }
+    },
+    "Chrome": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chrome"
+          }
+        }
+      }
+    },
+    "Chrome Street": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chrome Street"
+          }
+        }
+      }
+    },
+    "CineStill 50D": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CineStill 50D"
+          }
+        }
+      }
+    },
+    "CineStill 800T": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CineStill 800T"
+          }
+        }
+      }
+    },
+    "CineStill Nights": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CineStill Nights"
+          }
+        }
+      }
+    },
+    "CineStill after dark: deep shadows and a cool split tone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CineStill after dark: deep shadows and a cool split tone"
+          }
+        }
+      }
+    },
+    "CineStill at night: strong halation, bloom and a little dust": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CineStill at night: strong halation, bloom and a little dust"
+          }
+        }
+      }
+    },
+    "Cinema": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema"
+          }
+        }
+      }
+    },
+    "Cinema Teal": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema Teal"
+          }
+        }
+      }
+    },
+    "Cinema negative on print film · ISO 250": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema negative on print film · ISO 250"
+          }
+        }
+      }
+    },
+    "Cinema negative on print film · ISO 250 (discontinued)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema negative on print film · ISO 250 (discontinued)"
+          }
+        }
+      }
+    },
+    "Cinema negative on print film · ISO 50": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema negative on print film · ISO 50"
+          }
+        }
+      }
+    },
+    "Cinema negative on print film · ISO 500": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema negative on print film · ISO 500"
+          }
+        }
+      }
+    },
+    "Cinema negative on print film, bleach bypass · ISO 500": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema negative on print film, bleach bypass · ISO 500"
+          }
+        }
+      }
+    },
+    "Cinema negative printed on 2383 print film": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema negative printed on 2383 print film"
+          }
+        }
+      }
+    },
+    "Cinema negative printed on 2383 print film. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema negative printed on 2383 print film. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Cinema print with its silver left in: desaturated, dense and hard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema print with its silver left in: desaturated, dense and hard"
+          }
+        }
+      }
+    },
+    "Cinema print with its silver left in: desaturated, dense and hard. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cinema print with its silver left in: desaturated, dense and hard. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Classic Negative": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classic Negative"
+          }
+        }
+      }
+    },
+    "Classic black and white, scanned": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classic black and white, scanned"
+          }
+        }
+      }
+    },
+    "Classic black and white, scanned. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classic black and white, scanned. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Classic medium-speed black and white with a gentle shoulder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classic medium-speed black and white with a gentle shoulder"
+          }
+        }
+      }
+    },
+    "Classic medium-speed black and white with a gentle shoulder. Built from Ilford's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Classic medium-speed black and white with a gentle shoulder. Built from Ilford's published datasheet."
+          }
+        }
+      }
+    },
+    "Clean & Bright": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean & Bright"
+          }
+        }
+      }
+    },
+    "Clean, bright slide color for sunny days.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean, bright slide color for sunny days."
+          }
+        }
+      }
+    },
+    "Clean, natural slide film": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean, natural slide film"
+          }
+        }
+      }
+    },
+    "Clean, natural slide film. Built from Fujifilm's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clean, natural slide film. Built from Fujifilm's published datasheet."
+          }
+        }
+      }
+    },
+    "Colour negative · ISO 100": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour negative · ISO 100"
+          }
+        }
+      }
+    },
+    "Colour negative · ISO 160": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour negative · ISO 160"
+          }
+        }
+      }
+    },
+    "Colour negative · ISO 200": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour negative · ISO 200"
+          }
+        }
+      }
+    },
+    "Colour negative · ISO 400": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour negative · ISO 400"
+          }
+        }
+      }
+    },
+    "Colour negative · ISO 400 (discontinued)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour negative · ISO 400 (discontinued)"
+          }
+        }
+      }
+    },
+    "Colour negative · ISO 400 rated 100": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour negative · ISO 400 rated 100"
+          }
+        }
+      }
+    },
+    "Colour negative · ISO 800": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour negative · ISO 800"
+          }
+        }
+      }
+    },
+    "Colour negative · ISO 800 pushed to 1600": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colour negative · ISO 800 pushed to 1600"
+          }
+        }
+      }
+    },
+    "Contact Sheet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contact Sheet"
+          }
+        }
+      }
+    },
+    "Cool": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cool"
+          }
+        }
+      }
+    },
+    "Cool shadows and warm highlights, like a toned print.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cool shadows and warm highlights, like a toned print."
+          }
+        }
+      }
+    },
+    "Cooler consumer colour negative with Fujifilm's greens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cooler consumer colour negative with Fujifilm's greens"
+          }
+        }
+      }
+    },
+    "Cooler consumer colour negative with Fujifilm's greens. Built from Fujifilm's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cooler consumer colour negative with Fujifilm's greens. Built from Fujifilm's published datasheet."
+          }
+        }
+      }
+    },
+    "Crisp Contrast": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crisp Contrast"
+          }
+        }
+      }
+    },
+    "Crisp, neutral studio color with soft skin.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crisp, neutral studio color with soft skin."
+          }
+        }
+      }
+    },
+    "Cross Process": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cross Process"
+          }
+        }
+      }
+    },
+    "Cross-processed Provia with halation and a cool leak, for neon nights": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cross-processed Provia with halation and a cool leak, for neon nights"
+          }
+        }
+      }
+    },
+    "Dark skies and bright skin, as through a red filter.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dark skies and bright skin, as through a red filter."
+          }
+        }
+      }
+    },
+    "Darken Background": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Darken Background"
+          }
+        }
+      }
+    },
+    "Darker, cooler and quieter.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Darker, cooler and quieter."
+          }
+        }
+      }
+    },
+    "Darker, richer blue skies and clean greens.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Darker, richer blue skies and clean greens."
+          }
+        }
+      }
+    },
+    "Daylight cinema film with projector scratches, dust and a dark edge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daylight cinema film with projector scratches, dust and a dark edge"
+          }
+        }
+      }
+    },
+    "Daylight cinema negative printed on 2383": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daylight cinema negative printed on 2383"
+          }
+        }
+      }
+    },
+    "Daylight cinema negative printed on 2383. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daylight cinema negative printed on 2383. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Daylight cinema negative without anti-halation: fine grain, glowing highlights": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daylight cinema negative without anti-halation: fine grain, glowing highlights"
+          }
+        }
+      }
+    },
+    "Daylight cinema negative without anti-halation: fine grain, glowing highlights. Built from CineStill's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daylight cinema negative without anti-halation: fine grain, glowing highlights. Built from CineStill's published datasheet."
+          }
+        }
+      }
+    },
+    "Daylight colour negative · ISO 50": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daylight colour negative · ISO 50"
+          }
+        }
+      }
+    },
+    "Deep Blue Sky": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deep Blue Sky"
+          }
+        }
+      }
+    },
+    "Deep blacks and bright whites with highlights protected.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deep blacks and bright whites with highlights protected."
+          }
+        }
+      }
+    },
+    "Deep blacks and bright whites.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deep blacks and bright whites."
+          }
+        }
+      }
+    },
+    "Deep blue dusk with the lights kept warm.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deep blue dusk with the lights kept warm."
+          }
+        }
+      }
+    },
+    "Delta 100": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delta 100"
+          }
+        }
+      }
+    },
+    "Delta 3200": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delta 3200"
+          }
+        }
+      }
+    },
+    "Documentary": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documentary"
+          }
+        }
+      }
+    },
+    "Dodge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dodge"
+          }
+        }
+      }
+    },
+    "Ektachrome E100": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ektachrome E100"
+          }
+        }
+      }
+    },
+    "Ektar 100": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ektar 100"
+          }
+        }
+      }
+    },
+    "Ektar Colour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ektar Colour"
+          }
+        }
+      }
+    },
+    "Enhance Vegetation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enhance Vegetation"
+          }
+        }
+      }
+    },
+    "Eterna Vivid 250D · 2383": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eterna Vivid 250D · 2383"
+          }
+        }
+      }
+    },
+    "Even Skin Tone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Even Skin Tone"
+          }
+        }
+      }
+    },
+    "Everyday Superia: bright, cool-leaning and grainy": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Everyday Superia: bright, cool-leaning and grainy"
+          }
+        }
+      }
+    },
+    "Expired Stock": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expired Stock"
+          }
+        }
+      }
+    },
+    "FP4 Plus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FP4 Plus"
+          }
+        }
+      }
+    },
+    "Faded Film": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faded Film"
+          }
+        }
+      }
+    },
+    "Fast Portra: warm and rich, with more grain": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast Portra: warm and rich, with more grain"
+          }
+        }
+      }
+    },
+    "Fast Portra: warm and rich, with more grain. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fast Portra: warm and rich, with more grain. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Filed Carrier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filed Carrier"
+          }
+        }
+      }
+    },
+    "Film Portrait": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Film Portrait"
+          }
+        }
+      }
+    },
+    "Fine, neutral black and white.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fine, neutral black and white."
+          }
+        }
+      }
+    },
+    "Fine-grained, saturated colour negative": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fine-grained, saturated colour negative"
+          }
+        }
+      }
+    },
+    "Fine-grained, saturated colour negative. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fine-grained, saturated colour negative. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Flat, muted motion-picture color with cool blues.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flat, muted motion-picture color with cool blues."
+          }
+        }
+      }
+    },
+    "Fujifilm's pastel wedding film: soft contrast and minty greens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fujifilm's pastel wedding film: soft contrast and minty greens"
+          }
+        }
+      }
+    },
+    "Fujifilm's pastel wedding film: soft contrast and minty greens. Built from Fujifilm's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fujifilm's pastel wedding film: soft contrast and minty greens. Built from Fujifilm's published datasheet."
+          }
+        }
+      }
+    },
+    "Fujifilm's vivid daylight cinema negative, printed on 2383": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fujifilm's vivid daylight cinema negative, printed on 2383"
+          }
+        }
+      }
+    },
+    "Fujifilm's vivid daylight cinema negative, printed on 2383. Built from Fujifilm's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fujifilm's vivid daylight cinema negative, printed on 2383. Built from Fujifilm's published datasheet."
+          }
+        }
+      }
+    },
+    "Gallery Mat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gallery Mat"
+          }
+        }
+      }
+    },
+    "Gallery Mat with Keyline": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gallery Mat with Keyline"
+          }
+        }
+      }
+    },
+    "Gentle contrast and even, luminous skin.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gentle contrast and even, luminous skin."
+          }
+        }
+      }
+    },
+    "Glowing signs and rich color, highlights held.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glowing signs and rich color, highlights held."
+          }
+        }
+      }
+    },
+    "Gold 200": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gold 200"
+          }
+        }
+      }
+    },
+    "Gold Standard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gold Standard"
+          }
+        }
+      }
+    },
+    "Gold Summer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gold Summer"
+          }
+        }
+      }
+    },
+    "Golden Hour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Golden Hour"
+          }
+        }
+      }
+    },
+    "Golden Leak": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Golden Leak"
+          }
+        }
+      }
+    },
+    "Gritty Street": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gritty Street"
+          }
+        }
+      }
+    },
+    "HP5 Documentary": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HP5 Documentary"
+          }
+        }
+      }
+    },
+    "HP5 Plus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HP5 Plus"
+          }
+        }
+      }
+    },
+    "Hard Light": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard Light"
+          }
+        }
+      }
+    },
+    "Hard snapshot negative with cyan shadows and punchy grain.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard snapshot negative with cyan shadows and punchy grain."
+          }
+        }
+      }
+    },
+    "Hard, muted chrome color with grain and weight.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard, muted chrome color with grain and weight."
+          }
+        }
+      }
+    },
+    "High Contrast": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "High Contrast"
+          }
+        }
+      }
+    },
+    "Home Movie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home Movie"
+          }
+        }
+      }
+    },
+    "Honest snapshot negative, a little desaturated.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Honest snapshot negative, a little desaturated."
+          }
+        }
+      }
+    },
+    "Ilford's fastest film: big, gritty grain for low light": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ilford's fastest film: big, gritty grain for low light"
+          }
+        }
+      }
+    },
+    "Ilford's fastest film: big, gritty grain for low light. Built from Ilford's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ilford's fastest film: big, gritty grain for low light. Built from Ilford's published datasheet."
+          }
+        }
+      }
+    },
+    "Ilford's fine-grained modern black and white": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ilford's fine-grained modern black and white"
+          }
+        }
+      }
+    },
+    "Ilford's fine-grained modern black and white. Built from Ilford's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ilford's fine-grained modern black and white. Built from Ilford's published datasheet."
+          }
+        }
+      }
+    },
+    "Instant Mini": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instant Mini"
+          }
+        }
+      }
+    },
+    "Instant Square": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instant Square"
+          }
+        }
+      }
+    },
+    "Instant Wide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instant Wide"
+          }
+        }
+      }
+    },
+    "Kodachrome 64": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kodachrome 64"
+          }
+        }
+      }
+    },
+    "Kodachrome Memories": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kodachrome Memories"
+          }
+        }
+      }
+    },
+    "Kodak's clean, cool slide film": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kodak's clean, cool slide film"
+          }
+        }
+      }
+    },
+    "Kodak's clean, cool slide film. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kodak's clean, cool slide film. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Kodak's finest-grained black and white: smooth and sharp": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kodak's finest-grained black and white: smooth and sharp"
+          }
+        }
+      }
+    },
+    "Kodak's finest-grained black and white: smooth and sharp. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kodak's finest-grained black and white: smooth and sharp. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Lifted blacks and softened contrast.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lifted blacks and softened contrast."
+          }
+        }
+      }
+    },
+    "Lost Roll": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lost Roll"
+          }
+        }
+      }
+    },
+    "Low contrast and restrained color, a flat start for heavy editing.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Low contrast and restrained color, a flat start for heavy editing."
+          }
+        }
+      }
+    },
+    "Medium Format": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medium Format"
+          }
+        }
+      }
+    },
+    "Mist": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mist"
+          }
+        }
+      }
+    },
+    "Misty Morning": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Misty Morning"
+          }
+        }
+      }
+    },
+    "Modern fast black and white: tight grain, long tonal range": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modern fast black and white: tight grain, long tonal range"
+          }
+        }
+      }
+    },
+    "Modern fast black and white: tight grain, long tonal range. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modern fast black and white: tight grain, long tonal range. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Monochrome": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monochrome"
+          }
+        }
+      }
+    },
+    "Monochrome + Green": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monochrome + Green"
+          }
+        }
+      }
+    },
+    "Monochrome + Red": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monochrome + Red"
+          }
+        }
+      }
+    },
+    "Monochrome + Yellow": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monochrome + Yellow"
+          }
+        }
+      }
+    },
+    "Moody": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moody"
+          }
+        }
+      }
+    },
+    "More contrast and color, highlights held.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More contrast and color, highlights held."
+          }
+        }
+      }
+    },
+    "More contrast and saturation for punchy results.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More contrast and saturation for punchy results."
+          }
+        }
+      }
+    },
+    "Motion-picture look: flat, very muted, teal-leaning shadows.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motion-picture look: flat, very muted, teal-leaning shadows."
+          }
+        }
+      }
+    },
+    "Muted chrome color, hard shadows and deep blues.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muted chrome color, hard shadows and deep blues."
+          }
+        }
+      }
+    },
+    "Muted motion-picture color with teal shadows.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muted motion-picture color with teal shadows."
+          }
+        }
+      }
+    },
+    "Muted, dense color with hard tone and cool, deep blues.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muted, dense color with hard tone and cool, deep blues."
+          }
+        }
+      }
+    },
+    "Muted, dense color with hard tone and cool, deep blues. Measured from 4 cameras' own renderings.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muted, dense color with hard tone and cool, deep blues. Measured from 4 cameras' own renderings."
+          }
+        }
+      }
+    },
+    "Muted, dense color with hard tone and cool, deep blues. Measured from 5 cameras' own renderings.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muted, dense color with hard tone and cool, deep blues. Measured from 5 cameras' own renderings."
+          }
+        }
+      }
+    },
+    "Natural Pop": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Natural Pop"
+          }
+        }
+      }
+    },
+    "Negative High": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Negative High"
+          }
+        }
+      }
+    },
+    "Negative Standard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Negative Standard"
+          }
+        }
+      }
+    },
+    "Neon Night": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neon Night"
+          }
+        }
+      }
+    },
+    "Neon Rain": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neon Rain"
+          }
+        }
+      }
+    },
+    "Night Glow": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night Glow"
+          }
+        }
+      }
+    },
+    "No tone curve: every tone renders as measured, for copying artwork from a target. Anything brighter than white turns white.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No tone curve: every tone renders as measured, for copying artwork from a target. Anything brighter than white turns white."
+          }
+        }
+      }
+    },
+    "Nostalgic Negative": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nostalgic Negative"
+          }
+        }
+      }
+    },
+    "Nostalgic Summer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nostalgic Summer"
+          }
+        }
+      }
+    },
+    "Open shadows and gentle grain.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open shadows and gentle grain."
+          }
+        }
+      }
+    },
+    "Open, bright Tri-X, as street photographers print it": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open, bright Tri-X, as street photographers print it"
+          }
+        }
+      }
+    },
+    "Out-of-date film: faded, color-shifted and grainy.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Out-of-date film: faded, color-shifted and grainy."
+          }
+        }
+      }
+    },
+    "Overexposed Portra with a warm light leak and soft glow": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overexposed Portra with a warm light leak and soft glow"
+          }
+        }
+      }
+    },
+    "Pan F Plus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pan F Plus"
+          }
+        }
+      }
+    },
+    "Pastel Pro 400H with a cool leak and a soft mist": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pastel Pro 400H with a cool leak and a soft mist"
+          }
+        }
+      }
+    },
+    "Pastel, soft Pro 400H, the classic film wedding look": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pastel, soft Pro 400H, the classic film wedding look"
+          }
+        }
+      }
+    },
+    "Pop Eyes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pop Eyes"
+          }
+        }
+      }
+    },
+    "Portra 160": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra 160"
+          }
+        }
+      }
+    },
+    "Portra 160 through a diffusion filter: glowing highlights, gentle contrast": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra 160 through a diffusion filter: glowing highlights, gentle contrast"
+          }
+        }
+      }
+    },
+    "Portra 400": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra 400"
+          }
+        }
+      }
+    },
+    "Portra 400 · +2": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra 400 · +2"
+          }
+        }
+      }
+    },
+    "Portra 800": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra 800"
+          }
+        }
+      }
+    },
+    "Portra 800 rated at 1600 and pushed a stop: denser shadows, more contrast": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra 800 rated at 1600 and pushed a stop: denser shadows, more contrast"
+          }
+        }
+      }
+    },
+    "Portra 800 rated at 1600 and pushed a stop: denser shadows, more contrast. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra 800 rated at 1600 and pushed a stop: denser shadows, more contrast. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Portra 800 · Pushed to 1600": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra 800 · Pushed to 1600"
+          }
+        }
+      }
+    },
+    "Portra Days": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra Days"
+          }
+        }
+      }
+    },
+    "Portra overexposed two stops: airy, pastel and soft": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra overexposed two stops: airy, pastel and soft"
+          }
+        }
+      }
+    },
+    "Portra overexposed two stops: airy, pastel and soft. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra overexposed two stops: airy, pastel and soft. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Portra's finer-grained, gentler sister": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra's finer-grained, gentler sister"
+          }
+        }
+      }
+    },
+    "Portra's finer-grained, gentler sister. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portra's finer-grained, gentler sister. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Portrait negative warmth with golden highlights.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portrait negative warmth with golden highlights."
+          }
+        }
+      }
+    },
+    "Portrait negative with a little extra contrast.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Portrait negative with a little extra contrast."
+          }
+        }
+      }
+    },
+    "Print 8×10": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Print 8×10"
+          }
+        }
+      }
+    },
+    "Pro 400H": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro 400H"
+          }
+        }
+      }
+    },
+    "Projected Kodachrome, with a few specks of dust": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Projected Kodachrome, with a few specks of dust"
+          }
+        }
+      }
+    },
+    "Provia 100F": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provia 100F"
+          }
+        }
+      }
+    },
+    "Provia 100F · Cross-Processed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provia 100F · Cross-Processed"
+          }
+        }
+      }
+    },
+    "Provia developed as a negative: contrasty, with cool shadows": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provia developed as a negative: contrasty, with cool shadows"
+          }
+        }
+      }
+    },
+    "Provia developed as a negative: contrasty, with cool shadows. Built from Fujifilm's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provia developed as a negative: contrasty, with cool shadows. Built from Fujifilm's published datasheet."
+          }
+        }
+      }
+    },
+    "Punchy": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punchy"
+          }
+        }
+      }
+    },
+    "Punchy transparency film with fine grain.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punchy transparency film with fine grain."
+          }
+        }
+      }
+    },
+    "Punchy, warm everyday colour negative": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punchy, warm everyday colour negative"
+          }
+        }
+      }
+    },
+    "Punchy, warm everyday colour negative. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Punchy, warm everyday colour negative. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Red Filter Drama": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Red Filter Drama"
+          }
+        }
+      }
+    },
+    "Redlamp Color": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp Color"
+          }
+        }
+      }
+    },
+    "Redlamp Landscape": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp Landscape"
+          }
+        }
+      }
+    },
+    "Redlamp Monochrome": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp Monochrome"
+          }
+        }
+      }
+    },
+    "Redlamp Neutral": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp Neutral"
+          }
+        }
+      }
+    },
+    "Redlamp Portrait": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp Portrait"
+          }
+        }
+      }
+    },
+    "Redlamp Reproduction": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp Reproduction"
+          }
+        }
+      }
+    },
+    "Redlamp Vivid": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp Vivid"
+          }
+        }
+      }
+    },
+    "Redlamp's default rendering: natural contrast and color.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp's default rendering: natural contrast and color."
+          }
+        }
+      }
+    },
+    "Reduce Haze": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reduce Haze"
+          }
+        }
+      }
+    },
+    "Richer greens and blues with a little extra contrast.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Richer greens and blues with a little extra contrast."
+          }
+        }
+      }
+    },
+    "Saturated Slide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturated Slide"
+          }
+        }
+      }
+    },
+    "Saturated slide color with the highlights held.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturated slide color with the highlights held."
+          }
+        }
+      }
+    },
+    "Saturated, contrasty slide film": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturated, contrasty slide film"
+          }
+        }
+      }
+    },
+    "Saturated, contrasty slide film with deep blues and greens.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturated, contrasty slide film with deep blues and greens."
+          }
+        }
+      }
+    },
+    "Saturated, contrasty slide film with deep blues and greens. Measured from 10 cameras' own renderings.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturated, contrasty slide film with deep blues and greens. Measured from 10 cameras' own renderings."
+          }
+        }
+      }
+    },
+    "Saturated, contrasty slide film with deep blues and greens. Measured from 12 cameras' own renderings.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturated, contrasty slide film with deep blues and greens. Measured from 12 cameras' own renderings."
+          }
+        }
+      }
+    },
+    "Saturated, contrasty slide film. Built from Fujifilm's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saturated, contrasty slide film. Built from Fujifilm's published datasheet."
+          }
+        }
+      }
+    },
+    "Selenium": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selenium"
+          }
+        }
+      }
+    },
+    "Sepia": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sepia"
+          }
+        }
+      }
+    },
+    "Sepia Print": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sepia Print"
+          }
+        }
+      }
+    },
+    "Silver Screen": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silver Screen"
+          }
+        }
+      }
+    },
+    "Silvery, contrasty midday light with highlight headroom.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Silvery, contrasty midday light with highlight headroom."
+          }
+        }
+      }
+    },
+    "Slide Mount": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide Mount"
+          }
+        }
+      }
+    },
+    "Slide Show": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide Show"
+          }
+        }
+      }
+    },
+    "Slide film in C-41 · ISO 100": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide film in C-41 · ISO 100"
+          }
+        }
+      }
+    },
+    "Slide film in C-41 · ISO 50": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide film in C-41 · ISO 50"
+          }
+        }
+      }
+    },
+    "Slide film in negative chemistry: shifted greens and yellow highlights.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide film in negative chemistry: shifted greens and yellow highlights."
+          }
+        }
+      }
+    },
+    "Slide film · ISO 100": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide film · ISO 100"
+          }
+        }
+      }
+    },
+    "Slide film · ISO 50": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide film · ISO 50"
+          }
+        }
+      }
+    },
+    "Slide film · ISO 64 (discontinued)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide film · ISO 64 (discontinued)"
+          }
+        }
+      }
+    },
+    "Slow, ultra-fine black and white with rich contrast": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slow, ultra-fine black and white with rich contrast"
+          }
+        }
+      }
+    },
+    "Slow, ultra-fine black and white with rich contrast. Built from Ilford's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slow, ultra-fine black and white with rich contrast. Built from Ilford's published datasheet."
+          }
+        }
+      }
+    },
+    "Smooth Skin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smooth Skin"
+          }
+        }
+      }
+    },
+    "Snapshot Negative": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshot Negative"
+          }
+        }
+      }
+    },
+    "Snapshot negative: hard shadows, cyan-green cast, magenta reds.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Snapshot negative: hard shadows, cyan-green cast, magenta reds."
+          }
+        }
+      }
+    },
+    "Soft Matte": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft Matte"
+          }
+        }
+      }
+    },
+    "Soft Silver": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft Silver"
+          }
+        }
+      }
+    },
+    "Soft Skin": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft Skin"
+          }
+        }
+      }
+    },
+    "Soft Slide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft Slide"
+          }
+        }
+      }
+    },
+    "Soft negative film with a touch of grain and fade.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft negative film with a touch of grain and fade."
+          }
+        }
+      }
+    },
+    "Soft portrait negative, low contrast and natural skin.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft portrait negative, low contrast and natural skin."
+          }
+        }
+      }
+    },
+    "Soft slide film: gentle contrast and flattering skin.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft slide film: gentle contrast and flattering skin."
+          }
+        }
+      }
+    },
+    "Soft slide film: gentle contrast and flattering skin. Measured from 3 cameras' own renderings.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft slide film: gentle contrast and flattering skin. Measured from 3 cameras' own renderings."
+          }
+        }
+      }
+    },
+    "Soft, cool and airy, for fog and haze.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soft, cool and airy, for fog and haze."
+          }
+        }
+      }
+    },
+    "Softer contrast and gentle, even skin tones.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Softer contrast and gentle, even skin tones."
+          }
+        }
+      }
+    },
+    "Softer, grainier black and white, scanned": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Softer, grainier black and white, scanned"
+          }
+        }
+      }
+    },
+    "Softer, grainier black and white, scanned. Built from Ilford's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Softer, grainier black and white, scanned. Built from Ilford's published datasheet."
+          }
+        }
+      }
+    },
+    "Standard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standard"
+          }
+        }
+      }
+    },
+    "Story 9:16": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Story 9:16"
+          }
+        }
+      }
+    },
+    "Studio Clean": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Studio Clean"
+          }
+        }
+      }
+    },
+    "Summer '98": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summer '98"
+          }
+        }
+      }
+    },
+    "Sunny Gold 200 with soft contrast and more grain": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sunny Gold 200 with soft contrast and more grain"
+          }
+        }
+      }
+    },
+    "Superia 400": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Superia 400"
+          }
+        }
+      }
+    },
+    "Superia Snapshots": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Superia Snapshots"
+          }
+        }
+      }
+    },
+    "T-Max 100": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T-Max 100"
+          }
+        }
+      }
+    },
+    "T-Max 400": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "T-Max 400"
+          }
+        }
+      }
+    },
+    "Teal shadows and warm light, a cinematic city.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teal shadows and warm light, a cinematic city."
+          }
+        }
+      }
+    },
+    "The 120 frame with its narrow rebate and edge print": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The 120 frame with its narrow rebate and edge print"
+          }
+        }
+      }
+    },
+    "The 35 mm frame with its rebate, sprocket holes and edge print": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The 35 mm frame with its rebate, sprocket holes and edge print"
+          }
+        }
+      }
+    },
+    "The finest-grained cinema negative, printed on 2383": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The finest-grained cinema negative, printed on 2383"
+          }
+        }
+      }
+    },
+    "The finest-grained cinema negative, printed on 2383. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The finest-grained cinema negative, printed on 2383. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "The legendary K-14 slide: warm reds, deep blues, dense shadows": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The legendary K-14 slide: warm reds, deep blues, dense shadows"
+          }
+        }
+      }
+    },
+    "The legendary K-14 slide: warm reds, deep blues, dense shadows. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The legendary K-14 slide: warm reds, deep blues, dense shadows. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "The rough black edge of a filed-out negative carrier, on white paper": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The rough black edge of a filed-out negative carrier, on white paper"
+          }
+        }
+      }
+    },
+    "Thin Black": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thin Black"
+          }
+        }
+      }
+    },
+    "Thin White": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thin White"
+          }
+        }
+      }
+    },
+    "Tri-X 400": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X 400"
+          }
+        }
+      }
+    },
+    "Tri-X 400 · Pushed to 1600": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X 400 · Pushed to 1600"
+          }
+        }
+      }
+    },
+    "Tri-X Street": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X Street"
+          }
+        }
+      }
+    },
+    "Tri-X printed on Multigrade paper at grade 1: gentle and open": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X printed on Multigrade paper at grade 1: gentle and open"
+          }
+        }
+      }
+    },
+    "Tri-X printed on Multigrade paper at grade 1: gentle and open. Built from Kodak · Ilford's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X printed on Multigrade paper at grade 1: gentle and open. Built from Kodak · Ilford's published datasheet."
+          }
+        }
+      }
+    },
+    "Tri-X printed on Multigrade paper at grade 4: deep blacks, bright whites": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X printed on Multigrade paper at grade 4: deep blacks, bright whites"
+          }
+        }
+      }
+    },
+    "Tri-X printed on Multigrade paper at grade 4: deep blacks, bright whites. Built from Kodak · Ilford's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X printed on Multigrade paper at grade 4: deep blacks, bright whites. Built from Kodak · Ilford's published datasheet."
+          }
+        }
+      }
+    },
+    "Tri-X printed on Multigrade paper, grade 2": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X printed on Multigrade paper, grade 2"
+          }
+        }
+      }
+    },
+    "Tri-X printed on Multigrade paper, grade 2. Built from Kodak · Ilford's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X printed on Multigrade paper, grade 2. Built from Kodak · Ilford's published datasheet."
+          }
+        }
+      }
+    },
+    "Tri-X rated at 1600 and push-processed: gritty and hard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X rated at 1600 and push-processed: gritty and hard"
+          }
+        }
+      }
+    },
+    "Tri-X rated at 1600 and push-processed: gritty and hard. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X rated at 1600 and push-processed: gritty and hard. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Tri-X · Darkroom Print": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X · Darkroom Print"
+          }
+        }
+      }
+    },
+    "Tri-X · Hard Print": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X · Hard Print"
+          }
+        }
+      }
+    },
+    "Tri-X · Soft Print": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tri-X · Soft Print"
+          }
+        }
+      }
+    },
+    "Tungsten City": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten City"
+          }
+        }
+      }
+    },
+    "Tungsten cinema negative without anti-halation: red glow around lights": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten cinema negative without anti-halation: red glow around lights"
+          }
+        }
+      }
+    },
+    "Tungsten cinema negative without anti-halation: red glow around lights. Built from CineStill's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten cinema negative without anti-halation: red glow around lights. Built from CineStill's published datasheet."
+          }
+        }
+      }
+    },
+    "Tungsten colour negative · ISO 800": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten colour negative · ISO 800"
+          }
+        }
+      }
+    },
+    "UltraMax 400": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "UltraMax 400"
+          }
+        }
+      }
+    },
+    "Urban Teal": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Urban Teal"
+          }
+        }
+      }
+    },
+    "Velvia 100": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velvia 100"
+          }
+        }
+      }
+    },
+    "Velvia 50": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velvia 50"
+          }
+        }
+      }
+    },
+    "Velvia 50 · Cross-Processed": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velvia 50 · Cross-Processed"
+          }
+        }
+      }
+    },
+    "Velvia Landscapes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velvia Landscapes"
+          }
+        }
+      }
+    },
+    "Velvia as landscape photographers scan it: open shadows, rich colour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velvia as landscape photographers scan it: open shadows, rich colour"
+          }
+        }
+      }
+    },
+    "Velvia developed as a negative: punchy, with wild colour shifts": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velvia developed as a negative: punchy, with wild colour shifts"
+          }
+        }
+      }
+    },
+    "Velvia developed as a negative: punchy, with wild colour shifts. Built from Fujifilm's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velvia developed as a negative: punchy, with wild colour shifts. Built from Fujifilm's published datasheet."
+          }
+        }
+      }
+    },
+    "Velvia's faster, slightly gentler sibling": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velvia's faster, slightly gentler sibling"
+          }
+        }
+      }
+    },
+    "Velvia's faster, slightly gentler sibling. Built from Fujifilm's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Velvia's faster, slightly gentler sibling. Built from Fujifilm's published datasheet."
+          }
+        }
+      }
+    },
+    "Vision3 250D · 2383": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vision3 250D · 2383"
+          }
+        }
+      }
+    },
+    "Vision3 500T · 2383": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vision3 500T · 2383"
+          }
+        }
+      }
+    },
+    "Vision3 500T · 2383 Bleach Bypass": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vision3 500T · 2383 Bleach Bypass"
+          }
+        }
+      }
+    },
+    "Vision3 50D · 2383": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vision3 50D · 2383"
+          }
+        }
+      }
+    },
+    "Vivid Landscape": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivid Landscape"
+          }
+        }
+      }
+    },
+    "Vivid Slide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vivid Slide"
+          }
+        }
+      }
+    },
+    "Warm": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm"
+          }
+        }
+      }
+    },
+    "Warm Negative": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm Negative"
+          }
+        }
+      }
+    },
+    "Warm Portrait": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm Portrait"
+          }
+        }
+      }
+    },
+    "Warm brown-toned monochrome.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm brown-toned monochrome."
+          }
+        }
+      }
+    },
+    "Warm brown-toned print with soft highlights.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm brown-toned print with soft highlights."
+          }
+        }
+      }
+    },
+    "Warm consumer colour negative with a little more grain": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm consumer colour negative with a little more grain"
+          }
+        }
+      }
+    },
+    "Warm consumer colour negative with a little more grain. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm consumer colour negative with a little more grain. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Warm consumer film and a light leak": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm consumer film and a light leak"
+          }
+        }
+      }
+    },
+    "Warm light and glowing highlights.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm light and glowing highlights."
+          }
+        }
+      }
+    },
+    "Warm oranges and golden yellows for fall color.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm oranges and golden yellows for fall color."
+          }
+        }
+      }
+    },
+    "Warm portrait negative with golden skin and soft highlights.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm portrait negative with golden skin and soft highlights."
+          }
+        }
+      }
+    },
+    "Warm street light over teal shadows.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm street light over teal shadows."
+          }
+        }
+      }
+    },
+    "Warm, amber-tinted highlights and softly faded color.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm, amber-tinted highlights and softly faded color."
+          }
+        }
+      }
+    },
+    "Warm, gentle colour negative, as a Frontier scan renders it": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm, gentle colour negative, as a Frontier scan renders it"
+          }
+        }
+      }
+    },
+    "Warm, gentle colour negative, as a Frontier scan renders it. Built from Kodak's published datasheet.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm, gentle colour negative, as a Frontier scan renders it. Built from Kodak's published datasheet."
+          }
+        }
+      }
+    },
+    "Warm, soft daylight color like an old print.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm, soft daylight color like an old print."
+          }
+        }
+      }
+    },
+    "Warm, vivid Ektar with open shadows": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warm, vivid Ektar with open shadows"
+          }
+        }
+      }
+    },
+    "Washed-out prints with split-toned shadows and highlights.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Washed-out prints with split-toned shadows and highlights."
+          }
+        }
+      }
+    },
+    "Wedding Day": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wedding Day"
+          }
+        }
+      }
+    },
+    "White 3:4": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "White 3:4"
+          }
+        }
+      }
+    },
+    "White 4:5": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "White 4:5"
+          }
+        }
+      }
+    },
+    "White Square": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "White Square"
+          }
+        }
+      }
+    },
+    "Whiten Teeth": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whiten Teeth"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

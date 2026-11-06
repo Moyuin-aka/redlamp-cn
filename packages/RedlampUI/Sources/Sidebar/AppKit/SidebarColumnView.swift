@@ -66,10 +66,10 @@ extension PanelSectionView {
         identify(as: "sidebar.\(section.rawValue)")
         headerMenu = {
             let menu = NSMenu()
-            menu.addItem(NSMenuItem(title: "Expand All Panels") {
+            menu.addItem(NSMenuItem(title: String(localized: "Expand All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) {
                 model.expandedSidebarSections = Set(SidebarSection.allCases)
             })
-            menu.addItem(NSMenuItem(title: "Collapse All Panels") { model.expandedSidebarSections = [] })
+            menu.addItem(NSMenuItem(title: String(localized: "Collapse All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) { model.expandedSidebarSections = [] })
             let panel: RecipePanel? = switch section {
             case .baseLooks: .baseLooks
             case .recipes: .recipes
