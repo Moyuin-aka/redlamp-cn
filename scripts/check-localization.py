@@ -22,7 +22,9 @@ def unique_object(pairs):
 
 
 # Keep length modifiers: %lld and %d are not interchangeable for native interpolation.
-PLACEHOLDER = re.compile(r"%(?:(\d+)\$)?[-+ #0]*(?:\d+|\*)?(?:\.(?:\d+|\*))?(hh|ll|[hljztL])?([@diuoxXfFeEgGaAcCsSp])")
+# Native localization interpolation does not emit a space flag. Excluding it
+# avoids reading literal prose such as "0 % paints them solid" as a %p argument.
+PLACEHOLDER = re.compile(r"%(?:(\d+)\$)?[-+#0]*(?:\d+|\*)?(?:\.(?:\d+|\*))?(hh|ll|[hljztL])?([@diuoxXfFeEgGaAcCsSp])")
 
 
 def placeholders(value):
