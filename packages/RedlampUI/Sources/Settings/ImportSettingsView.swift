@@ -10,18 +10,18 @@ struct ImportSettingsView: View {
     var body: some View {
         Form {
             Section {
-                Toggle("Show the import window when a card is inserted", isOn: $preferences.showsWindowWhenCardInserted)
+                Toggle(String(localized: "Show the import window when a card is inserted", table: "Settings", bundle: RedlampLocalization.bundle), isOn: $preferences.showsWindowWhenCardInserted)
                     .accessibilityIdentifier("settings.import.card-inserted")
-                Toggle("Eject cards after importing", isOn: $preferences.ejectsAfterImport)
+                Toggle(String(localized: "Eject cards after importing", table: "Settings", bundle: RedlampLocalization.bundle), isOn: $preferences.ejectsAfterImport)
                     .accessibilityIdentifier("settings.import.eject-after")
             } header: {
-                Text("Cards")
+                Text(String(localized: "Cards", table: "Settings", bundle: RedlampLocalization.bundle))
             } footer: {
-                Text("""
+                Text(String(localized: """
                 A card is a camera's: a volume that comes out of its reader or ejects, with a DCIM folder. \
                 A card is ejected only once every photo copied from it is verified at the destination \
                 and the backup.
-                """)
+                """, table: "Settings", bundle: RedlampLocalization.bundle))
                 .formFooter()
             }
         }

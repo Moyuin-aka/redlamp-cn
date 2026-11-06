@@ -19,10 +19,10 @@ struct ShortcutsSheet: View {
 
             VStack(alignment: .leading, spacing: 14) {
                 HStack {
-                    Text("Keyboard Shortcuts")
+                    Text(String(localized: "Keyboard Shortcuts", table: "Shell", bundle: RedlampLocalization.bundle))
                         .font(.system(size: 17, weight: .semibold))
                     Spacer()
-                    Text("Change any key in Settings › Shortcuts. Dimmed shortcuts arrive in later phases.")
+                    Text(String(localized: "Change any key in Settings › Shortcuts. Dimmed shortcuts arrive in later phases.", table: "Shell", bundle: RedlampLocalization.bundle))
                         .font(Theme.captionFont)
                         .foregroundStyle(Theme.secondaryLabel)
                     Button {
@@ -32,13 +32,13 @@ struct ShortcutsSheet: View {
                     }
                     .buttonStyle(.plain)
                     .foregroundStyle(Theme.secondaryLabel)
-                    .help("Close (Esc)")
+                    .help(String(localized: "Close (Esc)", table: "Shell", bundle: RedlampLocalization.bundle))
                 }
 
                 ScrollView {
                     LazyVGrid(columns: columns, alignment: .leading, spacing: 18) {
                         ForEach(ShortcutAction.byCategory, id: \.0) { category, actions in
-                            ShortcutGroup(title: category.rawValue, actions: actions)
+                            ShortcutGroup(title: category.title, actions: actions)
                         }
                         ToolGesturesGroup()
                         PaletteKeysGroup()
@@ -60,17 +60,17 @@ struct ShortcutsSheet: View {
 /// Zooming, panning and sizing brushes in the tools that draw over the photo (UX-15).
 private struct ToolGesturesGroup: View {
     private static let hints: [PaletteHint] = [
-        PaletteHint("Zoom around the pointer, in any tool", ["Scroll"]),
-        PaletteHint("Move the photo while a tool is active", ["Space", "Drag"]),
-        PaletteHint("Brush size, in any brush tool", ["[", "]"]),
-        PaletteHint("Brush feather", ["⇧", "[", "]"]),
-        PaletteHint("Brush size from the pointer", ["⌘", "Scroll"]),
-        PaletteHint("Brush feather from the pointer", ["⌘", "⇧", "Scroll"]),
+        PaletteHint(String(localized: "Zoom around the pointer, in any tool", table: "Shell", bundle: RedlampLocalization.bundle), ["Scroll"]),
+        PaletteHint(String(localized: "Move the photo while a tool is active", table: "Shell", bundle: RedlampLocalization.bundle), ["Space", "Drag"]),
+        PaletteHint(String(localized: "Brush size, in any brush tool", table: "Shell", bundle: RedlampLocalization.bundle), ["[", "]"]),
+        PaletteHint(String(localized: "Brush feather", table: "Shell", bundle: RedlampLocalization.bundle), ["⇧", "[", "]"]),
+        PaletteHint(String(localized: "Brush size from the pointer", table: "Shell", bundle: RedlampLocalization.bundle), ["⌘", "Scroll"]),
+        PaletteHint(String(localized: "Brush feather from the pointer", table: "Shell", bundle: RedlampLocalization.bundle), ["⌘", "⇧", "Scroll"]),
     ]
 
     var body: some View {
         VStack(alignment: .leading, spacing: 5) {
-            Text("ZOOM AND BRUSHES")
+            Text(String(localized: "ZOOM AND BRUSHES", table: "Shell", bundle: RedlampLocalization.bundle))
                 .font(Theme.sectionFont)
                 .tracking(0.6)
                 .foregroundStyle(Theme.secondaryLabel)
@@ -93,7 +93,7 @@ private struct ToolGesturesGroup: View {
 private struct PaletteKeysGroup: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 5) {
-            Text("COMMAND PALETTE")
+            Text(String(localized: "COMMAND PALETTE", table: "Shell", bundle: RedlampLocalization.bundle))
                 .font(Theme.sectionFont)
                 .tracking(0.6)
                 .foregroundStyle(Theme.secondaryLabel)

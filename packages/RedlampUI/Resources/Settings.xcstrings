@@ -1,0 +1,2284 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "Firmware film model": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Firmware film model"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "固件胶片模型"
+          }
+        }
+      }
+    },
+    "Folder": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Folder"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件夹"
+          }
+        }
+      }
+    },
+    "Film Simulations": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Film Simulations"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片模拟"
+          }
+        }
+      }
+    },
+    "An experiment: 20 film simulations from a model of a camera's own processing. The Camera Recipe group in Develop's Effects gains a Simulation menu with Highlight and Shadow, Color, D-Range and, for black and white, toning, and recipe cards render through the model.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An experiment: 20 film simulations from a model of a camera's own processing. The Camera Recipe group in Develop's Effects gains a Simulation menu with Highlight and Shadow, Color, D-Range and, for black and white, toning, and recipe cards render through the model."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实验功能：通过模拟相机自身的处理方式，提供 20 种胶片模拟。“显影”中“效果”面板的“相机配方”组会新增“模拟”菜单，提供高光、阴影、色彩、动态范围以及黑白调色选项，配方卡片也会通过该模型渲染。"
+          }
+        }
+      }
+    },
+    "Redlamp downloads the model when you turn this on. It may be withdrawn, but the looks your photos use stay on this Mac, so their edits still render.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp downloads the model when you turn this on. It may be withdrawn, but the looks your photos use stay on this Mac, so their edits still render."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启后，Redlamp 会下载此模型。模型将来可能下架，但照片使用的风格会保留在这台 Mac 上，确保已有编辑仍可渲染。"
+          }
+        }
+      }
+    },
+    "This build reads the model's four files from the folder. The looks your photos use stay on this Mac, so their edits render with it off.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This build reads the model's four files from the folder. The looks your photos use stay on this Mac, so their edits render with it off."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此版本从所选文件夹读取模型的四个文件。照片使用的风格会保留在这台 Mac 上，因此关闭此功能后，已有编辑仍可渲染。"
+          }
+        }
+      }
+    },
+    "Show the import window when a card is inserted": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show the import window when a card is inserted"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "插入存储卡时显示导入窗口"
+          }
+        }
+      }
+    },
+    "Eject cards after importing": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eject cards after importing"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入后推出存储卡"
+          }
+        }
+      }
+    },
+    "Cards": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cards"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存储卡"
+          }
+        }
+      }
+    },
+    "A card is a camera's: a volume that comes out of its reader or ejects, with a DCIM folder. A card is ejected only once every photo copied from it is verified at the destination and the backup.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A card is a camera's: a volume that comes out of its reader or ejects, with a DCIM folder. A card is ejected only once every photo copied from it is verified at the destination and the backup."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存储卡指相机使用的、包含 DCIM 文件夹且可从读卡器取出或推出的宗卷。只有从卡中复制的每张照片都在目标位置和备份位置验证通过后，才会推出存储卡。"
+          }
+        }
+      }
+    },
+    "Index": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Index"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "索引"
+          }
+        }
+      }
+    },
+    "Library": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Library"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照片库"
+          }
+        }
+      }
+    },
+    "Write .xmp sidecars for other apps": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write .xmp sidecars for other apps"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为其他应用写入 .xmp 附属文件"
+          }
+        }
+      }
+    },
+    "Label names": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Label names"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标签名称"
+          }
+        }
+      }
+    },
+    "Lightroom Classic": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom Classic"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom Classic"
+          }
+        }
+      }
+    },
+    "Lightroom Classic’s Review Status": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom Classic’s Review Status"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lightroom Classic 的审核状态"
+          }
+        }
+      }
+    },
+    "Adobe Bridge": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adobe Bridge"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adobe Bridge"
+          }
+        }
+      }
+    },
+    "Also as Photo Mechanic’s color classes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Also as Photo Mechanic’s color classes"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同时写入 Photo Mechanic 颜色类别"
+          }
+        }
+      }
+    },
+    "Labels in photoshop:Urgency, which Capture One links to its color tags": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Labels in photoshop:Urgency, which Capture One links to its color tags"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将标签写入 photoshop:Urgency，Capture One 会将其关联到颜色标签"
+          }
+        }
+      }
+    },
+    "Other Apps": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other Apps"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其他应用"
+          }
+        }
+      }
+    },
+    "Import new photos from followed albums automatically": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import new photos from followed albums automatically"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动从已关注相簿导入新照片"
+          }
+        }
+      }
+    },
+    "Keep downloaded originals up to": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep downloaded originals up to"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已下载原片的缓存上限"
+          }
+        }
+      }
+    },
+    "Downloaded originals": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Downloaded originals"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已下载的原片"
+          }
+        }
+      }
+    },
+    "Empty Cache": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty Cache"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清空缓存"
+          }
+        }
+      }
+    },
+    "Apple Photos": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple Photos"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 照片"
+          }
+        }
+      }
+    },
+    "Turn On": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启"
+          }
+        }
+      }
+    },
+    "Turn On and Write All Photos": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn On and Write All Photos"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启并为所有照片写入"
+          }
+        }
+      }
+    },
+    "Turn Off": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn Off"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
+        }
+      }
+    },
+    "Write All": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write All"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部写入"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
+        }
+      }
+    },
+    "Stop": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止"
+          }
+        }
+      }
+    },
+    "Writing .xmp: %@ left": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing .xmp: %@ left"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在写入 .xmp：剩余 %@"
+          }
+        }
+      }
+    },
+    "Writing .xmp…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Writing .xmp…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在写入 .xmp…"
+          }
+        }
+      }
+    },
+    "Write .xmp for All Photos…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write .xmp for All Photos…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为所有照片写入 .xmp…"
+          }
+        }
+      }
+    },
+    "Copy into a Folder follows the albums it imports when Follow these albums is on, and the Library panel’s From Apple Photos offers the new photos in them. Turned on, they’re imported with the last import’s settings a minute after Photos last changes, while Redlamp runs. The copies stay when their photos leave Photos or an album. Albums kept in Photos aren’t offered or imported this way: they follow Photos by themselves, new photos coming in and photos deleted in Photos listed by Library Health. Photos kept in Apple Photos download their originals from iCloud to be edited, seen at full size or exported; Redlamp keeps them on this Mac up to the size chosen, the least recently opened removed first.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy into a Folder follows the albums it imports when Follow these albums is on, and the Library panel’s From Apple Photos offers the new photos in them. Turned on, they’re imported with the last import’s settings a minute after Photos last changes, while Redlamp runs. The copies stay when their photos leave Photos or an album. Albums kept in Photos aren’t offered or imported this way: they follow Photos by themselves, new photos coming in and photos deleted in Photos listed by Library Health. Photos kept in Apple Photos download their originals from iCloud to be edited, seen at full size or exported; Redlamp keeps them on this Mac up to the size chosen, the least recently opened removed first."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开启“关注这些相簿”后，“复制到文件夹”会关注已导入的相簿，照片库面板的“来自 Apple 照片”会列出其中的新照片。开启自动导入后，在 Redlamp 运行期间，“照片”最后一次变更满一分钟时，应用会沿用上次导入设置导入新照片。即使照片从“照片”或相簿中移除，副本仍会保留。保留在“照片”中的相簿不通过这种方式列出或导入，而是自行跟随“照片”更新：自动加入新照片，并在“照片库健康检查”中列出已在“照片”中删除的照片。编辑、全尺寸查看或导出保留在 Apple 照片中的照片时，会从 iCloud 下载原片。Redlamp 会在这台 Mac 上缓存原片，达到所选容量上限后，优先移除最久未打开的原片。"
+          }
+        }
+      }
+    },
+    "None": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无"
+          }
+        }
+      }
+    },
+    "%@ in 1 original": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ in 1 original"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 张原片，占用 %@"
+          }
+        }
+      }
+    },
+    "%@ in %@ originals": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ in %@ originals"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@ 张原片，占用 %1$@"
+          }
+        }
+      }
+    },
+    "The budget for originals couldn't be kept: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The budget for originals couldn't be kept: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法保存原片缓存上限：%@"
+          }
+        }
+      }
+    },
+    "The library’s settings couldn’t be saved: is its disk full?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The library’s settings couldn’t be saved: is its disk full?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法保存照片库设置：磁盘是否已满？"
+          }
+        }
+      }
+    },
+    "Being updated for this version of Redlamp. Search waits until it’s done.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Being updated for this version of Redlamp. Search waits until it’s done."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在为此版本的 Redlamp 更新。更新完成后才能搜索。"
+          }
+        }
+      }
+    },
+    "Opening…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在打开…"
+          }
+        }
+      }
+    },
+    "Open": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已打开"
+          }
+        }
+      }
+    },
+    "Not available, so Folders lists folders itself: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not available, so Folders lists folders itself: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法使用，因此“文件夹”会自行列出文件夹：%@"
+          }
+        }
+      }
+    },
+    "Ratings, flags, labels, keywords, titles, captions and capture times other apps leave in .xmp sidecars and in the photos themselves are always read, and their later changes taken in.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ratings, flags, labels, keywords, titles, captions and capture times other apps leave in .xmp sidecars and in the photos themselves are always read, and their later changes taken in."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp 始终读取其他应用在 .xmp 附属文件及照片本身中写入的评分、旗标、标签、关键词、标题、说明和拍摄时间，并接收后续更改。"
+          }
+        }
+      }
+    },
+    " Turned on, each change Redlamp makes to them also writes a standard .xmp beside the photo, for Lightroom Classic, Bridge, Capture One and Photo Mechanic. The photos themselves are never written.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " Turned on, each change Redlamp makes to them also writes a standard .xmp beside the photo, for Lightroom Classic, Bridge, Capture One and Photo Mechanic. The photos themselves are never written."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " 开启后，Redlamp 对这些信息的每次更改也会在照片旁写入标准 .xmp 文件，供 Lightroom Classic、Bridge、Capture One 和 Photo Mechanic 使用。照片本身始终不会被改写。"
+          }
+        }
+      }
+    },
+    " Each change Redlamp makes to them writes the photo’s .xmp beside it, keeping what other apps wrote there; a photo not changed since keeps the .xmp it has. Labels already written keep their names until they change.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " Each change Redlamp makes to them writes the photo’s .xmp beside it, keeping what other apps wrote there; a photo not changed since keeps the .xmp it has. Labels already written keep their names until they change."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": " Redlamp 对这些信息的每次更改都会写入照片旁的 .xmp 文件，并保留其他应用写入的内容；此后未更改的照片会保留现有 .xmp 文件。已写入的标签会保留原名称，直到标签发生更改。"
+          }
+        }
+      }
+    },
+    "Write .xmp sidecars for other apps?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write .xmp sidecars for other apps?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为其他应用写入 .xmp 附属文件？"
+          }
+        }
+      }
+    },
+    "Stop writing .xmp sidecars?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop writing .xmp sidecars?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止写入 .xmp 附属文件？"
+          }
+        }
+      }
+    },
+    "Write .xmp sidecars for all %@?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write .xmp sidecars for all %@?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为全部 %@ 写入 .xmp 附属文件？"
+          }
+        }
+      }
+    },
+    "Write .xmp sidecars for every photo?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write .xmp sidecars for every photo?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为每张照片写入 .xmp 附属文件？"
+          }
+        }
+      }
+    },
+    "%@ already in the library": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ already in the library"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照片库中已有的 %@"
+          }
+        }
+      }
+    },
+    "Photos already in the library": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos already in the library"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照片库中已有的照片"
+          }
+        }
+      }
+    },
+    "From now on, each change you make to a photo’s rating, flag, label, keywords, title, caption or capture time writes a standard .xmp beside it, keeping what other apps wrote there. %@ are left as they are until they change, unless you write them all now.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From now on, each change you make to a photo’s rating, flag, label, keywords, title, caption or capture time writes a standard .xmp beside it, keeping what other apps wrote there. %@ are left as they are until they change, unless you write them all now."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从现在起，每次更改照片的评分、旗标、标签、关键词、标题、说明或拍摄时间时，都会在照片旁写入标准 .xmp 文件，并保留其他应用写入的内容。除非现在全部写入，否则 %@ 会保持原样，直到其信息发生更改。"
+          }
+        }
+      }
+    },
+    "The .xmp sidecars Redlamp wrote stay beside your photos, and other apps go on reading them, without the changes you make from now on. Other apps’ changes are still taken in.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The .xmp sidecars Redlamp wrote stay beside your photos, and other apps go on reading them, without the changes you make from now on. Other apps’ changes are still taken in."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp 写入的 .xmp 附属文件会保留在照片旁，其他应用仍可读取，但不会包含你从现在起所做的更改。Redlamp 仍会接收其他应用的更改。"
+          }
+        }
+      }
+    },
+    "Each photo’s .xmp gets the metadata its .redlamp sidecar holds, keeping what other apps wrote there, and changes other apps made since are taken into the .redlamp first. It runs in the background, between your own changes.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each photo’s .xmp gets the metadata its .redlamp sidecar holds, keeping what other apps wrote there, and changes other apps made since are taken into the .redlamp first. It runs in the background, between your own changes."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每张照片的 .xmp 文件会写入其 .redlamp 附属文件中的元数据，并保留其他应用写入的内容。其他应用此后所做的更改会先合并到 .redlamp 文件中。此操作会在后台运行，穿插于你的编辑操作之间。"
+          }
+        }
+      }
+    },
+    "1 photo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 photo"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 张照片"
+          }
+        }
+      }
+    },
+    "%@ photos": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ photos"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 张照片"
+          }
+        }
+      }
+    },
+    "No downloadable models.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No downloadable models."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "没有可下载的模型。"
+          }
+        }
+      }
+    },
+    "Subject, Background and People masks use models built into macOS. Sky is estimated from the photo's colours until Segment Anything 2.1 and Depth Anything 3 are here, which find the sky that branches, wires and buildings cut off. Others are downloaded only when you first use them. Every model runs on this Mac: photos are never uploaded.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subject, Background and People masks use models built into macOS. Sky is estimated from the photo's colours until Segment Anything 2.1 and Depth Anything 3 are here, which find the sky that branches, wires and buildings cut off. Others are downloaded only when you first use them. Every model runs on this Mac: photos are never uploaded."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主体、背景和人物蒙版使用 macOS 内置模型。在 Segment Anything 2.1 和 Depth Anything 3 可用之前，天空区域根据照片颜色估算；这两个模型可识别被树枝、电线和建筑物分隔的天空。其他模型仅在首次使用时下载。所有模型均在这台 Mac 上运行，照片绝不会上传。"
+          }
+        }
+      }
+    },
+    "Offer models awaiting licence review": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offer models awaiting licence review"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提供尚待许可证审核的模型"
+          }
+        }
+      }
+    },
+    "For evaluation: models whose training data's terms are still being reviewed. Masks made with them are kept in your edits either way.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For evaluation: models whose training data's terms are still being reviewed. Masks made with them are kept in your edits either way."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于评估：这些模型所使用的训练数据条款仍在审核中。无论此设置是否开启，使用这些模型创建的蒙版都会保留在编辑中。"
+          }
+        }
+      }
+    },
+    "Licence: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licence: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "许可证：%@"
+          }
+        }
+      }
+    },
+    "Read it": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read it"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阅读许可证"
+          }
+        }
+      }
+    },
+    "Trained on %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trained on %@."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "训练数据：%@。"
+          }
+        }
+      }
+    },
+    "Awaiting licence review (%@).": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Awaiting licence review (%@)."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待许可证审核（%@）。"
+          }
+        }
+      }
+    },
+    "Awaiting licence review.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Awaiting licence review."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待许可证审核。"
+          }
+        }
+      }
+    },
+    "Remove": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除"
+          }
+        }
+      }
+    },
+    "Not published": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not published"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未发布"
+          }
+        }
+      }
+    },
+    "Not for this Mac": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not for this Mac"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不适用于这台 Mac"
+          }
+        }
+      }
+    },
+    "Download %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下载 %@"
+          }
+        }
+      }
+    },
+    "%@ couldn't be downloaded: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ couldn't be downloaded: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法下载 %@：%@"
+          }
+        }
+      }
+    },
+    "%@ couldn't be removed: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ couldn't be removed: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法移除 %@：%@"
+          }
+        }
+      }
+    },
+    "Keep an activity log": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep an activity log"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留活动日志"
+          }
+        }
+      }
+    },
+    "Activity Log": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activity Log"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "活动日志"
+          }
+        }
+      }
+    },
+    "As you work, Redlamp notes the tools, panels and edits you use, the messages it shows, and the photos and folders you open, so that a report can say what led to a problem. The log stays on this Mac, and nothing leaves it unless you send a report that includes it from Help › Report a Bug or Send Feedback. Turned off, Redlamp keeps no log and deletes the one it has kept, and reports go without it.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As you work, Redlamp notes the tools, panels and edits you use, the messages it shows, and the photos and folders you open, so that a report can say what led to a problem. The log stays on this Mac, and nothing leaves it unless you send a report that includes it from Help › Report a Bug or Send Feedback. Turned off, Redlamp keeps no log and deletes the one it has kept, and reports go without it."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在你操作时，Redlamp 会记录使用的工具、面板和编辑操作、显示的消息，以及打开的照片和文件夹，以便在问题报告中说明问题发生前的操作。日志仅保留在这台 Mac 上，除非你通过“帮助 › 报告问题或发送反馈”主动发送包含日志的报告，否则不会传出。关闭后，Redlamp 不再记录日志，会删除已有日志，报告也不再附带日志。"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "外观"
+          }
+        }
+      }
+    },
+    "Import": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入"
+          }
+        }
+      }
+    },
+    "Shortcuts": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shortcuts"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷键"
+          }
+        }
+      }
+    },
+    "Models": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Models"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型"
+          }
+        }
+      }
+    },
+    "Experimental": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Experimental"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "实验功能"
+          }
+        }
+      }
+    },
+    "Privacy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隐私"
+          }
+        }
+      }
+    },
+    "About": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关于"
+          }
+        }
+      }
+    },
+    "Dark": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dark"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深色"
+          }
+        }
+      }
+    },
+    "Light": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "浅色"
+          }
+        }
+      }
+    },
+    "Tint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tint"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "着色强度"
+          }
+        }
+      }
+    },
+    "Neutral is Redlamp's own grey, which never tints your judgment of color. Lower the tint to keep a theme's tones without its hue.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neutral is Redlamp's own grey, which never tints your judgment of color. Lower the tint to keep a theme's tones without its hue."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“中性”是 Redlamp 自带的灰色，不会干扰你对色彩的判断。降低着色强度可保留主题的明暗层次，同时减少其色调。"
+          }
+        }
+      }
+    },
+    "Transparency": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transparency"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "透明度"
+          }
+        }
+      }
+    },
+    "How much of the blurred window background shows through the panels and the filmstrip. At 0 % they are solid, so a zoomed-in photo passing beneath them can't tint them. Reduce Transparency in Accessibility settings makes them solid.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How much of the blurred window background shows through the panels and the filmstrip. At 0 % they are solid, so a zoomed-in photo passing beneath them can't tint them. Reduce Transparency in Accessibility settings makes them solid."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "控制面板和胶片栏透出模糊窗口背景的程度。设为 0 % 时完全不透明，放大的照片从下方经过时不会影响其颜色。在“辅助功能”设置中开启“降低透明度”也会使它们完全不透明。"
+          }
+        }
+      }
+    },
+    "Tint native controls": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tint native controls"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为原生控件着色"
+          }
+        }
+      }
+    },
+    "Checkboxes, segmented pickers and buttons take the theme's accent instead of the one chosen in System Settings.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checkboxes, segmented pickers and buttons take the theme's accent instead of the one chosen in System Settings."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复选框、分段选择器和按钮会使用主题的强调色，而非“系统设置”中选择的强调色。"
+          }
+        }
+      }
+    },
+    "Hide automatically": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide automatically"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动隐藏"
+          }
+        }
+      }
+    },
+    "Show info line": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show info line"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显示信息行"
+          }
+        }
+      }
+    },
+    "Thumbnails": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thumbnails"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缩略图"
+          }
+        }
+      }
+    },
+    "Small": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Small"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "小"
+          }
+        }
+      }
+    },
+    "Medium": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Medium"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中"
+          }
+        }
+      }
+    },
+    "Large": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Large"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "大"
+          }
+        }
+      }
+    },
+    "Filmstrip": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filmstrip"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片栏"
+          }
+        }
+      }
+    },
+    "The filmstrip slides in when the pointer reaches the bottom of the window, and away once it leaves. Turned off, the filmstrip stays up and the photo is fitted above it. The info line shows the folder, the count and the open photo above the thumbnails; hidden, a selection's Sync, a sync's progress and a focus stack found show at the filmstrip's top edge. Drag that edge to size the thumbnails between Small and Large. View › Filmstrip and the filmstrip's own menu change these too.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The filmstrip slides in when the pointer reaches the bottom of the window, and away once it leaves. Turned off, the filmstrip stays up and the photo is fitted above it. The info line shows the folder, the count and the open photo above the thumbnails; hidden, a selection's Sync, a sync's progress and a focus stack found show at the filmstrip's top edge. Drag that edge to size the thumbnails between Small and Large. View › Filmstrip and the filmstrip's own menu change these too."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "指针移至窗口底部时，胶片栏会滑入；指针离开后会收起。关闭自动隐藏后，胶片栏始终显示，照片会适应其上方的空间。信息行在缩略图上方显示文件夹、照片数量和当前照片；隐藏信息行时，所选照片的“同步”、同步进度和检测到的焦点堆栈会显示在胶片栏顶部边缘。拖动该边缘可调整缩略图大小。“显示 › 胶片栏”和胶片栏自身的菜单也可更改这些设置。"
+          }
+        }
+      }
+    },
+    "Theme": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theme"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主题"
+          }
+        }
+      }
+    },
+    "Same as the app": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Same as the app"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "与应用相同"
+          }
+        }
+      }
+    },
+    "Its own": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its own"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "独立主题"
+          }
+        }
+      }
+    },
+    "Command Palette": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Command Palette"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "命令面板"
+          }
+        }
+      }
+    },
+    "The command palette (⌘K) floats over the photo. Give it its own theme to set it apart from the panels, for example a light palette over a dark editor.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The command palette (⌘K) floats over the photo. Give it its own theme to set it apart from the panels, for example a light palette over a dark editor."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "命令面板（⌘K）悬浮于照片上方。可以为它设置独立主题，使其与其他面板区分，例如在深色编辑器上使用浅色命令面板。"
+          }
+        }
+      }
+    },
+    "Automatically check for updates": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatically check for updates"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动检查更新"
+          }
+        }
+      }
+    },
+    "Show what's new after updates": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show what's new after updates"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新后显示新功能"
+          }
+        }
+      }
+    },
+    "Redlamp develops your raw photos without ever touching the originals.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp develops your raw photos without ever touching the originals."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp 处理你的 RAW 照片，绝不改动原片。"
+          }
+        }
+      }
+    },
+    "Support Redlamp": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Support Redlamp"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支持 Redlamp"
+          }
+        }
+      }
+    },
+    "Acknowledgements and Trademarks": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acknowledgements and Trademarks"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "致谢与商标"
+          }
+        }
+      }
+    },
+    "Version %@ (%@)": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@ (%@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "版本 %@（%@）"
+          }
+        }
+      }
+    },
+    "Version %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "版本 %@"
+          }
+        }
+      }
+    },
+    "%@ is %@’s key.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is %@’s key."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 是“%@”的快捷键。"
+          }
+        }
+      }
+    },
+    "%@ also runs %@, as its key with ⇧ held; taking it ends that.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ also runs %@, as its key with ⇧ held; taking it ends that."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按住 ⇧ 时，%@ 还会执行“%@”；占用此快捷键将取消该功能。"
+          }
+        }
+      }
+    },
+    "%@ is the Mac’s or Redlamp’s own key for %@.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is the Mac’s or Redlamp’s own key for %@."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 是 Mac 或 Redlamp 用于“%@”的专用快捷键。"
+          }
+        }
+      }
+    },
+    "Keys from": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keys from"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷键方案"
+          }
+        }
+      }
+    },
+    "Undo 1 Change": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo 1 Change"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤销 1 项更改"
+          }
+        }
+      }
+    },
+    "Undo %@ Changes": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo %@ Changes"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撤销 %@ 项更改"
+          }
+        }
+      }
+    },
+    "Search actions or keys": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search actions or keys"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "搜索操作或快捷键"
+          }
+        }
+      }
+    },
+    "Click a key to record another in its place, and press the new one. Keys with ⌘ are the menus’; the rest work wherever you aren’t typing. A key another action has is shown with it before anything changes.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click a key to record another in its place, and press the new one. Keys with ⌘ are the menus’; the rest work wherever you aren’t typing. A key another action has is shown with it before anything changes."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点按某个快捷键，然后按下新按键即可替换。含 ⌘ 的快捷键用于菜单命令，其余快捷键在未输入文字时生效。如果快捷键已被其他操作使用，会在更改前提示。"
+          }
+        }
+      }
+    },
+    "Ask before quitting with ⌘Q": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ask before quitting with ⌘Q"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按 ⌘Q 退出前询问"
+          }
+        }
+      }
+    },
+    "Quit Redlamp in the Redlamp menu, the Dock’s Quit and logging out don’t ask": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit Redlamp in the Redlamp menu, the Dock’s Quit and logging out don’t ask"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通过 Redlamp 菜单中的“退出 Redlamp”、程序坞的“退出”或注销时，不会询问"
+          }
+        }
+      }
+    },
+    "Use %@’s keys?": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use %@’s keys?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 %@ 的快捷键？"
+          }
+        }
+      }
+    },
+    "Use %@’s Keys": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use %@’s Keys"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 %@ 的快捷键"
+          }
+        }
+      }
+    },
+    "The keys you changed go back to the preset’s.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The keys you changed go back to the preset’s."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你更改过的快捷键将恢复为预设方案。"
+          }
+        }
+      }
+    },
+    "Changed from %@’s keys": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changed from %@’s keys"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已从 %@ 的快捷键更改"
+          }
+        }
+      }
+    },
+    "Add Key": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Key"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加快捷键"
+          }
+        }
+      }
+    },
+    "Record a key in place of %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record a key in place of %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "录制快捷键以替换 %@"
+          }
+        }
+      }
+    },
+    "Record a key": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record a key"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "录制快捷键"
+          }
+        }
+      }
+    },
+    "Record a Key": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Record a Key"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "录制快捷键"
+          }
+        }
+      }
+    },
+    "Add Another Key": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Another Key"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加其他快捷键"
+          }
+        }
+      }
+    },
+    "Remove %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除 %@"
+          }
+        }
+      }
+    },
+    "Type a key": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type a key"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请按下快捷键"
+          }
+        }
+      }
+    },
+    "OK": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
+          }
+        }
+      }
+    },
+    "Take %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用 %@"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

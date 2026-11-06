@@ -5,6 +5,7 @@ import ProjectDescriptionHelpers
 /// `NSMainStoryboardFile` names a storyboard the bundle doesn't have.
 let appInfoPlist: [String: Plist.Value] = [
     "CFBundleDevelopmentRegion": "$(DEVELOPMENT_LANGUAGE)",
+    "CFBundleLocalizations": ["en", "zh-Hans"],
     "CFBundleExecutable": "$(EXECUTABLE_NAME)",
     "CFBundleIconFile": "",
     "CFBundleIdentifier": "$(PRODUCT_BUNDLE_IDENTIFIER)",
