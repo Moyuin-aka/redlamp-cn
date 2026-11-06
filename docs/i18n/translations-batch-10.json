@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "LibraryUI",
+    "key": "%@ is a word, such as %@",
+    "translation": "%@ 是一个单词，例如 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is missing before this %@",
+    "translation": "此 %@ 前缺少 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a modifier",
+    "translation": "%@ 不是修饰符"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a range: write 5..8, 5.., ..3 or -4.., counting from 1 at the start or from -1 at the end",
+    "translation": "%@ 不是有效范围：可输入 5..8、5..、..3 或 -4..；从开头以 1 开始计数，从末尾以 -1 开始计数"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a token",
+    "translation": "%@ 不是标记"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a zone: write camera, local, utc, an offset such as +05:30, or a zone such as Europe/Lisbon",
+    "translation": "%@ 不是有效时区：请填写 camera、local、utc、+05:30 这样的偏移量，或 Europe/Lisbon 这样的时区"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't part of a date: use yyyy, MM, dd, HH, mm, ss or SSS, and put text in 'quotes'",
+    "translation": "%@ 不是有效日期格式：请使用 yyyy、MM、dd、HH、mm、ss 或 SSS；文字请放在单引号中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ takes a format and a zone, as in {%@:yyyyMMdd-HHmmss:utc}",
+    "translation": "%@ 需要格式和时区，例如 {%@:yyyyMMdd-HHmmss:utc}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ takes its number of digits, as in {%@:4}",
+    "translation": "%@ 需要指定数字位数，例如 {%@:4}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ takes its text, as in %@:%@",
+    "translation": "%@ 需要文本，例如 %@:%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ takes no value",
+    "translation": "%@ 不接受值"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ takes the characters to keep, as in {%@:-4..}",
+    "translation": "%@ 需要指定要保留的字符，例如 {%@:-4..}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "; did you mean %@?",
+    "translation": "；你是否要输入 %@？"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a folder's level is 1 for its own folder, 2 for its parent, and so on",
+    "translation": "文件夹层级从自身文件夹算作 1，父文件夹为 2，依此类推"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a modifier's name",
+    "translation": "修饰符名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a quote can't be inside a value: put the whole value in quotes",
+    "translation": "未加引号的值中不能出现引号：请将整个值用引号括起来"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a second's fraction has at most 9 digits",
+    "translation": "秒的小数部分最多为 9 位"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a sequence counts in the job, folder or extension, as in {sequence:4:folder}",
+    "translation": "序号可按任务、文件夹或扩展名分别计数，例如 {sequence:4:folder}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a template holds at most %@ tokens",
+    "translation": "模板最多可包含 %@ 个标记"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a token's name",
+    "translation": "标记名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a token's name is missing between these braces",
+    "translation": "这对大括号之间缺少标记名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a { can only be in a value in quotes",
+    "translation": "{ 只能出现在引号括起的值中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "after a value in quotes comes :, | or }",
+    "translation": "引号括起的值后面必须接 :, | 或 }"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "counter needs a name, as in {counter:shoot:4}: each name keeps its own count",
+    "translation": "计数器需要名称，例如 {counter:shoot:4}；每个名称都会单独计数"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "counter takes its name and digits, as in {counter:shoot:4}",
+    "translation": "计数器需要名称和位数，例如 {counter:shoot:4}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "folder takes how many levels up the folder is, as in {folder:2} for its parent",
+    "translation": "folder 需要指定向上几级文件夹，例如 {folder:2} 表示父文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "keywords takes the text to put between them, as in {keywords:\"-\"}",
+    "translation": "keywords 需要指定关键词之间插入的文本，例如 {keywords:\"-\"}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photo's",
+    "translation": "照片的"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photos",
+    "translation": "照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photos found, of %@",
+    "translation": "已找到照片，共 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photos'",
+    "translation": "照片的"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "places",
+    "translation": "地点"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "range takes the characters to keep, as in range:-4..",
+    "translation": "range 需要指定要保留的字符，例如 range:-4.."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "rating",
+    "translation": "评级"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ratings",
+    "translation": "评级"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "raw",
+    "translation": "RAW"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "raws",
+    "translation": "RAW"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "regex takes a pattern, what to put instead and i to ignore case, as in regex:\"^IMG_\":\"\":i",
+    "translation": "regex 需要指定匹配模式、替换文本，以及用于忽略大小写的 i，例如 regex:\"^IMG_\":\"\":i"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "replace takes the text to find and the text to put instead, as in replace:IMG_:Photo-",
+    "translation": "replace 需要指定要查找的文本和替换文本，例如 replace:IMG_:Photo-"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "s",
+    "translation": "秒"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "sequence takes its digits and what it counts in, as in {sequence:4:folder}",
+    "translation": "sequence 需要指定位数和计数范围，例如 {sequence:4:folder}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "set",
+    "translation": "组"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "sets",
+    "translation": "组"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "shortened",
+    "translation": "已缩短"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "sidecar",
+    "translation": "附属文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "sidecars",
+    "translation": "附属文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "smart collection",
+    "translation": "智能收藏集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "smart collections",
+    "translation": "智能收藏集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "something went wrong",
+    "translation": "发生错误"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "text takes the name of the job's text, as in {text:shoot}",
+    "translation": "text 需要指定任务文本的名称，例如 {text:shoot}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the Mac cooling down",
+    "translation": "等待 Mac 冷却"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the digits are a number from 1 to %@, as in {sequence:4} for 0001",
+    "translation": "位数必须是 1 到 %@ 之间的数字，例如 {sequence:4} 会生成 0001"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the last value of regex is i, to ignore case",
+    "translation": "regex 的最后一个值 i 表示忽略大小写"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the library was closed",
+    "translation": "照片库已关闭"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the regular expression is missing",
+    "translation": "缺少正则表达式"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the text to replace is missing",
+    "translation": "缺少要替换的文本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "their",
+    "translation": "它们的"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "their rules ask for what Redlamp doesn't have",
+    "translation": "其规则要求的项目不在 Redlamp 中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "they are",
+    "translation": "它们原来的位置"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this ' isn't closed: end the text with '",
+    "translation": "此处的单引号未闭合：请在文本末尾补上单引号"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this quote isn't closed",
+    "translation": "此处的引号未闭合"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this regular expression isn't valid",
+    "translation": "此正则表达式无效"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this { isn't closed: end the token with }",
+    "translation": "此处的 { 未闭合：请在标记末尾补上 }"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this } doesn't close a token; write }} for a brace in the name",
+    "translation": "此处的 } 不能闭合标记；如需在名称中输入大括号，请写成 }}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "to Redlamp on this Mac",
+    "translation": "存入此 Mac 上的 Redlamp"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "trimmed",
+    "translation": "已裁剪"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "unchanged",
+    "translation": "未更改"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "version",
+    "translation": "版本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "versions",
+    "translation": "版本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "video",
+    "translation": "视频"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "videos",
+    "translation": "视频"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "{%@} takes no value",
+    "translation": "{%@} 不接受值"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” couldn't be read: %@",
+    "translation": "无法读取“%@”：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” isn't in the library any more, so nothing was moved",
+    "translation": "“%@”已不在照片库中，因此未移动任何内容"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "⌘-click adds or removes a photo, ⇧-click selects a range; ⌥⌘D keeps only this one",
+    "translation": "按住 ⌘ 点按可添加或移除照片，按住 ⇧ 点按可选择范围；按 ⌥⌘D 可仅保留此照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": " · %@ frames couldn't be read, left out",
+    "translation": " · 无法读取 %@ 帧，已排除"
+  },
+  {
+    "table": "Auxiliary",
+    "key": " · 1 frame couldn't be read, left out",
+    "translation": " · 无法读取 1 帧，已排除"
+  },
+  {
+    "table": "Auxiliary",
+    "key": " · depth confident over %.0f%%",
+    "translation": " · 深度置信度超过 %.0f%%"
+  },
+  {
+    "table": "Auxiliary",
+    "key": " · focus breathing %.1f%%",
+    "translation": " · 焦点呼吸效应 %.1f%%"
+  },
+  {
+    "table": "Auxiliary",
+    "key": " · merged in %.0f s",
+    "translation": " · %.0f 秒内完成合并"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ AI masks couldn't be updated and kept their previous result.",
+    "translation": "%@ 个 AI 蒙版无法更新，已保留先前结果。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ can't start over: %@",
+    "translation": "%@ 无法重新开始：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ changed: tones no longer as measured",
+    "translation": "%@ 已更改：色调不再符合测量值"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ couldn't be downloaded: %@",
+    "translation": "无法下载 %@：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ couldn't be read, so the merge left it out — click to leave it out of the stack",
+    "translation": "无法读取 %@，因此合并时已将其排除 — 点按可将其移出堆栈"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ footage",
+    "translation": "%@ 段素材"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ masks aren't available on this device yet.",
+    "translation": "此设备暂不支持 %@ 蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ masks need the SAM 3 evaluation model.",
+    "translation": "%@ 蒙版需要 SAM 3 评估模型。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ merge",
+    "translation": "%@ 合并"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ more",
+    "translation": "另外 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ of %@ frames",
+    "translation": "%@ / %@ 帧"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ of %@ tested",
+    "translation": "已测试 %@ / %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ replies",
+    "translation": "%@ 条回复"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ simulations read from %@",
+    "translation": "%@ 项模拟，读取自 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ strokes",
+    "translation": "%@ 笔画"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ — click to include",
+    "translation": "%@ — 点按以纳入"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ — click to leave out",
+    "translation": "%@ — 点按以排除"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@, for %@. You can read the report before you send it.",
+    "translation": "%@，用于 %@。发送前你可以查看报告。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@. You can read the report before you send it.",
+    "translation": "%@。发送前你可以查看报告。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 reply",
+    "translation": "1 条回复"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 stroke",
+    "translation": "1 笔画"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A Photo Won't Open",
+    "translation": "照片无法打开"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A portrait frame",
+    "translation": "纵向画幅"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A report on a crash or a hang is a bug",
+    "translation": "关于崩溃或无响应的报告属于错误报告"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "AI Model Downloads",
+    "translation": "AI 模型下载"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "About what I was doing just now",
+    "translation": "关于我刚才正在进行的操作"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Acknowledgements",
+    "translation": "致谢"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Acknowledgements…",
+    "translation": "致谢…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Add",
+    "translation": "添加"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Add Image…",
+    "translation": "添加图像…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Add to Favourites",
+    "translation": "添加到收藏夹"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Adds the last things you did, from the activity this report includes",
+    "translation": "添加此报告所含活动中你最近进行的操作"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Adobe Camera Profiles",
+    "translation": "Adobe 相机配置文件"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Aligning frames…",
+    "translation": "正在对齐帧…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Alignment",
+    "translation": "对齐"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "All",
+    "translation": "全部"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "And %@ more",
+    "translation": "以及另外 %@ 项"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Anything to add (optional)",
+    "translation": "补充内容（可选）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Apart from your camera's picture style, do these look like the same photos?",
+    "translation": "不考虑相机的图片风格，这些照片看起来是否相同？"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Applied to this photo",
+    "translation": "已应用于此照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Applying Recipes",
+    "translation": "正在应用配方"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Apps and services",
+    "translation": "应用和服务"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Asks redlamp.app every few hours how your reports are doing",
+    "translation": "每隔几小时向 redlamp.app 查询你的报告状态"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Attached: %@",
+    "translation": "附件：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Auto",
+    "translation": "自动"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Auto Settings",
+    "translation": "自动设置"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Auto Sync",
+    "translation": "自动同步"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Auto: detail from the sharpest frames near the depth map · Smooth: clean surfaces · Detail: hair and bristles, more halos",
+    "translation": "自动：根据深度图附近最清晰的帧提取细节 · 平滑：适合干净的表面 · 细节：适合头发和刷毛，但光晕会更多"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Back",
+    "translation": "返回"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Background",
+    "translation": "背景"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Base ISO (200 or lower)",
+    "translation": "基础 ISO（200 或更低）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Base Look",
+    "translation": "基础外观"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Base Looks Panel",
+    "translation": "基础外观面板"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Base Looks and Recipes: profiles, film stocks, LUTs, presets and the Film Looks window.",
+    "translation": "基础外观和配方：配置文件、胶片类型、LUT、预设及“胶片外观”窗口。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Before",
+    "translation": "修改前"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Before / After",
+    "translation": "修改前 / 修改后"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Before you send a report",
+    "translation": "发送报告前"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Black & White",
+    "translation": "黑白"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Black level",
+    "translation": "黑色色阶"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Bloom",
+    "translation": "泛光"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Border",
+    "translation": "边框"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Brush",
+    "translation": "画笔"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Bug",
+    "translation": "错误"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Built In",
+    "translation": "内置"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Calibrated for %@ from a target",
+    "translation": "已根据色卡校准 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Calibrated for %@ from a target, %@",
+    "translation": "已根据色卡校准 %@，%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Calibration and Process Version",
+    "translation": "校准和处理版本"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Camera Bench",
+    "translation": "相机测试台"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Camera Recipe",
+    "translation": "相机配方"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Cameras and their log formats",
+    "translation": "相机及其日志格式"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look.",
+    "translation": "标记这些槽位名称的卡片会使用你导入的 LUT。关闭槽位即可使用 Redlamp 自带的外观。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Changes on Disk",
+    "translation": "磁盘上的更改"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Check All",
+    "translation": "全选"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Check None",
+    "translation": "全不选"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Check Now",
+    "translation": "立即检查"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Check for replies and changes",
+    "translation": "检查回复和更改"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Checked by redlamp.app (a dry run; nothing kept).",
+    "translation": "由 redlamp.app 检查（试运行；不会保留任何内容）。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Choose .cube or .3dl look tables, graded HaldCLUT images, or the folder of Fujifilm's LUTs",
+    "translation": "选择 .cube 或 .3dl 外观查找表、已调色的 HaldCLUT 图像，或 Fujifilm LUT 文件夹"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Choose Photos or a Folder…",
+    "translation": "选择照片或文件夹…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Choose an answer",
+    "translation": "选择答案"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Choose an area…",
+    "translation": "选择区域…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Choose recipes, Lightroom presets, or folders of them",
+    "translation": "选择配方、Lightroom 预设或其所在文件夹"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Cinema",
+    "translation": "电影感"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clear",
+    "translation": "清除"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Click a card's star to keep it here.",
+    "translation": "点按卡片上的星标可将其保留在此处。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Click to apply %@",
+    "translation": "点按以应用 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clipped highlights (a bright sky or a lamp)",
+    "translation": "高光溢出（明亮的天空或灯具）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clipping and Sensor Clipping",
+    "translation": "图像溢出与传感器溢出"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clone",
+    "translation": "克隆"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Closed",
+    "translation": "已关闭"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Closed as a duplicate",
+    "translation": "已作为重复项关闭"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Closed as completed",
+    "translation": "已完成并关闭"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Closed as not planned",
+    "translation": "已标记为暂不计划并关闭"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Collections and Smart Collections",
+    "translation": "收藏集和智能收藏集"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color Assessment View",
+    "translation": "色彩评估视图"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color Chrome",
+    "translation": "Color Chrome"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color Grading",
+    "translation": "色彩分级"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color Mixer",
+    "translation": "颜色混合器"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color Range",
+    "translation": "颜色范围"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Colour Negative",
+    "translation": "彩色负片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Colour matrix",
+    "translation": "颜色矩阵"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Colours",
+    "translation": "颜色"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Colours Look Wrong When a Photo Opens",
+    "translation": "打开照片时颜色显示不正确"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Combining Masks",
+    "translation": "组合蒙版"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Command Palette",
+    "translation": "命令面板"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Command-Line Tool",
+    "translation": "命令行工具"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Completed",
+    "translation": "已完成"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Continue",
+    "translation": "继续"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Copy",
+    "translation": "复制"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Copy Link",
+    "translation": "复制链接"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Copy Settings",
+    "translation": "复制设置"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Copy, Paste & Sync",
+    "translation": "复制、粘贴与同步"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Copying, pasting and syncing settings between photos.",
+    "translation": "在照片之间复制、粘贴和同步设置。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Couldn't import",
+    "translation": "无法导入"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Crashes",
+    "translation": "崩溃"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Create",
+    "translation": "创建"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Creating and Exporting Recipes",
+    "translation": "创建和导出配方"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Crop & Straighten",
+    "translation": "裁剪与拉直"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Crop and Aspect Ratio",
+    "translation": "裁剪和长宽比"
+  }
+]

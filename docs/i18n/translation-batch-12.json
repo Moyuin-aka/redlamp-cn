@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Auxiliary",
+    "key": "Merging",
+    "source": "Merging"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Merging…",
+    "source": "Merging…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Metadata",
+    "source": "Metadata"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Metadata, Presets and Capture Time",
+    "source": "Metadata, Presets and Capture Time"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Method",
+    "source": "Method"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Name",
+    "source": "Name"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Name to credit (optional)",
+    "source": "Name to credit (optional)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Navigator",
+    "source": "Navigator"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Neutrals",
+    "source": "Neutrals"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "New",
+    "source": "New"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "New Recipe",
+    "source": "New Recipe"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "New in %@",
+    "source": "New in %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Next",
+    "source": "Next"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No %@ was found in this photo.",
+    "source": "No %@ was found in this photo."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No %@ were found in this photo.",
+    "source": "No %@ were found in this photo."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No JPEG in the file",
+    "source": "No JPEG in the file"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No Label",
+    "source": "No Label"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No dust found in the same place in two or more photos.",
+    "source": "No dust found in the same place in two or more photos."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No favourites yet",
+    "source": "No favourites yet"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No people were found in this photo.",
+    "source": "No people were found in this photo."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No raw files found.",
+    "source": "No raw files found."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No settings",
+    "source": "No settings"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No subscription and no cloud, and the code is open for anyone to read and improve.",
+    "source": "No subscription and no cloud, and the code is open for anyone to read and improve."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No, only this one",
+    "source": "No, only this one"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Noise Reduction",
+    "source": "Noise Reduction"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "None in this build",
+    "source": "None in this build"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not Now",
+    "source": "Not Now"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not Sure",
+    "source": "Not Sure"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not a raw photo: shown in its file's own light",
+    "source": "Not a raw photo: shown in its file's own light"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not calibrated: exposure estimated for %@",
+    "source": "Not calibrated: exposure estimated for %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not calibrated: typical exposure",
+    "source": "Not calibrated: typical exposure"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not downloaded: this photo's original is only in iCloud",
+    "source": "Not downloaded: this photo's original is only in iCloud"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not found: %@.",
+    "source": "Not found: %@."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not in Redlamp yet",
+    "source": "Not in Redlamp yet"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not planned",
+    "source": "Not planned"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not rendered",
+    "source": "Not rendered"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not reported yet",
+    "source": "Not reported yet"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not sure",
+    "source": "Not sure"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not yet checked against Lightroom: masks, spots, Upright, panel switches, Point Color",
+    "source": "Not yet checked against Lightroom: masks, spots, Upright, panel switches, Point Color"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Notes",
+    "source": "Notes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Nothing sent from this Mac yet. Reports you send appear here.",
+    "source": "Nothing sent from this Mac yet. Reports you send appear here."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Nothing was found to select there.",
+    "source": "Nothing was found to select there."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Nothing was imported",
+    "source": "Nothing was imported"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "OK",
+    "source": "OK"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Objects",
+    "source": "Objects"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Once",
+    "source": "Once"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Opacity",
+    "source": "Opacity"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Open",
+    "source": "Open"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Open a photo to see it in each film.",
+    "source": "Open a photo to see it in each film."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Open on GitHub",
+    "source": "Open on GitHub"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Opening photos: camera support, colours on open, and raw artefacts.",
+    "source": "Opening photos: camera support, colours on open, and raw artefacts."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Opens",
+    "source": "Opens"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Opens GitHub's new-issue page and copies the whole report; needs a GitHub account",
+    "source": "Opens GitHub's new-issue page and copies the whole report; needs a GitHub account"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Opens the report, to read before you send it",
+    "source": "Opens the report, to read before you send it"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Optional",
+    "source": "Optional"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Optional. Anything you remember about what led to it helps.",
+    "source": "Optional. Anything you remember about what led to it helps."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Or click a frame below to paint from it",
+    "source": "Or click a frame below to paint from it"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Orientation",
+    "source": "Orientation"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Other photos too?",
+    "source": "Other photos too?"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Output",
+    "source": "Output"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Overlay and Mask List",
+    "source": "Overlay and Mask List"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Overlays and Guides",
+    "source": "Overlays and Guides"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Page %@ of %@",
+    "source": "Page %@ of %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Paint a frame, or another method's result, over the merge",
+    "source": "Paint a frame, or another method's result, over the merge"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Paint from",
+    "source": "Paint from"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Panels and Layout",
+    "source": "Panels and Layout"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Panels, sliders, shortcuts, the command palette, themes, settings and updates.",
+    "source": "Panels, sliders, shortcuts, the command palette, themes, settings and updates."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Paste",
+    "source": "Paste"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Paste and Paste from Previous",
+    "source": "Paste and Paste from Previous"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Paths, folder names, location and serial numbers are never included.",
+    "source": "Paths, folder names, location and serial numbers are never included."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "People",
+    "source": "People"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Performance & Stability",
+    "source": "Performance & Stability"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Person and Object Picks",
+    "source": "Person and Object Picks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Phone DNGs and ProRAW",
+    "source": "Phone DNGs and ProRAW"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Photos & Cameras",
+    "source": "Photos & Cameras"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Photos are named Photo A, Photo B. Paths, folder names, location and serial numbers are never included.",
+    "source": "Photos are named Photo A, Photo B. Paths, folder names, location and serial numbers are never included."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Photos that help most",
+    "source": "Photos that help most"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Please keep it friendly and constructive. Saying what you saw, and what you expected instead, helps most.",
+    "source": "Please keep it friendly and constructive. Saying what you saw, and what you expected instead, helps most."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Point Color",
+    "source": "Point Color"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Point Color in Masks",
+    "source": "Point Color in Masks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Presence",
+    "source": "Presence"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Preview the Report…",
+    "source": "Preview the Report…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Previous and Reset",
+    "source": "Previous and Reset"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2003 or 2010 tone, kept at Redlamp’s defaults until EDT-31",
+    "source": "Process 2003 or 2010 tone, kept at Redlamp’s defaults until EDT-31"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Purple Label",
+    "source": "Purple Label"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Question",
+    "source": "Question"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Radial Gradient",
+    "source": "Radial Gradient"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Ratings, Flags, Labels and Marks",
+    "source": "Ratings, Flags, Labels and Marks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Read its licence",
+    "source": "Read its licence"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Read-Only or Conflicting Edits",
+    "source": "Read-Only or Conflicting Edits"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Reading %@ of %@ files…",
+    "source": "Reading %@ of %@ files…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Ready: %@ simulations.",
+    "source": "Ready: %@ simulations."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Recipe Cards",
+    "source": "Recipe Cards"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Recipes & Looks",
+    "source": "Recipes & Looks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Red Eye Correction",
+    "source": "Red Eye Correction"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Red Label",
+    "source": "Red Label"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp Reproduction and Calibrate from Target",
+    "source": "Redlamp Reproduction and Calibrate from Target"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp display (Rec.2020)",
+    "source": "Redlamp display (Rec.2020)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp is an alpha, and only a handful of cameras have been checked properly, so your photos are the best test it can have. Edit them the way you normally would, and tell me what breaks, what looks wrong and what you miss.",
+    "source": "Redlamp is an alpha, and only a handful of cameras have been checked properly, so your photos are the best test it can have. Edit them the way you normally would, and tell me what breaks, what looks wrong and what you miss."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp is made by one person, and every report is read by that person. Bugs get looked into, and ideas shape what comes next.",
+    "source": "Redlamp is made by one person, and every report is read by that person. Bugs get looked into, and ideas shape what comes next."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp quit unexpectedly",
+    "source": "Redlamp quit unexpectedly"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp sends it the next time it can reach redlamp.app. Until then it waits in Your Reports.",
+    "source": "Redlamp sends it the next time it can reach redlamp.app. Until then it waits in Your Reports."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp stopped responding",
+    "source": "Redlamp stopped responding"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp's has artefacts",
+    "source": "Redlamp's has artefacts"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp's log",
+    "source": "Redlamp's log"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp's rendering, left, and your camera's JPEG",
+    "source": "Redlamp's rendering, left, and your camera's JPEG"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp's source code on GitHub",
+    "source": "Redlamp's source code on GitHub"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp's tests have no sample of this camera yet. If you're willing to give one photo to the public domain, raw.pixls.us collects them, and it can join the tests.",
+    "source": "Redlamp's tests have no sample of this camera yet. If you're willing to give one photo to the public domain, raw.pixls.us collects them, and it can join the tests."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redo %@",
+    "source": "Redo %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Reference frame: the narrowest view, which sets the framing",
+    "source": "Reference frame: the narrowest view, which sets the framing"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Refine Edges and Edge Brush",
+    "source": "Refine Edges and Edge Brush"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Remove",
+    "source": "Remove"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Remove Dust",
+    "source": "Remove Dust"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Remove from Favourites",
+    "source": "Remove from Favourites"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Remove from List",
+    "source": "Remove from List"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Remove “%@”?",
+    "source": "Remove “%@”?"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Remove, Heal and Clone, person and object picks, Find, and Remove Dust.",
+    "source": "Remove, Heal and Clone, person and object picks, Find, and Remove Dust."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Removed",
+    "source": "Removed"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Removes it from this list. Nothing is sent.",
+    "source": "Removes it from this list. Nothing is sent."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Rename and Move",
+    "source": "Rename and Move"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Report This Problem…",
+    "source": "Report This Problem…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Reports are posted on GitHub, in Redlamp's public issues, where anyone can read them. You'll see everything a report holds before you send it, and nothing that names you, your files or where they are goes with it unless you add it.",
+    "source": "Reports are posted on GitHub, in Redlamp's public issues, where anyone can read them. You'll see everything a report holds before you send it, and nothing that names you, your files or where they are goes with it unless you add it."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Reports are public. Please be kind: a person reads every one.",
+    "source": "Reports are public. Please be kind: a person reads every one."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Reports sent from this Mac. Each opens on GitHub, where anyone can read it and its replies, with or without an account.",
+    "source": "Reports sent from this Mac. Each opens on GitHub, where anyone can read it and its replies, with or without an account."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Reproduction",
+    "source": "Reproduction"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Reset Contributor ID",
+    "source": "Reset Contributor ID"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Retouch",
+    "source": "Retouch"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Review Report…",
+    "source": "Review Report…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Rotate and Flip",
+    "source": "Rotate and Flip"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Save Report…",
+    "source": "Save Report…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Saved %@; sends when redlamp.app can be reached",
+    "source": "Saved %@; sends when redlamp.app can be reached"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Saved, to send later",
+    "source": "Saved, to send later"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Saves the report as a folder: report.md, its screenshots and diagnostics.json.",
+    "source": "Saves the report as a folder: report.md, its screenshots and diagnostics.json."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Saving & Files",
+    "source": "Saving & Files"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Saving edits: sidecar files, conflicts, iCloud Drive and other disks.",
+    "source": "Saving edits: sidecar files, conflicts, iCloud Drive and other disks."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Screenshots",
+    "source": "Screenshots"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Search, for example “object selector” or “export”",
+    "source": "Search, for example “object selector” or “export”"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Send Now",
+    "source": "Send Now"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Send Report",
+    "source": "Send Report"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Send Results",
+    "source": "Send Results"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Send When Online",
+    "source": "Send When Online"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sent",
+    "source": "Sent"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sent. Thank you (%@).",
+    "source": "Sent. Thank you (%@)."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Settings",
+    "source": "Settings"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Settings Redlamp doesn’t know",
+    "source": "Settings Redlamp doesn’t know"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Settings to include",
+    "source": "Settings to include"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sharpening",
+    "source": "Sharpening"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Show",
+    "source": "Show"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Show Photos in Subfolders",
+    "source": "Show Photos in Subfolders"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Show which frame is sharpest where (dark: first frame, light: last)",
+    "source": "Show which frame is sharpest where (dark: first frame, light: last)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sidecar Files",
+    "source": "Sidecar Files"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Size",
+    "source": "Size"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Size and Resizing",
+    "source": "Size and Resizing"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Skip",
+    "source": "Skip"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sky",
+    "source": "Sky"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Slide",
+    "source": "Slide"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sliders and Value Fields",
+    "source": "Sliders and Value Fields"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Slow Folders and Thumbnails",
+    "source": "Slow Folders and Thumbnails"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Slow or Laggy Editing",
+    "source": "Slow or Laggy Editing"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Smooth",
+    "source": "Smooth"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Snapshots",
+    "source": "Snapshots"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Some files couldn't be imported",
+    "source": "Some files couldn't be imported"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Something else in %@",
+    "source": "Something else in %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sometimes",
+    "source": "Sometimes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Source",
+    "source": "Source"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Speed, crashes, freezes, memory and heat.",
+    "source": "Speed, crashes, freezes, memory and heat."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Stack Detection",
+    "source": "Stack Detection"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Stack Workspace and Retouch",
+    "source": "Stack Workspace and Retouch"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Stack detection, merging and the Stack workspace.",
+    "source": "Stack detection, merging and the Stack workspace."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Stacks, Bursts and Raw and JPEG Pairs",
+    "source": "Stacks, Bursts and Raw and JPEG Pairs"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Start Editing",
+    "source": "Start Editing"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Start Over",
+    "source": "Start Over"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Steps to reproduce",
+    "source": "Steps to reproduce"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Stopped before the end.",
+    "source": "Stopped before the end."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Straighten and Angle",
+    "source": "Straighten and Angle"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Subject",
+    "source": "Subject"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Suggested from what you were doing. Change it if it's about something else.",
+    "source": "Suggested from what you were doing. Change it if it's about something else."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sync Settings",
+    "source": "Sync Settings"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Test",
+    "source": "Test"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Test Other Photos…",
+    "source": "Test Other Photos…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Test Your Camera",
+    "source": "Test Your Camera"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Testing %@ of %@ photos…",
+    "source": "Testing %@ of %@ photos…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Thank you for helping make Redlamp better.",
+    "source": "Thank you for helping make Redlamp better."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Thank you for trying it,",
+    "source": "Thank you for trying it,"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Thank you. Report #%@ is on GitHub.",
+    "source": "Thank you. Report #%@ is on GitHub."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The Base Look's Amount, as in Basic",
+    "source": "The Base Look's Amount, as in Basic"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The Develop panels, sliders and shortcuts, as in Lightroom.",
+    "source": "The Develop panels, sliders and shortcuts, as in Lightroom."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The Develop panels: white balance, tone, colour, detail, lens, transform and effects.",
+    "source": "The Develop panels: white balance, tone, colour, detail, lens, transform and effects."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The Export dialog: formats, sizes, metadata and presets, for one photo or several.",
+    "source": "The Export dialog: formats, sizes, metadata and presets, for one photo or several."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The Library module: the grid, the loupe, folders, the filmstrip, thumbnails, ratings and flags.",
+    "source": "The Library module: the grid, the loupe, folders, the filmstrip, thumbnails, ratings and flags."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The Mac and the Redlamp build",
+    "source": "The Mac and the Redlamp build"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The activity log is off in Settings › Privacy, so nothing you did goes with this report.",
+    "source": "The activity log is off in Settings › Privacy, so nothing you did goes with this report."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The bench checks how Redlamp opens your camera's raw files, and compares Redlamp's rendering of each with the JPEG your camera saved inside it. It picks up to eight photos for each camera and raw mode it finds.",
+    "source": "The bench checks how Redlamp opens your camera's raw files, and compares Redlamp's rendering of each with the JPEG your camera saved inside it. It picks up to eight photos for each camera and raw mode it finds."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The bench couldn't start: %@",
+    "source": "The bench couldn't start: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The brightness differs",
+    "source": "The brightness differs"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The calibration couldn't be forgotten: %@",
+    "source": "The calibration couldn't be forgotten: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The calibration couldn't be kept: %@",
+    "source": "The calibration couldn't be kept: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The colours differ",
+    "source": "The colours differ"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The dust found couldn't be healed.",
+    "source": "The dust found couldn't be healed."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The edge couldn't be refined: %@",
+    "source": "The edge couldn't be refined: %@"
+  }
+]

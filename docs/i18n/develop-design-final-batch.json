@@ -1,0 +1,872 @@
+[
+  {
+    "table": "Develop",
+    "key": "Show Pins (H)",
+    "source": "Show Pins (H)"
+  },
+  {
+    "table": "Develop",
+    "key": "Show Sensor Clipping (⌥J)",
+    "source": "Show Sensor Clipping (⌥J)"
+  },
+  {
+    "table": "Develop",
+    "key": "Show Spots",
+    "source": "Show Spots"
+  },
+  {
+    "table": "Develop",
+    "key": "Show in Finder",
+    "source": "Show in Finder"
+  },
+  {
+    "table": "Develop",
+    "key": "Show in Photos",
+    "source": "Show in Photos"
+  },
+  {
+    "table": "Develop",
+    "key": "Show what the selected swatch selects in colour, and the rest of the photo in grey",
+    "source": "Show what the selected swatch selects in colour, and the rest of the photo in grey"
+  },
+  {
+    "table": "Develop",
+    "key": "Side by Side",
+    "source": "Side by Side"
+  },
+  {
+    "table": "Develop",
+    "key": "Simulation",
+    "source": "Simulation"
+  },
+  {
+    "table": "Develop",
+    "key": "Size",
+    "source": "Size"
+  },
+  {
+    "table": "Develop",
+    "key": "Slide Mount",
+    "source": "Slide Mount"
+  },
+  {
+    "table": "Develop",
+    "key": "Slide Mount (Plastic)",
+    "source": "Slide Mount (Plastic)"
+  },
+  {
+    "table": "Develop",
+    "key": "Snapshots",
+    "source": "Snapshots"
+  },
+  {
+    "table": "Develop",
+    "key": "Snow",
+    "source": "Snow"
+  },
+  {
+    "table": "Develop",
+    "key": "Solo Mode",
+    "source": "Solo Mode"
+  },
+  {
+    "table": "Develop",
+    "key": "Solve the mask's edge again from the photo",
+    "source": "Solve the mask's edge again from the photo"
+  },
+  {
+    "table": "Develop",
+    "key": "Sony",
+    "source": "Sony"
+  },
+  {
+    "table": "Develop",
+    "key": "Splits",
+    "source": "Splits"
+  },
+  {
+    "table": "Develop",
+    "key": "Start Over",
+    "source": "Start Over"
+  },
+  {
+    "table": "Develop",
+    "key": "Start a new edit. The damaged file is kept in the photo's sidecar.",
+    "source": "Start a new edit. The damaged file is kept in the photo's sidecar."
+  },
+  {
+    "table": "Develop",
+    "key": "Stop downloading this photo's original: it stays on its preview",
+    "source": "Stop downloading this photo's original: it stays on its preview"
+  },
+  {
+    "table": "Develop",
+    "key": "Stop outlining what was found",
+    "source": "Stop outlining what was found"
+  },
+  {
+    "table": "Develop",
+    "key": "Straighten: draw along a horizon or vertical (or ⌘-drag in the crop)",
+    "source": "Straighten: draw along a horizon or vertical (or ⌘-drag in the crop)"
+  },
+  {
+    "table": "Develop",
+    "key": "Strong Contrast",
+    "source": "Strong Contrast"
+  },
+  {
+    "table": "Develop",
+    "key": "Style",
+    "source": "Style"
+  },
+  {
+    "table": "Develop",
+    "key": "Swap the crop between portrait and landscape (X)",
+    "source": "Swap the crop between portrait and landscape (X)"
+  },
+  {
+    "table": "Develop",
+    "key": "Teeth",
+    "source": "Teeth"
+  },
+  {
+    "table": "Develop",
+    "key": "Texture",
+    "source": "Texture"
+  },
+  {
+    "table": "Develop",
+    "key": "The canvas's shape: Even adds the same margin on every side",
+    "source": "The canvas's shape: Even adds the same margin on every side"
+  },
+  {
+    "table": "Develop",
+    "key": "The frame number, and the film's name when the Base Look is a film stock",
+    "source": "The frame number, and the film's name when the Base Look is a film stock"
+  },
+  {
+    "table": "Develop",
+    "key": "The look of the camera profile embedded in this file",
+    "source": "The look of the camera profile embedded in this file"
+  },
+  {
+    "table": "Develop",
+    "key": "The next fill",
+    "source": "The next fill"
+  },
+  {
+    "table": "Develop",
+    "key": "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them ",
+    "source": "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them "
+  },
+  {
+    "table": "Develop",
+    "key": "The previous fill",
+    "source": "The previous fill"
+  },
+  {
+    "table": "Develop",
+    "key": "Theme",
+    "source": "Theme"
+  },
+  {
+    "table": "Develop",
+    "key": "This frame covers the photo's edges; a border goes around the photo instead",
+    "source": "This frame covers the photo's edges; a border goes around the photo instead"
+  },
+  {
+    "table": "Develop",
+    "key": "This spot is filled by FLUX.2 [klein] 4B, an image model, rather than from the photo",
+    "source": "This spot is filled by FLUX.2 [klein] 4B, an image model, rather than from the photo"
+  },
+  {
+    "table": "Develop",
+    "key": "Tone",
+    "source": "Tone"
+  },
+  {
+    "table": "Develop",
+    "key": "Tone Curve",
+    "source": "Tone Curve"
+  },
+  {
+    "table": "Develop",
+    "key": "Transform",
+    "source": "Transform"
+  },
+  {
+    "table": "Develop",
+    "key": "Treatment",
+    "source": "Treatment"
+  },
+  {
+    "table": "Develop",
+    "key": "Treatment and Base Look",
+    "source": "Treatment and Base Look"
+  },
+  {
+    "table": "Develop",
+    "key": "Tungsten",
+    "source": "Tungsten"
+  },
+  {
+    "table": "Develop",
+    "key": "Uniformity",
+    "source": "Uniformity"
+  },
+  {
+    "table": "Develop",
+    "key": "Update AI Masks",
+    "source": "Update AI Masks"
+  },
+  {
+    "table": "Develop",
+    "key": "Update AI Masks, Delete All Masks",
+    "source": "Update AI Masks, Delete All Masks"
+  },
+  {
+    "table": "Develop",
+    "key": "Update Calibration",
+    "source": "Update Calibration"
+  },
+  {
+    "table": "Develop",
+    "key": "Upright",
+    "source": "Upright"
+  },
+  {
+    "table": "Develop",
+    "key": "Upright and Transform",
+    "source": "Upright and Transform"
+  },
+  {
+    "table": "Develop",
+    "key": "Use a shot exposed as the meter read, white-balanced on this patch.",
+    "source": "Use a shot exposed as the meter read, white-balanced on this patch."
+  },
+  {
+    "table": "Develop",
+    "key": "Vegetation",
+    "source": "Vegetation"
+  },
+  {
+    "table": "Develop",
+    "key": "Vertical",
+    "source": "Vertical"
+  },
+  {
+    "table": "Develop",
+    "key": "Vibrance",
+    "source": "Vibrance"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette",
+    "source": "Vignette"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette Amount",
+    "source": "Vignette Amount"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette Feather",
+    "source": "Vignette Feather"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette Highlights",
+    "source": "Vignette Highlights"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette Midpoint",
+    "source": "Vignette Midpoint"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette Roundness",
+    "source": "Vignette Roundness"
+  },
+  {
+    "table": "Develop",
+    "key": "Visualize Range",
+    "source": "Visualize Range"
+  },
+  {
+    "table": "Develop",
+    "key": "Visualize Spots",
+    "source": "Visualize Spots"
+  },
+  {
+    "table": "Develop",
+    "key": "Warm/Cool",
+    "source": "Warm/Cool"
+  },
+  {
+    "table": "Develop",
+    "key": "Water",
+    "source": "Water"
+  },
+  {
+    "table": "Develop",
+    "key": "What a drag on the photo selects with: a box around the object, or a stroke over it",
+    "source": "What a drag on the photo selects with: a box around the object, or a stroke over it"
+  },
+  {
+    "table": "Develop",
+    "key": "White",
+    "source": "White"
+  },
+  {
+    "table": "Develop",
+    "key": "White Balance",
+    "source": "White Balance"
+  },
+  {
+    "table": "Develop",
+    "key": "White Balance Selector (W): click a neutral area of the photo",
+    "source": "White Balance Selector (W): click a neutral area of the photo"
+  },
+  {
+    "table": "Develop",
+    "key": "Whites",
+    "source": "Whites"
+  },
+  {
+    "table": "Develop",
+    "key": "Yellow",
+    "source": "Yellow"
+  },
+  {
+    "table": "Develop",
+    "key": "Zoom ratio",
+    "source": "Zoom ratio"
+  },
+  {
+    "table": "Develop",
+    "key": "from the target's data sheet",
+    "source": "from the target's data sheet"
+  },
+  {
+    "table": "Develop",
+    "key": "Update AI Masks on %@ Photos",
+    "source": "Update AI Masks on %@ Photos"
+  },
+  {
+    "table": "Develop",
+    "key": "Show clipping (J)",
+    "source": "Show clipping (J)"
+  },
+  {
+    "table": "Develop",
+    "key": "Unlock the aspect (A)",
+    "source": "Unlock the aspect (A)"
+  },
+  {
+    "table": "Develop",
+    "key": "Turn %@ %@",
+    "source": "Turn %@ %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Version %@ (newer Redlamp)",
+    "source": "Version %@ (newer Redlamp)"
+  },
+  {
+    "table": "Develop",
+    "key": "Version %@ (Current)",
+    "source": "Version %@ (Current)"
+  },
+  {
+    "table": "Develop",
+    "key": "Version %@",
+    "source": "Version %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Try Again",
+    "source": "Try Again"
+  },
+  {
+    "table": "Develop",
+    "key": "This patch reads L* %@.",
+    "source": "This patch reads L* %@."
+  },
+  {
+    "table": "Develop",
+    "key": "Synchronize Settings",
+    "source": "Synchronize Settings"
+  },
+  {
+    "table": "Develop",
+    "key": "Synchronize",
+    "source": "Synchronize"
+  },
+  {
+    "table": "Develop",
+    "key": "The photos weren't %@ to %@",
+    "source": "The photos weren't %@ to %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Where is “%@” now? It was at %@.",
+    "source": "Where is “%@” now? It was at %@."
+  },
+  {
+    "table": "Develop",
+    "key": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. ",
+    "source": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. "
+  },
+  {
+    "table": "Develop",
+    "key": "off",
+    "source": "off"
+  },
+  {
+    "table": "Develop",
+    "key": "on",
+    "source": "on"
+  },
+  {
+    "table": "Develop",
+    "key": "Show the spots, their outlines and pins on the photo (H); hide them to see a fill with nothing over it",
+    "source": "Show the spots, their outlines and pins on the photo (H); hide them to see a fill with nothing over it"
+  },
+  {
+    "table": "Develop",
+    "key": "Spot adds a spot where you click; Person and Object remove the person or object you click, and Object what you drag a box around or brush over",
+    "source": "Spot adds a spot where you click; Person and Object remove the person or object you click, and Object what you drag a box around or brush over"
+  },
+  {
+    "table": "Develop",
+    "key": "What a drag on the photo picks with: a box around the object, or a stroke over it, as in an Objects mask",
+    "source": "What a drag on the photo picks with: a box around the object, or a stroke over it, as in an Objects mask"
+  },
+  {
+    "table": "Develop",
+    "key": "Show the photo's edges in white, so dust and specks stand out; Visualize below sets how much shows",
+    "source": "Show the photo's edges in white, so dust and specks stand out; Visualize below sets how much shows"
+  },
+  {
+    "table": "Develop",
+    "key": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks ",
+    "source": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks "
+  },
+  {
+    "table": "Develop",
+    "key": "Some files can't be used as camera profiles",
+    "source": "Some files can't be used as camera profiles"
+  },
+  {
+    "table": "Develop",
+    "key": "Sky masks are better with %@, ",
+    "source": "Sky masks are better with %@, "
+  },
+  {
+    "table": "Develop",
+    "key": "branches, wires and buildings cut off. Without %@, Sky is estimated from the ",
+    "source": "branches, wires and buildings cut off. Without %@, Sky is estimated from the "
+  },
+  {
+    "table": "Develop",
+    "key": "photo's colours. %@ on this Mac; your photos are never uploaded. You can ",
+    "source": "photo's colours. %@ on this Mac; your photos are never uploaded. You can "
+  },
+  {
+    "table": "Develop",
+    "key": "remove %@ in Settings › Models.",
+    "source": "remove %@ in Settings › Models."
+  },
+  {
+    "table": "Develop",
+    "key": "Show mask. Option-click to show it alone",
+    "source": "Show mask. Option-click to show it alone"
+  },
+  {
+    "table": "Develop",
+    "key": "Where it stops being full",
+    "source": "Where it stops being full"
+  },
+  {
+    "table": "Develop",
+    "key": "Two numbers, such as 21 × 9 or 1080 × 1350.",
+    "source": "Two numbers, such as 21 × 9 or 1080 × 1350."
+  },
+  {
+    "table": "Develop",
+    "key": "This photo carries no lens correction",
+    "source": "This photo carries no lens correction"
+  },
+  {
+    "table": "Develop",
+    "key": "can't be used on this photo",
+    "source": "can't be used on this photo"
+  },
+  {
+    "table": "Develop",
+    "key": "Size %@  ·  Feather %@",
+    "source": "Size %@  ·  Feather %@"
+  },
+  {
+    "table": "Develop",
+    "key": "The library hasn't read these photos yet",
+    "source": "The library hasn't read these photos yet"
+  },
+  {
+    "table": "Develop",
+    "key": "where they were, with their edits; emptying the Trash removes them for good.",
+    "source": "where they were, with their edits; emptying the Trash removes them for good."
+  },
+  {
+    "table": "Develop",
+    "key": "The library is off, so Folders lists folders itself",
+    "source": "The library is off, so Folders lists folders itself"
+  },
+  {
+    "table": "Develop",
+    "key": "The target collection (+): Photo › Add to Target Collection puts photos in it",
+    "source": "The target collection (+): Photo › Add to Target Collection puts photos in it"
+  },
+  {
+    "table": "Develop",
+    "key": "and Redlamp keeps its changes to them on this Mac",
+    "source": "and Redlamp keeps its changes to them on this Mac"
+  },
+  {
+    "table": "Develop",
+    "key": "them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with ",
+    "source": "them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with "
+  },
+  {
+    "table": "Develop",
+    "key": "Sky masks are better with %@, a %@ download: it finds the sky that branches, wires and buildings cut off. Without it, Sky is estimated from the photo's colours. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+    "source": "Sky masks are better with %@, a %@ download: it finds the sky that branches, wires and buildings cut off. Without it, Sky is estimated from the photo's colours. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models."
+  },
+  {
+    "table": "Develop",
+    "key": "Sky masks are better with %@, together a %@ download: they find the sky that branches, wires and buildings cut off. Without them, Sky is estimated from the photo's colours. They run on this Mac; your photos are never uploaded. You can remove them in Settings › Models.",
+    "source": "Sky masks are better with %@, together a %@ download: they find the sky that branches, wires and buildings cut off. Without them, Sky is estimated from the photo's colours. They run on this Mac; your photos are never uploaded. You can remove them in Settings › Models."
+  },
+  {
+    "table": "Develop",
+    "key": "The photos weren't copied to %@",
+    "source": "The photos weren't copied to %@"
+  },
+  {
+    "table": "Develop",
+    "key": "The photos weren't moved to %@",
+    "source": "The photos weren't moved to %@"
+  },
+  {
+    "table": "Develop",
+    "key": "person",
+    "source": "person"
+  },
+  {
+    "table": "Develop",
+    "key": "object",
+    "source": "object"
+  },
+  {
+    "table": "Develop",
+    "key": "X Offset",
+    "source": "X Offset"
+  },
+  {
+    "table": "Develop",
+    "key": "Width",
+    "source": "Width"
+  },
+  {
+    "table": "Develop",
+    "key": "Y Offset",
+    "source": "Y Offset"
+  },
+  {
+    "table": "Develop",
+    "key": "Warmth",
+    "source": "Warmth"
+  },
+  {
+    "table": "Develop",
+    "key": "Variation",
+    "source": "Variation"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignetting",
+    "source": "Vignetting"
+  },
+  {
+    "table": "Develop",
+    "key": "Visualize",
+    "source": "Visualize"
+  },
+  {
+    "table": "Develop",
+    "key": "Temp",
+    "source": "Temp"
+  },
+  {
+    "table": "Develop",
+    "key": "Tint",
+    "source": "Tint"
+  },
+  {
+    "table": "Develop",
+    "key": "Smoothness",
+    "source": "Smoothness"
+  },
+  {
+    "table": "Develop",
+    "key": "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, and Redlamp keeps its changes to them on this Mac",
+    "source": "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, and Redlamp keeps its changes to them on this Mac"
+  },
+  {
+    "table": "Develop",
+    "key": "%@ in the Apple Photos albums your imports follow, not those kept in Photos. Import brings them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with Copy into a Folder chosen.",
+    "source": "%@ in the Apple Photos albums your imports follow, not those kept in Photos. Import brings them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with Copy into a Folder chosen."
+  },
+  {
+    "table": "Develop",
+    "key": "A smart album of Apple Photos kept in place: its photos are those Photos puts in it",
+    "source": "A smart album of Apple Photos kept in place: its photos are those Photos puts in it"
+  },
+  {
+    "table": "Develop",
+    "key": "A folder of Apple Photos: a click shows the photos of every album kept in it",
+    "source": "A folder of Apple Photos: a click shows the photos of every album kept in it"
+  },
+  {
+    "table": "Develop",
+    "key": "From Apple Photos",
+    "source": "From Apple Photos"
+  },
+  {
+    "table": "Develop",
+    "key": "From Apple Photos, %@",
+    "source": "From Apple Photos, %@"
+  },
+  {
+    "table": "Develop",
+    "key": "%@ · Person %@",
+    "source": "%@ · Person %@"
+  },
+  {
+    "table": "Design",
+    "key": "Double-click to reset. Shift-drag for fine control. Drag or click the number.",
+    "source": "Double-click to reset. Shift-drag for fine control. Drag or click the number."
+  },
+  {
+    "table": "Design",
+    "key": "Double-click to reset. Shift-drag for fine control. ⌘-scroll to adjust. Drag or click the number.",
+    "source": "Double-click to reset. Shift-drag for fine control. ⌘-scroll to adjust. Drag or click the number."
+  },
+  {
+    "table": "Design",
+    "key": "Slide Mount",
+    "source": "Slide Mount"
+  },
+  {
+    "table": "Design",
+    "key": "Tone",
+    "source": "Tone"
+  },
+  {
+    "table": "Design",
+    "key": "Vignette Amount",
+    "source": "Vignette Amount"
+  },
+  {
+    "table": "Design",
+    "key": "Vignette Feather",
+    "source": "Vignette Feather"
+  },
+  {
+    "table": "Design",
+    "key": "Vignette Highlights",
+    "source": "Vignette Highlights"
+  },
+  {
+    "table": "Design",
+    "key": "Vignette Midpoint",
+    "source": "Vignette Midpoint"
+  },
+  {
+    "table": "Design",
+    "key": "Vignette Roundness",
+    "source": "Vignette Roundness"
+  },
+  {
+    "table": "Design",
+    "key": "Yellow",
+    "source": "Yellow"
+  },
+  {
+    "table": "Design",
+    "key": "%@ has edits",
+    "source": "%@ has edits"
+  },
+  {
+    "table": "Design",
+    "key": "Edited",
+    "source": "Edited"
+  },
+  {
+    "table": "Design",
+    "key": "Turn %@ off",
+    "source": "Turn %@ off"
+  },
+  {
+    "table": "Design",
+    "key": "Turn %@ on",
+    "source": "Turn %@ on"
+  },
+  {
+    "table": "Design",
+    "key": "Neutral",
+    "source": "Neutral"
+  },
+  {
+    "table": "Design",
+    "key": "Kanagawa",
+    "source": "Kanagawa"
+  },
+  {
+    "table": "Design",
+    "key": "Tokyo Night",
+    "source": "Tokyo Night"
+  },
+  {
+    "table": "Design",
+    "key": "Moonlight",
+    "source": "Moonlight"
+  },
+  {
+    "table": "Design",
+    "key": "Nord",
+    "source": "Nord"
+  },
+  {
+    "table": "Design",
+    "key": "Solarized",
+    "source": "Solarized"
+  },
+  {
+    "table": "Design",
+    "key": "Dracula",
+    "source": "Dracula"
+  },
+  {
+    "table": "Design",
+    "key": "Gruvbox",
+    "source": "Gruvbox"
+  },
+  {
+    "table": "Design",
+    "key": "Catppuccin",
+    "source": "Catppuccin"
+  },
+  {
+    "table": "Design",
+    "key": "Rose Pine",
+    "source": "Rose Pine"
+  },
+  {
+    "table": "Design",
+    "key": "Tone Curve",
+    "source": "Tone Curve"
+  },
+  {
+    "table": "Design",
+    "key": "Transform",
+    "source": "Transform"
+  },
+  {
+    "table": "Design",
+    "key": "Snapshots",
+    "source": "Snapshots"
+  },
+  {
+    "table": "Design",
+    "key": "X Offset",
+    "source": "X Offset"
+  },
+  {
+    "table": "Design",
+    "key": "Width",
+    "source": "Width"
+  },
+  {
+    "table": "Design",
+    "key": "Vibrance",
+    "source": "Vibrance"
+  },
+  {
+    "table": "Design",
+    "key": "Size",
+    "source": "Size"
+  },
+  {
+    "table": "Design",
+    "key": "Y Offset",
+    "source": "Y Offset"
+  },
+  {
+    "table": "Design",
+    "key": "Warmth",
+    "source": "Warmth"
+  },
+  {
+    "table": "Design",
+    "key": "Whites",
+    "source": "Whites"
+  },
+  {
+    "table": "Design",
+    "key": "Variation",
+    "source": "Variation"
+  },
+  {
+    "table": "Design",
+    "key": "Vignetting",
+    "source": "Vignetting"
+  },
+  {
+    "table": "Design",
+    "key": "Vertical",
+    "source": "Vertical"
+  },
+  {
+    "table": "Design",
+    "key": "Visualize",
+    "source": "Visualize"
+  },
+  {
+    "table": "Design",
+    "key": "Texture",
+    "source": "Texture"
+  },
+  {
+    "table": "Design",
+    "key": "Temp",
+    "source": "Temp"
+  },
+  {
+    "table": "Design",
+    "key": "Tint",
+    "source": "Tint"
+  },
+  {
+    "table": "Design",
+    "key": "Smoothness",
+    "source": "Smoothness"
+  },
+  {
+    "table": "Design",
+    "key": "Style",
+    "source": "Style"
+  }
+]

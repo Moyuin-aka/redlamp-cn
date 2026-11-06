@@ -12,6 +12,8 @@ mise run build
 mise run run
 ```
 
+本次检出还缺少 `vendor/build`、`vendor/cache`、`Tuist/.build` 和测试 RAW 夹具。以上直接生成命令要求先恢复这些构建输入；首次准备可按 README 的 Build and run 流程执行 `mise run generate`，它会构建 vendored 库、解析 Swift packages 并生成工作区。本轮未安装任何包或下载夹具。
+
 这些命令使用仓库自己的配置。不要用已安装的旧版应用验证本次改动，也不要覆盖私人照片；使用测试照片的副本。
 
 系统设置 → 通用 → 语言与地区 → 应用程序，添加本次构建的 Redlamp，选择简体中文并重新启动应用。英文回归时选择 English 后重新启动。一次性中文启动也可使用：
@@ -51,3 +53,5 @@ mise run e2e
 - 恢复后的第一批 69 个 Swift 文件通过 `swiftc -frontend -parse`；后续变更需重新检查。
 - Tuist 生成、SwiftFormat、应用构建、单元测试、e2e 和 GUI：NOT RUN，缺失工具链及不可达构建 Mac。
 - 全量 UI 覆盖：尚未完成。详见 `zh-Hans-progress.md` 和各 Worker 进度记录。
+
+文件类型的可读描述也加入 InfoPlist 资源；UTI `app.redlamp.edit` 与 `.redlamp` 扩展名保持原值。Apple 文档说明可通过 InfoPlist.strings 本地化该描述；本次仍需在实际构建中验证打包和系统显示。[Apple：声明文件类型](https://developer.apple.com/documentation/uniformtypeidentifiers/defining-file-and-data-types-for-your-app)。

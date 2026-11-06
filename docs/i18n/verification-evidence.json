@@ -1,0 +1,199 @@
+{
+  "baselineCommit": "b91611e149beef23fc1953ffaf83ba2aab4823af",
+  "sources": [
+    {
+      "source": "packages/RedlampLibrary/Sources/Naming/NamingTemplate.swift",
+      "currentSHA256": "1fdaf8651037d06d7217edbe4e9261008ded9bf8d26db8dd7d9779ce8281c1cd",
+      "baselineCommitSHA256": "153783d0df18ea0c7c8f1bfeb33724660fce706f4bf83d0ebd7e54dff3919ef9"
+    },
+    {
+      "source": "packages/RedlampLibrary/Sources/Naming/NamingTemplateParser.swift",
+      "currentSHA256": "d24e0d7f186633cb756b36e07c09af1ae41cbb100ad2f7283fd9cab8feaf8a77",
+      "baselineCommitSHA256": "5cfc788d68125495f4f037080dddd088877caf71c8cbd19299a5a5dab6dd99e1"
+    },
+    {
+      "source": "packages/RedlampLibrary/Sources/Naming/NamingDateFormat.swift",
+      "currentSHA256": "22cc9d4a82c9aa3b67acbe73e377f30e95067267a5999a6a50cc2f77a5c9ebc4",
+      "baselineCommitSHA256": "eae59dffcf3fddcc61f6455a9055bc99533904489ba08647f1a341b576d5468c"
+    },
+    {
+      "source": "packages/RedlampUI/Sources/Model/SearchMatcher.swift",
+      "currentSHA256": "9ab890bb2cfe3f1372cc4a0f785d23c3a2f5b818f97138552431eaf26421cca0",
+      "baselineCommitSHA256": "c197fb8b9c82a50fae822a08e7c38e1534e4534928f7573c576b164572104ca3"
+    },
+    {
+      "source": "packages/RedlampLibrary/Sources/Query/LibraryQuery.swift",
+      "currentSHA256": "5ab4ccd49097594525ec3fcc5055bc21616944c82400cc944236d2e22951c313",
+      "baselineCommitSHA256": "dafdd1095b71bffb7622454d6964666dc11cf369e6cf94f15fbd261c3fb4d10d"
+    },
+    {
+      "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift",
+      "currentSHA256": "60b53c1d98dc97960c457308db6b5d44497920606ebc860ba67e17b1ea8a228b",
+      "baselineCommitSHA256": "2f5ff7b4ec05de294ac9f8fb764bb3393404a63b2a7a94c52bd102a6ec9a1675"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "build/i18n/naming-probe/Calendar.swift",
+      "sha256": "90a34e187c6b03db541217c5b74c118b0fd10ff362a08b56db9a364ef2a402d5"
+    },
+    {
+      "path": "build/i18n/naming-probe/main.swift",
+      "sha256": "61452ded925e7ec6ded4fa12d6e8f28e52e43ec46909949dea1506d532a7b323"
+    },
+    {
+      "path": "build/i18n/naming-probe/current.json",
+      "sha256": "f377391e58d9973532b12490acfa26499820b246dbc7382482b36e7b57b8724f"
+    },
+    {
+      "path": "build/i18n/naming-probe/baseline-run.json",
+      "sha256": "f377391e58d9973532b12490acfa26499820b246dbc7382482b36e7b57b8724f"
+    },
+    {
+      "path": "build/i18n/search-probe/SearchMatcher.swift",
+      "sha256": "3ebcbce609745c539c8e0ef3f72a2bf79acee9a5baa64915d592d4f055ad60d8"
+    },
+    {
+      "path": "build/i18n/search-probe/main.swift",
+      "sha256": "9f7f22201489b4f6ec1261a67049520ada8aee0374f0a3f0dd63e504c1011a30"
+    },
+    {
+      "path": "build/i18n/search-probe/current.json",
+      "sha256": "04a692220757ecd159e8ddf12bca5a46a7e92c6468483e68b269ec2764900308"
+    },
+    {
+      "path": "build/i18n/search-probe/baseline-run.json",
+      "sha256": "04a692220757ecd159e8ddf12bca5a46a7e92c6468483e68b269ec2764900308"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Filmstrip/SensorDescriptionPresentation.swift",
+      "sha256": "c84414be5ec2eb6da1c87cfeb6853df30fd7653e2626df68a9430767a860c823"
+    },
+    {
+      "path": "build/i18n/sensor-probe/main.swift",
+      "sha256": "28bfc3758b5b8fa7192910cdf2732842f2e8cdeca5cfccffda2d0c4044bc7170"
+    },
+    {
+      "path": "build/i18n/naming-probe/baseline/NamingTemplate.swift",
+      "sha256": "153783d0df18ea0c7c8f1bfeb33724660fce706f4bf83d0ebd7e54dff3919ef9"
+    },
+    {
+      "path": "build/i18n/naming-probe/baseline/NamingTemplateParser.swift",
+      "sha256": "5cfc788d68125495f4f037080dddd088877caf71c8cbd19299a5a5dab6dd99e1"
+    },
+    {
+      "path": "build/i18n/naming-probe/baseline/NamingDateFormat.swift",
+      "sha256": "eae59dffcf3fddcc61f6455a9055bc99533904489ba08647f1a341b576d5468c"
+    },
+    {
+      "path": "build/i18n/query-probe/DocumentTypes.swift",
+      "sha256": "b983559874e2c68dd15a211c62adc20c8fa9a289c15f445b48a95cdd51d0c785"
+    },
+    {
+      "path": "build/i18n/query-probe/IndexRecords.swift",
+      "sha256": "387318bf1d9b3157dc4a7288e9aaab8bb9d3decd0d0c06f9a5671b129377b430"
+    },
+    {
+      "path": "build/i18n/query-probe/XMPField.swift",
+      "sha256": "cbef03cd5583c4689f493550d65b3948a7bc09762cd3d452daa8413f5b3934f6"
+    },
+    {
+      "path": "build/i18n/query-probe/main.swift",
+      "sha256": "440c3a6c3b314f721669caa6dfb04c5295a28b226b56cdb744914c684e5c6143"
+    },
+    {
+      "path": "build/i18n/query-probe/prepare.py",
+      "sha256": "02b558a44c571eadc6692ed4b97e8c9b4b8c3de89cdac53de5d8c8faa942daaf"
+    },
+    {
+      "path": "build/i18n/query-probe/current.json",
+      "sha256": "99ada4d36781be4c4eaac04441c9d1f3810636389ec7f4c3a9f0866215114df3"
+    },
+    {
+      "path": "build/i18n/query-probe/baseline-run.json",
+      "sha256": "99ada4d36781be4c4eaac04441c9d1f3810636389ec7f4c3a9f0866215114df3"
+    },
+    {
+      "path": "build/i18n/query-probe/baseline/LibraryQuery.swift",
+      "sha256": "dafdd1095b71bffb7622454d6964666dc11cf369e6cf94f15fbd261c3fb4d10d"
+    },
+    {
+      "path": "build/i18n/query-probe/baseline/LibraryQueryParser.swift",
+      "sha256": "2f5ff7b4ec05de294ac9f8fb764bb3393404a63b2a7a94c52bd102a6ec9a1675"
+    },
+    {
+      "path": "build/i18n/query-probe/baseline/LibraryQuery+Description.swift",
+      "sha256": "f35aaa769329a18556d9396fa937371ca9cb0ffb7b98102cbaa89ee948b41442"
+    },
+    {
+      "path": "packages/RedlampLibrary/Sources/Query/LibraryQuery+Description.swift",
+      "sha256": "f35aaa769329a18556d9396fa937371ca9cb0ffb7b98102cbaa89ee948b41442"
+    },
+    {
+      "path": "packages/RedlampLibrary/Sources/Grouping/PhotoOrientation.swift",
+      "sha256": "90c1952934801693debd4d69c0bd8f36d69996e010a89b978444739f6f7e3fba"
+    },
+    {
+      "path": "packages/RedlampLibrary/Sources/Index/IndexRecords.swift",
+      "sha256": "387318bf1d9b3157dc4a7288e9aaab8bb9d3decd0d0c06f9a5671b129377b430"
+    },
+    {
+      "path": "packages/RedlampDocument/Sources/Sidecar.swift",
+      "sha256": "8a1ebd2790c0b7d20af993cbc231a9157071539b7c06e2a73e42b7fd269e0fb5"
+    },
+    {
+      "path": "packages/RedlampLibrary/Sources/XMP/XMPFields.swift",
+      "sha256": "2d58b5407e80a6f64d08992a3b9ac297052d24b83b2072e46113b3988876dbb8"
+    },
+    {
+      "path": "packages/RedlampEngineAPI/Sources/SupportedFormats.swift",
+      "sha256": "b9e05a51394f54fb2e0ef6f9b074a3426a50b2a4578c971cc993a518a2a0b00c"
+    },
+    {
+      "path": "packages/RedlampEngineAPI/Sources/FocusStack.swift",
+      "sha256": "9a07809143f8832eaf067a00d29a7a7814a5744103a42b2aba3610c393dfeead"
+    },
+    {
+      "path": "packages/RedlampEngineAPI/Sources/JSONValue.swift",
+      "sha256": "98a91964996b84199f8a775d4ce285882ee2e42d4b8921b039e61c67e8bce150"
+    },
+    {
+      "path": "build/i18n/query-probe/reproduce.py",
+      "sha256": "d7045cfa45a6dab2b505a0ee75b5a2a8fe8fefcecc3d5f51df48b188f6d5299e"
+    },
+    {
+      "path": "scripts/e2e.py",
+      "sha256": "ab0d6a09e0a1649e0399cf5ac8979706a684b9ab2acf09a4bfebe4b08df4a644"
+    },
+    {
+      "path": "scripts/check-localization.py",
+      "sha256": "5bb1558349685abca6a8db7d49ac999d7e08c6812bd0d75947db969abbe2b867"
+    },
+    {
+      "path": "packages/RedlampAutomation/Sources/Scenarios/LocalizationScenarios.swift",
+      "sha256": "02ce04e55c21f20dfa45fb751cd19868521d8f6e4c737f4145b01648fb7e1b4c"
+    }
+  ],
+  "namingCases": 340,
+  "englishSearchCases": 2076,
+  "sensorCases": 15,
+  "fullXcodeTestsRun": false,
+  "queryCases": 584,
+  "queryCompilerFlags": [
+    "-swift-version",
+    "6",
+    "-warnings-as-errors",
+    "-module-cache-path",
+    "build/i18n/module-cache"
+  ],
+  "isolatedInputAdaptations": [
+    "Naming Calendar.swift contains the complete unchanged QueryCalendar enum extracted from LibraryQuery+Description.swift.",
+    "Query DocumentTypes.swift contains complete unchanged PhotoFlag, ColorLabel, LabelColor, PhotoLocation and PhotoStack declarations extracted from Sidecar.swift.",
+    "Query XMPField.swift contains the complete unchanged XMPField declaration; IndexRecords.swift is a byte-exact copy of the full original file.",
+    "Query dependency modules compile the actual SupportedFormats.swift, FocusStack.swift and JSONValue.swift. No behavioral stubs were used.",
+    "Search baseline prepends import Foundation to the unchanged pinned SearchMatcher source for standalone compilation."
+  ],
+  "finalSyntaxInputCount": 231,
+  "canonicalActivityCallCount": 104,
+  "canonicalActivityCallsChanged": 0
+}

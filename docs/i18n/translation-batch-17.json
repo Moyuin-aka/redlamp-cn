@@ -1,0 +1,422 @@
+[
+  {
+    "table": "LibraryUI",
+    "key": "The import stopped: %@",
+    "source": "The import stopped: %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo Import stopped: %@",
+    "source": "Undo Import stopped: %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each is byte for byte the same as a copy that stays, so every photo keeps one copy. Every copy, the one kept included, is read whole again just before anything moves, and a copy's sidecar and .xmp go with it.",
+    "source": "Each is byte for byte the same as a copy that stays, so every photo keeps one copy. Every copy, the one kept included, is read whole again just before anything moves, and a copy's sidecar and .xmp go with it."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each is the raw beside a JPEG or HEIC that stays, as the rule for raw and JPEG pairs is to keep the JPEG. A raw's sidecar and .xmp go with it, an .xmp the pair shares included.",
+    "source": "Each is the raw beside a JPEG or HEIC that stays, as the rule for raw and JPEG pairs is to keep the JPEG. A raw's sidecar and .xmp go with it, an .xmp the pair shares included."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each is the JPEG or HEIC beside a raw that stays, as the rule for raw and JPEG pairs is to keep the raw. Its sidecar and .xmp go with it; an .xmp the pair shares stays with the raw.",
+    "source": "Each is the JPEG or HEIC beside a raw that stays, as the rule for raw and JPEG pairs is to keep the raw. Its sidecar and .xmp go with it; an .xmp the pair shares stays with the raw."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "They can't be read, are empty, aren't images or end before their data does. Nothing is repaired, and each file's sidecar and .xmp go with it.",
+    "source": "They can't be read, are empty, aren't images or end before their data does. Nothing is repaired, and each file's sidecar and .xmp go with it."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Their files went from their folders outside Redlamp, or they're no longer in Apple Photos. Locate… finds a file again, and Remove from Library takes a photo out.",
+    "source": "Their files went from their folders outside Redlamp, or they're no longer in Apple Photos. Locate… finds a file again, and Remove from Library takes a photo out."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each gets the extension of the format it holds, as IMG_1.JPG holding HEIC becomes IMG_1.HEIC, its sidecar, .xmp and pair following.",
+    "source": "Each gets the extension of the format it holds, as IMG_1.JPG holding HEIC becomes IMG_1.HEIC, its sidecar, .xmp and pair following."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo (⌘Z) gives them their names back.",
+    "source": "Undo (⌘Z) gives them their names back."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing is deleted: Undo (⌘Z) brings them back, and so does Put Back in Recently Trashed while they're in the Trash.",
+    "source": "Nothing is deleted: Undo (⌘Z) brings them back, and so does Put Back in Recently Trashed while they're in the Trash."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading the copies whole to confirm them…",
+    "source": "Reading the copies whole to confirm them…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Checking the photos…",
+    "source": "Checking the photos…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading every copy whole again before anything moves…",
+    "source": "Reading every copy whole again before anything moves…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Checking the photos again before anything moves…",
+    "source": "Checking the photos again before anything moves…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "copy",
+    "source": "copy"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "copies",
+    "source": "copies"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "damaged file",
+    "source": "damaged file"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "damaged files",
+    "source": "damaged files"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "JPEG",
+    "source": "JPEG"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "JPEGs",
+    "source": "JPEGs"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "HEIC",
+    "source": "HEIC"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "HEICs",
+    "source": "HEICs"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "half of a raw and JPEG pair",
+    "source": "half of a raw and JPEG pair"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "halves of raw and JPEG pairs",
+    "source": "halves of raw and JPEG pairs"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "group",
+    "source": "group"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "groups",
+    "source": "groups"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the title",
+    "source": "the title"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the caption",
+    "source": "the caption"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the creator",
+    "source": "the creator"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the copyright",
+    "source": "the copyright"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the sublocation",
+    "source": "the sublocation"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the city",
+    "source": "the city"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the state or province",
+    "source": "the state or province"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the country",
+    "source": "the country"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the country code",
+    "source": "the country code"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The library hasn't read these photos yet",
+    "source": "The library hasn't read these photos yet"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The versions' sidecars can't be written now",
+    "source": "The versions' sidecars can't be written now"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename 1 photo to its format's extension?",
+    "source": "Rename 1 photo to its format's extension?"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %@ photos to their formats' extensions?",
+    "source": "Rename %@ photos to their formats' extensions?"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ %@ to the Trash?",
+    "source": "Move %@ %@ to the Trash?"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %@ Photo…",
+    "source": "Rename %@ Photo…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %@ Photos…",
+    "source": "Rename %@ Photos…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ %@ to the Trash…",
+    "source": "Move %@ %@ to the Trash…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ in %@, %@",
+    "source": "%@ in %@, %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, %@",
+    "source": "%@, %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is rated, flagged or labelled, and a proposal never acts on a photo you've decided on",
+    "source": "%@ is rated, flagged or labelled, and a proposal never acts on a photo you've decided on"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ are rated, flagged or labelled, and a proposal never acts on a photo you've decided on",
+    "source": "%@ are rated, flagged or labelled, and a proposal never acts on a photo you've decided on"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ has an edit, keywords, a title, caption, rating, flag or label the other half doesn't",
+    "source": "%@ has an edit, keywords, a title, caption, rating, flag or label the other half doesn't"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ have an edit, keywords, a title, caption, rating, flag or label the other half doesn't",
+    "source": "%@ have an edit, keywords, a title, caption, rating, flag or label the other half doesn't"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't take its format's name, as it's taken in its folder",
+    "source": "%@ can't take its format's name, as it's taken in its folder"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't take their format's name, as it's taken in their folder",
+    "source": "%@ can't take their format's name, as it's taken in their folder"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't be read for want of permission, which isn't damage",
+    "source": "%@ can't be read for want of permission, which isn't damage"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@; and %@",
+    "source": "%@; and %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ stays where it is: %@.",
+    "source": "%@ stays where it is: %@."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ stay where they are: %@.",
+    "source": "%@ stay where they are: %@."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Also rename the selected photo listed apart",
+    "source": "Also rename the selected photo listed apart"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Also rename the %@ selected photos listed apart",
+    "source": "Also rename the %@ selected photos listed apart"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Also move the selected photo listed apart",
+    "source": "Also move the selected photo listed apart"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Also move the %@ selected photos listed apart",
+    "source": "Also move the %@ selected photos listed apart"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Renaming %@ of %@…",
+    "source": "Renaming %@ of %@…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moving %@ of %@…",
+    "source": "Moving %@ of %@…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keep %@ Group of Copies Anyway",
+    "source": "Keep %@ Group of Copies Anyway"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keep %@ Groups of Copies Anyway",
+    "source": "Keep %@ Groups of Copies Anyway"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keep %@ Photo Anyway",
+    "source": "Keep %@ Photo Anyway"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keep %@ Photos Anyway",
+    "source": "Keep %@ Photos Anyway"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "List %@ Photo Again",
+    "source": "List %@ Photo Again"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "List %@ Photos Again",
+    "source": "List %@ Photos Again"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Relink the other missing photo found beside it?",
+    "source": "Relink the other missing photo found beside it?"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Relink the %@ other missing photos found beside it?",
+    "source": "Relink the %@ other missing photos found beside it?"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, missing from %@, is in %@ under its name, with the same content.",
+    "source": "%@, missing from %@, is in %@ under its name, with the same content."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ and %@ other",
+    "source": "%@ and %@ other"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ and %@ others",
+    "source": "%@ and %@ others"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, missing from %@, are in %@ under their names, with the same content.",
+    "source": "%@, missing from %@, are in %@ under their names, with the same content."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” wasn't relinked",
+    "source": "“%@” wasn't relinked"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The file chosen, “%@”, can't be it: %@.",
+    "source": "The file chosen, “%@”, can't be it: %@."
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", and %@ more",
+    "source": ", and %@ more"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing was moved: %@%@.",
+    "source": "Nothing was moved: %@%@."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing was moved: the check has nothing left to act on.",
+    "source": "Nothing was moved: the check has nothing left to act on."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "it isn't in any of the library's folders",
+    "source": "it isn't in any of the library's folders"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "it isn't the same photo: its content differs",
+    "source": "it isn't the same photo: its content differs"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the photo was never read, so it can't be matched",
+    "source": "the photo was never read, so it can't be matched"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "another missing photo was there, and is found there again",
+    "source": "another missing photo was there, and is found there again"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the photo has been found already",
+    "source": "the photo has been found already"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the photo is no longer in Apple Photos, and only Photos can give it back",
+    "source": "the photo is no longer in Apple Photos, and only Photos can give it back"
+  }
+]

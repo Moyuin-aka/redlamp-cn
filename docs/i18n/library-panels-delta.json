@@ -1,0 +1,277 @@
+{
+  "table": "LibraryUI",
+  "entries": [
+    {
+      "key": "Shift every photo by",
+      "english": "Shift every photo by"
+    },
+    {
+      "key": "Set the active photo to, shifting the others alike",
+      "english": "Set the active photo to, shifting the others alike"
+    },
+    {
+      "key": "Set the camera's time zone of every photo to",
+      "english": "Set the camera's time zone of every photo to"
+    },
+    {
+      "key": "Choose a file of code replacements: a code, a tab and its text on each line",
+      "english": "Choose a file of code replacements: a code, a tab and its text on each line"
+    },
+    {
+      "key": "Remove",
+      "english": "Remove"
+    },
+    {
+      "key": "None",
+      "english": "None"
+    },
+    {
+      "key": "Pick",
+      "english": "Pick"
+    },
+    {
+      "key": "Rejected",
+      "english": "Rejected"
+    },
+    {
+      "key": "Yes",
+      "english": "Yes"
+    },
+    {
+      "key": "No",
+      "english": "No"
+    },
+    {
+      "key": "Red",
+      "english": "Red"
+    },
+    {
+      "key": "Yellow",
+      "english": "Yellow"
+    },
+    {
+      "key": "Green",
+      "english": "Green"
+    },
+    {
+      "key": "Blue",
+      "english": "Blue"
+    },
+    {
+      "key": "Purple",
+      "english": "Purple"
+    },
+    {
+      "key": "%@ of %@",
+      "english": "%@ of %@"
+    },
+    {
+      "key": "On %@ of %@ photos",
+      "english": "On %@ of %@ photos"
+    },
+    {
+      "key": "On every photo selected",
+      "english": "On every photo selected"
+    },
+    {
+      "key": "Remove “%@”",
+      "english": "Remove “%@”"
+    },
+    {
+      "key": "synonym of %@",
+      "english": "synonym of %@"
+    },
+    {
+      "key": "Keyword Set",
+      "english": "Keyword Set"
+    },
+    {
+      "key": "No photo selected",
+      "english": "No photo selected"
+    },
+    {
+      "key": "Keywords need the folder in the library",
+      "english": "Keywords need the folder in the library"
+    },
+    {
+      "key": "On the active photo",
+      "english": "On the active photo"
+    },
+    {
+      "key": "and %@ more, in the Keyword List",
+      "english": "and %@ more, in the Keyword List"
+    },
+    {
+      "key": "On 1 of %@ selected photos",
+      "english": "On 1 of %@ selected photos"
+    },
+    {
+      "key": "On %@ selected photos",
+      "english": "On %@ selected photos"
+    },
+    {
+      "key": "Caption",
+      "english": "Caption"
+    },
+    {
+      "key": "Creator",
+      "english": "Creator"
+    },
+    {
+      "key": "Copyright",
+      "english": "Copyright"
+    },
+    {
+      "key": "Sublocation",
+      "english": "Sublocation"
+    },
+    {
+      "key": "City",
+      "english": "City"
+    },
+    {
+      "key": "State",
+      "english": "State"
+    },
+    {
+      "key": "Country",
+      "english": "Country"
+    },
+    {
+      "key": "ISO Code",
+      "english": "ISO Code"
+    },
+    {
+      "key": "Mixed",
+      "english": "Mixed"
+    },
+    {
+      "key": "Becomes: %@",
+      "english": "Becomes: %@"
+    },
+    {
+      "key": "No codes yet",
+      "english": "No codes yet"
+    },
+    {
+      "key": "%@ codes",
+      "english": "%@ codes"
+    },
+    {
+      "key": "%@; lines %@ are not valid: a code, a tab and its text, each code once.",
+      "english": "%@; lines %@ are not valid: a code, a tab and its text, each code once."
+    },
+    {
+      "key": "The active photo's file records no zone.",
+      "english": "The active photo's file records no zone."
+    },
+    {
+      "key": "The active photo's camera: %@, as its file records.",
+      "english": "The active photo's camera: %@, as its file records."
+    },
+    {
+      "key": "The active photo's camera: %@, given in Redlamp; its file records %@.",
+      "english": "The active photo's camera: %@, given in Redlamp; its file records %@."
+    },
+    {
+      "key": "The active photo's camera: %@, given in Redlamp; its file records none.",
+      "english": "The active photo's camera: %@, given in Redlamp; its file records none."
+    },
+    {
+      "key": "%@ to %@",
+      "english": "%@ to %@"
+    },
+    {
+      "key": "Export the keyword list as Lightroom Classic's keyword-list file",
+      "english": "Export the keyword list as Lightroom Classic's keyword-list file"
+    },
+    {
+      "key": "Choose a keyword-list file, as Lightroom Classic exports them",
+      "english": "Choose a keyword-list file, as Lightroom Classic exports them"
+    },
+    {
+      "key": "Reading the raw",
+      "english": "Reading the raw"
+    },
+    {
+      "key": "No sensor data: not a raw file",
+      "english": "No sensor data: not a raw file"
+    },
+    {
+      "key": "The raw couldn't be read",
+      "english": "The raw couldn't be read"
+    },
+    {
+      "key": "Clipped on the sensor",
+      "english": "Clipped on the sensor"
+    },
+    {
+      "key": "All",
+      "english": "All"
+    },
+    {
+      "key": "Clipped on the sensor: %@ of photosites; red %@, green %@, blue %@, all three %@ of the photo",
+      "english": "Clipped on the sensor: %@ of photosites; red %@, green %@, blue %@, all three %@ of the photo"
+    },
+    {
+      "key": "Clipped on the sensor: red %@, green %@, blue %@, all three %@ of the photo",
+      "english": "Clipped on the sensor: red %@, green %@, blue %@, all three %@ of the photo"
+    },
+    {
+      "key": "Preset",
+      "english": "Preset"
+    },
+    {
+      "key": "Copy Name",
+      "english": "Copy Name"
+    },
+    {
+      "key": "Capture Time",
+      "english": "Capture Time"
+    },
+    {
+      "key": "Replace",
+      "english": "Replace"
+    },
+    {
+      "key": "Append",
+      "english": "Append"
+    },
+    {
+      "key": "Prefix",
+      "english": "Prefix"
+    },
+    {
+      "key": "hours",
+      "english": "hours"
+    },
+    {
+      "key": "minutes",
+      "english": "minutes"
+    },
+    {
+      "key": "seconds",
+      "english": "seconds"
+    },
+    {
+      "key": "1 code",
+      "english": "1 code"
+    },
+    {
+      "key": "Edit…",
+      "english": "Edit…"
+    },
+    {
+      "key": "Import File…",
+      "english": "Import File…"
+    },
+    {
+      "key": "Delete Preset",
+      "english": "Delete Preset"
+    },
+    {
+      "key": "Untitled Preset",
+      "english": "Untitled Preset"
+    }
+  ]
+}

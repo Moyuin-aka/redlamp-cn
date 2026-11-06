@@ -1,0 +1,887 @@
+{
+  "table": "LibraryUI",
+  "entries": [
+    {
+      "key": "Catalog",
+      "english": "Catalog",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:26"
+      ]
+    },
+    {
+      "key": "Presets",
+      "english": "Presets",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:27"
+      ]
+    },
+    {
+      "key": "Profiles",
+      "english": "Profiles",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:28"
+      ]
+    },
+    {
+      "key": "Back to what Redlamp found of Lightroom Classic",
+      "english": "Back to what Redlamp found of Lightroom Classic",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:99"
+      ]
+    },
+    {
+      "key": "Import Again",
+      "english": "Import Again",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:273"
+      ]
+    },
+    {
+      "key": "Import Presets",
+      "english": "Import Presets",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:275"
+      ]
+    },
+    {
+      "key": "Choose",
+      "english": "Choose",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:295"
+      ]
+    },
+    {
+      "key": "Choose a Lightroom Classic catalog, or a copy of one. It's read, never changed.",
+      "english": "Choose a Lightroom Classic catalog, or a copy of one. It's read, never changed.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:296"
+      ]
+    },
+    {
+      "key": "Looking…",
+      "english": "Looking…",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:354",
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:392",
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:426"
+      ]
+    },
+    {
+      "key": "No catalog found in Lightroom Classic's preferences or in Pictures › Lightroom",
+      "english": "No catalog found in Lightroom Classic's preferences or in Pictures › Lightroom",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:354"
+      ]
+    },
+    {
+      "key": "changed %@",
+      "english": "changed %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:358"
+      ]
+    },
+    {
+      "key": "The catalog Lightroom Classic last used",
+      "english": "The catalog Lightroom Classic last used",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:360"
+      ]
+    },
+    {
+      "key": "The newest catalog in Pictures › Lightroom",
+      "english": "The newest catalog in Pictures › Lightroom",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:361"
+      ]
+    },
+    {
+      "key": "The catalog chosen",
+      "english": "The catalog chosen",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:362"
+      ]
+    },
+    {
+      "key": "%@: %@%@. It's read, never changed.",
+      "english": "%@: %@%@. It's read, never changed.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:367"
+      ]
+    },
+    {
+      "key": "photo in %@",
+      "english": "photo in %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:372"
+      ]
+    },
+    {
+      "key": "photos in %@",
+      "english": "photos in %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:372"
+      ]
+    },
+    {
+      "key": "Reading the catalog…",
+      "english": "Reading the catalog…",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:374",
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:410"
+      ]
+    },
+    {
+      "key": "Lightroom Classic has %@ open: quit Lightroom, or choose a copy of the catalog",
+      "english": "Lightroom Classic has %@ open: quit Lightroom, or choose a copy of the catalog",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:385",
+        "packages/RedlampUI/Sources/Library/Migration/LightroomCatalogError+Presentation.swift:10"
+      ]
+    },
+    {
+      "key": "Redlamp can't read Camera Raw's Settings folder",
+      "english": "Redlamp can't read Camera Raw's Settings folder",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:395"
+      ]
+    },
+    {
+      "key": "No presets in Camera Raw's Settings folder",
+      "english": "No presets in Camera Raw's Settings folder",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:397"
+      ]
+    },
+    {
+      "key": "preset in %@",
+      "english": "preset in %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:401"
+      ]
+    },
+    {
+      "key": "presets in %@",
+      "english": "presets in %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:401"
+      ]
+    },
+    {
+      "key": "Camera Raw's Settings folder",
+      "english": "Camera Raw's Settings folder",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:402"
+      ]
+    },
+    {
+      "key": "Importing the presets…",
+      "english": "Importing the presets…",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:407"
+      ]
+    },
+    {
+      "key": "%@. %@",
+      "english": "%@. %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:412",
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:441"
+      ]
+    },
+    {
+      "key": "%@.",
+      "english": "%@.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:415"
+      ]
+    },
+    {
+      "key": "%@; %@ couldn't be imported.",
+      "english": "%@; %@ couldn't be imported.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:416"
+      ]
+    },
+    {
+      "key": "No camera or lens profiles on this Mac",
+      "english": "No camera or lens profiles on this Mac",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:435"
+      ]
+    },
+    {
+      "key": "Used on this Mac only",
+      "english": "Used on this Mac only",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:440"
+      ]
+    },
+    {
+      "key": "Redlamp can't read %@",
+      "english": "Redlamp can't read %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:446",
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:504"
+      ]
+    },
+    {
+      "key": "No Adobe camera profiles on this Mac",
+      "english": "No Adobe camera profiles on this Mac",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:456"
+      ]
+    },
+    {
+      "key": "where Lightroom Classic and Camera Raw install them",
+      "english": "where Lightroom Classic and Camera Raw install them",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:459"
+      ]
+    },
+    {
+      "key": "in your Camera Raw folder",
+      "english": "in your Camera Raw folder",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:460"
+      ]
+    },
+    {
+      "key": "in the files and folders you chose",
+      "english": "in the files and folders you chose",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:461"
+      ]
+    },
+    {
+      "key": "Redlamp reads them where they are, on this Mac only, and lists each camera's in its photos' Base Look menu.",
+      "english": "Redlamp reads them where they are, on this Mac only, and lists each camera's in its photos' Base Look menu.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:464"
+      ]
+    },
+    {
+      "key": "No lens profiles on this Mac",
+      "english": "No lens profiles on this Mac",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:469"
+      ]
+    },
+    {
+      "key": "in Camera Raw's lens profiles",
+      "english": "in Camera Raw's lens profiles",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:471"
+      ]
+    },
+    {
+      "key": "in your Camera Raw lens profiles",
+      "english": "in your Camera Raw lens profiles",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:472"
+      ]
+    },
+    {
+      "key": "in your Lens Profiles folder",
+      "english": "in your Lens Profiles folder",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:473"
+      ]
+    },
+    {
+      "key": "Redlamp reads them where they are, on this Mac only. Edits from process 17 on use those in Camera Raw's folders too.",
+      "english": "Redlamp reads them where they are, on this Mac only. Edits from process 17 on use those in Camera Raw's folders too.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:477"
+      ]
+    },
+    {
+      "key": "Redlamp reads them where they are, on this Mac only.",
+      "english": "Redlamp reads them where they are, on this Mac only.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:478"
+      ]
+    },
+    {
+      "key": "%@ %@",
+      "english": "%@ %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:495",
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:498"
+      ]
+    },
+    {
+      "key": "%@: %@",
+      "english": "%@: %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:500"
+      ]
+    },
+    {
+      "key": "%@ imported from “%@”",
+      "english": "%@ imported from “%@”",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:527"
+      ]
+    },
+    {
+      "key": "the keywords and collections of “%@” imported",
+      "english": "the keywords and collections of “%@” imported",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:529"
+      ]
+    },
+    {
+      "key": "Catalog: %@, stopped before the end, %@",
+      "english": "Catalog: %@, stopped before the end, %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:532"
+      ]
+    },
+    {
+      "key": "Catalog: %@, %@",
+      "english": "Catalog: %@, %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:533"
+      ]
+    },
+    {
+      "key": "Recipes › %@",
+      "english": "Recipes › %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:537"
+      ]
+    },
+    {
+      "key": "Base Looks › %@",
+      "english": "Base Looks › %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:539"
+      ]
+    },
+    {
+      "key": "Presets: %@ imported, %@",
+      "english": "Presets: %@ imported, %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:546"
+      ]
+    },
+    {
+      "key": "Presets: %@ imported into %@, %@",
+      "english": "Presets: %@ imported into %@, %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:547"
+      ]
+    },
+    {
+      "key": "Presets: %@ imported",
+      "english": "Presets: %@ imported",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:550"
+      ]
+    },
+    {
+      "key": "Presets: %@ imported into %@",
+      "english": "Presets: %@ imported into %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:551"
+      ]
+    },
+    {
+      "key": "%@ and %@",
+      "english": "%@ and %@",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:572"
+      ]
+    },
+    {
+      "key": "Done",
+      "english": "Done",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift:608",
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportProgressView.swift:33"
+      ]
+    },
+    {
+      "key": "Choose a Lightroom Classic catalog, or a copy of one: it's read, never changed.",
+      "english": "Choose a Lightroom Classic catalog, or a copy of one: it's read, never changed.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:409"
+      ]
+    },
+    {
+      "key": "Nothing in the catalog would change the library.",
+      "english": "Nothing in the catalog would change the library.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:414"
+      ]
+    },
+    {
+      "key": "Importing changes %@ in the library, adding %@ to Folders first. Lightroom’s value replaces the library’s where Lightroom has one.",
+      "english": "Importing changes %@ in the library, adding %@ to Folders first. Lightroom’s value replaces the library’s where Lightroom has one.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:420"
+      ]
+    },
+    {
+      "key": "Importing changes %@ in the library. Lightroom’s value replaces the library’s where Lightroom has one.",
+      "english": "Importing changes %@ in the library. Lightroom’s value replaces the library’s where Lightroom has one.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:422"
+      ]
+    },
+    {
+      "key": "Adding the catalog’s folders to Folders…",
+      "english": "Adding the catalog’s folders to Folders…",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:424"
+      ]
+    },
+    {
+      "key": "Adding the catalog’s folders: %@ of %@ photos indexed…",
+      "english": "Adding the catalog’s folders: %@ of %@ photos indexed…",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:425"
+      ]
+    },
+    {
+      "key": "Importing…",
+      "english": "Importing…",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:427"
+      ]
+    },
+    {
+      "key": "Stopping after this part: %@ of %@ photos, part %lld of %lld",
+      "english": "Stopping after this part: %@ of %@ photos, part %lld of %lld",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:430"
+      ]
+    },
+    {
+      "key": "Stopping after this part: %@ of %@ photos",
+      "english": "Stopping after this part: %@ of %@ photos",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:432"
+      ]
+    },
+    {
+      "key": "Importing: %@ of %@ photos, part %lld of %lld",
+      "english": "Importing: %@ of %@ photos, part %lld of %lld",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:435"
+      ]
+    },
+    {
+      "key": "Importing: %@ of %@ photos",
+      "english": "Importing: %@ of %@ photos",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:437"
+      ]
+    },
+    {
+      "key": "Imported.",
+      "english": "Imported.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:439"
+      ]
+    },
+    {
+      "key": "Imported %@, stopped before the end; %@ couldn’t be written. Undo Import takes it back.",
+      "english": "Imported %@, stopped before the end; %@ couldn’t be written. Undo Import takes it back.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:444"
+      ]
+    },
+    {
+      "key": "Imported %@; %@ couldn’t be written. Undo Import takes it back.",
+      "english": "Imported %@; %@ couldn’t be written. Undo Import takes it back.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:445"
+      ]
+    },
+    {
+      "key": "Imported %@, stopped before the end. Undo Import takes it back.",
+      "english": "Imported %@, stopped before the end. Undo Import takes it back.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:448"
+      ]
+    },
+    {
+      "key": "Imported %@. Undo Import takes it back.",
+      "english": "Imported %@. Undo Import takes it back.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:449"
+      ]
+    },
+    {
+      "key": "Taking the import back…",
+      "english": "Taking the import back…",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:450"
+      ]
+    },
+    {
+      "key": "The import is taken back.",
+      "english": "The import is taken back.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:451"
+      ]
+    },
+    {
+      "key": "Photos a second",
+      "english": "Photos a second",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportProgressView.swift:15",
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportProgressView.swift:18"
+      ]
+    },
+    {
+      "key": "Done · now · next",
+      "english": "Done · now · next",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportProgressView.swift:31"
+      ]
+    },
+    {
+      "key": "Now",
+      "english": "Now",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportProgressView.swift:34"
+      ]
+    },
+    {
+      "key": "Next",
+      "english": "Next",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportProgressView.swift:35"
+      ]
+    },
+    {
+      "key": "Folders",
+      "english": "Folders",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportProgressView.swift:113"
+      ]
+    },
+    {
+      "key": "At a glance",
+      "english": "At a glance",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift:12"
+      ]
+    },
+    {
+      "key": "Edits",
+      "english": "Edits",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift:25",
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift:142"
+      ]
+    },
+    {
+      "key": "Root folders",
+      "english": "Root folders",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift:41"
+      ]
+    },
+    {
+      "key": "What comes across",
+      "english": "What comes across",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift:82"
+      ]
+    },
+    {
+      "key": "No ratings, labels, keywords or collections for the photos the library has.",
+      "english": "No ratings, labels, keywords or collections for the photos the library has.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift:84"
+      ]
+    },
+    {
+      "key": "Stays behind",
+      "english": "Stays behind",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift:106"
+      ]
+    },
+    {
+      "key": "Nothing: everything the catalog holds comes across.",
+      "english": "Nothing: everything the catalog holds comes across.",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift:108"
+      ]
+    },
+    {
+      "key": "And %lld more; why, for each, in Details",
+      "english": "And %lld more; why, for each, in Details",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift:120"
+      ]
+    },
+    {
+      "key": "Why, for each, in Details",
+      "english": "Why, for each, in Details",
+      "context": "Lightroom migration presentation only; retain user names, paths, counts and canonical log/storage values.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift:121"
+      ]
+    },
+    {
+      "key": "photo",
+      "english": "photo",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "photos",
+      "english": "photos",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "folder",
+      "english": "folder",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "folders",
+      "english": "folders",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "sidecar",
+      "english": "sidecar",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "sidecars",
+      "english": "sidecars",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "root folder",
+      "english": "root folder",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "root folders",
+      "english": "root folders",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "group",
+      "english": "group",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "groups",
+      "english": "groups",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "file",
+      "english": "file",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "files",
+      "english": "files",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "camera profile",
+      "english": "camera profile",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "camera profiles",
+      "english": "camera profiles",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "lens profile",
+      "english": "lens profile",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "lens profiles",
+      "english": "lens profiles",
+      "context": "Built-in counted Lightroom setup/import unit, presentation only.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift"
+      ]
+    },
+    {
+      "key": "There's no catalog at %@",
+      "english": "There's no catalog at %@",
+      "context": "Typed Lightroom catalog/import error presentation. Keep paths, filenames and underlying provider error detail verbatim.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomCatalogError+Presentation.swift:8"
+      ]
+    },
+    {
+      "key": "%@ isn't a Lightroom Classic catalog",
+      "english": "%@ isn't a Lightroom Classic catalog",
+      "context": "Typed Lightroom catalog/import error presentation. Keep paths, filenames and underlying provider error detail verbatim.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomCatalogError+Presentation.swift:12"
+      ]
+    },
+    {
+      "key": "%@ can't be read: %@",
+      "english": "%@ can't be read: %@",
+      "context": "Typed Lightroom catalog/import error presentation. Keep paths, filenames and underlying provider error detail verbatim.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomCatalogError+Presentation.swift:14"
+      ]
+    },
+    {
+      "key": "The library isn't open yet",
+      "english": "The library isn't open yet",
+      "context": "Typed Lightroom catalog/import error presentation. Keep paths, filenames and underlying provider error detail verbatim.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:118"
+      ]
+    },
+    {
+      "key": "The import stopped: %@",
+      "english": "The import stopped: %@",
+      "context": "Typed Lightroom catalog/import error presentation. Keep paths, filenames and underlying provider error detail verbatim.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift:329"
+      ]
+    }
+  ]
+}

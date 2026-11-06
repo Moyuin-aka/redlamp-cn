@@ -1,0 +1,847 @@
+[
+  {
+    "table": "BuiltIns",
+    "key": "Muted, dense color with hard tone and cool, deep blues. Measured from 5 cameras' own renderings.",
+    "translation": "浓郁低饱和的色彩、硬朗影调和冷峻深蓝。根据 5 款相机的机内渲染测量。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Natural Pop",
+    "translation": "自然鲜活"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Negative High",
+    "translation": "高反差负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Negative Standard",
+    "translation": "标准负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Neon Night",
+    "translation": "霓虹夜色"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Neon Rain",
+    "translation": "霓虹雨夜"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Night Glow",
+    "translation": "夜色光晕"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "No tone curve: every tone renders as measured, for copying artwork from a target. Anything brighter than white turns white.",
+    "translation": "不使用色调曲线：所有影调均按测量值渲染，适用于翻拍艺术品。亮度高于白点的部分会显示为白色。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Nostalgic Negative",
+    "translation": "怀旧负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Nostalgic Summer",
+    "translation": "怀旧夏日"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Open shadows and gentle grain.",
+    "translation": "阴影通透，颗粒柔和。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Open, bright Tri-X, as street photographers print it",
+    "translation": "明亮通透的 Tri-X，呈现街头摄影师的冲印效果"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Out-of-date film: faded, color-shifted and grainy.",
+    "translation": "过期胶片效果：褪色、偏色且颗粒明显。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Overexposed Portra with a warm light leak and soft glow",
+    "translation": "过曝 Portra，带有暖色漏光和柔和光晕"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Pan F Plus",
+    "translation": "Pan F Plus"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Pastel Pro 400H with a cool leak and a soft mist",
+    "translation": "粉彩感 Pro 400H，带有冷色漏光和轻柔薄雾"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Pastel, soft Pro 400H, the classic film wedding look",
+    "translation": "柔和粉彩感 Pro 400H，经典婚礼胶片效果"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Pop Eyes",
+    "translation": "眼睛提亮"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 160",
+    "translation": "Portra 160"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 160 through a diffusion filter: glowing highlights, gentle contrast",
+    "translation": "通过柔焦滤镜呈现的 Portra 160：高光发亮，反差柔和"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 400",
+    "translation": "Portra 400"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 400 · +2",
+    "translation": "Portra 400 · +2"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 800",
+    "translation": "Portra 800"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 800 rated at 1600 and pushed a stop: denser shadows, more contrast",
+    "translation": "Portra 800 按 ISO 1600 测光并增感一档：阴影更浓，反差更强"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 800 rated at 1600 and pushed a stop: denser shadows, more contrast. Built from Kodak's published datasheet.",
+    "translation": "Portra 800 按 ISO 1600 测光并增感一档：阴影更浓，反差更强。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 800 · Pushed to 1600",
+    "translation": "Portra 800 · 增感至 1600"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra Days",
+    "translation": "Portra 时光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra overexposed two stops: airy, pastel and soft",
+    "translation": "过曝两档的 Portra：通透、粉彩、柔和"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra overexposed two stops: airy, pastel and soft. Built from Kodak's published datasheet.",
+    "translation": "过曝两档的 Portra：通透、粉彩、柔和。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra's finer-grained, gentler sister",
+    "translation": "Portra 系列中颗粒更细、效果更柔和的一款"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra's finer-grained, gentler sister. Built from Kodak's published datasheet.",
+    "translation": "Portra 系列中颗粒更细、效果更柔和的一款。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portrait negative warmth with golden highlights.",
+    "translation": "人像负片的温暖色调和金色高光。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portrait negative with a little extra contrast.",
+    "translation": "略微提高反差的人像负片。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Print 8×10",
+    "translation": "8×10 相纸边框"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Pro 400H",
+    "translation": "Pro 400H"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Projected Kodachrome, with a few specks of dust",
+    "translation": "投影般的 Kodachrome 效果，带有少许灰尘斑点"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Provia 100F",
+    "translation": "Provia 100F"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Provia 100F · Cross-Processed",
+    "translation": "Provia 100F · 交叉冲洗"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Provia developed as a negative: contrasty, with cool shadows",
+    "translation": "按负片方式显影的 Provia：反差强，阴影偏冷"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Provia developed as a negative: contrasty, with cool shadows. Built from Fujifilm's published datasheet.",
+    "translation": "按负片方式显影的 Provia：反差强，阴影偏冷。根据 Fujifilm 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Punchy",
+    "translation": "鲜明"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Punchy transparency film with fine grain.",
+    "translation": "色彩鲜明、颗粒细腻的反转片效果。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Punchy, warm everyday colour negative",
+    "translation": "色彩鲜明、暖调的日常彩色负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Punchy, warm everyday colour negative. Built from Kodak's published datasheet.",
+    "translation": "色彩鲜明、暖调的日常彩色负片。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Red Filter Drama",
+    "translation": "红色滤镜戏剧感"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Color",
+    "translation": "Redlamp 色彩"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Landscape",
+    "translation": "Redlamp 风景"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Monochrome",
+    "translation": "Redlamp 单色"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Neutral",
+    "translation": "Redlamp 中性"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Portrait",
+    "translation": "Redlamp 人像"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Reproduction",
+    "translation": "Redlamp 翻拍"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Vivid",
+    "translation": "Redlamp 鲜艳"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp's default rendering: natural contrast and color.",
+    "translation": "Redlamp 默认渲染：自然的反差和色彩。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Reduce Haze",
+    "translation": "去朦胧"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Richer greens and blues with a little extra contrast.",
+    "translation": "增强绿色和蓝色，并略微提高反差。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated Slide",
+    "translation": "高饱和反转片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated slide color with the highlights held.",
+    "translation": "高饱和反转片色彩，同时保留高光。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated, contrasty slide film",
+    "translation": "高饱和、高反差的反转片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated, contrasty slide film with deep blues and greens.",
+    "translation": "高饱和、高反差的反转片色彩，蓝色和绿色更深沉。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated, contrasty slide film with deep blues and greens. Measured from 10 cameras' own renderings.",
+    "translation": "高饱和、高反差的反转片色彩，蓝色和绿色更深沉。根据 10 款相机的机内渲染测量。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated, contrasty slide film with deep blues and greens. Measured from 12 cameras' own renderings.",
+    "translation": "高饱和、高反差的反转片色彩，蓝色和绿色更深沉。根据 12 款相机的机内渲染测量。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated, contrasty slide film. Built from Fujifilm's published datasheet.",
+    "translation": "高饱和、高反差的反转片。根据 Fujifilm 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Selenium",
+    "translation": "硒调"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Sepia",
+    "translation": "棕褐色"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Sepia Print",
+    "translation": "棕褐色相纸效果"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Silver Screen",
+    "translation": "银幕色调"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Silvery, contrasty midday light with highlight headroom.",
+    "translation": "银色调、高反差的正午光线，并保留高光余量。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide Mount",
+    "translation": "幻灯片框"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide Show",
+    "translation": "幻灯片回忆"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film in C-41 · ISO 100",
+    "translation": "C-41 工艺反转片 · ISO 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film in C-41 · ISO 50",
+    "translation": "C-41 工艺反转片 · ISO 50"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film in negative chemistry: shifted greens and yellow highlights.",
+    "translation": "使用负片显影液冲洗的反转片：绿色偏移，高光偏黄。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film · ISO 100",
+    "translation": "反转片 · ISO 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film · ISO 50",
+    "translation": "反转片 · ISO 50"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film · ISO 64 (discontinued)",
+    "translation": "反转片 · ISO 64（已停产）"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slow, ultra-fine black and white with rich contrast",
+    "translation": "低速、极细颗粒、高反差的黑白胶片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slow, ultra-fine black and white with rich contrast. Built from Ilford's published datasheet.",
+    "translation": "低速、极细颗粒、高反差的黑白胶片。根据 Ilford 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Smooth Skin",
+    "translation": "平滑肤色"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Snapshot Negative",
+    "translation": "快照负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Snapshot negative: hard shadows, cyan-green cast, magenta reds.",
+    "translation": "快照负片效果：阴影硬朗、青绿色偏色，红色偏洋红。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft Matte",
+    "translation": "柔和哑光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft Silver",
+    "translation": "柔和银调"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft Skin",
+    "translation": "柔和肤色"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft Slide",
+    "translation": "柔和反转片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft negative film with a touch of grain and fade.",
+    "translation": "柔和负片效果，带有少许颗粒和褪色感。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft portrait negative, low contrast and natural skin.",
+    "translation": "柔和人像负片，低反差，肤色自然。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft slide film: gentle contrast and flattering skin.",
+    "translation": "柔和反转片：反差柔和，肤色讨喜。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft slide film: gentle contrast and flattering skin. Measured from 3 cameras' own renderings.",
+    "translation": "柔和反转片：反差柔和，肤色讨喜。根据 3 款相机的机内渲染测量。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft, cool and airy, for fog and haze.",
+    "translation": "柔和、偏冷、通透，适合雾景。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Softer contrast and gentle, even skin tones.",
+    "translation": "反差更柔和，肤色均匀自然。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Softer, grainier black and white, scanned",
+    "translation": "柔和、颗粒更明显的黑白扫描效果"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Softer, grainier black and white, scanned. Built from Ilford's published datasheet.",
+    "translation": "柔和、颗粒更明显的黑白扫描效果。根据 Ilford 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Standard",
+    "translation": "标准"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Story 9:16",
+    "translation": "快拍 9:16"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Studio Clean",
+    "translation": "干净棚拍"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Summer '98",
+    "translation": "98 年夏日"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Sunny Gold 200 with soft contrast and more grain",
+    "translation": "明亮的 Gold 200，反差柔和，颗粒更多"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Superia 400",
+    "translation": "Superia 400"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Superia Snapshots",
+    "translation": "Superia 快照"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "T-Max 100",
+    "translation": "T-Max 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "T-Max 400",
+    "translation": "T-Max 400"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Teal shadows and warm light, a cinematic city.",
+    "translation": "青绿色阴影与暖光，营造电影感城市氛围。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The 120 frame with its narrow rebate and edge print",
+    "translation": "120 胶片画幅，带有窄片基边和片边字样"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The 35 mm frame with its rebate, sprocket holes and edge print",
+    "translation": "35 mm 胶片画幅，带有片基边、齿孔和片边字样"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The finest-grained cinema negative, printed on 2383",
+    "translation": "颗粒最细腻的电影负片，印制在 2383 拷贝胶片上"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The finest-grained cinema negative, printed on 2383. Built from Kodak's published datasheet.",
+    "translation": "颗粒最细腻的电影负片，印制在 2383 拷贝胶片上。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The legendary K-14 slide: warm reds, deep blues, dense shadows",
+    "translation": "传奇 K-14 反转片：红色温暖、蓝色深沉、阴影浓重"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The legendary K-14 slide: warm reds, deep blues, dense shadows. Built from Kodak's published datasheet.",
+    "translation": "传奇 K-14 反转片：红色温暖、蓝色深沉、阴影浓重。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The rough black edge of a filed-out negative carrier, on white paper",
+    "translation": "白纸上的锉边黑框，模拟锉开的底片夹效果"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Thin Black",
+    "translation": "细黑边框"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Thin White",
+    "translation": "细白边框"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X 400",
+    "translation": "Tri-X 400"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X 400 · Pushed to 1600",
+    "translation": "Tri-X 400 · 增感至 1600"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X Street",
+    "translation": "Tri-X 街拍"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper at grade 1: gentle and open",
+    "translation": "用 Multigrade 相纸以 1 号反差印制的 Tri-X：效果柔和、通透"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper at grade 1: gentle and open. Built from Kodak · Ilford's published datasheet.",
+    "translation": "用 Multigrade 相纸以 1 号反差印制的 Tri-X：效果柔和、通透。根据 Kodak 和 Ilford 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper at grade 4: deep blacks, bright whites",
+    "translation": "用 Multigrade 相纸以 4 号反差印制的 Tri-X：黑位深沉，白位明亮"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper at grade 4: deep blacks, bright whites. Built from Kodak · Ilford's published datasheet.",
+    "translation": "用 Multigrade 相纸以 4 号反差印制的 Tri-X：黑位深沉，白位明亮。根据 Kodak 和 Ilford 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper, grade 2",
+    "translation": "用 Multigrade 相纸以 2 号反差印制的 Tri-X"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper, grade 2. Built from Kodak · Ilford's published datasheet.",
+    "translation": "用 Multigrade 相纸以 2 号反差印制的 Tri-X。根据 Kodak 和 Ilford 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X rated at 1600 and push-processed: gritty and hard",
+    "translation": "Tri-X 按 ISO 1600 测光并增感冲洗：粗粝、硬朗"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X rated at 1600 and push-processed: gritty and hard. Built from Kodak's published datasheet.",
+    "translation": "Tri-X 按 ISO 1600 测光并增感冲洗：粗粝、硬朗。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X · Darkroom Print",
+    "translation": "Tri-X · 暗房相纸"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X · Hard Print",
+    "translation": "Tri-X · 高反差相纸"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X · Soft Print",
+    "translation": "Tri-X · 柔和相纸"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tungsten City",
+    "translation": "钨丝灯城市"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tungsten cinema negative without anti-halation: red glow around lights",
+    "translation": "无防光晕层的钨丝灯电影负片：灯光周围泛红光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tungsten cinema negative without anti-halation: red glow around lights. Built from CineStill's published datasheet.",
+    "translation": "无防光晕层的钨丝灯电影负片：灯光周围泛红光。根据 CineStill 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tungsten colour negative · ISO 800",
+    "translation": "钨丝灯彩色负片 · ISO 800"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "UltraMax 400",
+    "translation": "UltraMax 400"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Urban Teal",
+    "translation": "都市青调"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia 100",
+    "translation": "Velvia 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia 50",
+    "translation": "Velvia 50"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia 50 · Cross-Processed",
+    "translation": "Velvia 50 · 交叉冲洗"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia Landscapes",
+    "translation": "Velvia 风光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia as landscape photographers scan it: open shadows, rich colour",
+    "translation": "风光摄影师扫描出的 Velvia 效果：阴影通透，色彩浓郁"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia developed as a negative: punchy, with wild colour shifts",
+    "translation": "按负片方式显影的 Velvia：色彩鲜明，偏色大胆"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia developed as a negative: punchy, with wild colour shifts. Built from Fujifilm's published datasheet.",
+    "translation": "按负片方式显影的 Velvia：色彩鲜明，偏色大胆。根据 Fujifilm 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia's faster, slightly gentler sibling",
+    "translation": "Velvia 系列中感光度更高、效果稍柔和的一款"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia's faster, slightly gentler sibling. Built from Fujifilm's published datasheet.",
+    "translation": "Velvia 系列中感光度更高、效果稍柔和的一款。根据 Fujifilm 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vision3 250D · 2383",
+    "translation": "Vision3 250D · 2383"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vision3 500T · 2383",
+    "translation": "Vision3 500T · 2383"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vision3 500T · 2383 Bleach Bypass",
+    "translation": "Vision3 500T · 2383 漂白旁路"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vision3 50D · 2383",
+    "translation": "Vision3 50D · 2383"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vivid Landscape",
+    "translation": "鲜艳风光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vivid Slide",
+    "translation": "鲜艳反转片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm",
+    "translation": "暖色"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm Negative",
+    "translation": "暖调负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm Portrait",
+    "translation": "暖调人像"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm brown-toned monochrome.",
+    "translation": "棕褐色调的暖调单色效果。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm brown-toned print with soft highlights.",
+    "translation": "暖棕色调的相纸照片，高光柔和。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm consumer colour negative with a little more grain",
+    "translation": "颗粒略多的暖调消费级彩色负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm consumer colour negative with a little more grain. Built from Kodak's published datasheet.",
+    "translation": "颗粒略多的暖调消费级彩色负片。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm consumer film and a light leak",
+    "translation": "暖调消费级胶片效果，带有漏光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm light and glowing highlights.",
+    "translation": "暖光与明亮高光。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm oranges and golden yellows for fall color.",
+    "translation": "暖橙色和金黄色，适合表现秋色。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm portrait negative with golden skin and soft highlights.",
+    "translation": "暖调人像负片，肤色金黄，高光柔和。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm street light over teal shadows.",
+    "translation": "暖色街灯映照在青绿色阴影上。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm, amber-tinted highlights and softly faded color.",
+    "translation": "暖琥珀色高光，色彩柔和褪淡。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm, gentle colour negative, as a Frontier scan renders it",
+    "translation": "Frontier 扫描效果般的温暖柔和彩色负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm, gentle colour negative, as a Frontier scan renders it. Built from Kodak's published datasheet.",
+    "translation": "Frontier 扫描效果般的温暖柔和彩色负片。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm, soft daylight color like an old print.",
+    "translation": "宛如旧照片的暖调柔和日光色彩。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm, vivid Ektar with open shadows",
+    "translation": "暖调鲜艳的 Ektar，阴影通透"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Washed-out prints with split-toned shadows and highlights.",
+    "translation": "褪色相纸效果，阴影和高光分别着色。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Wedding Day",
+    "translation": "婚礼日"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "White 3:4",
+    "translation": "白色 3:4"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "White 4:5",
+    "translation": "白色 4:5"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "White Square",
+    "translation": "白色正方形"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Whiten Teeth",
+    "translation": "牙齿美白"
+  }
+]

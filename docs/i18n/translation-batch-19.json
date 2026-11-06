@@ -1,0 +1,146 @@
+[
+  {
+    "table": "Develop",
+    "key": "Remove %@",
+    "source": "Remove %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "%@ Curve",
+    "source": "%@ Curve",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Scroll",
+    "source": "Scroll",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Space",
+    "source": "Space",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Drag",
+    "source": "Drag",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Quit Redlamp",
+    "source": "Quit Redlamp",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Hide Redlamp",
+    "source": "Hide Redlamp",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Hide Others",
+    "source": "Hide Others",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Settings",
+    "source": "Settings",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Minimize",
+    "source": "Minimize",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Close",
+    "source": "Close",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Cut",
+    "source": "Cut",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Copy",
+    "source": "Copy",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Paste",
+    "source": "Paste",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Select All",
+    "source": "Select All",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Enter Full Screen",
+    "source": "Enter Full Screen",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Toggle Sidebar",
+    "source": "Toggle Sidebar",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "the next window",
+    "source": "the next window",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Help",
+    "source": "Help",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "a screenshot",
+    "source": "a screenshot",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Spotlight",
+    "source": "Spotlight",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "the input source",
+    "source": "the input source",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "the app switcher",
+    "source": "the app switcher",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Mission Control",
+    "source": "Mission Control",
+    "context": []
+  }
+]

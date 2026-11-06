@@ -1,0 +1,1202 @@
+[
+  {
+    "table": "LibraryUI",
+    "key": "Reading the raw",
+    "source": "Reading the raw",
+    "translation": "正在读取 RAW 文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No sensor data: not a raw file",
+    "source": "No sensor data: not a raw file",
+    "translation": "没有传感器数据：文件不是 RAW"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The raw couldn't be read",
+    "source": "The raw couldn't be read",
+    "translation": "无法读取 RAW 文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Clipped on the sensor: %@ of photosites; red %@, green %@, blue %@, all three %@ of the photo",
+    "source": "Clipped on the sensor: %@ of photosites; red %@, green %@, blue %@, all three %@ of the photo",
+    "translation": "传感器溢出：%@ 的感光点；红色 %@，绿色 %@，蓝色 %@；照片中三通道均溢出的像素占 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Clipped on the sensor: red %@, green %@, blue %@, all three %@ of the photo",
+    "source": "Clipped on the sensor: red %@, green %@, blue %@, all three %@ of the photo",
+    "translation": "传感器溢出：红色 %@，绿色 %@，蓝色 %@；照片中三通道均溢出的像素占 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Clipped on the sensor",
+    "source": "Clipped on the sensor",
+    "translation": "传感器溢出"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Pick",
+    "source": "Pick",
+    "translation": "留用"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Yes",
+    "source": "Yes",
+    "translation": "是"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No",
+    "source": "No",
+    "translation": "否"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On %@ of %@ photos",
+    "source": "On %@ of %@ photos",
+    "translation": "出现在 %@ / %@ 张照片中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On every photo selected",
+    "source": "On every photo selected",
+    "translation": "出现在所有所选照片中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove “%@”",
+    "source": "Remove “%@”",
+    "translation": "移除“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "synonym of %@",
+    "source": "synonym of %@",
+    "translation": "%@ 的同义词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keyword Set",
+    "source": "Keyword Set",
+    "translation": "关键词集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "and %@ more, in the Keyword List",
+    "source": "and %@ more, in the Keyword List",
+    "translation": "以及另外 %@ 项，详见关键词列表"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photo selected",
+    "source": "No photo selected",
+    "translation": "未选择照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keywords need the folder in the library",
+    "source": "Keywords need the folder in the library",
+    "translation": "关键词需要照片库中的文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On 1 of %@ selected photos",
+    "source": "On 1 of %@ selected photos",
+    "translation": "出现在所选的 %@ 张照片中的 1 张"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On the active photo",
+    "source": "On the active photo",
+    "translation": "出现在当前照片中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On %@ selected photos",
+    "source": "On %@ selected photos",
+    "translation": "出现在 %@ 张所选照片中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Preset",
+    "source": "Preset",
+    "translation": "预设"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy Name",
+    "source": "Copy Name",
+    "translation": "副本名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "State",
+    "source": "State",
+    "translation": "州/省"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ISO Code",
+    "source": "ISO Code",
+    "translation": "ISO 国家代码"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Mixed",
+    "source": "Mixed",
+    "translation": "不一致"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ to %@",
+    "source": "%@ to %@",
+    "translation": "%@ 至 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shift every photo by",
+    "source": "Shift every photo by",
+    "translation": "将每张照片偏移"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set the active photo to, shifting the others alike",
+    "source": "Set the active photo to, shifting the others alike",
+    "translation": "设置当前照片的时间，并将其他照片作相同偏移"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set the camera's time zone of every photo to",
+    "source": "Set the camera's time zone of every photo to",
+    "translation": "将每张照片的相机时区设为"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Becomes: %@",
+    "source": "Becomes: %@",
+    "translation": "替换为：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No codes yet",
+    "source": "No codes yet",
+    "translation": "尚无代码替换"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "1 code",
+    "source": "1 code",
+    "translation": "1 条代码替换"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ codes",
+    "source": "%@ codes",
+    "translation": "%@ 条代码替换"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@; lines %@ are not valid: a code, a tab and its text, each code once.",
+    "source": "%@; lines %@ are not valid: a code, a tab and its text, each code once.",
+    "translation": "%@；以下行 %@ 无效：每行必须包含一条代码、一个制表符和对应文本，且代码不能重复。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a file of code replacements: a code, a tab and its text on each line",
+    "source": "Choose a file of code replacements: a code, a tab and its text on each line",
+    "translation": "选择代码替换文件：每行包含一条代码、一个制表符和对应文本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The active photo's file records no zone.",
+    "source": "The active photo's file records no zone.",
+    "translation": "当前照片的文件没有记录时区。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The active photo's camera: %@, as its file records.",
+    "source": "The active photo's camera: %@, as its file records.",
+    "translation": "当前照片的相机：%@（由文件记录）。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The active photo's camera: %@, given in Redlamp; its file records %@.",
+    "source": "The active photo's camera: %@, given in Redlamp; its file records %@.",
+    "translation": "当前照片的相机：%@（Redlamp 中设置）；文件记录为 %@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The active photo's camera: %@, given in Redlamp; its file records none.",
+    "source": "The active photo's camera: %@, given in Redlamp; its file records none.",
+    "translation": "当前照片的相机：%@（Redlamp 中设置）；文件没有记录相机信息。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Replace",
+    "source": "Replace",
+    "translation": "替换"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Append",
+    "source": "Append",
+    "translation": "追加"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Prefix",
+    "source": "Prefix",
+    "translation": "前缀"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Export the keyword list as Lightroom Classic's keyword-list file",
+    "source": "Export the keyword list as Lightroom Classic's keyword-list file",
+    "translation": "将关键词列表导出为 Lightroom Classic 关键词列表文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a keyword-list file, as Lightroom Classic exports them",
+    "source": "Choose a keyword-list file, as Lightroom Classic exports them",
+    "translation": "选择 Lightroom Classic 导出的关键词列表文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %@",
+    "source": "Rename %@",
+    "translation": "重命名 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw and JPEG pairs, sidecars and other apps' .xmp keep their names together. Each photo's name before Redlamp first renamed it stays in its sidecar, for {original}.",
+    "source": "Raw and JPEG pairs, sidecars and other apps' .xmp keep their names together. Each photo's name before Redlamp first renamed it stays in its sidecar, for {original}.",
+    "translation": "RAW 与 JPEG 配对、附属文件和其他应用的 .xmp 会保持名称一致。Redlamp 首次重命名前的照片名称会保存在其附属文件中，供 {original} 使用。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Extensions As They Are",
+    "source": "Extensions As They Are",
+    "translation": "保留原扩展名"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Extensions in Small Letters",
+    "source": "Extensions in Small Letters",
+    "translation": "扩展名改为小写"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Extensions in Capitals",
+    "source": "Extensions in Capitals",
+    "translation": "扩展名改为大写"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Template",
+    "source": "Template",
+    "translation": "模板"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Start Numbers At",
+    "source": "Start Numbers At",
+    "translation": "编号起始值"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Extensions",
+    "source": "Extensions",
+    "translation": "扩展名"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Name Now",
+    "source": "Name Now",
+    "translation": "当前名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New Name",
+    "source": "New Name",
+    "translation": "新名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Notes",
+    "source": "Notes",
+    "translation": "备注"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New Names",
+    "source": "New Names",
+    "translation": "新名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopping after the photo in hand…",
+    "source": "Stopping after the photo in hand…",
+    "translation": "当前照片处理完成后停止…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Renaming: %@ of %@ steps",
+    "source": "Renaming: %@ of %@ steps",
+    "translation": "正在重命名：%@ / %@ 步"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Renaming…",
+    "source": "Renaming…",
+    "translation": "正在重命名…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ Name",
+    "source": "%@ Name",
+    "translation": "%@ 名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A raw's JPEG, and photos that aren't raws, stay where they are.",
+    "source": "A raw's JPEG, and photos that aren't raws, stay where they are.",
+    "translation": "RAW 文件对应的 JPEG，以及非 RAW 照片，都会保留在原位置。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Destination",
+    "source": "Destination",
+    "translation": "目标位置"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Names",
+    "source": "Names",
+    "translation": "名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Example",
+    "source": "Example",
+    "translation": "示例"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Backup",
+    "source": "Backup",
+    "translation": "备份"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Files",
+    "source": "Files",
+    "translation": "文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Metadata Preset",
+    "source": "Metadata Preset",
+    "translation": "元数据预设"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Card",
+    "source": "Card",
+    "translation": "存储卡"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets are made in Library's Metadata panel.",
+    "source": "Presets are made in Library's Metadata panel.",
+    "translation": "预设在“图库”的“元数据”面板中创建。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Only the keywords above are added.",
+    "source": "Only the keywords above are added.",
+    "translation": "仅添加上方的关键词。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ (Append)",
+    "source": "%@ (Append)",
+    "translation": "%@（追加）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ (Prefix)",
+    "source": "%@ (Prefix)",
+    "translation": "%@（前缀）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Fills in nothing.",
+    "source": "Fills in nothing.",
+    "translation": "不会填入任何内容。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Fills in %@.",
+    "source": "Fills in %@.",
+    "translation": "填入 %@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Give it a name.",
+    "source": "Give it a name.",
+    "translation": "请为其命名。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” is in the collection list already.",
+    "source": "“%@” is in the collection list already.",
+    "translation": "“%@”已在收藏集列表中。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove This Rule",
+    "source": "Remove This Rule",
+    "translation": "移除此规则"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add a Rule After This One",
+    "source": "Add a Rule After This One",
+    "translation": "在此规则后添加规则"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add a rule.",
+    "source": "Add a rule.",
+    "translation": "添加规则。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photos match these rules",
+    "source": "No photos match these rules",
+    "translation": "没有照片符合这些规则"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "1 photo matches these rules",
+    "source": "1 photo matches these rules",
+    "translation": "1 张照片符合这些规则"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos match these rules",
+    "source": "%@ photos match these rules",
+    "translation": "%@ 张照片符合这些规则"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Top Level",
+    "source": "Top Level",
+    "translation": "顶层"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "all",
+    "source": "all",
+    "translation": "全部"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "any",
+    "source": "any",
+    "translation": "任意"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Camera's Names",
+    "source": "Camera's Names",
+    "translation": "相机名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Red",
+    "source": "Red",
+    "translation": "红色"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Yellow",
+    "source": "Yellow",
+    "translation": "黄色"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Green",
+    "source": "Green",
+    "translation": "绿色"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Blue",
+    "source": "Blue",
+    "translation": "蓝色"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Purple",
+    "source": "Purple",
+    "translation": "紫色"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "hours",
+    "source": "hours",
+    "translation": "小时"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "minutes",
+    "source": "minutes",
+    "translation": "分钟"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "seconds",
+    "source": "seconds",
+    "translation": "秒"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Bitmap",
+    "source": "Bitmap",
+    "translation": "位图"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Focus stack",
+    "source": "Focus stack",
+    "translation": "景深堆栈"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Small raw",
+    "source": "Small raw",
+    "translation": "小尺寸 RAW"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Linear DNG",
+    "source": "Linear DNG",
+    "translation": "线性 DNG"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Linear RGB",
+    "source": "Linear RGB",
+    "translation": "线性 RGB"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stack %@",
+    "source": "Stack %@",
+    "translation": "堆叠 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unstack %@",
+    "source": "Unstack %@",
+    "translation": "取消 %@ 的堆叠"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ to the Top of Its Stack",
+    "source": "Move %@ to the Top of Its Stack",
+    "translation": "将 %@ 移到堆栈顶部"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@ from Stack",
+    "source": "Remove %@ from Stack",
+    "translation": "将 %@ 从堆栈中移除"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Split Stack",
+    "source": "Split Stack",
+    "translation": "拆分堆栈"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ Up in Stack",
+    "source": "Move %@ Up in Stack",
+    "translation": "将 %@ 在堆栈中上移"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ Down in Stack",
+    "source": "Move %@ Down in Stack",
+    "translation": "将 %@ 在堆栈中下移"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ in Stack",
+    "source": "Move %@ in Stack",
+    "translation": "在堆栈中移动 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit…",
+    "source": "Edit…",
+    "translation": "编辑…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Import File…",
+    "source": "Import File…",
+    "translation": "导入文件…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose the keyword set “%@”",
+    "source": "Choose the keyword set “%@”",
+    "translation": "选择关键词集“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit “%@”",
+    "source": "Edit “%@”",
+    "translation": "编辑“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Merge “%@” into “%@”",
+    "source": "Merge “%@” into “%@”",
+    "translation": "将“%@”合并到“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Delete “%@”",
+    "source": "Delete “%@”",
+    "translation": "删除“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Purge Unused Keywords",
+    "source": "Purge Unused Keywords",
+    "translation": "清除未使用的关键词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a keyword list: %@",
+    "source": "%@ isn't a keyword list: %@",
+    "translation": "%@ 不是关键词列表：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The keywords weren't exported: %@",
+    "source": "The keywords weren't exported: %@",
+    "translation": "关键词未能导出：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set %@ of %@",
+    "source": "Set %@ of %@",
+    "translation": "设置 %@ / %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Apply “%@” to %@",
+    "source": "Apply “%@” to %@",
+    "translation": "将“%@”应用到 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The code replacements weren't kept",
+    "source": "The code replacements weren't kept",
+    "translation": "代码替换未能保存"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shift the capture time of %@ by %@",
+    "source": "Shift the capture time of %@ by %@",
+    "translation": "将 %@ 的拍摄时间偏移 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set the capture time of %@ to %@",
+    "source": "Set the capture time of %@ to %@",
+    "translation": "将 %@ 的拍摄时间设为 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set the camera's zone of %@ to %@",
+    "source": "Set the camera's zone of %@ to %@",
+    "translation": "将 %@ 的相机时区设为 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Give %@ the zones their files record",
+    "source": "Give %@ the zones their files record",
+    "translation": "将文件记录的时区应用于 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo %@",
+    "source": "Undo %@",
+    "translation": "撤销 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redo %@",
+    "source": "Redo %@",
+    "translation": "重做 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ wasn't made: %@",
+    "source": "%@ wasn't made: %@",
+    "translation": "未能创建 %@：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld keywords",
+    "source": "%lld keywords",
+    "translation": "%lld 个关键词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Create %@",
+    "source": "Create %@",
+    "translation": "创建 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@ from %@",
+    "source": "Remove %@ from %@",
+    "translation": "从 %@ 中移除 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add %@ to %@",
+    "source": "Add %@ to %@",
+    "translation": "将 %@ 添加到 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a photo",
+    "source": "a photo",
+    "translation": "一张照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos",
+    "source": "%@ photos",
+    "translation": "%@ 张照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing moved: %@.",
+    "source": "Nothing moved: %@.",
+    "translation": "未移动任何内容：%@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing moved: Redlamp is finishing the file operations a forced quit cut short. Try again in a moment.",
+    "source": "Nothing moved: Redlamp is finishing the file operations a forced quit cut short. Try again in a moment.",
+    "translation": "未移动任何内容：Redlamp 正在完成因强制退出而中断的文件操作。请稍后重试。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn't be moved (%@), so everything was put back as it was.",
+    "source": "%@ couldn't be moved (%@), so everything was put back as it was.",
+    "translation": "无法移动 %@（%@），因此已将所有内容恢复原状。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn't be moved (%@). The next launch finishes or rolls back what was done.",
+    "source": "%@ couldn't be moved (%@). The next launch finishes or rolls back what was done.",
+    "translation": "无法移动 %@（%@）。下次启动时会完成操作或回滚已执行的更改。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moving to the Trash",
+    "source": "Moving to the Trash",
+    "translation": "正在移到废纸篓"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moved %@ to the Trash",
+    "source": "Moved %@ to the Trash",
+    "translation": "已将 %@ 移到废纸篓"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moved %lld Photos to the Trash",
+    "source": "Moved %lld Photos to the Trash",
+    "translation": "已将 %lld 张照片移到废纸篓"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ and %@",
+    "source": "%@ and %@",
+    "translation": "%@ 和 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Removed %lld Versions",
+    "source": "Removed %lld Versions",
+    "translation": "已移除 %lld 个版本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "removed %lld Versions",
+    "source": "removed %lld Versions",
+    "translation": "已移除 %lld 个版本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Removed version “%@” of %@",
+    "source": "Removed version “%@” of %@",
+    "translation": "已移除 %@ 的版本“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "removed version “%@” of %@",
+    "source": "removed version “%@” of %@",
+    "translation": "已移除 %@ 的版本“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %lld",
+    "source": "Rename %lld",
+    "translation": "重命名 %lld 项"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %lld to %@",
+    "source": "Move %lld to %@",
+    "translation": "将 %lld 项移到 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy %lld to %@",
+    "source": "Copy %lld to %@",
+    "translation": "将 %lld 项复制到 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %lld to the Trash",
+    "source": "Move %lld to the Trash",
+    "translation": "将 %lld 项移到废纸篓"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@",
+    "source": "Remove %@",
+    "translation": "移除 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New collection set “%@”",
+    "source": "New collection set “%@”",
+    "translation": "新建收藏集组“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New collection “%@”",
+    "source": "New collection “%@”",
+    "translation": "新建收藏集“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New smart collection “%@”",
+    "source": "New smart collection “%@”",
+    "translation": "新建智能收藏集“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename “%@” to “%@”",
+    "source": "Rename “%@” to “%@”",
+    "translation": "将“%@”重命名为“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move “%@” to “%@”",
+    "source": "Move “%@” to “%@”",
+    "translation": "将“%@”移到“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Make “%@” the target",
+    "source": "Make “%@” the target",
+    "translation": "将“%@”设为目标"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Make Marked the target",
+    "source": "Make Marked the target",
+    "translation": "将“已标记”设为目标"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add %@ to “%@”",
+    "source": "Add %@ to “%@”",
+    "translation": "将 %@ 添加到“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@ from “%@”",
+    "source": "Remove %@ from “%@”",
+    "translation": "从“%@”中移除 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Relink %@",
+    "source": "Relink %@",
+    "translation": "重新关联 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move 1 duplicate to the Trash",
+    "source": "Move 1 duplicate to the Trash",
+    "translation": "将 1 个重复项移到废纸篓"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %lld duplicates to the Trash",
+    "source": "Move %lld duplicates to the Trash",
+    "translation": "将 %lld 个重复项移到废纸篓"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move 1 half of raw and JPEG pairs to the Trash",
+    "source": "Move 1 half of raw and JPEG pairs to the Trash",
+    "translation": "将 1 个 RAW/JPEG 配对中的一半移到废纸篓"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %lld halves of raw and JPEG pairs to the Trash",
+    "source": "Move %lld halves of raw and JPEG pairs to the Trash",
+    "translation": "将 %lld 个 RAW/JPEG 配对中的一半移到废纸篓"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move 1 damaged file to the Trash",
+    "source": "Move 1 damaged file to the Trash",
+    "translation": "将 1 个损坏文件移到废纸篓"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %lld damaged files to the Trash",
+    "source": "Move %lld damaged files to the Trash",
+    "translation": "将 %lld 个损坏文件移到废纸篓"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename 1 photo to its format's extension",
+    "source": "Rename 1 photo to its format's extension",
+    "translation": "将 1 张照片的扩展名改为其实际格式"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %lld photos to their formats' extensions",
+    "source": "Rename %lld photos to their formats' extensions",
+    "translation": "将 %lld 张照片的扩展名改为其实际格式"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename version “%@” as “%@”",
+    "source": "Rename version “%@” as “%@”",
+    "translation": "将版本“%@”重命名为“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Put back %@",
+    "source": "Put back %@",
+    "translation": "还原 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@ from the library",
+    "source": "Remove %@ from the library",
+    "translation": "从照片库中移除 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ stopped partway",
+    "source": "%@ stopped partway",
+    "translation": "%@ 中途停止"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is no longer where it was left",
+    "source": "%@ is no longer where it was left",
+    "translation": "%@ 已不在原位置"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld files are no longer where they were left (%@%@)",
+    "source": "%lld files are no longer where they were left (%@%@)",
+    "translation": "%lld 个文件已不在原位置（%@%@）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Import from Lightroom Classic of %@",
+    "source": "Import from Lightroom Classic of %@",
+    "translation": "从 Lightroom Classic 导入 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redo %@%@",
+    "source": "Redo %@%@",
+    "translation": "重做 %@%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo %@%@",
+    "source": "Undo %@%@",
+    "translation": "撤销 %@%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is already there",
+    "source": "%@ is already there",
+    "translation": "%@ 已存在"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't there any more",
+    "source": "%@ isn't there any more",
+    "translation": "%@ 已不存在"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ has changed since the batch was planned",
+    "source": "%@ has changed since the batch was planned",
+    "translation": "%@ 自批处理计划生成后已更改"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ has no folder to go in",
+    "source": "%@ has no folder to go in",
+    "translation": "%@ 没有可放入的文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", and %lld more",
+    "source": ", and %lld more",
+    "translation": "，以及另外 %lld 项"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing was moved: %@%@",
+    "source": "Nothing was moved: %@%@",
+    "translation": "未移动任何内容：%@%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A rename, move or copy a forced quit cut short is still being finished",
+    "source": "A rename, move or copy a forced quit cut short is still being finished",
+    "translation": "仍在完成因强制退出而中断的重命名、移动或复制操作"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The journal no longer has it, so it can't be undone",
+    "source": "The journal no longer has it, so it can't be undone",
+    "translation": "操作日志中已没有此记录，无法撤销"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A newer Redlamp wrote it in the journal, so this one can't undo it",
+    "source": "A newer Redlamp wrote it in the journal, so this one can't undo it",
+    "translation": "较新版本的 Redlamp 已在操作日志中写入此操作，因此此版本无法撤销"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing it did is left to undo",
+    "source": "Nothing it did is left to undo",
+    "translation": "没有可撤销的操作"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't in the library's folders",
+    "source": "%@ isn't in the library's folders",
+    "translation": "%@ 不在照片库的文件夹中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't go inside itself",
+    "source": "%@ can't go inside itself",
+    "translation": "%@ 不能移入自身内部"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is a folder added to the library",
+    "source": "%@ is a folder added to the library",
+    "translation": "%@ 是已添加到照片库的文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@; everything it had done was put back",
+    "source": "%@: %@; everything it had done was put back",
+    "translation": "%@: %@；此前执行的所有操作均已还原"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@; it couldn't be put back, and waits in the journal for the next launch",
+    "source": "%@: %@; it couldn't be put back, and waits in the journal for the next launch",
+    "translation": "%@: %@；无法还原，将保留在操作日志中，等待下次启动处理"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Focus stack of %lld, %@",
+    "source": "Focus stack of %lld, %@",
+    "translation": "由 %lld 张照片组成的景深堆栈，%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, 1 frame couldn't be read",
+    "source": "%@, 1 frame couldn't be read",
+    "translation": "%@，1 帧无法读取"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, %lld frames couldn't be read",
+    "source": "%@, %lld frames couldn't be read",
+    "translation": "%@，%lld 帧无法读取"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The photos couldn’t be counted: %@",
+    "source": "The photos couldn’t be counted: %@",
+    "translation": "无法统计照片：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The copy stopped: %@",
+    "source": "The copy stopped: %@",
+    "translation": "复制已停止：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo Copy stopped: %@",
+    "source": "Undo Copy stopped: %@",
+    "translation": "撤销复制已停止：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos' albums couldn't be read: %@",
+    "source": "Photos' albums couldn't be read: %@",
+    "translation": "无法读取“照片”中的相簿：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Albums can be added once the library has opened.",
+    "source": "Albums can be added once the library has opened.",
+    "translation": "照片库打开后即可添加相簿。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The albums couldn't be counted: %@",
+    "source": "The albums couldn't be counted: %@",
+    "translation": "无法统计相簿：%@"
+  }
+]

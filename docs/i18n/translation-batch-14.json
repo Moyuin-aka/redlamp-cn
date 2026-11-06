@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Auxiliary",
+    "key": "tables of %@ points aren't supported (2 to 65)",
+    "source": "tables of %@ points aren't supported (2 to 65)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the disk is full",
+    "source": "the disk is full"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the disk is read-only",
+    "source": "the disk is read-only"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the file is larger than 16 MB",
+    "source": "the file is larger than 16 MB"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the image can't be read",
+    "source": "the image can't be read"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the input mesh points must increase",
+    "source": "the input mesh points must increase"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "this camera",
+    "source": "this camera"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "to come",
+    "source": "to come"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "under way",
+    "source": "under way"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "value %@ is not a finite number in -0.5...1.5",
+    "source": "value %@ is not a finite number in -0.5...1.5"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "values above 65535 aren't 10, 12 or 16-bit",
+    "source": "values above 65535 aren't 10, 12 or 16-bit"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "values can't be negative",
+    "source": "values can't be negative"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "• Each raw mode your camera offers, such as compressed, uncompressed or a crop mode",
+    "source": "• Each raw mode your camera offers, such as compressed, uncompressed or a crop mode"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "35 mm Film",
+    "source": "35 mm Film"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A balanced black-and-white conversion.",
+    "source": "A balanced black-and-white conversion."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A black border that fits any photo to a 4:5 portrait post",
+    "source": "A black border that fits any photo to a 4:5 portrait post"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A black border that fits any photo to a square",
+    "source": "A black border that fits any photo to a square"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A card slide mount around the photo",
+    "source": "A card slide mount around the photo"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A forgotten roll of Gold: leaks, dust, scratches and the film's rebate",
+    "source": "A forgotten roll of Gold: leaks, dust, scratches and the film's rebate"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A gentle lift in color and depth that suits almost anything.",
+    "source": "A gentle lift in color and depth that suits almost anything."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A hard Tri-X print with darkroom dust",
+    "source": "A hard Tri-X print with darkroom dust"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A paper mat with a fine black line around the photo",
+    "source": "A paper mat with a fine black line around the photo"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A thin black border, the same all round",
+    "source": "A thin black border, the same all round"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A thin white border, the same all round",
+    "source": "A thin white border, the same all round"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A white border for a 3:4 portrait post, as the profile grid shows it",
+    "source": "A white border for a 3:4 portrait post, as the profile grid shows it"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A white border for a full-screen story",
+    "source": "A white border for a full-screen story"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A white border that fits any photo to a 4:5 portrait post",
+    "source": "A white border that fits any photo to a 4:5 portrait post"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A white border that fits any photo to a square",
+    "source": "A white border that fits any photo to a square"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A white margin around the photo on 8 × 10 paper, turned with the photo",
+    "source": "A white margin around the photo on 8 × 10 paper, turned with the photo"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A wide paper mat with a heavier bottom, as a framer cuts one",
+    "source": "A wide paper mat with a heavier bottom, as a framer cuts one"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Add Detail",
+    "source": "Add Detail"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Amber-tinted negative with muted blues.",
+    "source": "Amber-tinted negative with muted blues."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "An instant mini card",
+    "source": "An instant mini card"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "An instant square card with its wide bottom",
+    "source": "An instant square card with its wide bottom"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "An instant wide card",
+    "source": "An instant wide card"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Autumn Glow",
+    "source": "Autumn Glow"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Balanced slide-film color, the everyday default.",
+    "source": "Balanced slide-film color, the everyday default."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Balanced slide-film color, the everyday default. Measured from 28 cameras' own renderings.",
+    "source": "Balanced slide-film color, the everyday default. Measured from 28 cameras' own renderings."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Balanced slide-film color, the everyday default. Measured from 50 cameras' own renderings.",
+    "source": "Balanced slide-film color, the everyday default. Measured from 50 cameras' own renderings."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black 4:5",
+    "source": "Black 4:5"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black Square",
+    "source": "Black Square"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 100",
+    "source": "Black and white negative · ISO 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 125",
+    "source": "Black and white negative · ISO 125"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 3200",
+    "source": "Black and white negative · ISO 3200"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 400",
+    "source": "Black and white negative · ISO 400"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 400 pushed to 1600",
+    "source": "Black and white negative · ISO 400 pushed to 1600"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 50",
+    "source": "Black and white negative · ISO 50"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white print · grade 1",
+    "source": "Black and white print · grade 1"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white print · grade 2",
+    "source": "Black and white print · grade 2"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white print · grade 4",
+    "source": "Black and white print · grade 4"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white through a green filter: lighter foliage, fuller skin.",
+    "source": "Black and white through a green filter: lighter foliage, fuller skin."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white through a red filter: dramatic skies, pale skin.",
+    "source": "Black and white through a red filter: dramatic skies, pale skin."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white through a yellow filter: darker skies.",
+    "source": "Black and white through a yellow filter: darker skies."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bleach",
+    "source": "Bleach"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bleach bypass: silvery, desaturated and contrasty.",
+    "source": "Bleach bypass: silvery, desaturated and contrasty."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Blue Hour",
+    "source": "Blue Hour"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Blue Sky",
+    "source": "Blue Sky"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bright HP5 with deep blacks, for documentary work",
+    "source": "Bright HP5 with deep blacks, for documentary work"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bright Kodachrome with cool shadows, like old family slides",
+    "source": "Bright Kodachrome with cool shadows, like old family slides"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bright Slide",
+    "source": "Bright Slide"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bright, airy Portra, as photographers share their scans",
+    "source": "Bright, airy Portra, as photographers share their scans"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bright, airy and clean.",
+    "source": "Bright, airy and clean."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Brighten Snow",
+    "source": "Brighten Snow"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Brighten Subject",
+    "source": "Brighten Subject"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Burn",
+    "source": "Burn"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Chrome",
+    "source": "Chrome"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Chrome Street",
+    "source": "Chrome Street"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "CineStill 50D",
+    "source": "CineStill 50D"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "CineStill 800T",
+    "source": "CineStill 800T"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "CineStill Nights",
+    "source": "CineStill Nights"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "CineStill after dark: deep shadows and a cool split tone",
+    "source": "CineStill after dark: deep shadows and a cool split tone"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "CineStill at night: strong halation, bloom and a little dust",
+    "source": "CineStill at night: strong halation, bloom and a little dust"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema",
+    "source": "Cinema"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema Teal",
+    "source": "Cinema Teal"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative on print film · ISO 250",
+    "source": "Cinema negative on print film · ISO 250"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative on print film · ISO 250 (discontinued)",
+    "source": "Cinema negative on print film · ISO 250 (discontinued)"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative on print film · ISO 50",
+    "source": "Cinema negative on print film · ISO 50"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative on print film · ISO 500",
+    "source": "Cinema negative on print film · ISO 500"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative on print film, bleach bypass · ISO 500",
+    "source": "Cinema negative on print film, bleach bypass · ISO 500"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative printed on 2383 print film",
+    "source": "Cinema negative printed on 2383 print film"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative printed on 2383 print film. Built from Kodak's published datasheet.",
+    "source": "Cinema negative printed on 2383 print film. Built from Kodak's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema print with its silver left in: desaturated, dense and hard",
+    "source": "Cinema print with its silver left in: desaturated, dense and hard"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema print with its silver left in: desaturated, dense and hard. Built from Kodak's published datasheet.",
+    "source": "Cinema print with its silver left in: desaturated, dense and hard. Built from Kodak's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Classic Negative",
+    "source": "Classic Negative"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Classic black and white, scanned",
+    "source": "Classic black and white, scanned"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Classic black and white, scanned. Built from Kodak's published datasheet.",
+    "source": "Classic black and white, scanned. Built from Kodak's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Classic medium-speed black and white with a gentle shoulder",
+    "source": "Classic medium-speed black and white with a gentle shoulder"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Classic medium-speed black and white with a gentle shoulder. Built from Ilford's published datasheet.",
+    "source": "Classic medium-speed black and white with a gentle shoulder. Built from Ilford's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Clean & Bright",
+    "source": "Clean & Bright"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Clean, bright slide color for sunny days.",
+    "source": "Clean, bright slide color for sunny days."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Clean, natural slide film",
+    "source": "Clean, natural slide film"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Clean, natural slide film. Built from Fujifilm's published datasheet.",
+    "source": "Clean, natural slide film. Built from Fujifilm's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 100",
+    "source": "Colour negative · ISO 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 160",
+    "source": "Colour negative · ISO 160"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 200",
+    "source": "Colour negative · ISO 200"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 400",
+    "source": "Colour negative · ISO 400"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 400 (discontinued)",
+    "source": "Colour negative · ISO 400 (discontinued)"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 400 rated 100",
+    "source": "Colour negative · ISO 400 rated 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 800",
+    "source": "Colour negative · ISO 800"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 800 pushed to 1600",
+    "source": "Colour negative · ISO 800 pushed to 1600"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Contact Sheet",
+    "source": "Contact Sheet"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cool",
+    "source": "Cool"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cool shadows and warm highlights, like a toned print.",
+    "source": "Cool shadows and warm highlights, like a toned print."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cooler consumer colour negative with Fujifilm's greens",
+    "source": "Cooler consumer colour negative with Fujifilm's greens"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cooler consumer colour negative with Fujifilm's greens. Built from Fujifilm's published datasheet.",
+    "source": "Cooler consumer colour negative with Fujifilm's greens. Built from Fujifilm's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Crisp Contrast",
+    "source": "Crisp Contrast"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Crisp, neutral studio color with soft skin.",
+    "source": "Crisp, neutral studio color with soft skin."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cross Process",
+    "source": "Cross Process"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cross-processed Provia with halation and a cool leak, for neon nights",
+    "source": "Cross-processed Provia with halation and a cool leak, for neon nights"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Dark skies and bright skin, as through a red filter.",
+    "source": "Dark skies and bright skin, as through a red filter."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Darken Background",
+    "source": "Darken Background"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Darker, cooler and quieter.",
+    "source": "Darker, cooler and quieter."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Darker, richer blue skies and clean greens.",
+    "source": "Darker, richer blue skies and clean greens."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight cinema film with projector scratches, dust and a dark edge",
+    "source": "Daylight cinema film with projector scratches, dust and a dark edge"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight cinema negative printed on 2383",
+    "source": "Daylight cinema negative printed on 2383"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight cinema negative printed on 2383. Built from Kodak's published datasheet.",
+    "source": "Daylight cinema negative printed on 2383. Built from Kodak's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight cinema negative without anti-halation: fine grain, glowing highlights",
+    "source": "Daylight cinema negative without anti-halation: fine grain, glowing highlights"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight cinema negative without anti-halation: fine grain, glowing highlights. Built from CineStill's published datasheet.",
+    "source": "Daylight cinema negative without anti-halation: fine grain, glowing highlights. Built from CineStill's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight colour negative · ISO 50",
+    "source": "Daylight colour negative · ISO 50"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Deep Blue Sky",
+    "source": "Deep Blue Sky"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Deep blacks and bright whites with highlights protected.",
+    "source": "Deep blacks and bright whites with highlights protected."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Deep blacks and bright whites.",
+    "source": "Deep blacks and bright whites."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Deep blue dusk with the lights kept warm.",
+    "source": "Deep blue dusk with the lights kept warm."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Delta 100",
+    "source": "Delta 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Delta 3200",
+    "source": "Delta 3200"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Documentary",
+    "source": "Documentary"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Dodge",
+    "source": "Dodge"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ektachrome E100",
+    "source": "Ektachrome E100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ektar 100",
+    "source": "Ektar 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ektar Colour",
+    "source": "Ektar Colour"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Enhance Vegetation",
+    "source": "Enhance Vegetation"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Eterna Vivid 250D · 2383",
+    "source": "Eterna Vivid 250D · 2383"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Even Skin Tone",
+    "source": "Even Skin Tone"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Everyday Superia: bright, cool-leaning and grainy",
+    "source": "Everyday Superia: bright, cool-leaning and grainy"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Expired Stock",
+    "source": "Expired Stock"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "FP4 Plus",
+    "source": "FP4 Plus"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Faded Film",
+    "source": "Faded Film"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fast Portra: warm and rich, with more grain",
+    "source": "Fast Portra: warm and rich, with more grain"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fast Portra: warm and rich, with more grain. Built from Kodak's published datasheet.",
+    "source": "Fast Portra: warm and rich, with more grain. Built from Kodak's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Filed Carrier",
+    "source": "Filed Carrier"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Film Portrait",
+    "source": "Film Portrait"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fine, neutral black and white.",
+    "source": "Fine, neutral black and white."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fine-grained, saturated colour negative",
+    "source": "Fine-grained, saturated colour negative"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fine-grained, saturated colour negative. Built from Kodak's published datasheet.",
+    "source": "Fine-grained, saturated colour negative. Built from Kodak's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Flat, muted motion-picture color with cool blues.",
+    "source": "Flat, muted motion-picture color with cool blues."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fujifilm's pastel wedding film: soft contrast and minty greens",
+    "source": "Fujifilm's pastel wedding film: soft contrast and minty greens"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fujifilm's pastel wedding film: soft contrast and minty greens. Built from Fujifilm's published datasheet.",
+    "source": "Fujifilm's pastel wedding film: soft contrast and minty greens. Built from Fujifilm's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fujifilm's vivid daylight cinema negative, printed on 2383",
+    "source": "Fujifilm's vivid daylight cinema negative, printed on 2383"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fujifilm's vivid daylight cinema negative, printed on 2383. Built from Fujifilm's published datasheet.",
+    "source": "Fujifilm's vivid daylight cinema negative, printed on 2383. Built from Fujifilm's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gallery Mat",
+    "source": "Gallery Mat"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gallery Mat with Keyline",
+    "source": "Gallery Mat with Keyline"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gentle contrast and even, luminous skin.",
+    "source": "Gentle contrast and even, luminous skin."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Glowing signs and rich color, highlights held.",
+    "source": "Glowing signs and rich color, highlights held."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gold 200",
+    "source": "Gold 200"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gold Standard",
+    "source": "Gold Standard"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gold Summer",
+    "source": "Gold Summer"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Golden Hour",
+    "source": "Golden Hour"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Golden Leak",
+    "source": "Golden Leak"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gritty Street",
+    "source": "Gritty Street"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "HP5 Documentary",
+    "source": "HP5 Documentary"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "HP5 Plus",
+    "source": "HP5 Plus"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Hard Light",
+    "source": "Hard Light"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Hard snapshot negative with cyan shadows and punchy grain.",
+    "source": "Hard snapshot negative with cyan shadows and punchy grain."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Hard, muted chrome color with grain and weight.",
+    "source": "Hard, muted chrome color with grain and weight."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "High Contrast",
+    "source": "High Contrast"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Home Movie",
+    "source": "Home Movie"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Honest snapshot negative, a little desaturated.",
+    "source": "Honest snapshot negative, a little desaturated."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ilford's fastest film: big, gritty grain for low light",
+    "source": "Ilford's fastest film: big, gritty grain for low light"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ilford's fastest film: big, gritty grain for low light. Built from Ilford's published datasheet.",
+    "source": "Ilford's fastest film: big, gritty grain for low light. Built from Ilford's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ilford's fine-grained modern black and white",
+    "source": "Ilford's fine-grained modern black and white"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ilford's fine-grained modern black and white. Built from Ilford's published datasheet.",
+    "source": "Ilford's fine-grained modern black and white. Built from Ilford's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Instant Mini",
+    "source": "Instant Mini"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Instant Square",
+    "source": "Instant Square"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Instant Wide",
+    "source": "Instant Wide"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodachrome 64",
+    "source": "Kodachrome 64"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodachrome Memories",
+    "source": "Kodachrome Memories"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodak's clean, cool slide film",
+    "source": "Kodak's clean, cool slide film"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodak's clean, cool slide film. Built from Kodak's published datasheet.",
+    "source": "Kodak's clean, cool slide film. Built from Kodak's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodak's finest-grained black and white: smooth and sharp",
+    "source": "Kodak's finest-grained black and white: smooth and sharp"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodak's finest-grained black and white: smooth and sharp. Built from Kodak's published datasheet.",
+    "source": "Kodak's finest-grained black and white: smooth and sharp. Built from Kodak's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Lifted blacks and softened contrast.",
+    "source": "Lifted blacks and softened contrast."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Lost Roll",
+    "source": "Lost Roll"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Low contrast and restrained color, a flat start for heavy editing.",
+    "source": "Low contrast and restrained color, a flat start for heavy editing."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Medium Format",
+    "source": "Medium Format"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Mist",
+    "source": "Mist"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Misty Morning",
+    "source": "Misty Morning"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Modern fast black and white: tight grain, long tonal range",
+    "source": "Modern fast black and white: tight grain, long tonal range"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Modern fast black and white: tight grain, long tonal range. Built from Kodak's published datasheet.",
+    "source": "Modern fast black and white: tight grain, long tonal range. Built from Kodak's published datasheet."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Monochrome",
+    "source": "Monochrome"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Monochrome + Green",
+    "source": "Monochrome + Green"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Monochrome + Red",
+    "source": "Monochrome + Red"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Monochrome + Yellow",
+    "source": "Monochrome + Yellow"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Moody",
+    "source": "Moody"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "More contrast and color, highlights held.",
+    "source": "More contrast and color, highlights held."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "More contrast and saturation for punchy results.",
+    "source": "More contrast and saturation for punchy results."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Motion-picture look: flat, very muted, teal-leaning shadows.",
+    "source": "Motion-picture look: flat, very muted, teal-leaning shadows."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Muted chrome color, hard shadows and deep blues.",
+    "source": "Muted chrome color, hard shadows and deep blues."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Muted motion-picture color with teal shadows.",
+    "source": "Muted motion-picture color with teal shadows."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Muted, dense color with hard tone and cool, deep blues.",
+    "source": "Muted, dense color with hard tone and cool, deep blues."
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Muted, dense color with hard tone and cool, deep blues. Measured from 4 cameras' own renderings.",
+    "source": "Muted, dense color with hard tone and cool, deep blues. Measured from 4 cameras' own renderings."
+  }
+]

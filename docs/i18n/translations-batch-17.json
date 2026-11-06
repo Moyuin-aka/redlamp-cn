@@ -1,0 +1,506 @@
+[
+  {
+    "table": "LibraryUI",
+    "key": "The import stopped: %@",
+    "source": "The import stopped: %@",
+    "translation": "导入已停止：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo Import stopped: %@",
+    "source": "Undo Import stopped: %@",
+    "translation": "撤销导入已停止：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each is byte for byte the same as a copy that stays, so every photo keeps one copy. Every copy, the one kept included, is read whole again just before anything moves, and a copy's sidecar and .xmp go with it.",
+    "source": "Each is byte for byte the same as a copy that stays, so every photo keeps one copy. Every copy, the one kept included, is read whole again just before anything moves, and a copy's sidecar and .xmp go with it.",
+    "translation": "每项与保留的副本逐字节完全相同，因此每张照片只保留一份副本。移动前会再次完整读取每个副本，包括保留的副本；副本的附属文件和 .xmp 也会随其一同移动。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each is the raw beside a JPEG or HEIC that stays, as the rule for raw and JPEG pairs is to keep the JPEG. A raw's sidecar and .xmp go with it, an .xmp the pair shares included.",
+    "source": "Each is the raw beside a JPEG or HEIC that stays, as the rule for raw and JPEG pairs is to keep the JPEG. A raw's sidecar and .xmp go with it, an .xmp the pair shares included.",
+    "translation": "每项都是与保留的 JPEG 或 HEIC 配对的 RAW，因为 RAW/JPEG 配对规则设为保留 JPEG。RAW 的附属文件和 .xmp 会随其移动，包括这对照片共用的 .xmp。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each is the JPEG or HEIC beside a raw that stays, as the rule for raw and JPEG pairs is to keep the raw. Its sidecar and .xmp go with it; an .xmp the pair shares stays with the raw.",
+    "source": "Each is the JPEG or HEIC beside a raw that stays, as the rule for raw and JPEG pairs is to keep the raw. Its sidecar and .xmp go with it; an .xmp the pair shares stays with the raw.",
+    "translation": "每项都是与保留的 RAW 配对的 JPEG 或 HEIC，因为 RAW/JPEG 配对规则设为保留 RAW。其附属文件和 .xmp 会随其移动；这对照片共用的 .xmp 会留在 RAW 旁。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "They can't be read, are empty, aren't images or end before their data does. Nothing is repaired, and each file's sidecar and .xmp go with it.",
+    "source": "They can't be read, are empty, aren't images or end before their data does. Nothing is repaired, and each file's sidecar and .xmp go with it.",
+    "translation": "这些文件无法读取、为空、不是图像，或数据不完整。不会尝试修复；每个文件的附属文件和 .xmp 会随其移动。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Their files went from their folders outside Redlamp, or they're no longer in Apple Photos. Locate… finds a file again, and Remove from Library takes a photo out.",
+    "source": "Their files went from their folders outside Redlamp, or they're no longer in Apple Photos. Locate… finds a file again, and Remove from Library takes a photo out.",
+    "translation": "这些照片的文件已被移出 Redlamp 管理的文件夹，或已不在 Apple 照片中。“定位…”可重新找到文件；“从照片库中移除”可移除照片。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each gets the extension of the format it holds, as IMG_1.JPG holding HEIC becomes IMG_1.HEIC, its sidecar, .xmp and pair following.",
+    "source": "Each gets the extension of the format it holds, as IMG_1.JPG holding HEIC becomes IMG_1.HEIC, its sidecar, .xmp and pair following.",
+    "translation": "每个文件都会改用其实际格式的扩展名；例如内容为 HEIC 的 IMG_1.JPG 会改为 IMG_1.HEIC，其附属文件、.xmp 和配对文件也会相应更名。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo (⌘Z) gives them their names back.",
+    "source": "Undo (⌘Z) gives them their names back.",
+    "translation": "撤销（⌘Z）会恢复原名称。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing is deleted: Undo (⌘Z) brings them back, and so does Put Back in Recently Trashed while they're in the Trash.",
+    "source": "Nothing is deleted: Undo (⌘Z) brings them back, and so does Put Back in Recently Trashed while they're in the Trash.",
+    "translation": "不会删除任何内容：撤销（⌘Z）可将其恢复；只要仍在废纸篓中，也可使用“最近删除”中的“放回”操作。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading the copies whole to confirm them…",
+    "source": "Reading the copies whole to confirm them…",
+    "translation": "正在完整读取副本以进行验证…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Checking the photos…",
+    "source": "Checking the photos…",
+    "translation": "正在检查照片…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading every copy whole again before anything moves…",
+    "source": "Reading every copy whole again before anything moves…",
+    "translation": "移动前正在再次完整读取每个副本…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Checking the photos again before anything moves…",
+    "source": "Checking the photos again before anything moves…",
+    "translation": "移动前正在再次检查照片…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "copy",
+    "source": "copy",
+    "translation": "个副本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "copies",
+    "source": "copies",
+    "translation": "个副本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "damaged file",
+    "source": "damaged file",
+    "translation": "个损坏文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "damaged files",
+    "source": "damaged files",
+    "translation": "个损坏文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "JPEG",
+    "source": "JPEG",
+    "translation": "个 JPEG 文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "JPEGs",
+    "source": "JPEGs",
+    "translation": "个 JPEG 文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "HEIC",
+    "source": "HEIC",
+    "translation": "个 HEIC 文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "HEICs",
+    "source": "HEICs",
+    "translation": "个 HEIC 文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "half of a raw and JPEG pair",
+    "source": "half of a raw and JPEG pair",
+    "translation": "个 RAW/JPEG 配对的一半"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "halves of raw and JPEG pairs",
+    "source": "halves of raw and JPEG pairs",
+    "translation": "个 RAW/JPEG 配对的一半"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "group",
+    "source": "group",
+    "translation": "个组"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "groups",
+    "source": "groups",
+    "translation": "个组"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the title",
+    "source": "the title",
+    "translation": "标题"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the caption",
+    "source": "the caption",
+    "translation": "说明"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the creator",
+    "source": "the creator",
+    "translation": "创作者"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the copyright",
+    "source": "the copyright",
+    "translation": "版权"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the sublocation",
+    "source": "the sublocation",
+    "translation": "子地点"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the city",
+    "source": "the city",
+    "translation": "城市"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the state or province",
+    "source": "the state or province",
+    "translation": "州或省"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the country",
+    "source": "the country",
+    "translation": "国家/地区"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the country code",
+    "source": "the country code",
+    "translation": "国家/地区代码"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The library hasn't read these photos yet",
+    "source": "The library hasn't read these photos yet",
+    "translation": "照片库尚未读取这些照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The versions' sidecars can't be written now",
+    "source": "The versions' sidecars can't be written now",
+    "translation": "目前无法写入这些版本的附属文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename 1 photo to its format's extension?",
+    "source": "Rename 1 photo to its format's extension?",
+    "translation": "要将 1 张照片的扩展名改为其实际格式吗？"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %@ photos to their formats' extensions?",
+    "source": "Rename %@ photos to their formats' extensions?",
+    "translation": "要将 %@ 张照片的扩展名改为其实际格式吗？"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ %@ to the Trash?",
+    "source": "Move %@ %@ to the Trash?",
+    "translation": "要将 %@%@移到废纸篓吗？"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %@ Photo…",
+    "source": "Rename %@ Photo…",
+    "translation": "重命名 %@ 张照片…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %@ Photos…",
+    "source": "Rename %@ Photos…",
+    "translation": "重命名 %@ 张照片…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ %@ to the Trash…",
+    "source": "Move %@ %@ to the Trash…",
+    "translation": "将 %@%@移到废纸篓…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ in %@, %@",
+    "source": "%@ in %@, %@",
+    "translation": "%@，位于 %@，%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, %@",
+    "source": "%@, %@",
+    "translation": "%@，%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is rated, flagged or labelled, and a proposal never acts on a photo you've decided on",
+    "source": "%@ is rated, flagged or labelled, and a proposal never acts on a photo you've decided on",
+    "translation": "%@ 已有评级、旗标或标签；建议操作不会作用于你已处理过的照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ are rated, flagged or labelled, and a proposal never acts on a photo you've decided on",
+    "source": "%@ are rated, flagged or labelled, and a proposal never acts on a photo you've decided on",
+    "translation": "%@ 已有评级、旗标或标签；建议操作不会作用于你已处理过的照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ has an edit, keywords, a title, caption, rating, flag or label the other half doesn't",
+    "source": "%@ has an edit, keywords, a title, caption, rating, flag or label the other half doesn't",
+    "translation": "%@ 有另一半没有的编辑、关键词、标题、说明、评级、旗标或标签"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ have an edit, keywords, a title, caption, rating, flag or label the other half doesn't",
+    "source": "%@ have an edit, keywords, a title, caption, rating, flag or label the other half doesn't",
+    "translation": "%@ 有另一半没有的编辑、关键词、标题、说明、评级、旗标或标签"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't take its format's name, as it's taken in its folder",
+    "source": "%@ can't take its format's name, as it's taken in its folder",
+    "translation": "%@ 无法使用其格式名称，因为该名称在此文件夹中已被占用"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't take their format's name, as it's taken in their folder",
+    "source": "%@ can't take their format's name, as it's taken in their folder",
+    "translation": "%@ 无法使用其格式名称，因为该名称在其文件夹中已被占用"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't be read for want of permission, which isn't damage",
+    "source": "%@ can't be read for want of permission, which isn't damage",
+    "translation": "%@ 因缺少权限而无法读取，这不属于文件损坏"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@; and %@",
+    "source": "%@; and %@",
+    "translation": "%@；以及 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ stays where it is: %@.",
+    "source": "%@ stays where it is: %@.",
+    "translation": "%@ 保留在原位置：%@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ stay where they are: %@.",
+    "source": "%@ stay where they are: %@.",
+    "translation": "%@ 保留在原位置：%@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Also rename the selected photo listed apart",
+    "source": "Also rename the selected photo listed apart",
+    "translation": "同时重命名单独列出的所选照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Also rename the %@ selected photos listed apart",
+    "source": "Also rename the %@ selected photos listed apart",
+    "translation": "同时重命名单独列出的 %@ 张所选照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Also move the selected photo listed apart",
+    "source": "Also move the selected photo listed apart",
+    "translation": "同时移动单独列出的所选照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Also move the %@ selected photos listed apart",
+    "source": "Also move the %@ selected photos listed apart",
+    "translation": "同时移动单独列出的 %@ 张所选照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Renaming %@ of %@…",
+    "source": "Renaming %@ of %@…",
+    "translation": "正在重命名：%@ / %@…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moving %@ of %@…",
+    "source": "Moving %@ of %@…",
+    "translation": "正在移动：%@ / %@…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keep %@ Group of Copies Anyway",
+    "source": "Keep %@ Group of Copies Anyway",
+    "translation": "仍然保留 %@ 组副本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keep %@ Groups of Copies Anyway",
+    "source": "Keep %@ Groups of Copies Anyway",
+    "translation": "仍然保留 %@ 组副本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keep %@ Photo Anyway",
+    "source": "Keep %@ Photo Anyway",
+    "translation": "仍然保留 %@ 张照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keep %@ Photos Anyway",
+    "source": "Keep %@ Photos Anyway",
+    "translation": "仍然保留 %@ 张照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "List %@ Photo Again",
+    "source": "List %@ Photo Again",
+    "translation": "重新列出 %@ 张照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "List %@ Photos Again",
+    "source": "List %@ Photos Again",
+    "translation": "重新列出 %@ 张照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Relink the other missing photo found beside it?",
+    "source": "Relink the other missing photo found beside it?",
+    "translation": "要重新关联在其旁边找到的另一张缺失照片吗？"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Relink the %@ other missing photos found beside it?",
+    "source": "Relink the %@ other missing photos found beside it?",
+    "translation": "要重新关联在其旁边找到的另外 %@ 张缺失照片吗？"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, missing from %@, is in %@ under its name, with the same content.",
+    "source": "%@, missing from %@, is in %@ under its name, with the same content.",
+    "translation": "%@ 在 %@ 中缺失，但已在 %@ 找到同名文件，且内容相同。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ and %@ other",
+    "source": "%@ and %@ other",
+    "translation": "%@ 和另外 %@ 项"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ and %@ others",
+    "source": "%@ and %@ others",
+    "translation": "%@ 和另外 %@ 项"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, missing from %@, are in %@ under their names, with the same content.",
+    "source": "%@, missing from %@, are in %@ under their names, with the same content.",
+    "translation": "%@ 在 %@ 中缺失，但已在 %@ 找到同名文件，且内容相同。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” wasn't relinked",
+    "source": "“%@” wasn't relinked",
+    "translation": "“%@”未重新关联"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The file chosen, “%@”, can't be it: %@.",
+    "source": "The file chosen, “%@”, can't be it: %@.",
+    "translation": "所选文件“%@”不符合要求：%@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", and %@ more",
+    "source": ", and %@ more",
+    "translation": "，以及另外 %@ 项"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing was moved: %@%@.",
+    "source": "Nothing was moved: %@%@.",
+    "translation": "未移动任何内容：%@%@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing was moved: the check has nothing left to act on.",
+    "source": "Nothing was moved: the check has nothing left to act on.",
+    "translation": "未移动任何内容：没有剩余的检查结果可供处理。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "it isn't in any of the library's folders",
+    "source": "it isn't in any of the library's folders",
+    "translation": "它不在照片库的任何文件夹中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "it isn't the same photo: its content differs",
+    "source": "it isn't the same photo: its content differs",
+    "translation": "它不是同一张照片：内容不同"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the photo was never read, so it can't be matched",
+    "source": "the photo was never read, so it can't be matched",
+    "translation": "从未读取该照片，因此无法匹配"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "another missing photo was there, and is found there again",
+    "source": "another missing photo was there, and is found there again",
+    "translation": "那里原本有另一张缺失照片，现在已在那里重新找到"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the photo has been found already",
+    "source": "the photo has been found already",
+    "translation": "已找到该照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the photo is no longer in Apple Photos, and only Photos can give it back",
+    "source": "the photo is no longer in Apple Photos, and only Photos can give it back",
+    "translation": "该照片已不在 Apple 照片中，只有“照片”应用能将其恢复"
+  }
+]

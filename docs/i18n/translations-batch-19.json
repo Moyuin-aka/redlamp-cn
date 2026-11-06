@@ -1,0 +1,170 @@
+[
+  {
+    "table": "Develop",
+    "key": "Remove %@",
+    "source": "Remove %@",
+    "context": [],
+    "translation": "移除 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "%@ Curve",
+    "source": "%@ Curve",
+    "context": [],
+    "translation": "%@ 曲线"
+  },
+  {
+    "table": "Shell",
+    "key": "Scroll",
+    "source": "Scroll",
+    "context": [],
+    "translation": "滚动"
+  },
+  {
+    "table": "Shell",
+    "key": "Space",
+    "source": "Space",
+    "context": [],
+    "translation": "空格键"
+  },
+  {
+    "table": "Shell",
+    "key": "Drag",
+    "source": "Drag",
+    "context": [],
+    "translation": "拖动"
+  },
+  {
+    "table": "Shell",
+    "key": "Quit Redlamp",
+    "source": "Quit Redlamp",
+    "context": [],
+    "translation": "退出 Redlamp"
+  },
+  {
+    "table": "Shell",
+    "key": "Hide Redlamp",
+    "source": "Hide Redlamp",
+    "context": [],
+    "translation": "隐藏 Redlamp"
+  },
+  {
+    "table": "Shell",
+    "key": "Hide Others",
+    "source": "Hide Others",
+    "context": [],
+    "translation": "隐藏其他应用"
+  },
+  {
+    "table": "Shell",
+    "key": "Settings",
+    "source": "Settings",
+    "context": [],
+    "translation": "设置"
+  },
+  {
+    "table": "Shell",
+    "key": "Minimize",
+    "source": "Minimize",
+    "context": [],
+    "translation": "最小化"
+  },
+  {
+    "table": "Shell",
+    "key": "Close",
+    "source": "Close",
+    "context": [],
+    "translation": "关闭"
+  },
+  {
+    "table": "Shell",
+    "key": "Cut",
+    "source": "Cut",
+    "context": [],
+    "translation": "剪切"
+  },
+  {
+    "table": "Shell",
+    "key": "Copy",
+    "source": "Copy",
+    "context": [],
+    "translation": "复制"
+  },
+  {
+    "table": "Shell",
+    "key": "Paste",
+    "source": "Paste",
+    "context": [],
+    "translation": "粘贴"
+  },
+  {
+    "table": "Shell",
+    "key": "Select All",
+    "source": "Select All",
+    "context": [],
+    "translation": "全选"
+  },
+  {
+    "table": "Shell",
+    "key": "Enter Full Screen",
+    "source": "Enter Full Screen",
+    "context": [],
+    "translation": "进入全屏"
+  },
+  {
+    "table": "Shell",
+    "key": "Toggle Sidebar",
+    "source": "Toggle Sidebar",
+    "context": [],
+    "translation": "切换侧边栏"
+  },
+  {
+    "table": "Shell",
+    "key": "the next window",
+    "source": "the next window",
+    "context": [],
+    "translation": "下一个窗口"
+  },
+  {
+    "table": "Shell",
+    "key": "Help",
+    "source": "Help",
+    "context": [],
+    "translation": "帮助"
+  },
+  {
+    "table": "Shell",
+    "key": "a screenshot",
+    "source": "a screenshot",
+    "context": [],
+    "translation": "屏幕快照"
+  },
+  {
+    "table": "Shell",
+    "key": "Spotlight",
+    "source": "Spotlight",
+    "context": [],
+    "translation": "Spotlight"
+  },
+  {
+    "table": "Shell",
+    "key": "the input source",
+    "source": "the input source",
+    "context": [],
+    "translation": "输入法来源"
+  },
+  {
+    "table": "Shell",
+    "key": "the app switcher",
+    "source": "the app switcher",
+    "context": [],
+    "translation": "应用切换器"
+  },
+  {
+    "table": "Shell",
+    "key": "Mission Control",
+    "source": "Mission Control",
+    "context": [],
+    "translation": "Mission Control"
+  }
+]

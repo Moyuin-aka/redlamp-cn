@@ -27,3 +27,5 @@ The shared catalog location is `packages/RedlampUI/Resources`; the already-edite
 - Original/version labels and settings-window diagnostics outside the explicit Shell lookups still need integration review. Other modules' built-in-name producers, library waiting text and static recipe/look displays are not fully covered by this batch.
 
 The brief identifies the configured model as Sol; no runtime model configuration API was exposed to independently verify that claim. No README roadmap status or Lightroom comparison capability row changes are warranted by this localization-only batch.
+
+Scope later expanded to Library/Export/Filmstrip/Modules, structured Naming/Query errors, Han matching, filter IME guards and e2e locale isolation. The final cross-scope handoff and actual verification limits are in `library-progress.md` and `verification-report.md`; late deltas are parent-owned integration inputs, not catalog pass claims.

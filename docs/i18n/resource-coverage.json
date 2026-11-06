@@ -1,0 +1,74 @@
+{
+  "definition": "One table+key is one resource entry. Resource completeness is not runtime UI acceptance. Same-as-English includes proper names, identifiers, symbols and format-only values.",
+  "catalogs": [
+    {
+      "path": "apps/RedlampMac/Resources/InfoPlist.xcstrings",
+      "entries": 2,
+      "zhHans": 2,
+      "sameAsEnglish": 0
+    },
+    {
+      "path": "packages/RedlampDesign/Resources/Design.xcstrings",
+      "entries": 218,
+      "zhHans": 218,
+      "sameAsEnglish": 22
+    },
+    {
+      "path": "packages/RedlampUI/Resources/Auxiliary.xcstrings",
+      "entries": 933,
+      "zhHans": 933,
+      "sameAsEnglish": 6
+    },
+    {
+      "path": "packages/RedlampUI/Resources/BuiltIns.xcstrings",
+      "entries": 356,
+      "zhHans": 356,
+      "sameAsEnglish": 30
+    },
+    {
+      "path": "packages/RedlampUI/Resources/Develop.xcstrings",
+      "entries": 857,
+      "zhHans": 857,
+      "sameAsEnglish": 16
+    },
+    {
+      "path": "packages/RedlampUI/Resources/Export.xcstrings",
+      "entries": 110,
+      "zhHans": 110,
+      "sameAsEnglish": 1
+    },
+    {
+      "path": "packages/RedlampUI/Resources/LibraryUI.xcstrings",
+      "entries": 1497,
+      "zhHans": 1497,
+      "sameAsEnglish": 6
+    },
+    {
+      "path": "packages/RedlampUI/Resources/Palette.xcstrings",
+      "entries": 111,
+      "zhHans": 111,
+      "sameAsEnglish": 2
+    },
+    {
+      "path": "packages/RedlampUI/Resources/Settings.xcstrings",
+      "entries": 135,
+      "zhHans": 135,
+      "sameAsEnglish": 2
+    },
+    {
+      "path": "packages/RedlampUI/Resources/Shell.xcstrings",
+      "entries": 98,
+      "zhHans": 98,
+      "sameAsEnglish": 0
+    },
+    {
+      "path": "packages/RedlampUI/Resources/Shortcuts.xcstrings",
+      "entries": 196,
+      "zhHans": 196,
+      "sameAsEnglish": 0
+    }
+  ],
+  "total": 4513,
+  "zhHans": 4513,
+  "sameAsEnglish": 85
+}

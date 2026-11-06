@@ -1,0 +1,1010 @@
+[
+  {
+    "key": " %@ licence%@: ",
+    "source": " %@ licence%@: ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "key": "%@\nCounts the photos directly in this folder",
+    "source": "%@\nCounts the photos directly in this folder",
+    "translation": "%@\n统计此文件夹中的照片数量"
+  },
+  {
+    "key": "%@\nCounts the photos in this folder and the folders in it",
+    "source": "%@\nCounts the photos in this folder and the folders in it",
+    "translation": "%@\n统计此文件夹及其子文件夹中的照片数量"
+  },
+  {
+    "key": "%@\nFrom %@: click to bring it back as a new step",
+    "source": "%@\nFrom %@: click to bring it back as a new step",
+    "translation": "%@\n来自 %@：点按以将其恢复为新步骤"
+  },
+  {
+    "key": "%@\nNo photos directly in this folder. Turn on Show Photos in Subfolders to see the ones below it.",
+    "source": "%@\nNo photos directly in this folder. Turn on Show Photos in Subfolders to see the ones below it.",
+    "translation": "%@\n此文件夹中没有照片。开启“显示子文件夹中的照片”以查看下级文件夹中的照片。"
+  },
+  {
+    "key": "%@\nNo photos in this folder",
+    "source": "%@\nNo photos in this folder",
+    "translation": "%@\n此文件夹中没有照片"
+  },
+  {
+    "key": "%@\nNo photos in this folder or the folders in it",
+    "source": "%@\nNo photos in this folder or the folders in it",
+    "translation": "%@\n此文件夹及其子文件夹中没有照片"
+  },
+  {
+    "key": "%@\nNot found: it may be on a disk that isn't connected",
+    "source": "%@\nNot found: it may be on a disk that isn't connected",
+    "translation": "%@\n未找到：文件可能位于尚未连接的磁盘上"
+  },
+  {
+    "key": "%@\nUndone: click to go back to it",
+    "source": "%@\nUndone: click to go back to it",
+    "translation": "%@\n已撤销：点按以返回此步骤"
+  },
+  {
+    "key": "%@  %@",
+    "source": "%@  %@",
+    "translation": "%@  %@"
+  },
+  {
+    "key": "%@ %@",
+    "source": "%@ %@",
+    "translation": "%@ %@"
+  },
+  {
+    "key": "%@ %@ download: %@ the sky that ",
+    "source": "%@ %@ download: %@ the sky that ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "key": "%@ %@%",
+    "source": "%@ %@%",
+    "translation": "%@ %@%"
+  },
+  {
+    "key": "%@ (%@)",
+    "source": "%@ (%@)",
+    "translation": "%@（%@）"
+  },
+  {
+    "key": "%@ brush",
+    "source": "%@ brush",
+    "translation": "%@ 画笔"
+  },
+  {
+    "key": "%@ covers %@ of the photo",
+    "source": "%@ covers %@ of the photo",
+    "translation": "%@ 覆盖照片的 %@"
+  },
+  {
+    "key": "%@ has %@: ",
+    "source": "%@ has %@: ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "key": "%@ in the Apple Photos albums your imports follow, not those kept in Photos. Import brings ",
+    "source": "%@ in the Apple Photos albums your imports follow, not those kept in Photos. Import brings ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "key": "%@ isn't available for this photo",
+    "source": "%@ isn't available for this photo",
+    "translation": "此照片无法使用 %@"
+  },
+  {
+    "key": "%@ isn't in the library's folders",
+    "source": "%@ isn't in the library's folders",
+    "translation": "%@ 不在照片库的文件夹中"
+  },
+  {
+    "key": "%@ isn't on this Mac  ·  %@ stands in",
+    "source": "%@ isn't on this Mac  ·  %@ stands in",
+    "translation": "此 Mac 上没有 %@ · 由 %@ 替代"
+  },
+  {
+    "key": "%@ lens profiles couldn't be read",
+    "source": "%@ lens profiles couldn't be read",
+    "translation": "无法读取 %@ 个镜头配置文件"
+  },
+  {
+    "key": "%@ masks use %@, a %@ download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+    "source": "%@ masks use %@, a %@ download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+    "translation": "%@ 个蒙版使用 %@（下载大小 %@）。模型在此 Mac 上运行，照片绝不会上传。可在“设置 › 模型”中移除。"
+  },
+  {
+    "key": "%@ of %@",
+    "source": "%@ of %@",
+    "translation": "%@ / %@"
+  },
+  {
+    "key": "%@ of %@ samples",
+    "source": "%@ of %@ samples",
+    "translation": "%@ 个样本，共 %@ 个"
+  },
+  {
+    "key": "%@ photo%@",
+    "source": "%@ photo%@",
+    "translation": "%@ 张照片%@"
+  },
+  {
+    "key": "%@ source",
+    "source": "%@ source",
+    "translation": "%@ 来源"
+  },
+  {
+    "key": "%@ step%@",
+    "source": "%@ step%@",
+    "translation": "%@ 个步骤%@"
+  },
+  {
+    "key": "%@ to %@",
+    "source": "%@ to %@",
+    "translation": "%@ 至 %@"
+  },
+  {
+    "key": "%@%",
+    "source": "%@%",
+    "translation": "%@%"
+  },
+  {
+    "key": "%@%@%@",
+    "source": "%@%@%@",
+    "translation": "%@%@%@"
+  },
+  {
+    "key": "%@'s actions",
+    "source": "%@'s actions",
+    "translation": "%@ 的操作"
+  },
+  {
+    "key": "%@, from %@",
+    "source": "%@, from %@",
+    "translation": "%@，来自 %@"
+  },
+  {
+    "key": "%@: choose how it combines",
+    "source": "%@: choose how it combines",
+    "translation": "%@: 选择组合方式"
+  },
+  {
+    "key": "%@: drag to move, double-click to reset",
+    "source": "%@: drag to move, double-click to reset",
+    "translation": "%@: 拖动以移动，双击以重置"
+  },
+  {
+    "key": "%@: hue %@°, saturation %@. Double-click to reset.",
+    "source": "%@: hue %@°, saturation %@. Double-click to reset.",
+    "translation": "%@: 色相 %@°，饱和度 %@。双击可重置。"
+  },
+  {
+    "key": ", current step",
+    "source": ", current step",
+    "translation": "，当前步骤"
+  },
+  {
+    "key": ", undone",
+    "source": ", undone",
+    "translation": "，已撤销"
+  },
+  {
+    "key": ", with its colour fringe correction",
+    "source": ", with its colour fringe correction",
+    "translation": "，包括色边校正"
+  },
+  {
+    "key": "1 lens profile couldn't be read",
+    "source": "1 lens profile couldn't be read",
+    "translation": "无法读取 1 个镜头配置文件"
+  },
+  {
+    "key": "21 × 9 or 1080 × 1350",
+    "source": "21 × 9 or 1080 × 1350",
+    "translation": "21 × 9 或 1080 × 1350"
+  },
+  {
+    "key": "A ratio or a size in pixels. It crops as typed, and stays in the Aspect menu.",
+    "source": "A ratio or a size in pixels. It crops as typed, and stays in the Aspect menu.",
+    "translation": "输入长宽比或像素尺寸。照片将按输入值裁剪，此项会保留在长宽比菜单中。"
+  },
+  {
+    "key": "A shared album of Apple Photos kept in place: Photos keeps its photos as reduced copies, not the originals",
+    "source": "A shared album of Apple Photos kept in place: Photos keeps its photos as reduced copies, not the originals",
+    "translation": "保留在原位置的 Apple 照片共享相簿：“照片”仅保留其中照片的缩小副本，而非原片"
+  },
+  {
+    "key": "Add a folder of photos with +",
+    "source": "Add a folder of photos with +",
+    "translation": "点按 + 添加照片文件夹"
+  },
+  {
+    "key": "Also sets the Base Look: %@",
+    "source": "Also sets the Base Look: %@",
+    "translation": "同时设置基础外观：%@"
+  },
+  {
+    "key": "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, ",
+    "source": "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "key": "An earlier session with this photo, started %@",
+    "source": "An earlier session with this photo, started %@",
+    "translation": "此照片的较早会话，开始于 %@"
+  },
+  {
+    "key": "Apply to %@ Selected Photos",
+    "source": "Apply to %@ Selected Photos",
+    "translation": "应用到所选的 %@ 张照片"
+  },
+  {
+    "key": "Arrives in %@.",
+    "source": "Arrives in %@.",
+    "translation": "将在 %@ 后到达。"
+  },
+  {
+    "key": "Ask for these files to be supported. You can follow the reply in Your Reports.",
+    "source": "Ask for these files to be supported. You can follow the reply in Your Reports.",
+    "translation": "申请支持这些文件。可在“你的报告”中查看回复。"
+  },
+  {
+    "key": "Base Look “%@” isn't installed  ·  Showing the photo without it",
+    "source": "Base Look “%@” isn't installed  ·  Showing the photo without it",
+    "translation": "未安装基础外观“%@” · 当前显示未应用该外观的照片"
+  },
+  {
+    "key": "Before",
+    "source": "Before",
+    "translation": "修改前"
+  },
+  {
+    "key": "Calibrate %@",
+    "source": "Calibrate %@",
+    "translation": "校准 %@"
+  },
+  {
+    "key": "Choose Adobe camera profiles (.dcp) and profiles (.xmp), or folders of them. Redlamp reads them where they are, on this Mac only.",
+    "source": "Choose Adobe camera profiles (.dcp) and profiles (.xmp), or folders of them. Redlamp reads them where they are, on this Mac only.",
+    "translation": "选择 Adobe 相机配置文件（.dcp）、配置文件（.xmp）或其所在文件夹。Redlamp 仅在此 Mac 上读取原位置的文件。"
+  },
+  {
+    "key": "Choose folders of photos to add to Folders. Nothing in them is moved or changed.",
+    "source": "Choose folders of photos to add to Folders. Nothing in them is moved or changed.",
+    "translation": "选择要添加到“文件夹”的照片文件夹。文件不会被移动或更改。"
+  },
+  {
+    "key": "Click a colour to add a Point Color swatch  ·  Esc to cancel",
+    "source": "Click a colour to add a Point Color swatch  ·  Esc to cancel",
+    "translation": "点按颜色以添加点颜色色板 · 按 Esc 取消"
+  },
+  {
+    "key": "Click a neutral area to set white balance  ·  Esc to cancel",
+    "source": "Click a neutral area to set white balance  ·  Esc to cancel",
+    "translation": "点按中性色区域以设置白平衡 · 按 Esc 取消"
+  },
+  {
+    "key": "Click a point to type its Input and Output",
+    "source": "Click a point to type its Input and Output",
+    "translation": "点按控制点以输入其输入值和输出值"
+  },
+  {
+    "key": "Click a target's grey patch to calibrate this camera's exposure, after white balancing on it",
+    "source": "Click a target's grey patch to calibrate this camera's exposure, after white balancing on it",
+    "translation": "先对色卡上的灰色色块设置白平衡，再点按该色块校准相机曝光"
+  },
+  {
+    "key": "Click an object, or brush over it, to remove it.",
+    "source": "Click an object, or brush over it, to remove it.",
+    "translation": "点按对象或在其上涂抹以将其移除。"
+  },
+  {
+    "key": "Click an object, or brush over it, to remove it. Brush over a part the selected one left out to add it.",
+    "source": "Click an object, or brush over it, to remove it. Brush over a part the selected one left out to add it.",
+    "translation": "点按对象或在其上涂抹以将其移除。若要补选当前对象遗漏的部分，请在该部分上涂抹。"
+  },
+  {
+    "key": "Click an object, or brush over it, to select it. Click or brush again to add to it, with Option to take away.",
+    "source": "Click an object, or brush over it, to select it. Click or brush again to add to it, with Option to take away.",
+    "translation": "点按对象或在其上涂抹以选中。再次点按或涂抹可添加选区；按住 Option 可从选区中减去。"
+  },
+  {
+    "key": "Click an object, or drag a box around it, to remove it.",
+    "source": "Click an object, or drag a box around it, to remove it.",
+    "translation": "点按对象或拖出选框以将其移除。"
+  },
+  {
+    "key": "Click an object, or drag a box around it, to select it. Click again to add to it, Option-click to take away.",
+    "source": "Click an object, or drag a box around it, to select it. Click again to add to it, Option-click to take away.",
+    "translation": "点按对象或拖出选框以选中。再次点按可添加选区，按住 Option 点按可减去选区。"
+  },
+  {
+    "key": "Click the photo to add a spot, or drag to brush one. Its source is found nearby.",
+    "source": "Click the photo to add a spot, or drag to brush one. Its source is found nearby.",
+    "translation": "点按照片添加修复点，或拖动绘制修复区域。应用会从附近查找来源。"
+  },
+  {
+    "key": "Click the target's grey patch to calibrate  ·  Esc to cancel",
+    "source": "Click the target's grey patch to calibrate  ·  Esc to cancel",
+    "translation": "点按色卡灰色色块以校准 · 按 Esc 取消"
+  },
+  {
+    "key": "Collections you make show here: + in this panel's header makes one",
+    "source": "Collections you make show here: + in this panel's header makes one",
+    "translation": "你创建的收藏集会显示在此处；点按此面板标题栏中的 + 可新建收藏集"
+  },
+  {
+    "key": "Color: hue %@°, saturation %@",
+    "source": "Color: hue %@°, saturation %@",
+    "translation": "颜色：色相 %@°，饱和度 %@"
+  },
+  {
+    "key": "Color: none. Click to tint the mask",
+    "source": "Color: none. Click to tint the mask",
+    "translation": "颜色：无。点按以为蒙版着色"
+  },
+  {
+    "key": "Content-Aware fills from the photo around the spot; Generative repaints it with an image model on this Mac, for areas too large to fill from the photo",
+    "source": "Content-Aware fills from the photo around the spot; Generative repaints it with an image model on this Mac, for areas too large to fill from the photo",
+    "translation": "“内容识别”使用修复点周围的照片内容进行填充；区域过大时，“生成式”会使用在此 Mac 上运行的图像模型重新绘制。"
+  },
+  {
+    "key": "Convert Again replaces this edit with a new conversion of the photo’s XMP, keeping this edit as a snapshot.",
+    "source": "Convert Again replaces this edit with a new conversion of the photo’s XMP, keeping this edit as a snapshot.",
+    "translation": "“再次转换”会用照片 XMP 的新转换结果替换当前编辑，并将当前编辑保留为快照。"
+  },
+  {
+    "key": "Copy",
+    "source": "Copy",
+    "translation": "复制"
+  },
+  {
+    "key": "Copy Settings",
+    "source": "Copy Settings",
+    "translation": "复制设置"
+  },
+  {
+    "key": "Copy into a Folder chosen.",
+    "source": "Copy into a Folder chosen.",
+    "translation": "复制到所选文件夹。"
+  },
+  {
+    "key": "Curve Presets",
+    "source": "Curve Presets",
+    "translation": "曲线预设"
+  },
+  {
+    "key": "Delete %@",
+    "source": "Delete %@",
+    "translation": "删除 %@"
+  },
+  {
+    "key": "Delete Effect",
+    "source": "Delete Effect",
+    "translation": "删除效果"
+  },
+  {
+    "key": "Delete Preset",
+    "source": "Delete Preset",
+    "translation": "删除预设"
+  },
+  {
+    "key": "Distortion and vignetting corrections from %@",
+    "source": "Distortion and vignetting corrections from %@",
+    "translation": "来自 %@ 的畸变和暗角校正"
+  },
+  {
+    "key": "Download Again",
+    "source": "Download Again",
+    "translation": "重新下载"
+  },
+  {
+    "key": "Downloading model… %@%",
+    "source": "Downloading model… %@%",
+    "translation": "正在下载模型… %@%"
+  },
+  {
+    "key": "Drag on the photo from full effect to no effect.",
+    "source": "Drag on the photo from full effect to no effect.",
+    "translation": "在照片上拖动，将效果从最强调整至关闭。"
+  },
+  {
+    "key": "Drag on the photo to draw a %@  ·  Esc to cancel",
+    "source": "Drag on the photo to draw a %@  ·  Esc to cancel",
+    "translation": "在照片上拖动以绘制 %@ · 按 Esc 取消"
+  },
+  {
+    "key": "Drag the spot or its source to move it, or its handle to resize it.",
+    "source": "Drag the spot or its source to move it, or its handle to resize it.",
+    "translation": "拖动修复点或其来源可移动，拖动控制柄可调整大小。"
+  },
+  {
+    "key": "Draw up to four guides along edges that should be vertical or horizontal",
+    "source": "Draw up to four guides along edges that should be vertical or horizontal",
+    "translation": "沿应为垂直或水平的边缘最多绘制四条参考线"
+  },
+  {
+    "key": "Edited · %@",
+    "source": "Edited · %@",
+    "translation": "已编辑 · %@"
+  },
+  {
+    "key": "Edits made before process %@ render without this lens correction",
+    "source": "Edits made before process %@ render without this lens correction",
+    "translation": "在处理版本 %@ 之前所做的编辑不会应用此镜头校正"
+  },
+  {
+    "key": "Flip Horizontal",
+    "source": "Flip Horizontal",
+    "translation": "水平翻转"
+  },
+  {
+    "key": "Flip Vertical",
+    "source": "Flip Vertical",
+    "translation": "垂直翻转"
+  },
+  {
+    "key": "For the Aspect Ratios overlay",
+    "source": "For the Aspect Ratios overlay",
+    "translation": "用于长宽比叠加层"
+  },
+  {
+    "key": "Forget the calibration for %@; edits keep the exposure they have",
+    "source": "Forget the calibration for %@; edits keep the exposure they have",
+    "translation": "忘记 %@ 的校准；现有编辑保留当前曝光值"
+  },
+  {
+    "key": "From %@.",
+    "source": "From %@.",
+    "translation": "来自 %@。"
+  },
+  {
+    "key": "From this photo onto the %@ other selected photos.",
+    "source": "From this photo onto the %@ other selected photos.",
+    "translation": "将此照片的设置应用到另外所选的 %@ 张照片。"
+  },
+  {
+    "key": "Generated",
+    "source": "Generated",
+    "translation": "已生成"
+  },
+  {
+    "key": "Generative",
+    "source": "Generative",
+    "translation": "生成式"
+  },
+  {
+    "key": "Generative fill uses %@, a %@ download. It runs on this Mac; your photos are never uploaded. Its training data is undisclosed, so what it makes is labelled as generated fill.",
+    "source": "Generative fill uses %@, a %@ download. It runs on this Mac; your photos are never uploaded. Its training data is undisclosed, so what it makes is labelled as generated fill.",
+    "translation": "生成式填充使用 %@（下载大小 %@）。模型在此 Mac 上运行，照片绝不会上传。其训练数据未公开，因此生成内容会标记为“生成式填充”。"
+  },
+  {
+    "key": "Hair",
+    "source": "Hair",
+    "translation": "头发"
+  },
+  {
+    "key": "Halation",
+    "source": "Halation",
+    "translation": "光晕"
+  },
+  {
+    "key": "Halation and Bloom",
+    "source": "Halation and Bloom",
+    "translation": "光晕与泛光"
+  },
+  {
+    "key": "HasSettings",
+    "source": "HasSettings",
+    "doNotTranslate": true,
+    "context": "Serialized/profile identifier used by code; do not localize."
+  },
+  {
+    "key": "Heal",
+    "source": "Heal",
+    "translation": "修复"
+  },
+  {
+    "key": "Heal and Clone",
+    "source": "Heal and Clone",
+    "translation": "修复与克隆"
+  },
+  {
+    "key": "Heal the dust found in the same place on the sensor in several of the selected photos, in all of them",
+    "source": "Heal the dust found in the same place on the sensor in several of the selected photos, in all of them",
+    "translation": "在所有所选照片中修复传感器上同一位置造成的灰尘斑点"
+  },
+  {
+    "key": "Healing",
+    "source": "Healing",
+    "translation": "修复"
+  },
+  {
+    "key": "Hide %@",
+    "source": "Hide %@",
+    "translation": "隐藏 %@"
+  },
+  {
+    "key": "Hide All Sections",
+    "source": "Hide All Sections",
+    "translation": "隐藏所有分区"
+  },
+  {
+    "key": "Hide clipping (J)",
+    "source": "Hide clipping (J)",
+    "translation": "隐藏溢出警告（J）"
+  },
+  {
+    "key": "Hide for this photo",
+    "source": "Hide for this photo",
+    "translation": "对此照片隐藏"
+  },
+  {
+    "key": "Hide mask. Option-click to show it alone",
+    "source": "Hide mask. Option-click to show it alone",
+    "translation": "隐藏蒙版。按住 Option 点按可单独显示它"
+  },
+  {
+    "key": "High ISO (3200 or higher)",
+    "source": "High ISO (3200 or higher)",
+    "translation": "高 ISO（3200 或更高）"
+  },
+  {
+    "key": "Highlight",
+    "source": "Highlight",
+    "translation": "高光"
+  },
+  {
+    "key": "Highlight Priority",
+    "source": "Highlight Priority",
+    "translation": "高光优先"
+  },
+  {
+    "key": "Highlights",
+    "source": "Highlights",
+    "translation": "高光"
+  },
+  {
+    "key": "History",
+    "source": "History",
+    "translation": "历史记录"
+  },
+  {
+    "key": "Hover to preview, click to apply",
+    "source": "Hover to preview, click to apply",
+    "translation": "悬停以预览，点按以应用"
+  },
+  {
+    "key": "Hover to preview, click to apply with its grain, halation and bloom",
+    "source": "Hover to preview, click to apply with its grain, halation and bloom",
+    "translation": "悬停以预览，点按以连同颗粒、光晕和泛光一起应用"
+  },
+  {
+    "key": "How the photo renders. Edits keep the version they were made with; newer versions render better",
+    "source": "How the photo renders. Edits keep the version they were made with; newer versions render better",
+    "translation": "照片的渲染方式。编辑会保留创建时使用的版本；较新版本的渲染效果更好。"
+  },
+  {
+    "key": "Hue",
+    "source": "Hue",
+    "translation": "色相"
+  },
+  {
+    "key": "IIRC",
+    "source": "IIRC",
+    "doNotTranslate": true,
+    "context": "SyntheticCameraProfiles.swift writes this marker into a synthetic profile file; it is not user-facing copy."
+  },
+  {
+    "key": "Image on B&W",
+    "source": "Image on B&W",
+    "translation": "黑白图像叠加"
+  },
+  {
+    "key": "Image on Black",
+    "source": "Image on Black",
+    "translation": "黑色背景上的图像"
+  },
+  {
+    "key": "Image on White",
+    "source": "Image on White",
+    "translation": "白色背景上的图像"
+  },
+  {
+    "key": "Import",
+    "source": "Import",
+    "translation": "导入"
+  },
+  {
+    "key": "Import LUT (.cube, .3dl or HaldCLUT)…",
+    "source": "Import LUT (.cube, .3dl or HaldCLUT)…",
+    "translation": "导入 LUT（.cube、.3dl 或 HaldCLUT）…"
+  },
+  {
+    "key": "Import Recipe or Lightroom Preset…",
+    "source": "Import Recipe or Lightroom Preset…",
+    "translation": "导入配方或 Lightroom 预设…"
+  },
+  {
+    "key": "Import a LUT or Choose Camera Profiles",
+    "source": "Import a LUT or Choose Camera Profiles",
+    "translation": "导入 LUT 或选择相机配置文件"
+  },
+  {
+    "key": "Imports the new photos with the last import’s settings",
+    "source": "Imports the new photos with the last import’s settings",
+    "translation": "使用上次导入的设置导入新照片"
+  },
+  {
+    "key": "In %@ Photos",
+    "source": "In %@ Photos",
+    "translation": "在 %@ 照片中"
+  },
+  {
+    "key": "In This Photo",
+    "source": "In This Photo",
+    "translation": "在此照片中"
+  },
+  {
+    "key": "In your Lens Profiles folder:",
+    "source": "In your Lens Profiles folder:",
+    "translation": "在你的“镜头配置文件”文件夹中："
+  },
+  {
+    "key": "Instant Mini",
+    "source": "Instant Mini",
+    "translation": "拍立得 Mini"
+  },
+  {
+    "key": "Instant Square",
+    "source": "Instant Square",
+    "translation": "拍立得 Square"
+  },
+  {
+    "key": "Instant Wide",
+    "source": "Instant Wide",
+    "translation": "拍立得 Wide"
+  },
+  {
+    "key": "Intersect takes one part at a time.",
+    "source": "Intersect takes one part at a time.",
+    "translation": "“相交”一次处理一个部分。"
+  },
+  {
+    "key": "Intersect takes one region at a time.",
+    "source": "Intersect takes one region at a time.",
+    "translation": "“相交”一次处理一个区域。"
+  },
+  {
+    "key": "Invert",
+    "source": "Invert",
+    "translation": "反相"
+  },
+  {
+    "key": "Invert the whole mask",
+    "source": "Invert the whole mask",
+    "translation": "反转整个蒙版"
+  },
+  {
+    "key": "Iris and Pupil",
+    "source": "Iris and Pupil",
+    "translation": "虹膜和瞳孔"
+  },
+  {
+    "key": "JPEG",
+    "source": "JPEG",
+    "translation": "JPEG"
+  },
+  {
+    "key": "JPEG XL mosaic DNGs",
+    "source": "JPEG XL mosaic DNGs",
+    "translation": "JPEG XL 马赛克 DNG"
+  },
+  {
+    "key": "Keep this camera's exposure anchor, give it to this photo and set Exposure to 0",
+    "source": "Keep this camera's exposure anchor, give it to this photo and set Exposure to 0",
+    "translation": "保留此相机的曝光锚点，将其应用于此照片，并将曝光设为 0"
+  },
+  {
+    "key": "Keeps the brush to colors like the one under its center",
+    "source": "Keeps the brush to colors like the one under its center",
+    "translation": "将画笔限制在与中心下方颜色相近的颜色范围内"
+  },
+  {
+    "key": "Keyline",
+    "source": "Keyline",
+    "translation": "描边"
+  },
+  {
+    "key": "Landscape",
+    "source": "Landscape",
+    "translation": "横向"
+  },
+  {
+    "key": "Lens Corrections",
+    "source": "Lens Corrections",
+    "translation": "镜头校正"
+  },
+  {
+    "key": "LensDefaults",
+    "source": "LensDefaults",
+    "doNotTranslate": true,
+    "context": "Serialized/profile identifier used by code; do not localize."
+  },
+  {
+    "key": "Level",
+    "source": "Level",
+    "translation": "水平校正"
+  },
+  {
+    "key": "Level the photo and make converging verticals parallel",
+    "source": "Level the photo and make converging verticals parallel",
+    "translation": "校平照片并使汇聚的垂直线互相平行"
+  },
+  {
+    "key": "Level the photo by its horizontal and vertical edges",
+    "source": "Level the photo by its horizontal and vertical edges",
+    "translation": "根据照片的水平和垂直边缘校平"
+  },
+  {
+    "key": "Level the photo, make verticals parallel and horizontals level",
+    "source": "Level the photo, make verticals parallel and horizontals level",
+    "translation": "校平照片，使垂直线平行、水平线水平"
+  },
+  {
+    "key": "Level, verticals and perspective, balanced so the result still looks natural",
+    "source": "Level, verticals and perspective, balanced so the result still looks natural",
+    "translation": "校平照片、校正垂直线和透视，同时保持自然效果"
+  },
+  {
+    "key": "Light Leak",
+    "source": "Light Leak",
+    "translation": "漏光"
+  },
+  {
+    "key": "Linear",
+    "source": "Linear",
+    "translation": "线性"
+  },
+  {
+    "key": "Linear DNG",
+    "source": "Linear DNG",
+    "translation": "线性 DNG"
+  },
+  {
+    "key": "Lips",
+    "source": "Lips",
+    "translation": "嘴唇"
+  },
+  {
+    "key": "Locate",
+    "source": "Locate",
+    "translation": "定位"
+  },
+  {
+    "key": "Locate…",
+    "source": "Locate…",
+    "translation": "定位…"
+  },
+  {
+    "key": "Lock the aspect (A)",
+    "source": "Lock the aspect (A)",
+    "translation": "锁定长宽比（A）"
+  },
+  {
+    "key": "Look",
+    "source": "Look",
+    "translation": "外观"
+  },
+  {
+    "key": "Looks and film stocks are in Base Looks",
+    "source": "Looks and film stocks are in Base Looks",
+    "translation": "外观和胶片类型位于“基础外观”中"
+  },
+  {
+    "key": "Luminance",
+    "source": "Luminance",
+    "translation": "亮度"
+  },
+  {
+    "key": "Luminance %@",
+    "source": "Luminance %@",
+    "translation": "亮度 %@"
+  },
+  {
+    "key": "Luminance Contrast",
+    "source": "Luminance Contrast",
+    "translation": "亮度对比度"
+  },
+  {
+    "key": "Luminance Detail",
+    "source": "Luminance Detail",
+    "translation": "亮度细节"
+  },
+  {
+    "key": "Luminance Map",
+    "source": "Luminance Map",
+    "translation": "亮度映射"
+  },
+  {
+    "key": "Luminance Noise Reduction",
+    "source": "Luminance Noise Reduction",
+    "translation": "亮度降噪"
+  },
+  {
+    "key": "Luminance Range",
+    "source": "Luminance Range",
+    "translation": "亮度范围"
+  },
+  {
+    "key": "MIT",
+    "source": "MIT",
+    "translation": "MIT"
+  },
+  {
+    "key": "Magenta",
+    "source": "Magenta",
+    "translation": "洋红色"
+  },
+  {
+    "key": "Magenta/Green",
+    "source": "Magenta/Green",
+    "translation": "洋红/绿色"
+  },
+  {
+    "key": "Make",
+    "source": "Make",
+    "translation": "制作"
+  },
+  {
+    "key": "Make %@ more fills to choose from",
+    "source": "Make %@ more fills to choose from",
+    "translation": "再生成 %@ 个填充结果以供选择"
+  },
+  {
+    "key": "Make a new mask",
+    "source": "Make a new mask",
+    "translation": "新建蒙版"
+  },
+  {
+    "key": "Manual",
+    "source": "Manual",
+    "translation": "手动"
+  },
+  {
+    "key": "Manual Distortion and Vignetting",
+    "source": "Manual Distortion and Vignetting",
+    "translation": "手动畸变和暗角校正"
+  },
+  {
+    "key": "Mask",
+    "source": "Mask",
+    "translation": "蒙版"
+  },
+  {
+    "key": "Mask Presets",
+    "source": "Mask Presets",
+    "translation": "蒙版预设"
+  },
+  {
+    "key": "Mask Presets, applied to the %@ selected photos",
+    "source": "Mask Presets, applied to the %@ selected photos",
+    "translation": "蒙版预设，应用于所选的 %@ 张照片"
+  },
+  {
+    "key": "Masking",
+    "source": "Masking",
+    "translation": "蒙版"
+  },
+  {
+    "key": "Masks",
+    "source": "Masks",
+    "translation": "蒙版"
+  },
+  {
+    "key": "Match Photo",
+    "source": "Match Photo",
+    "translation": "匹配照片"
+  },
+  {
+    "key": "Matte Fade",
+    "source": "Matte Fade",
+    "translation": "哑光褪色"
+  },
+  {
+    "key": "Measured",
+    "source": "Measured",
+    "translation": "测量值"
+  },
+  {
+    "key": "Medium Contrast",
+    "source": "Medium Contrast",
+    "translation": "中等对比度"
+  },
+  {
+    "key": "Medium Format",
+    "source": "Medium Format",
+    "translation": "中画幅"
+  },
+  {
+    "key": "Mixer",
+    "source": "Mixer",
+    "translation": "混合器"
+  },
+  {
+    "key": "Mode",
+    "source": "Mode",
+    "translation": "模式"
+  },
+  {
+    "key": "Model",
+    "source": "Model",
+    "translation": "模型"
+  },
+  {
+    "key": "More",
+    "source": "More",
+    "translation": "更多"
+  },
+  {
+    "key": "Mountains",
+    "source": "Mountains",
+    "translation": "山脉"
+  },
+  {
+    "key": "Move To",
+    "source": "Move To",
+    "translation": "移动到"
+  },
+  {
+    "key": "Move to Border",
+    "source": "Move to Border",
+    "translation": "移动到边框"
+  },
+  {
+    "key": "Move to Trash",
+    "source": "Move to Trash",
+    "translation": "移到废纸篓"
+  },
+  {
+    "key": "NAVIGATOR",
+    "source": "NAVIGATOR",
+    "translation": "导航器"
+  },
+  {
+    "key": "Name",
+    "source": "Name",
+    "translation": "名称"
+  },
+  {
+    "key": "Natural Ground",
+    "source": "Natural Ground",
+    "translation": "自然地面"
+  },
+  {
+    "key": "Navigator",
+    "source": "Navigator",
+    "translation": "导航器"
+  },
+  {
+    "key": "Needs %@, a %@ download",
+    "source": "Needs %@, a %@ download",
+    "translation": "需要 %@（下载大小 %@）"
+  },
+  {
+    "key": "New Collection, Smart Collection or Collection Set",
+    "source": "New Collection, Smart Collection or Collection Set",
+    "translation": "新建收藏集、智能收藏集或收藏集组"
+  },
+  {
+    "key": "New Mask",
+    "source": "New Mask",
+    "translation": "新建蒙版"
+  }
+]

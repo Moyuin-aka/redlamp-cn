@@ -1,0 +1,965 @@
+{
+  "table": "Develop",
+  "entries": [
+    {
+      "key": " Colour fringe correction is included.",
+      "english": " Colour fringe correction is included."
+    },
+    {
+      "key": " No lens correction is used.",
+      "english": " No lens correction is used."
+    },
+    {
+      "key": " The lens correction carried by the %@ file is used instead.",
+      "english": " The lens correction carried by the %@ file is used instead."
+    },
+    {
+      "key": " The lens profile for %@ is used instead.",
+      "english": " The lens profile for %@ is used instead."
+    },
+    {
+      "key": " The profile was made with %@.",
+      "english": " The profile was made with %@."
+    },
+    {
+      "key": "%@, in %@",
+      "english": "%@, in %@"
+    },
+    {
+      "key": "Add to %@",
+      "english": "Add to %@"
+    },
+    {
+      "key": "Components, applied top to bottom",
+      "english": "Components, applied top to bottom"
+    },
+    {
+      "key": "Create %@ Masks",
+      "english": "Create %@ Masks"
+    },
+    {
+      "key": "Create Mask",
+      "english": "Create Mask"
+    },
+    {
+      "key": "Distortion and vignetting corrections from a lens profile in %@.",
+      "english": "Distortion and vignetting corrections from a lens profile in %@."
+    },
+    {
+      "key": "Distortion and vignetting corrections from the %@ file itself.",
+      "english": "Distortion and vignetting corrections from the %@ file itself."
+    },
+    {
+      "key": "Distortion and vignetting corrections from the lens profile for %@ in %@.",
+      "english": "Distortion and vignetting corrections from the lens profile for %@ in %@."
+    },
+    {
+      "key": "Everyone",
+      "english": "Everyone"
+    },
+    {
+      "key": "Far",
+      "english": "Far"
+    },
+    {
+      "key": "Finding %@…",
+      "english": "Finding %@…"
+    },
+    {
+      "key": "Intersect with %@",
+      "english": "Intersect with %@"
+    },
+    {
+      "key": "Landscape · %@",
+      "english": "Landscape · %@"
+    },
+    {
+      "key": "Near",
+      "english": "Near"
+    },
+    {
+      "key": "New Landscape Mask",
+      "english": "New Landscape Mask"
+    },
+    {
+      "key": "New Mask",
+      "english": "New Mask"
+    },
+    {
+      "key": "New People Mask",
+      "english": "New People Mask"
+    },
+    {
+      "key": "People · %@",
+      "english": "People · %@"
+    },
+    {
+      "key": "Person %@",
+      "english": "Person %@"
+    },
+    {
+      "key": "Profile can't be used: %@",
+      "english": "Profile can't be used: %@"
+    },
+    {
+      "key": "Profile not on this Mac: %@",
+      "english": "Profile not on this Mac: %@"
+    },
+    {
+      "key": "Profile: %@",
+      "english": "Profile: %@"
+    },
+    {
+      "key": "Profile: %@ (%@)",
+      "english": "Profile: %@ (%@)"
+    },
+    {
+      "key": "Subtract from %@",
+      "english": "Subtract from %@"
+    },
+    {
+      "key": "The lens",
+      "english": "The lens"
+    },
+    {
+      "key": "The lens profile",
+      "english": "The lens profile"
+    },
+    {
+      "key": "The lens profile in %@ for %@.",
+      "english": "The lens profile in %@ for %@."
+    },
+    {
+      "key": "The lens profile “%@” cannot be used on this photo.",
+      "english": "The lens profile “%@” cannot be used on this photo."
+    },
+    {
+      "key": "The lens profile “%@” is not on this Mac.",
+      "english": "The lens profile “%@” is not on this Mac."
+    },
+    {
+      "key": "The lens's maker",
+      "english": "The lens's maker"
+    },
+    {
+      "key": "Updating AI masks…",
+      "english": "Updating AI masks…"
+    },
+    {
+      "key": "its lens",
+      "english": "its lens"
+    },
+    {
+      "key": "the lens profile",
+      "english": "the lens profile"
+    },
+    {
+      "key": "A landscape crop.",
+      "english": "A landscape crop."
+    },
+    {
+      "key": "A portrait crop.",
+      "english": "A portrait crop."
+    },
+    {
+      "key": "A square crop.",
+      "english": "A square crop."
+    },
+    {
+      "key": "Overlays to Cycle",
+      "english": "Overlays to Cycle"
+    },
+    {
+      "key": "O steps through these",
+      "english": "O steps through these"
+    },
+    {
+      "key": "Aspect Ratios",
+      "english": "Aspect Ratios"
+    },
+    {
+      "key": " Its licence: %@.",
+      "english": " Its licence: %@."
+    },
+    {
+      "key": "Input",
+      "english": "Input"
+    },
+    {
+      "key": "Output",
+      "english": "Output"
+    },
+    {
+      "key": "Point Color",
+      "english": "Point Color"
+    },
+    {
+      "key": "Region",
+      "english": "Region"
+    },
+    {
+      "key": "Drawn",
+      "english": "Drawn"
+    },
+    {
+      "key": "Range",
+      "english": "Range"
+    },
+    {
+      "key": "%@, missing",
+      "english": "%@, missing"
+    },
+    {
+      "key": "%@, no photos",
+      "english": "%@, no photos"
+    },
+    {
+      "key": "%@, open",
+      "english": "%@, open"
+    },
+    {
+      "key": "Opening the library…",
+      "english": "Opening the library…"
+    },
+    {
+      "key": "%@, target collection",
+      "english": "%@, target collection"
+    },
+    {
+      "key": "%@, shown",
+      "english": "%@, shown"
+    },
+    {
+      "key": "Library Health",
+      "english": "Library Health"
+    },
+    {
+      "key": "Top Level",
+      "english": "Top Level"
+    },
+    {
+      "key": "Show Summary…",
+      "english": "Show Summary…"
+    },
+    {
+      "key": "New Collection Inside…",
+      "english": "New Collection Inside…"
+    },
+    {
+      "key": "New Smart Collection Inside…",
+      "english": "New Smart Collection Inside…"
+    },
+    {
+      "key": "New Collection Set Inside…",
+      "english": "New Collection Set Inside…"
+    },
+    {
+      "key": "Edit Smart Collection…",
+      "english": "Edit Smart Collection…"
+    },
+    {
+      "key": "Rename…",
+      "english": "Rename…"
+    },
+    {
+      "key": "Remove from Library…",
+      "english": "Remove from Library…"
+    },
+    {
+      "key": "No snapshots",
+      "english": "No snapshots"
+    },
+    {
+      "key": "No matching Base Looks",
+      "english": "No matching Base Looks"
+    },
+    {
+      "key": "No matching recipes",
+      "english": "No matching recipes"
+    },
+    {
+      "key": "Looks and film stocks are in Base Looks",
+      "english": "Looks and film stocks are in Base Looks"
+    },
+    {
+      "key": "1 photo",
+      "english": "1 photo"
+    },
+    {
+      "key": "1 step",
+      "english": "1 step"
+    },
+    {
+      "key": "Opened",
+      "english": "Opened"
+    },
+    {
+      "key": "History Cleared",
+      "english": "History Cleared"
+    },
+    {
+      "key": "Restored",
+      "english": "Restored"
+    },
+    {
+      "key": "Firmware Model",
+      "english": "Firmware Model"
+    },
+    {
+      "key": "Keyline Color",
+      "english": "Keyline Color"
+    },
+    {
+      "key": "Border Color",
+      "english": "Border Color"
+    },
+    {
+      "key": "Move Frame to Border",
+      "english": "Move Frame to Border"
+    },
+    {
+      "key": "Delete Point Color Swatch",
+      "english": "Delete Point Color Swatch"
+    },
+    {
+      "key": "Add Point Color Swatch",
+      "english": "Add Point Color Swatch"
+    },
+    {
+      "key": "Pick Point Color",
+      "english": "Pick Point Color"
+    },
+    {
+      "key": "Convert Again",
+      "english": "Convert Again"
+    },
+    {
+      "key": "Calibrate from Target",
+      "english": "Calibrate from Target"
+    },
+    {
+      "key": "Update Calibration",
+      "english": "Update Calibration"
+    },
+    {
+      "key": "Reorder Masks",
+      "english": "Reorder Masks"
+    },
+    {
+      "key": "Rename Mask",
+      "english": "Rename Mask"
+    },
+    {
+      "key": "Show All Masks",
+      "english": "Show All Masks"
+    },
+    {
+      "key": "Delete All Masks",
+      "english": "Delete All Masks"
+    },
+    {
+      "key": "Lens Profile",
+      "english": "Lens Profile"
+    },
+    {
+      "key": "Recipe",
+      "english": "Recipe"
+    },
+    {
+      "key": "Recipe Amount",
+      "english": "Recipe Amount"
+    },
+    {
+      "key": "Base Look",
+      "english": "Base Look"
+    },
+    {
+      "key": "Base Look Amount",
+      "english": "Base Look Amount"
+    },
+    {
+      "key": "Brush Stroke",
+      "english": "Brush Stroke"
+    },
+    {
+      "key": "Constrain to Image",
+      "english": "Constrain to Image"
+    },
+    {
+      "key": "Edit from Another Mac",
+      "english": "Edit from Another Mac"
+    },
+    {
+      "key": "Edit",
+      "english": "Edit"
+    },
+    {
+      "key": "Process Version",
+      "english": "Process Version"
+    },
+    {
+      "key": "Reset",
+      "english": "Reset"
+    },
+    {
+      "key": "Treatment",
+      "english": "Treatment"
+    },
+    {
+      "key": "White Balance",
+      "english": "White Balance"
+    },
+    {
+      "key": "White Balance Selector",
+      "english": "White Balance Selector"
+    },
+    {
+      "key": "Auto Settings",
+      "english": "Auto Settings"
+    },
+    {
+      "key": "Snapshot",
+      "english": "Snapshot"
+    },
+    {
+      "key": "Crop",
+      "english": "Crop"
+    },
+    {
+      "key": "New Landscape Masks",
+      "english": "New Landscape Masks"
+    },
+    {
+      "key": "Remove Everything Found",
+      "english": "Remove Everything Found"
+    },
+    {
+      "key": "Remove Dust",
+      "english": "Remove Dust"
+    },
+    {
+      "key": "Delete Spot",
+      "english": "Delete Spot"
+    },
+    {
+      "key": "Delete All Spots",
+      "english": "Delete All Spots"
+    },
+    {
+      "key": "Update AI Masks",
+      "english": "Update AI Masks"
+    },
+    {
+      "key": "Swap Crop Orientation",
+      "english": "Swap Crop Orientation"
+    },
+    {
+      "key": "Crop Aspect",
+      "english": "Crop Aspect"
+    },
+    {
+      "key": "Rotate Right",
+      "english": "Rotate Right"
+    },
+    {
+      "key": "Rotate Left",
+      "english": "Rotate Left"
+    },
+    {
+      "key": "Flip Horizontal",
+      "english": "Flip Horizontal"
+    },
+    {
+      "key": "Flip Vertical",
+      "english": "Flip Vertical"
+    },
+    {
+      "key": "Straighten",
+      "english": "Straighten"
+    },
+    {
+      "key": "Guided Upright",
+      "english": "Guided Upright"
+    },
+    {
+      "key": "Upright",
+      "english": "Upright"
+    },
+    {
+      "key": "Reset Crop",
+      "english": "Reset Crop"
+    },
+    {
+      "key": "Reset %@",
+      "english": "Reset %@"
+    },
+    {
+      "key": "New %@",
+      "english": "New %@"
+    },
+    {
+      "key": "New %@ Masks",
+      "english": "New %@ Masks"
+    },
+    {
+      "key": "Add %@",
+      "english": "Add %@"
+    },
+    {
+      "key": "Subtract %@",
+      "english": "Subtract %@"
+    },
+    {
+      "key": "Intersect %@",
+      "english": "Intersect %@"
+    },
+    {
+      "key": "Hide %@",
+      "english": "Hide %@"
+    },
+    {
+      "key": "Show %@",
+      "english": "Show %@"
+    },
+    {
+      "key": "Invert %@",
+      "english": "Invert %@"
+    },
+    {
+      "key": "%@ Brush",
+      "english": "%@ Brush"
+    },
+    {
+      "key": "35 mm Rebate",
+      "english": "35 mm Rebate",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterID.swift computed name/title"
+      ]
+    },
+    {
+      "key": "35 mm Film",
+      "english": "35 mm Film",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/BorderLayout.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Subject",
+      "english": "Subject",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Sky",
+      "english": "Sky",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Background",
+      "english": "Background",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Objects",
+      "english": "Objects",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "People",
+      "english": "People",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Linear Gradient",
+      "english": "Linear Gradient",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Radial Gradient",
+      "english": "Radial Gradient",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Color Range",
+      "english": "Color Range",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Existing Mask",
+      "english": "Existing Mask",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Subtract",
+      "english": "Subtract",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Intersect",
+      "english": "Intersect",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/Masks.swift computed name/title"
+      ]
+    },
+    {
+      "key": "Rectangle",
+      "english": "Rectangle",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Objects.swift computed name/title",
+        "known MenuChoice or GradingRange name"
+      ]
+    },
+    {
+      "key": "Spot",
+      "english": "Spot",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift computed name/title",
+        "known MenuChoice or GradingRange name"
+      ]
+    },
+    {
+      "key": "Person",
+      "english": "Person",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift computed name/title",
+        "known MenuChoice or GradingRange name"
+      ]
+    },
+    {
+      "key": "Object",
+      "english": "Object",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift computed name/title",
+        "known MenuChoice or GradingRange name"
+      ]
+    },
+    {
+      "key": "Parametric",
+      "english": "Parametric",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift display raw-value alias",
+        "known MenuChoice or GradingRange name"
+      ]
+    },
+    {
+      "key": "Point",
+      "english": "Point",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift display raw-value alias",
+        "known MenuChoice or GradingRange name"
+      ]
+    },
+    {
+      "key": "Midtones",
+      "english": "Midtones",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ColorPanels.swift display raw-value alias",
+        "known MenuChoice or GradingRange name"
+      ]
+    },
+    {
+      "key": "Global",
+      "english": "Global",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ColorPanels.swift display raw-value alias",
+        "known MenuChoice or GradingRange name"
+      ]
+    },
+    {
+      "key": "Erase",
+      "english": "Erase",
+      "sources": [
+        "known MenuChoice or GradingRange name"
+      ]
+    },
+    {
+      "key": "treatment.color",
+      "english": "Color",
+      "context": "Color treatment, opposite B&W; zh-Hans 彩色. Generic Color controls use 颜色."
+    },
+    {
+      "key": "Border Orientation: %@",
+      "english": "Border Orientation: %@"
+    },
+    {
+      "key": "Border: %@",
+      "english": "Border: %@"
+    },
+    {
+      "key": "Border Shape: %@",
+      "english": "Border Shape: %@"
+    },
+    {
+      "key": "Remove %@",
+      "english": "Remove %@"
+    },
+    {
+      "key": "%@ Curve",
+      "english": "%@ Curve"
+    },
+    {
+      "key": "your Lens Profiles folder",
+      "english": "your Lens Profiles folder",
+      "context": "Lens profile/source display descriptor; filenames and camera/lens names remain raw."
+    },
+    {
+      "key": "your Camera Raw lens profiles",
+      "english": "your Camera Raw lens profiles",
+      "context": "Lens profile/source display descriptor; filenames and camera/lens names remain raw."
+    },
+    {
+      "key": "Camera Raw's lens profiles",
+      "english": "Camera Raw's lens profiles",
+      "context": "Lens profile/source display descriptor; filenames and camera/lens names remain raw."
+    },
+    {
+      "key": "your Camera Raw",
+      "english": "your Camera Raw",
+      "context": "Lens profile/source display descriptor; filenames and camera/lens names remain raw."
+    },
+    {
+      "key": "Measured",
+      "english": "Measured",
+      "context": "Lens profile/source display descriptor; filenames and camera/lens names remain raw."
+    },
+    {
+      "key": "lens profile",
+      "english": "lens profile",
+      "context": "Lens profile/source display descriptor; filenames and camera/lens names remain raw."
+    },
+    {
+      "key": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks panel, with search.",
+      "english": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks panel, with search."
+    },
+    {
+      "key": "Search recipes",
+      "english": "Search recipes"
+    },
+    {
+      "key": "Search Base Looks",
+      "english": "Search Base Looks"
+    },
+    {
+      "key": "Search Base Looks by name, maker or kind: kodak, slide, black and white. Profile, film, simulation and LUT list a whole kind.",
+      "english": "Search Base Looks by name, maker or kind: kodak, slide, black and white. Profile, film, simulation and LUT list a whole kind."
+    },
+    {
+      "key": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. Double-click to reset.",
+      "english": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. Double-click to reset."
+    },
+    {
+      "key": "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them where they were, with their edits; emptying the Trash removes them for good.",
+      "english": "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them where they were, with their edits; emptying the Trash removes them for good."
+    },
+    {
+      "key": "Recently Trashed",
+      "english": "Recently Trashed"
+    },
+    {
+      "key": "findThing.trash",
+      "english": "trash",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.litter",
+      "english": "litter",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.plasticBag",
+      "english": "plastic bag",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.bottle",
+      "english": "bottle",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.can",
+      "english": "can",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.cigaretteButt",
+      "english": "cigarette butt",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.powerLine",
+      "english": "power line",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.cable",
+      "english": "cable",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.sign",
+      "english": "sign",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.trafficCone",
+      "english": "traffic cone",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.car",
+      "english": "car",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.person",
+      "english": "person",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "findThing.bird",
+      "english": "bird",
+      "context": "OWLv2 scene-object label, UI only. trash is scene garbage, not macOS Trash; can is a container, not a verb. Picker capitalizes English display; tags/model inputs stay original."
+    },
+    {
+      "key": "Remove from Favorites",
+      "english": "Remove from Favorites"
+    },
+    {
+      "key": "Add to Favorites",
+      "english": "Add to Favorites"
+    },
+    {
+      "key": "Hide “%@”",
+      "english": "Hide “%@”"
+    },
+    {
+      "key": "Show “%@”",
+      "english": "Show “%@”"
+    },
+    {
+      "key": "1 new photo",
+      "english": "1 new photo"
+    },
+    {
+      "key": "%@ new photos",
+      "english": "%@ new photos"
+    },
+    {
+      "key": "Import 1 New Photo",
+      "english": "Import 1 New Photo"
+    },
+    {
+      "key": "Import %@ New Photos",
+      "english": "Import %@ New Photos"
+    },
+    {
+      "key": "Adobe's camera profile for the %@, read from %@.",
+      "english": "Adobe's camera profile for the %@, read from %@.",
+      "context": "Camera-profile tooltip surrounding text; names, paths, policy code and raw settings remain unchanged."
+    },
+    {
+      "key": "A camera profile for the %@, read from %@.",
+      "english": "A camera profile for the %@, read from %@.",
+      "context": "Camera-profile tooltip surrounding text; names, paths, policy code and raw settings remain unchanged."
+    },
+    {
+      "key": "allows copying",
+      "english": "allows copying",
+      "context": "Camera-profile tooltip surrounding text; names, paths, policy code and raw settings remain unchanged."
+    },
+    {
+      "key": "may be embedded where it's used",
+      "english": "may be embedded where it's used",
+      "context": "Camera-profile tooltip surrounding text; names, paths, policy code and raw settings remain unchanged."
+    },
+    {
+      "key": "is never to be embedded",
+      "english": "is never to be embedded",
+      "context": "Camera-profile tooltip surrounding text; names, paths, policy code and raw settings remain unchanged."
+    },
+    {
+      "key": "has no restrictions",
+      "english": "has no restrictions",
+      "context": "Camera-profile tooltip surrounding text; names, paths, policy code and raw settings remain unchanged."
+    },
+    {
+      "key": " Its embed policy %@; Redlamp never copies or embeds it.",
+      "english": " Its embed policy %@; Redlamp never copies or embeds it.",
+      "context": "Camera-profile tooltip surrounding text; names, paths, policy code and raw settings remain unchanged."
+    },
+    {
+      "key": "Adobe's look over the camera's %@, read from %@.",
+      "english": "Adobe's look over the camera's %@, read from %@.",
+      "context": "Camera-profile tooltip surrounding text; names, paths, policy code and raw settings remain unchanged."
+    },
+    {
+      "key": "A look over the camera's %@, read from %@.",
+      "english": "A look over the camera's %@, read from %@.",
+      "context": "Camera-profile tooltip surrounding text; names, paths, policy code and raw settings remain unchanged."
+    },
+    {
+      "key": " Redlamp leaves out what it sets besides its tables: %@.",
+      "english": " Redlamp leaves out what it sets besides its tables: %@.",
+      "context": "Camera-profile tooltip surrounding text; names, paths, policy code and raw settings remain unchanged."
+    },
+    {
+      "key": "parameter.groupedName",
+      "english": "%@ %@",
+      "context": "Built-in grouped parameter display names only. English preserves group + space + label. zh-Hans must use %@%@ with no space, e.g. 橙色色相/阴影色相. Stored displayName and English aliases remain canonical."
+    },
+    {
+      "key": "mask.duplicateName",
+      "english": "%@ Copy",
+      "context": "NEW mask copy name only. %@ is the entire original user name and must stay unchanged; only the Copy suffix localizes."
+    },
+    {
+      "key": "Duplicate %@",
+      "english": "Duplicate %@",
+      "context": "Presentation-only history label. User mask names remain exact payloads; retouch/Spot labels require typed known producers. Stored titles stay canonical."
+    },
+    {
+      "key": "Duplicate and Invert %@",
+      "english": "Duplicate and Invert %@",
+      "context": "Presentation-only history label. User mask names remain exact payloads; retouch/Spot labels require typed known producers. Stored titles stay canonical."
+    },
+    {
+      "key": "Show Only %@",
+      "english": "Show Only %@",
+      "context": "Presentation-only history label. User mask names remain exact payloads; retouch/Spot labels require typed known producers. Stored titles stay canonical."
+    },
+    {
+      "key": "New Source",
+      "english": "New Source",
+      "context": "Presentation-only history label. User mask names remain exact payloads; retouch/Spot labels require typed known producers. Stored titles stay canonical."
+    },
+    {
+      "key": "Add to Object",
+      "english": "Add to Object",
+      "context": "Presentation-only history label. User mask names remain exact payloads; retouch/Spot labels require typed known producers. Stored titles stay canonical."
+    },
+    {
+      "key": "Spot %@",
+      "english": "Spot %@",
+      "context": "Presentation-only history label. User mask names remain exact payloads; retouch/Spot labels require typed known producers. Stored titles stay canonical."
+    }
+  ]
+}

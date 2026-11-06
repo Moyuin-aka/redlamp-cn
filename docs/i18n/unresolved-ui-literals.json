@@ -1,0 +1,174 @@
+{
+  "scope": "Heuristic direct UI literals reviewed individually; custom/dynamic producers are audited separately. Zero actionable candidates is not a GUI/runtime acceptance result.",
+  "candidates": [
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift",
+      "line": 32,
+      "literal": "Redlamp",
+      "review": "intentional invariant/data",
+      "reason": "Proper product/person name.",
+      "sourceSHA256": "8c668a96cfcd409e806bd1dc169425d9fd76c4fd59d826152144d16cd8b6d422"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/CommandPaletteView.swift",
+      "line": 373,
+      "literal": "\\(parameter.spec.formatted(editor.sliderValue(parameter))) → \\(parameter.spec.formatted(value))",
+      "review": "intentional invariant/data",
+      "reason": "Numeric, mathematical, unit-only or whitespace display; no app-owned prose.",
+      "sourceSHA256": "4a471654d4e15ebae2540131c821c80cecc30b11f7f9542eb36aa0e142015472"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Progress/ThroughputChart.swift",
+      "line": 16,
+      "literal": "0",
+      "review": "intentional invariant/data",
+      "reason": "Numeric, mathematical, unit-only or whitespace display; no app-owned prose.",
+      "sourceSHA256": "15862259aa523a268fd84f896a210526495ed02906e2b7a748561f177fe00ed6"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ThemeControls.swift",
+      "line": 91,
+      "literal": "\\(Int(((draft ?? tint) * 100).rounded())) %",
+      "review": "intentional invariant/data",
+      "reason": "Numeric, mathematical, unit-only or whitespace display; no app-owned prose.",
+      "sourceSHA256": "d72173d0a957841c31e4fc1b17515dc5e10c8fa0097ac9928501b75ff7c1c796"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ThemeControls.swift",
+      "line": 113,
+      "literal": "\\(Int((transparency * 100).rounded())) %",
+      "review": "intentional invariant/data",
+      "reason": "Numeric, mathematical, unit-only or whitespace display; no app-owned prose.",
+      "sourceSHA256": "d72173d0a957841c31e4fc1b17515dc5e10c8fa0097ac9928501b75ff7c1c796"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Export/ExportSheetSections.swift",
+      "line": 152,
+      "literal": "\\(settings.quality)",
+      "review": "intentional invariant/data",
+      "reason": "Numeric, mathematical, unit-only or whitespace display; no app-owned prose.",
+      "sourceSHA256": "7ca57f026ac17948bdf8da119dcc74f39a5af85fec1a2a24ba0bd2b78ff73258"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+      "line": 621,
+      "literal": "# \\(title)\\n\\n\\(body)",
+      "review": "intentional invariant/data",
+      "reason": "Markdown composed from the user report title/body; user content remains verbatim.",
+      "sourceSHA256": "61bbfd79d9e6a33d4907bbe02b5d32bea826f074fd949caf46194f552da10002"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Filmstrip/FilmstripView.swift",
+      "line": 336,
+      "literal": "\\(info.pixelSize.width) × \\(info.pixelSize.height)  ·  \\(RedlampLocalization.sensorDescription(info.sensorDescription))",
+      "review": "intentional invariant/data",
+      "reason": "Pixel dimensions plus typed sensor-description projection; sensor/model format names remain data.",
+      "sourceSHA256": "7208bbc436540d6c2549ffd52196bd0b93f36d2a6d48994d1ac7582e704505ac"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift",
+      "line": 243,
+      "literal": "R",
+      "review": "intentional invariant/data",
+      "reason": "Reference-frame visual marker; its descriptive help is localized.",
+      "sourceSHA256": "443f3d5034c200cd159788c8ad9ead720456b82d37f1d33370c1ba9bcb0a8aae"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/HistogramView.swift",
+      "line": 122,
+      "literal": " ",
+      "review": "intentional invariant/data",
+      "reason": "Numeric, mathematical, unit-only or whitespace display; no app-owned prose.",
+      "sourceSHA256": "878b2dbbf988a5ad421afe8f2bdcdfc8bd921c3f0c8fdf3a155b116ccd04edc8"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosViews.swift",
+      "line": 236,
+      "literal": "\\(Int((progress.fraction * 100).rounded(.down)))%",
+      "review": "intentional invariant/data",
+      "reason": "Numeric, mathematical, unit-only or whitespace display; no app-owned prose.",
+      "sourceSHA256": "8e2760b1ce34922db8fdf99bc947ac0d5ad601b05849f2d5d375ed546e1233d1"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridMenu.swift",
+      "line": 318,
+      "literal": "\\(title)    \\(key.display)",
+      "review": "intentional invariant/data",
+      "reason": "Already-localized title plus invariant keyboard glyphs; no untranslated prose in this literal.",
+      "sourceSHA256": "14782b019fa9db0416b54f4c65e0c1fad06b6e7d5a7278dc98f963dc81b8bafe"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Judging/JudgingBar.swift",
+      "line": 47,
+      "literal": "\\(ShortcutAction.rawClipping.title) (\\(key))",
+      "review": "intentional invariant/data",
+      "reason": "Already-localized title plus invariant keyboard glyphs; no untranslated prose in this literal.",
+      "sourceSHA256": "9d760d64b3ccf08d4d074ded4ad5295ae1db940616de546f6be9d71dc1a40eb7"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomImportView.swift",
+      "line": 227,
+      "literal": "\\(last.clockTime)  \\(last.text)",
+      "review": "intentional invariant/data",
+      "reason": "Timestamp plus canonical diagnostic log text; report/log data is preserved.",
+      "sourceSHA256": "f7855969654c2547cb87bcc0d6e3f8d1b079647c0d04247acc0feb5525700312"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift",
+      "line": 301,
+      "literal": "0",
+      "review": "intentional invariant/data",
+      "reason": "Numeric, mathematical, unit-only or whitespace display; no app-owned prose.",
+      "sourceSHA256": "8a46e94a1646286759c691e014582b67764f21d1b477f3865aab4417b9456b3c"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Rename/NamingTemplateField.swift",
+      "line": 235,
+      "literal": "\\(title)    \\(text)",
+      "review": "intentional invariant/data",
+      "reason": "Localized menu title plus invariant naming-template syntax.",
+      "sourceSHA256": "2ee991f1f81f1dc66cc3191f6527332caa98221ddc5eb31d233d53ae9d439e94"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/ModulePicker.swift",
+      "line": 25,
+      "literal": "\\(module.title) (\\(module.action.combos.first?.display ?? ",
+      "review": "intentional invariant/data",
+      "reason": "Already-localized title plus invariant keyboard glyphs; no untranslated prose in this literal.",
+      "sourceSHA256": "13c1c2b68f958e04331437abc5e487c34ea7864e52c04f761f8a1b1f7c179d80"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift",
+      "line": 119,
+      "literal": "\\(Int(amount.rounded()))",
+      "review": "intentional invariant/data",
+      "reason": "Numeric, mathematical, unit-only or whitespace display; no app-owned prose.",
+      "sourceSHA256": "47ee966080b6e250d88f06acf60b6a8d26aaa911171e89d250591a64f352e19f"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift",
+      "line": 232,
+      "literal": "\\(Int(model.recipe[parameter]))",
+      "review": "intentional invariant/data",
+      "reason": "Numeric, mathematical, unit-only or whitespace display; no app-owned prose.",
+      "sourceSHA256": "47ee966080b6e250d88f06acf60b6a8d26aaa911171e89d250591a64f352e19f"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/SidebarView.swift",
+      "line": 174,
+      "literal": "\\(was)\\(Text(",
+      "review": "intentional invariant/data",
+      "reason": "Styled Text interpolation of localized/retained history values and the mathematical arrow; preserving rich Text is required.",
+      "sourceSHA256": "1a71bb434da8ede70c1ed9323bf3e2a94e8d7fadb6cabc93506e3a9b14ecb9a0"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/WelcomeView.swift",
+      "line": 101,
+      "literal": "Pedro",
+      "review": "intentional invariant/data",
+      "reason": "Proper product/person name.",
+      "sourceSHA256": "f767a4f80bd13f80649d4b79b6fcfe0907611f9363c0a5b999c8dcb8b280682f"
+    }
+  ],
+  "remainingActionableCandidates": 0
+}

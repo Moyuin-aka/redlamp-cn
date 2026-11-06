@@ -1,0 +1,14 @@
+{
+  "Export": [
+    "Redlamp couldn't start its export engine.",
+    "Its edit couldn't be read.",
+    "Its edit is damaged. Open it in Develop, where Start Over sets the edit aside.",
+    "Its edit couldn't be read: a newer Redlamp may have written it.",
+    "Its version was removed.",
+    "It isn't there any more: it was moved, renamed or deleted while it waited.",
+    "Its masks changed while it waited. Export it again.",
+    "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog.",
+    "As Edited",
+    "Its Base Look, “%@”, isn't installed."
+  ]
+}

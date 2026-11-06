@@ -1,0 +1,1202 @@
+[
+  {
+    "table": "Design",
+    "key": "Midtones",
+    "source": "Midtones",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Global",
+    "source": "Global",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Landscape",
+    "source": "Landscape",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Portrait",
+    "source": "Portrait",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Square",
+    "source": "Square",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Date",
+    "source": "Date",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ISO Speed",
+    "source": "ISO Speed",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "35 mm Focal Length",
+    "source": "35 mm Focal Length",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Widest Aperture",
+    "source": "Widest Aperture",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keyword",
+    "source": "Keyword",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "File Type",
+    "source": "File Type",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Orientation",
+    "source": "Orientation",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Collection",
+    "source": "Collection",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Label",
+    "source": "Custom Label",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Source",
+    "source": "Source",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Trait",
+    "source": "Trait",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "State or Province",
+    "source": "State or Province",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Long Exposure",
+    "source": "Long Exposure",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Panorama",
+    "source": "Panorama",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "High Resolution",
+    "source": "High Resolution",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Low Light",
+    "source": "Low Light",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Location",
+    "source": "No Location",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Wide Open",
+    "source": "Wide Open",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Telephoto",
+    "source": "Telephoto",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ultra Wide",
+    "source": "Ultra Wide",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moments without a Pick",
+    "source": "Moments without a Pick",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Proposed Picks",
+    "source": "Proposed Picks",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Soft Frames",
+    "source": "Soft Frames",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Changed by You",
+    "source": "Changed by You",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "LibRaw's copyright notice",
+    "source": "LibRaw's copyright notice",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "MIT License, and the licences it includes",
+    "source": "MIT License, and the licences it includes",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Convert Lightroom Edits of 1 photo",
+    "source": "Convert Lightroom Edits of 1 photo",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Convert Lightroom Edits of %@ photos",
+    "source": "Convert Lightroom Edits of %@ photos",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "From Lightroom Classic",
+    "source": "From Lightroom Classic",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "From Lightroom’s XMP sidecar",
+    "source": "From Lightroom’s XMP sidecar",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "From Lightroom’s XMP in the photo",
+    "source": "From Lightroom’s XMP in the photo",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "From another app",
+    "source": "From another app",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "every setting converted",
+    "source": "every setting converted",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 setting",
+    "source": "1 setting",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ settings",
+    "source": "%@ settings",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ left out",
+    "source": "%@ left out",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the %@ selected photos",
+    "source": "the %@ selected photos",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the photo in %@",
+    "source": "the photo in %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the %@ photos in %@",
+    "source": "the %@ photos in %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the photo",
+    "source": "the photo",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the %@ photos",
+    "source": "the %@ photos",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Standard",
+    "source": "Standard",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Vivid Slide",
+    "source": "Vivid Slide",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Soft Slide",
+    "source": "Soft Slide",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Chrome",
+    "source": "Chrome",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Negative High",
+    "source": "Negative High",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Negative Standard",
+    "source": "Negative Standard",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Classic Negative",
+    "source": "Classic Negative",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Nostalgic Negative",
+    "source": "Nostalgic Negative",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Bleach",
+    "source": "Bleach",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Monochrome",
+    "source": "Monochrome",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Monochrome + Yellow",
+    "source": "Monochrome + Yellow",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Monochrome + Red",
+    "source": "Monochrome + Red",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Monochrome + Green",
+    "source": "Monochrome + Green",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sepia",
+    "source": "Sepia",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "has a table Redlamp can't read: %@",
+    "source": "has a table Redlamp can't read: %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "isn't a profile Redlamp can read: %@",
+    "source": "isn't a profile Redlamp can read: %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "names a %@ that isn't in the file",
+    "source": "names a %@ that isn't in the file",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "can't be read",
+    "source": "can't be read",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "isn't a camera profile",
+    "source": "isn't a camera profile",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "isn't a camera profile Redlamp can read",
+    "source": "isn't a camera profile Redlamp can read",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "isn't an XMP file",
+    "source": "isn't an XMP file",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "is a preset, not a profile",
+    "source": "is a preset, not a profile",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "needs the photo's own color tables, which only Camera Raw reads",
+    "source": "needs the photo's own color tables, which only Camera Raw reads",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "has no table or curve Redlamp can render",
+    "source": "has no table or curve Redlamp can render",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp doesn't read this setting.",
+    "source": "Redlamp doesn't read this setting.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its value can't be read.",
+    "source": "Its value can't be read.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp's recipes apply to photos from every camera.",
+    "source": "Redlamp's recipes apply to photos from every camera.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp doesn't convert Lightroom's profiles, so the photo keeps its Base Look.",
+    "source": "Redlamp doesn't convert Lightroom's profiles, so the photo keeps its Base Look.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom works Auto out for each photo, and a recipe holds fixed values.",
+    "source": "Lightroom works Auto out for each photo, and a recipe holds fixed values.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps lens corrections with each photo, so recipes don't carry them.",
+    "source": "Redlamp keeps lens corrections with each photo, so recipes don't carry them.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. Redlamp applies a photo's own lens profile unless it's switched off.",
+    "source": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. Redlamp applies a photo's own lens profile unless it's switched off.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. This preset switches the lens profile off; Redlamp applies it by default.",
+    "source": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. This preset switches the lens profile off; Redlamp applies it by default.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Upright is worked out for each photo, and Redlamp keeps Transform with each photo, so recipes don't carry it.",
+    "source": "Upright is worked out for each photo, and Redlamp keeps Transform with each photo, so recipes don't carry it.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps Transform with each photo, so recipes don't carry it.",
+    "source": "Redlamp keeps Transform with each photo, so recipes don't carry it.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps calibration with each photo, so recipes don't carry it.",
+    "source": "Redlamp keeps calibration with each photo, so recipes don't carry it.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps the crop with each photo, so recipes don't carry it.",
+    "source": "Redlamp keeps the crop with each photo, so recipes don't carry it.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The size Camera Raw crops to; Redlamp sets the size when exporting.",
+    "source": "The size Camera Raw crops to; Redlamp sets the size when exporting.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps masks with each photo, so recipes don't carry them.",
+    "source": "Redlamp keeps masks with each photo, so recipes don't carry them.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps Heal and Clone spots with each photo, so recipes don't carry them.",
+    "source": "Redlamp keeps Heal and Clone spots with each photo, so recipes don't carry them.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Red-eye corrections belong to each photo, so recipes don't carry them.",
+    "source": "Red-eye corrections belong to each photo, so recipes don't carry them.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp has no Lens Blur yet.",
+    "source": "Redlamp has no Lens Blur yet.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp has no Point Color yet.",
+    "source": "Redlamp has no Point Color yet.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp doesn't edit in HDR yet.",
+    "source": "Redlamp doesn't edit in HDR yet.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp has one white balance for raw and rendered photos, so the preset's Temperature and Tint are used.",
+    "source": "Redlamp has one white balance for raw and rendered photos, so the preset's Temperature and Tint are used.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom's relative white balance for JPEGs and other rendered photos, carried as Red and Blue Shift, one unit for one (±100 is ±0.3 EV on red or blue, not yet measured against Lightroom). Redlamp applies the shift to raw photos too.",
+    "source": "Lightroom's relative white balance for JPEGs and other rendered photos, carried as Red and Blue Shift, one unit for one (±100 is ±0.3 EV on red or blue, not yet measured against Lightroom). Redlamp applies the shift to raw photos too.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Custom white balance from IncrementalTemperature and IncrementalTint, carried as Red and Blue Shift.",
+    "source": "Custom white balance from IncrementalTemperature and IncrementalTint, carried as Red and Blue Shift.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Custom white balance, but the preset has no temperature or tint to set.",
+    "source": "Custom white balance, but the preset has no temperature or tint to set.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp has no separate B&W mix: its Color Mixer's Luminance brightens or darkens each colour before the photo turns grey.",
+    "source": "Redlamp has no separate B&W mix: its Color Mixer's Luminance brightens or darkens each colour before the photo turns grey.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom applies the B&W mix only to black-and-white photos, and this preset doesn't make one.",
+    "source": "Lightroom applies the B&W mix only to black-and-white photos, and this preset doesn't make one.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom doesn't apply HSL Luminance to a black-and-white photo; Redlamp's Luminance sliders hold the B&W mix instead.",
+    "source": "Lightroom doesn't apply HSL Luminance to a black-and-white photo; Redlamp's Luminance sliders hold the B&W mix instead.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp's point curve holds up to 64 points.",
+    "source": "Redlamp's point curve holds up to 64 points.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Rendered as Highlight Priority, the only style Redlamp's vignette has.",
+    "source": "Rendered as Highlight Priority, the only style Redlamp's vignette has.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not in this Split Toning preset: Lightroom renders Split Toning with Blending at 100.",
+    "source": "Not in this Split Toning preset: Lightroom renders Split Toning with Blending at 100.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Exposure, which Process 2012 replaced with Exposure2012.",
+    "source": "Process 2010's Exposure, which Process 2012 replaced with Exposure2012.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Recovery, which Process 2012 replaced with Highlights2012.",
+    "source": "Process 2010's Recovery, which Process 2012 replaced with Highlights2012.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Fill Light, which Process 2012 replaced with Shadows2012.",
+    "source": "Process 2010's Fill Light, which Process 2012 replaced with Shadows2012.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Blacks, which Process 2012 replaced with Blacks2012.",
+    "source": "Process 2010's Blacks, which Process 2012 replaced with Blacks2012.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Contrast, which Process 2012 replaced with Contrast2012.",
+    "source": "Process 2010's Contrast, which Process 2012 replaced with Contrast2012.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Clarity, which Process 2012 replaced with Clarity2012.",
+    "source": "Process 2010's Clarity, which Process 2012 replaced with Clarity2012.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's point curve, which Process 2012 replaced with ToneCurvePV2012.",
+    "source": "Process 2010's point curve, which Process 2012 replaced with ToneCurvePV2012.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The white balance, %@, sets it.",
+    "source": "The white balance, %@, sets it.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom's white balance “%@” isn't one Redlamp has.",
+    "source": "Lightroom's white balance “%@” isn't one Redlamp has.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clamped to %@, the end of Redlamp's range.",
+    "source": "Clamped to %@, the end of Redlamp's range.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The profile “%@” isn't carried over: %@",
+    "source": "The profile “%@” isn't carried over: %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its sidecar is damaged",
+    "source": "its sidecar is damaged",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its sidecar can't be read",
+    "source": "its sidecar can't be read",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its edit is damaged",
+    "source": "its edit is damaged",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "expected %@ rows, found %@",
+    "source": "expected %@ rows, found %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "expected %@ rows for the 1D table",
+    "source": "expected %@ rows for the 1D table",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the Mesh line gives %@ points, but the mesh has %@",
+    "source": "the Mesh line gives %@ points, but the mesh has %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a value exceeds the Mesh line's %@ bits",
+    "source": "a value exceeds the Mesh line's %@ bits",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Needs %@ of memory; this Mac has %@.",
+    "source": "Needs %@ of memory; this Mac has %@.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not tested on Macs with less than %@ of memory; it may be slow or not work on this one (%@).",
+    "source": "Not tested on Macs with less than %@ of memory; it may be slow or not work on this one (%@).",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ hasn't been tested on Macs with less than %@ of memory, and may be slow or not work on this one (%@).",
+    "source": "%@ hasn't been tested on Macs with less than %@ of memory, and may be slow or not work on this one (%@).",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Generative fill",
+    "source": "Generative fill",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The model has been withdrawn.",
+    "source": "The model has been withdrawn.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp couldn't reach the model's files; turn this off and on to try again.",
+    "source": "Redlamp couldn't reach the model's files; turn this off and on to try again.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This build can't open the hosted model.",
+    "source": "This build can't open the hosted model.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The model's file couldn't be opened.",
+    "source": "The model's file couldn't be opened.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the model folder has no %@",
+    "source": "the model folder has no %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the port doesn't apply %@",
+    "source": "the port doesn't apply %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the model's %@ can't be read",
+    "source": "the model's %@ can't be read",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ · Firmware Model",
+    "source": "%@ · Firmware Model",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The firmware model's %@ at its neutral settings.",
+    "source": "The firmware model's %@ at its neutral settings.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Baked from the firmware model, an experiment; it stays on this Mac",
+    "source": "Baked from the firmware model, an experiment; it stays on this Mac",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "ACROS + Yellow",
+    "source": "ACROS + Yellow",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "ACROS + Red",
+    "source": "ACROS + Red",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "ACROS + Green",
+    "source": "ACROS + Green",
+    "context": []
+  },
+  {
+    "table": "Settings",
+    "key": "Last Rename",
+    "source": "Last Rename",
+    "context": []
+  },
+  {
+    "table": "Palette",
+    "key": "%@ slider",
+    "source": "%@ slider",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Opened",
+    "source": "Opened",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "History Cleared",
+    "source": "History Cleared",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Restored",
+    "source": "Restored",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Firmware Model",
+    "source": "Firmware Model",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Keyline Color",
+    "source": "Keyline Color",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Border Color",
+    "source": "Border Color",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Move Frame to Border",
+    "source": "Move Frame to Border",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Delete Point Color Swatch",
+    "source": "Delete Point Color Swatch",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Add Point Color Swatch",
+    "source": "Add Point Color Swatch",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Pick Point Color",
+    "source": "Pick Point Color",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Reorder Masks",
+    "source": "Reorder Masks",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Rename Mask",
+    "source": "Rename Mask",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Show All Masks",
+    "source": "Show All Masks",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Lens Profile",
+    "source": "Lens Profile",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Recipe",
+    "source": "Recipe",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Brush Stroke",
+    "source": "Brush Stroke",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Edit from Another Mac",
+    "source": "Edit from Another Mac",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "White Balance Selector",
+    "source": "White Balance Selector",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Auto Settings",
+    "source": "Auto Settings",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Snapshot",
+    "source": "Snapshot",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "New Landscape Masks",
+    "source": "New Landscape Masks",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Remove Everything Found",
+    "source": "Remove Everything Found",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Delete Spot",
+    "source": "Delete Spot",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Delete All Spots",
+    "source": "Delete All Spots",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Swap Crop Orientation",
+    "source": "Swap Crop Orientation",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Crop Aspect",
+    "source": "Crop Aspect",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Rotate Right",
+    "source": "Rotate Right",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Rotate Left",
+    "source": "Rotate Left",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Straighten",
+    "source": "Straighten",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Guided Upright",
+    "source": "Guided Upright",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Reset Crop",
+    "source": "Reset Crop",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "New %@",
+    "source": "New %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "New %@ Masks",
+    "source": "New %@ Masks",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Add %@",
+    "source": "Add %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Subtract %@",
+    "source": "Subtract %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Intersect %@",
+    "source": "Intersect %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Invert %@",
+    "source": "Invert %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "%@ Brush",
+    "source": "%@ Brush",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "35 mm Rebate",
+    "source": "35 mm Rebate",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "35 mm Film",
+    "source": "35 mm Film",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Subject",
+    "source": "Subject",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Sky",
+    "source": "Sky",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Background",
+    "source": "Background",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Objects",
+    "source": "Objects",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "People",
+    "source": "People",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Linear Gradient",
+    "source": "Linear Gradient",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Radial Gradient",
+    "source": "Radial Gradient",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Color Range",
+    "source": "Color Range",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Existing Mask",
+    "source": "Existing Mask",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Subtract",
+    "source": "Subtract",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Intersect",
+    "source": "Intersect",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Rectangle",
+    "source": "Rectangle",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Spot",
+    "source": "Spot",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Person",
+    "source": "Person",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Object",
+    "source": "Object",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Parametric",
+    "source": "Parametric",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Point",
+    "source": "Point",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Midtones",
+    "source": "Midtones",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Global",
+    "source": "Global",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Erase",
+    "source": "Erase",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "treatment.color",
+    "source": "Color",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Border Orientation: %@",
+    "source": "Border Orientation: %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Border: %@",
+    "source": "Border: %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Border Shape: %@",
+    "source": "Border Shape: %@",
+    "context": []
+  }
+]

@@ -1,0 +1,1725 @@
+{
+  "table": "Auxiliary",
+  "entries": [
+    {
+      "key": "Stopped before the end.",
+      "english": "Stopped before the end."
+    },
+    {
+      "key": "%@ photos couldn't be put back: the edit can't be read.",
+      "english": "%@ photos couldn't be put back: the edit can't be read."
+    },
+    {
+      "key": "%@ photos were left alone: edited in Redlamp since the report.",
+      "english": "%@ photos were left alone: edited in Redlamp since the report."
+    },
+    {
+      "key": "%@ photos were left alone: edited by a newer Redlamp, or the edit can't be read.",
+      "english": "%@ photos were left alone: edited by a newer Redlamp, or the edit can't be read."
+    },
+    {
+      "key": "%@ photos were left alone: edited since Auto Sync changed them.",
+      "english": "%@ photos were left alone: edited since Auto Sync changed them."
+    },
+    {
+      "key": "%@ photos were left alone: edited while the batch ran.",
+      "english": "%@ photos were left alone: edited while the batch ran."
+    },
+    {
+      "key": "%@ AI masks couldn't be computed for their photos.",
+      "english": "%@ AI masks couldn't be computed for their photos."
+    },
+    {
+      "key": "%@ photos were left alone: %@'s masks couldn't be made for them.",
+      "english": "%@ photos were left alone: %@'s masks couldn't be made for them."
+    },
+    {
+      "key": "%@ photos were left alone: they have %@ masks already.",
+      "english": "%@ photos were left alone: they have %@ masks already."
+    },
+    {
+      "key": "Not yet checked against Lightroom: masks, spots, Upright, panel switches, Point Color",
+      "english": "Not yet checked against Lightroom: masks, spots, Upright, panel switches, Point Color"
+    },
+    {
+      "key": "Process 2003 or 2010 tone, kept at Redlamp’s defaults until EDT-31",
+      "english": "Process 2003 or 2010 tone, kept at Redlamp’s defaults until EDT-31"
+    },
+    {
+      "key": "Not in Redlamp yet",
+      "english": "Not in Redlamp yet"
+    },
+    {
+      "key": "Values that can’t be read",
+      "english": "Values that can’t be read"
+    },
+    {
+      "key": "Settings Redlamp doesn’t know",
+      "english": "Settings Redlamp doesn’t know"
+    },
+    {
+      "key": "%@ photos",
+      "english": "%@ photos"
+    },
+    {
+      "key": "%@ with a Lightroom edit; %@ to convert",
+      "english": "%@ with a Lightroom edit; %@ to convert"
+    },
+    {
+      "key": "Convert fully: %@",
+      "english": "Convert fully: %@"
+    },
+    {
+      "key": "With approximations: %@",
+      "english": "With approximations: %@"
+    },
+    {
+      "key": "With settings left out: %@",
+      "english": "With settings left out: %@"
+    },
+    {
+      "key": "With the Adobe profile Lightroom used, from this Mac: %@",
+      "english": "With the Adobe profile Lightroom used, from this Mac: %@"
+    },
+    {
+      "key": "With Redlamp’s look for an Adobe profile not on this Mac: %@",
+      "english": "With Redlamp’s look for an Adobe profile not on this Mac: %@"
+    },
+    {
+      "key": "Already edited in Redlamp, keeping their edit: %@",
+      "english": "Already edited in Redlamp, keeping their edit: %@"
+    },
+    {
+      "key": "Converted before, not converted again: %@",
+      "english": "Converted before, not converted again: %@"
+    },
+    {
+      "key": "Converted when opened, as their size can’t be read before: %@",
+      "english": "Converted when opened, as their size can’t be read before: %@"
+    },
+    {
+      "key": "Left alone, as their edit can’t be read: %@",
+      "english": "Left alone, as their edit can’t be read: %@"
+    },
+    {
+      "key": "%@ and %@",
+      "english": "%@ and %@"
+    },
+    {
+      "key": "%@ photos (%@ and %@ more)",
+      "english": "%@ photos (%@ and %@ more)"
+    },
+    {
+      "key": "%@ wasn't saved to %@.",
+      "english": "%@ wasn't saved to %@."
+    },
+    {
+      "key": "%@ wasn't saved to %@: %@.",
+      "english": "%@ wasn't saved to %@: %@."
+    },
+    {
+      "key": "Undo %@",
+      "english": "Undo %@"
+    },
+    {
+      "key": "Redo %@",
+      "english": "Redo %@"
+    },
+    {
+      "key": "Label “%@”",
+      "english": "Label “%@”"
+    },
+    {
+      "key": "Clear Rating",
+      "english": "Clear Rating"
+    },
+    {
+      "key": "1 Star",
+      "english": "1 Star"
+    },
+    {
+      "key": "2 Stars",
+      "english": "2 Stars"
+    },
+    {
+      "key": "3 Stars",
+      "english": "3 Stars"
+    },
+    {
+      "key": "4 Stars",
+      "english": "4 Stars"
+    },
+    {
+      "key": "5 Stars",
+      "english": "5 Stars"
+    },
+    {
+      "key": "Increase Rating",
+      "english": "Increase Rating"
+    },
+    {
+      "key": "Decrease Rating",
+      "english": "Decrease Rating"
+    },
+    {
+      "key": "Unflag",
+      "english": "Unflag"
+    },
+    {
+      "key": "Flag as Pick",
+      "english": "Flag as Pick"
+    },
+    {
+      "key": "Flag as Rejected",
+      "english": "Flag as Rejected"
+    },
+    {
+      "key": "Red Label",
+      "english": "Red Label"
+    },
+    {
+      "key": "Yellow Label",
+      "english": "Yellow Label"
+    },
+    {
+      "key": "Green Label",
+      "english": "Green Label"
+    },
+    {
+      "key": "Blue Label",
+      "english": "Blue Label"
+    },
+    {
+      "key": "Purple Label",
+      "english": "Purple Label"
+    },
+    {
+      "key": "No Label",
+      "english": "No Label"
+    },
+    {
+      "key": "Mark / Unmark",
+      "english": "Mark / Unmark"
+    },
+    {
+      "key": "Mark",
+      "english": "Mark"
+    },
+    {
+      "key": "Unmark",
+      "english": "Unmark"
+    },
+    {
+      "key": "Accept Proposals",
+      "english": "Accept Proposals"
+    },
+    {
+      "key": "Nothing was imported",
+      "english": "Nothing was imported"
+    },
+    {
+      "key": "Imported %@ Lightroom presets",
+      "english": "Imported %@ Lightroom presets"
+    },
+    {
+      "key": "Imported %@ recipes",
+      "english": "Imported %@ recipes"
+    },
+    {
+      "key": "Imported %@ recipes, %@ of them from Lightroom presets",
+      "english": "Imported %@ recipes, %@ of them from Lightroom presets"
+    },
+    {
+      "key": "In the Recipes panel under %@, and the Base Looks panel under %@",
+      "english": "In the Recipes panel under %@, and the Base Looks panel under %@"
+    },
+    {
+      "key": "In the Recipes panel under %@",
+      "english": "In the Recipes panel under %@"
+    },
+    {
+      "key": "In the Base Looks panel under %@",
+      "english": "In the Base Looks panel under %@"
+    },
+    {
+      "key": "A file couldn't be imported",
+      "english": "A file couldn't be imported"
+    },
+    {
+      "key": "Some files couldn't be imported",
+      "english": "Some files couldn't be imported"
+    },
+    {
+      "key": "%@ mapped",
+      "english": "%@ mapped"
+    },
+    {
+      "key": "%@ approximated",
+      "english": "%@ approximated"
+    },
+    {
+      "key": "%@ ignored",
+      "english": "%@ ignored"
+    },
+    {
+      "key": "No settings",
+      "english": "No settings"
+    },
+    {
+      "key": "Mapped",
+      "english": "Mapped"
+    },
+    {
+      "key": "Approximated",
+      "english": "Approximated"
+    },
+    {
+      "key": "Ignored",
+      "english": "Ignored"
+    },
+    {
+      "key": "recipe.issue.file-too-large",
+      "english": "the file is larger than 16 MB"
+    },
+    {
+      "key": "recipe.issue.not-a-recipe",
+      "english": "not a recipe file: %@"
+    },
+    {
+      "key": "recipe.issue.invalid-recipe-id",
+      "english": "“%@” is not a valid recipe id (namespace/name, lowercase)"
+    },
+    {
+      "key": "recipe.issue.reserved-recipe-namespace",
+      "english": "the redlamp/ namespace is reserved for recipes that ship with Redlamp"
+    },
+    {
+      "key": "recipe.issue.invalid-version",
+      "english": "version must be 1 or higher"
+    },
+    {
+      "key": "recipe.issue.missing-name",
+      "english": "the recipe has no name"
+    },
+    {
+      "key": "recipe.issue.shortened-name",
+      "english": "the name was shortened to %@ characters"
+    },
+    {
+      "key": "recipe.issue.trimmed-tags",
+      "english": "only the first %@ tags were kept"
+    },
+    {
+      "key": "recipe.issue.value-not-number",
+      "english": "%@ is not a number"
+    },
+    {
+      "key": "recipe.issue.unsupported-value",
+      "english": "%@ can't be part of a recipe and was dropped"
+    },
+    {
+      "key": "recipe.issue.excluded-value",
+      "english": "%@ is outside the included settings and was dropped"
+    },
+    {
+      "key": "recipe.issue.clamped-value",
+      "english": "%@ was clamped to %@"
+    },
+    {
+      "key": "recipe.issue.invalid-point-curve",
+      "english": "the point curve is invalid"
+    },
+    {
+      "key": "recipe.issue.invalid-channel-curve",
+      "english": "the %@ curve is invalid"
+    },
+    {
+      "key": "recipe.issue.look-amount-not-number",
+      "english": "the base look amount is not a number"
+    },
+    {
+      "key": "recipe.issue.too-many-looks",
+      "english": "a recipe can carry at most %@ base looks"
+    },
+    {
+      "key": "recipe.issue.missing-look",
+      "english": "the base look “%@” isn't included; it must already be installed"
+    },
+    {
+      "key": "recipe.issue.invalid-look-id",
+      "english": "“%@” is not a valid base look id"
+    },
+    {
+      "key": "recipe.issue.reserved-look-namespace",
+      "english": "the redlamp/ namespace is reserved for base looks that ship with Redlamp"
+    },
+    {
+      "key": "recipe.issue.look-parameters-out-of-range",
+      "english": "base look “%@” has out-of-range parameters"
+    },
+    {
+      "key": "recipe.issue.unsupported-look-space",
+      "english": "base look “%@” uses %@, which needs a newer Redlamp"
+    },
+    {
+      "key": "recipe.issue.look-error",
+      "english": "base look “%@”: %@"
+    },
+    {
+      "key": "recipe.issue.newer-format",
+      "english": "written by a newer Redlamp (format %@); some settings may be ignored"
+    },
+    {
+      "key": "recipe.issue.newer-rendering",
+      "english": "tuned with a newer Redlamp's rendering; it may look different here"
+    },
+    {
+      "key": "recipe.issue.unknown-values",
+      "english": "needs a newer Redlamp for %@; kept unchanged"
+    },
+    {
+      "key": "recipe.issue.unknown-includes",
+      "english": "needs a newer Redlamp for %@"
+    },
+    {
+      "key": "recipe.issue.unknown-fields",
+      "english": "needs a newer Redlamp for %@"
+    },
+    {
+      "key": "This isn't a Lightroom develop preset",
+      "english": "This isn't a Lightroom develop preset"
+    },
+    {
+      "key": "Lightroom process version %@ predates Process 2012, whose sliders Redlamp maps",
+      "english": "Lightroom process version %@ predates Process 2012, whose sliders Redlamp maps"
+    },
+    {
+      "key": "not a .cube file: %@",
+      "english": "not a .cube file: %@"
+    },
+    {
+      "key": "not a .3dl file: %@",
+      "english": "not a .3dl file: %@"
+    },
+    {
+      "key": "tables of %@ points aren't supported (2 to 65)",
+      "english": "tables of %@ points aren't supported (2 to 65)"
+    },
+    {
+      "key": "a %@×%@ image isn't a HaldCLUT (it must be level³ square)",
+      "english": "a %@×%@ image isn't a HaldCLUT (it must be level³ square)"
+    },
+    {
+      "key": "the image can't be read",
+      "english": "the image can't be read"
+    },
+    {
+      "key": "look tables must be 2 to 65 points per side, not %@",
+      "english": "look tables must be 2 to 65 points per side, not %@"
+    },
+    {
+      "key": "expected %@ values, found %@",
+      "english": "expected %@ values, found %@"
+    },
+    {
+      "key": "value %@ is not a finite number in -0.5...1.5",
+      "english": "value %@ is not a finite number in -0.5...1.5"
+    },
+    {
+      "key": "the file is larger than 16 MB",
+      "english": "the file is larger than 16 MB"
+    },
+    {
+      "key": "There are no Lightroom presets or Fujifilm LUTs in this folder",
+      "english": "There are no Lightroom presets or Fujifilm LUTs in this folder"
+    },
+    {
+      "key": "DOMAIN_MAX must exceed DOMAIN_MIN",
+      "english": "DOMAIN_MAX must exceed DOMAIN_MIN"
+    },
+    {
+      "key": "no LUT_3D_SIZE or LUT_1D_SIZE line",
+      "english": "no LUT_3D_SIZE or LUT_1D_SIZE line"
+    },
+    {
+      "key": "a row isn't three numbers",
+      "english": "a row isn't three numbers"
+    },
+    {
+      "key": "a Mesh line gives the mesh size and output bits, as in Mesh 4 12",
+      "english": "a Mesh line gives the mesh size and output bits, as in Mesh 4 12"
+    },
+    {
+      "key": "a row isn't three whole numbers",
+      "english": "a row isn't three whole numbers"
+    },
+    {
+      "key": "no line of input mesh points",
+      "english": "no line of input mesh points"
+    },
+    {
+      "key": "the input mesh points must increase",
+      "english": "the input mesh points must increase"
+    },
+    {
+      "key": "values can't be negative",
+      "english": "values can't be negative"
+    },
+    {
+      "key": "values above 65535 aren't 10, 12 or 16-bit",
+      "english": "values above 65535 aren't 10, 12 or 16-bit"
+    },
+    {
+      "key": "Imported 1 Lightroom preset",
+      "english": "Imported 1 Lightroom preset"
+    },
+    {
+      "key": "Imported 1 recipe",
+      "english": "Imported 1 recipe"
+    },
+    {
+      "key": "1 photo",
+      "english": "1 photo"
+    },
+    {
+      "key": "1 photo couldn't be put back: the edit can't be read.",
+      "english": "1 photo couldn't be put back: the edit can't be read."
+    },
+    {
+      "key": "1 photo was left alone: edited in Redlamp since the report.",
+      "english": "1 photo was left alone: edited in Redlamp since the report."
+    },
+    {
+      "key": "1 photo was left alone: edited by a newer Redlamp, or the edit can't be read.",
+      "english": "1 photo was left alone: edited by a newer Redlamp, or the edit can't be read."
+    },
+    {
+      "key": "1 photo was left alone: edited since Auto Sync changed them.",
+      "english": "1 photo was left alone: edited since Auto Sync changed them."
+    },
+    {
+      "key": "1 photo was left alone: edited while the batch ran.",
+      "english": "1 photo was left alone: edited while the batch ran."
+    },
+    {
+      "key": "1 AI mask couldn't be computed for its photo.",
+      "english": "1 AI mask couldn't be computed for its photo."
+    },
+    {
+      "key": "1 AI mask couldn't be updated and kept its previous result.",
+      "english": "1 AI mask couldn't be updated and kept its previous result."
+    },
+    {
+      "key": "1 speck",
+      "english": "1 speck"
+    },
+    {
+      "key": "%@ specks",
+      "english": "%@ specks"
+    },
+    {
+      "key": "Healed %@ of dust in %@.",
+      "english": "Healed %@ of dust in %@."
+    },
+    {
+      "key": "1 photo was left alone: %@'s masks couldn't be made for it.",
+      "english": "1 photo was left alone: %@'s masks couldn't be made for it."
+    },
+    {
+      "key": "1 photo was left alone: it has %@ masks already.",
+      "english": "1 photo was left alone: it has %@ masks already."
+    },
+    {
+      "key": "Dismiss",
+      "english": "Dismiss"
+    },
+    {
+      "key": "Stages",
+      "english": "Stages"
+    },
+    {
+      "key": "done",
+      "english": "done"
+    },
+    {
+      "key": "under way",
+      "english": "under way"
+    },
+    {
+      "key": "to come",
+      "english": "to come"
+    },
+    {
+      "key": "stopped",
+      "english": "stopped"
+    },
+    {
+      "key": "%@ left",
+      "english": "%@ left"
+    },
+    {
+      "key": "Nothing done in the last minute",
+      "english": "Nothing done in the last minute"
+    },
+    {
+      "key": "Paused",
+      "english": "Paused"
+    },
+    {
+      "key": "%@ a second",
+      "english": "%@ a second"
+    },
+    {
+      "key": "less than 1 a second",
+      "english": "less than 1 a second"
+    },
+    {
+      "key": "less than a minute",
+      "english": "less than a minute"
+    },
+    {
+      "key": "about a minute",
+      "english": "about a minute"
+    },
+    {
+      "key": "about %@ minutes",
+      "english": "about %@ minutes"
+    },
+    {
+      "key": "about %@ h",
+      "english": "about %@ h"
+    },
+    {
+      "key": "about %@ h %@ min",
+      "english": "about %@ h %@ min"
+    },
+    {
+      "key": "Low Power Mode is on",
+      "english": "Low Power Mode is on"
+    },
+    {
+      "key": "The Mac is cooling down",
+      "english": "The Mac is cooling down"
+    },
+    {
+      "key": "Nothing matches “%@”.",
+      "english": "Nothing matches “%@”."
+    },
+    {
+      "key": "Trained on %@.",
+      "english": "Trained on %@."
+    },
+    {
+      "key": "The %@ licence",
+      "english": "The %@ licence"
+    },
+    {
+      "key": "Its files come without a licence file. Its publisher releases it under the %@ licence, as the model's page says.",
+      "english": "Its files come without a licence file. Its publisher releases it under the %@ licence, as the model's page says."
+    },
+    {
+      "key": "Its files come without a licence file. Its publisher releases it under the licence its page names, as the model's page says.",
+      "english": "Its files come without a licence file. Its publisher releases it under the licence its page names, as the model's page says."
+    },
+    {
+      "key": "Redlamp is open source, under the Mozilla Public License 2.0 (MPL-2.0). You can get its source code, for this version and every other, from its repository on GitHub, and use, change and share it under the licence's terms, which follow.\n\nTwo files of Redlamp's source, its X-Trans demosaic (DemosaicXTrans.metal and XTransDemosaic.swift), are ported from LibRaw and are covered by the CDDL-1.0 instead; LibRaw's entry has that licence.",
+      "english": "Redlamp is open source, under the Mozilla Public License 2.0 (MPL-2.0). You can get its source code, for this version and every other, from its repository on GitHub, and use, change and share it under the licence's terms, which follow.\n\nTwo files of Redlamp's source, its X-Trans demosaic (DemosaicXTrans.metal and XTransDemosaic.swift), are ported from LibRaw and are covered by the CDDL-1.0 instead; LibRaw's entry has that licence."
+    },
+    {
+      "key": "Reads raw files from cameras.",
+      "english": "Reads raw files from cameras."
+    },
+    {
+      "key": "LibRaw is available under the LGPL-2.1 or the CDDL-1.0; Redlamp uses it under the CDDL-1.0. Redlamp's copy is LibRaw with the changes its REDLAMP.md file lists. Its source code, as built into this app, is available from the link below, under the CDDL-1.0.",
+      "english": "LibRaw is available under the LGPL-2.1 or the CDDL-1.0; Redlamp uses it under the CDDL-1.0. Redlamp's copy is LibRaw with the changes its REDLAMP.md file lists. Its source code, as built into this app, is available from the link below, under the CDDL-1.0."
+    },
+    {
+      "key": "Writes JPEG XL exports.",
+      "english": "Writes JPEG XL exports."
+    },
+    {
+      "key": "Vector code in libjxl.",
+      "english": "Vector code in libjxl."
+    },
+    {
+      "key": "Highway is available under the Apache-2.0 or the BSD-3-Clause; Redlamp uses it under the BSD-3-Clause.",
+      "english": "Highway is available under the Apache-2.0 or the BSD-3-Clause; Redlamp uses it under the BSD-3-Clause."
+    },
+    {
+      "key": "Compression in libjxl.",
+      "english": "Compression in libjxl."
+    },
+    {
+      "key": "Colour profiles in libjxl.",
+      "english": "Colour profiles in libjxl."
+    },
+    {
+      "key": "Runs Generative Remove's model on this Mac.",
+      "english": "Runs Generative Remove's model on this Mac."
+    },
+    {
+      "key": "MLX Swift includes MLX and MLX C (MIT), metal-cpp (Apache-2.0), {fmt} (MIT), JSON for Modern C++ (MIT) and PocketFFT (BSD-3-Clause), each with its licence below.",
+      "english": "MLX Swift includes MLX and MLX C (MIT), metal-cpp (Apache-2.0), {fmt} (MIT), JSON for Modern C++ (MIT) and PocketFFT (BSD-3-Clause), each with its licence below."
+    },
+    {
+      "key": "Complex numbers for MLX Swift.",
+      "english": "Complex numbers for MLX Swift."
+    },
+    {
+      "key": "Checks for updates and installs them.",
+      "english": "Checks for updates and installs them."
+    },
+    {
+      "key": "Sparkle's licence includes those of bsdiff, sais-lite, Ed25519 and SUSignatureVerifier, which it uses.",
+      "english": "Sparkle's licence includes those of bsdiff, sais-lite, Ed25519 and SUSignatureVerifier, which it uses."
+    },
+    {
+      "key": "Not stated",
+      "english": "Not stated"
+    },
+    {
+      "key": "Weights: %@. Code: %@.",
+      "english": "Weights: %@. Code: %@."
+    },
+    {
+      "key": "Stray hairs on the edges of Subject, Background and People masks.",
+      "english": "Stray hairs on the edges of Subject, Background and People masks."
+    },
+    {
+      "key": "Finding things named in words to remove: litter, signs, cables, cars, people, birds.",
+      "english": "Finding things named in words to remove: litter, signs, cables, cars, people, birds."
+    },
+    {
+      "key": "Depth Range masks for photos without an embedded depth map.",
+      "english": "Depth Range masks for photos without an embedded depth map."
+    },
+    {
+      "key": "Landscape masks (water, vegetation, mountains, architecture, natural and artificial ground) and the People parts Vision can't give: hair, facial hair, body skin and clothes.",
+      "english": "Landscape masks (water, vegetation, mountains, architecture, natural and artificial ground) and the People parts Vision can't give: hair, facial hair, body skin and clothes."
+    },
+    {
+      "key": "Sky masks (with Segment Anything) and Depth Range masks, from one model.",
+      "english": "Sky masks (with Segment Anything) and Depth Range masks, from one model."
+    },
+    {
+      "key": "Generative Remove: fills areas too large for content-aware Remove, labelled as generated fill.",
+      "english": "Generative Remove: fills areas too large for content-aware Remove, labelled as generated fill."
+    },
+    {
+      "key": "Evaluation: Objects and Sky with Segment Anything 2.1 base+, for the mask bench (MSK-40), set by REDLAMP_SAM_MODEL=sam2.1-baseplus.",
+      "english": "Evaluation: Objects and Sky with Segment Anything 2.1 base+, for the mask bench (MSK-40), set by REDLAMP_SAM_MODEL=sam2.1-baseplus."
+    },
+    {
+      "key": "Evaluation: Objects and Sky with the largest Segment Anything 2.1, for the mask bench (MSK-40), set by REDLAMP_SAM_MODEL=sam2.1-large.",
+      "english": "Evaluation: Objects and Sky with the largest Segment Anything 2.1, for the mask bench (MSK-40), set by REDLAMP_SAM_MODEL=sam2.1-large."
+    },
+    {
+      "key": "Objects masks: click an object to select it, click again to add or remove parts. Sky masks too, with Depth Anything 3.",
+      "english": "Objects masks: click an object to select it, click again to add or remove parts. Sky masks too, with Depth Anything 3."
+    },
+    {
+      "key": "A photo can have up to %@ masks: delete one to make another.",
+      "english": "A photo can have up to %@ masks: delete one to make another."
+    },
+    {
+      "key": "Remove",
+      "english": "Remove"
+    },
+    {
+      "key": "Cancel",
+      "english": "Cancel"
+    },
+    {
+      "key": "A version",
+      "english": "A version"
+    },
+    {
+      "key": "%@, a version of %@",
+      "english": "%@, a version of %@"
+    },
+    {
+      "key": "Crop with aspect presets and overlays, straighten with the level tool, rotate and flip.",
+      "english": "Crop with aspect presets and overlays, straighten with the level tool, rotate and flip."
+    },
+    {
+      "key": "Heal and Clone spots, each copying from the best source nearby.",
+      "english": "Heal and Clone spots, each copying from the best source nearby."
+    },
+    {
+      "key": "Red Eye and Pet Eye correction.",
+      "english": "Red Eye and Pet Eye correction."
+    },
+    {
+      "key": "Linear and radial gradients, brush, color and luminance range, and AI subject, sky, background and people masks.",
+      "english": "Linear and radial gradients, brush, color and luminance range, and AI subject, sky, background and people masks."
+    },
+    {
+      "key": "Phase 3",
+      "english": "Phase 3"
+    },
+    {
+      "key": "Passed",
+      "english": "Passed"
+    },
+    {
+      "key": "Failed",
+      "english": "Failed"
+    },
+    {
+      "key": "Skipped",
+      "english": "Skipped"
+    },
+    {
+      "key": "generated.maskPrefix",
+      "english": "Mask ",
+      "context": "Prefix for NEW generated names only; retain a separating space if appropriate. Existing user names remain unchanged."
+    },
+    {
+      "key": "generated.versionPrefix",
+      "english": "Copy ",
+      "context": "Prefix for NEW generated names only; retain a separating space if appropriate. Existing user names remain unchanged."
+    },
+    {
+      "key": "LibRaw's copyright notice",
+      "english": "LibRaw's copyright notice"
+    },
+    {
+      "key": "MIT License, and the licences it includes",
+      "english": "MIT License, and the licences it includes"
+    },
+    {
+      "key": "Convert Lightroom Edits of 1 photo",
+      "english": "Convert Lightroom Edits of 1 photo"
+    },
+    {
+      "key": "Convert Lightroom Edits of %@ photos",
+      "english": "Convert Lightroom Edits of %@ photos"
+    },
+    {
+      "key": "From Lightroom Classic",
+      "english": "From Lightroom Classic"
+    },
+    {
+      "key": "From Lightroom’s XMP sidecar",
+      "english": "From Lightroom’s XMP sidecar"
+    },
+    {
+      "key": "From Lightroom’s XMP in the photo",
+      "english": "From Lightroom’s XMP in the photo"
+    },
+    {
+      "key": "From another app",
+      "english": "From another app"
+    },
+    {
+      "key": "every setting converted",
+      "english": "every setting converted"
+    },
+    {
+      "key": "1 setting",
+      "english": "1 setting"
+    },
+    {
+      "key": "%@ settings",
+      "english": "%@ settings"
+    },
+    {
+      "key": "%@ left out",
+      "english": "%@ left out"
+    },
+    {
+      "key": "the %@ selected photos",
+      "english": "the %@ selected photos"
+    },
+    {
+      "key": "the photo in %@",
+      "english": "the photo in %@"
+    },
+    {
+      "key": "the %@ photos in %@",
+      "english": "the %@ photos in %@"
+    },
+    {
+      "key": "the photo",
+      "english": "the photo"
+    },
+    {
+      "key": "the %@ photos",
+      "english": "the %@ photos"
+    },
+    {
+      "key": "Standard",
+      "english": "Standard"
+    },
+    {
+      "key": "Vivid Slide",
+      "english": "Vivid Slide"
+    },
+    {
+      "key": "Soft Slide",
+      "english": "Soft Slide"
+    },
+    {
+      "key": "Chrome",
+      "english": "Chrome"
+    },
+    {
+      "key": "Negative High",
+      "english": "Negative High"
+    },
+    {
+      "key": "Negative Standard",
+      "english": "Negative Standard"
+    },
+    {
+      "key": "Classic Negative",
+      "english": "Classic Negative"
+    },
+    {
+      "key": "Nostalgic Negative",
+      "english": "Nostalgic Negative"
+    },
+    {
+      "key": "Cinema",
+      "english": "Cinema"
+    },
+    {
+      "key": "Bleach",
+      "english": "Bleach"
+    },
+    {
+      "key": "Monochrome",
+      "english": "Monochrome"
+    },
+    {
+      "key": "Monochrome + Yellow",
+      "english": "Monochrome + Yellow"
+    },
+    {
+      "key": "Monochrome + Red",
+      "english": "Monochrome + Red"
+    },
+    {
+      "key": "Monochrome + Green",
+      "english": "Monochrome + Green"
+    },
+    {
+      "key": "Sepia",
+      "english": "Sepia"
+    },
+    {
+      "key": "has a table Redlamp can't read: %@",
+      "english": "has a table Redlamp can't read: %@"
+    },
+    {
+      "key": "isn't a profile Redlamp can read: %@",
+      "english": "isn't a profile Redlamp can read: %@"
+    },
+    {
+      "key": "names a %@ that isn't in the file",
+      "english": "names a %@ that isn't in the file"
+    },
+    {
+      "key": "can't be read",
+      "english": "can't be read"
+    },
+    {
+      "key": "isn't a camera profile",
+      "english": "isn't a camera profile"
+    },
+    {
+      "key": "isn't a camera profile Redlamp can read",
+      "english": "isn't a camera profile Redlamp can read"
+    },
+    {
+      "key": "isn't an XMP file",
+      "english": "isn't an XMP file"
+    },
+    {
+      "key": "is a preset, not a profile",
+      "english": "is a preset, not a profile"
+    },
+    {
+      "key": "needs the photo's own color tables, which only Camera Raw reads",
+      "english": "needs the photo's own color tables, which only Camera Raw reads"
+    },
+    {
+      "key": "has no table or curve Redlamp can render",
+      "english": "has no table or curve Redlamp can render"
+    },
+    {
+      "key": "Redlamp doesn't read this setting.",
+      "english": "Redlamp doesn't read this setting."
+    },
+    {
+      "key": "Its value can't be read.",
+      "english": "Its value can't be read."
+    },
+    {
+      "key": "Redlamp's recipes apply to photos from every camera.",
+      "english": "Redlamp's recipes apply to photos from every camera."
+    },
+    {
+      "key": "Redlamp doesn't convert Lightroom's profiles, so the photo keeps its Base Look.",
+      "english": "Redlamp doesn't convert Lightroom's profiles, so the photo keeps its Base Look."
+    },
+    {
+      "key": "Lightroom works Auto out for each photo, and a recipe holds fixed values.",
+      "english": "Lightroom works Auto out for each photo, and a recipe holds fixed values."
+    },
+    {
+      "key": "Redlamp keeps lens corrections with each photo, so recipes don't carry them.",
+      "english": "Redlamp keeps lens corrections with each photo, so recipes don't carry them."
+    },
+    {
+      "key": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. Redlamp applies a photo's own lens profile unless it's switched off.",
+      "english": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. Redlamp applies a photo's own lens profile unless it's switched off."
+    },
+    {
+      "key": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. This preset switches the lens profile off; Redlamp applies it by default.",
+      "english": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. This preset switches the lens profile off; Redlamp applies it by default."
+    },
+    {
+      "key": "Upright is worked out for each photo, and Redlamp keeps Transform with each photo, so recipes don't carry it.",
+      "english": "Upright is worked out for each photo, and Redlamp keeps Transform with each photo, so recipes don't carry it."
+    },
+    {
+      "key": "Redlamp keeps Transform with each photo, so recipes don't carry it.",
+      "english": "Redlamp keeps Transform with each photo, so recipes don't carry it."
+    },
+    {
+      "key": "Redlamp keeps calibration with each photo, so recipes don't carry it.",
+      "english": "Redlamp keeps calibration with each photo, so recipes don't carry it."
+    },
+    {
+      "key": "Redlamp keeps the crop with each photo, so recipes don't carry it.",
+      "english": "Redlamp keeps the crop with each photo, so recipes don't carry it."
+    },
+    {
+      "key": "The size Camera Raw crops to; Redlamp sets the size when exporting.",
+      "english": "The size Camera Raw crops to; Redlamp sets the size when exporting."
+    },
+    {
+      "key": "Redlamp keeps masks with each photo, so recipes don't carry them.",
+      "english": "Redlamp keeps masks with each photo, so recipes don't carry them."
+    },
+    {
+      "key": "Redlamp keeps Heal and Clone spots with each photo, so recipes don't carry them.",
+      "english": "Redlamp keeps Heal and Clone spots with each photo, so recipes don't carry them."
+    },
+    {
+      "key": "Red-eye corrections belong to each photo, so recipes don't carry them.",
+      "english": "Red-eye corrections belong to each photo, so recipes don't carry them."
+    },
+    {
+      "key": "Redlamp has no Lens Blur yet.",
+      "english": "Redlamp has no Lens Blur yet."
+    },
+    {
+      "key": "Redlamp has no Point Color yet.",
+      "english": "Redlamp has no Point Color yet."
+    },
+    {
+      "key": "Redlamp doesn't edit in HDR yet.",
+      "english": "Redlamp doesn't edit in HDR yet."
+    },
+    {
+      "key": "Redlamp has one white balance for raw and rendered photos, so the preset's Temperature and Tint are used.",
+      "english": "Redlamp has one white balance for raw and rendered photos, so the preset's Temperature and Tint are used."
+    },
+    {
+      "key": "Lightroom's relative white balance for JPEGs and other rendered photos, carried as Red and Blue Shift, one unit for one (±100 is ±0.3 EV on red or blue, not yet measured against Lightroom). Redlamp applies the shift to raw photos too.",
+      "english": "Lightroom's relative white balance for JPEGs and other rendered photos, carried as Red and Blue Shift, one unit for one (±100 is ±0.3 EV on red or blue, not yet measured against Lightroom). Redlamp applies the shift to raw photos too."
+    },
+    {
+      "key": "Custom white balance from IncrementalTemperature and IncrementalTint, carried as Red and Blue Shift.",
+      "english": "Custom white balance from IncrementalTemperature and IncrementalTint, carried as Red and Blue Shift."
+    },
+    {
+      "key": "Custom white balance, but the preset has no temperature or tint to set.",
+      "english": "Custom white balance, but the preset has no temperature or tint to set."
+    },
+    {
+      "key": "Redlamp has no separate B&W mix: its Color Mixer's Luminance brightens or darkens each colour before the photo turns grey.",
+      "english": "Redlamp has no separate B&W mix: its Color Mixer's Luminance brightens or darkens each colour before the photo turns grey."
+    },
+    {
+      "key": "Lightroom applies the B&W mix only to black-and-white photos, and this preset doesn't make one.",
+      "english": "Lightroom applies the B&W mix only to black-and-white photos, and this preset doesn't make one."
+    },
+    {
+      "key": "Lightroom doesn't apply HSL Luminance to a black-and-white photo; Redlamp's Luminance sliders hold the B&W mix instead.",
+      "english": "Lightroom doesn't apply HSL Luminance to a black-and-white photo; Redlamp's Luminance sliders hold the B&W mix instead."
+    },
+    {
+      "key": "Redlamp's point curve holds up to 64 points.",
+      "english": "Redlamp's point curve holds up to 64 points."
+    },
+    {
+      "key": "Rendered as Highlight Priority, the only style Redlamp's vignette has.",
+      "english": "Rendered as Highlight Priority, the only style Redlamp's vignette has."
+    },
+    {
+      "key": "Not in this Split Toning preset: Lightroom renders Split Toning with Blending at 100.",
+      "english": "Not in this Split Toning preset: Lightroom renders Split Toning with Blending at 100."
+    },
+    {
+      "key": "Process 2010's Exposure, which Process 2012 replaced with Exposure2012.",
+      "english": "Process 2010's Exposure, which Process 2012 replaced with Exposure2012."
+    },
+    {
+      "key": "Process 2010's Recovery, which Process 2012 replaced with Highlights2012.",
+      "english": "Process 2010's Recovery, which Process 2012 replaced with Highlights2012."
+    },
+    {
+      "key": "Process 2010's Fill Light, which Process 2012 replaced with Shadows2012.",
+      "english": "Process 2010's Fill Light, which Process 2012 replaced with Shadows2012."
+    },
+    {
+      "key": "Process 2010's Blacks, which Process 2012 replaced with Blacks2012.",
+      "english": "Process 2010's Blacks, which Process 2012 replaced with Blacks2012."
+    },
+    {
+      "key": "Process 2010's Contrast, which Process 2012 replaced with Contrast2012.",
+      "english": "Process 2010's Contrast, which Process 2012 replaced with Contrast2012."
+    },
+    {
+      "key": "Process 2010's Clarity, which Process 2012 replaced with Clarity2012.",
+      "english": "Process 2010's Clarity, which Process 2012 replaced with Clarity2012."
+    },
+    {
+      "key": "Process 2010's point curve, which Process 2012 replaced with ToneCurvePV2012.",
+      "english": "Process 2010's point curve, which Process 2012 replaced with ToneCurvePV2012."
+    },
+    {
+      "key": "The white balance, %@, sets it.",
+      "english": "The white balance, %@, sets it."
+    },
+    {
+      "key": "Lightroom's white balance “%@” isn't one Redlamp has.",
+      "english": "Lightroom's white balance “%@” isn't one Redlamp has."
+    },
+    {
+      "key": "Clamped to %@, the end of Redlamp's range.",
+      "english": "Clamped to %@, the end of Redlamp's range."
+    },
+    {
+      "key": "The profile “%@” isn't carried over: %@",
+      "english": "The profile “%@” isn't carried over: %@"
+    },
+    {
+      "key": "a newer version of Redlamp changed it since it opened",
+      "english": "a newer version of Redlamp changed it since it opened"
+    },
+    {
+      "key": "its edit file changed and is damaged",
+      "english": "its edit file changed and is damaged"
+    },
+    {
+      "key": "its edit file changed and can't be read",
+      "english": "its edit file changed and can't be read"
+    },
+    {
+      "key": "it now has settings this version doesn't know",
+      "english": "it now has settings this version doesn't know"
+    },
+    {
+      "key": "a newer version of Redlamp edited it",
+      "english": "a newer version of Redlamp edited it"
+    },
+    {
+      "key": "its edit file is damaged",
+      "english": "its edit file is damaged"
+    },
+    {
+      "key": "its edit can't be read",
+      "english": "its edit can't be read"
+    },
+    {
+      "key": "it has settings this version doesn't know",
+      "english": "it has settings this version doesn't know"
+    },
+    {
+      "key": "permission denied",
+      "english": "permission denied"
+    },
+    {
+      "key": "the disk is read-only",
+      "english": "the disk is read-only"
+    },
+    {
+      "key": "the disk is full",
+      "english": "the disk is full"
+    },
+    {
+      "key": "its folder can't be found",
+      "english": "its folder can't be found"
+    },
+    {
+      "key": "its sidecar is damaged",
+      "english": "its sidecar is damaged"
+    },
+    {
+      "key": "its sidecar can't be read",
+      "english": "its sidecar can't be read"
+    },
+    {
+      "key": "its edit is damaged",
+      "english": "its edit is damaged"
+    },
+    {
+      "key": "expected %@ rows, found %@",
+      "english": "expected %@ rows, found %@"
+    },
+    {
+      "key": "expected %@ rows for the 1D table",
+      "english": "expected %@ rows for the 1D table"
+    },
+    {
+      "key": "the Mesh line gives %@ points, but the mesh has %@",
+      "english": "the Mesh line gives %@ points, but the mesh has %@"
+    },
+    {
+      "key": "a value exceeds the Mesh line's %@ bits",
+      "english": "a value exceeds the Mesh line's %@ bits"
+    },
+    {
+      "key": "Needs %@ of memory; this Mac has %@.",
+      "english": "Needs %@ of memory; this Mac has %@."
+    },
+    {
+      "key": "Not tested on Macs with less than %@ of memory; it may be slow or not work on this one (%@).",
+      "english": "Not tested on Macs with less than %@ of memory; it may be slow or not work on this one (%@)."
+    },
+    {
+      "key": "%@ hasn't been tested on Macs with less than %@ of memory, and may be slow or not work on this one (%@).",
+      "english": "%@ hasn't been tested on Macs with less than %@ of memory, and may be slow or not work on this one (%@)."
+    },
+    {
+      "key": "Generative fill",
+      "english": "Generative fill"
+    },
+    {
+      "key": "The model has been withdrawn.",
+      "english": "The model has been withdrawn."
+    },
+    {
+      "key": "Redlamp couldn't reach the model's files; turn this off and on to try again.",
+      "english": "Redlamp couldn't reach the model's files; turn this off and on to try again."
+    },
+    {
+      "key": "This build can't open the hosted model.",
+      "english": "This build can't open the hosted model."
+    },
+    {
+      "key": "The model's file couldn't be opened.",
+      "english": "The model's file couldn't be opened."
+    },
+    {
+      "key": "the model folder has no %@",
+      "english": "the model folder has no %@"
+    },
+    {
+      "key": "the port doesn't apply %@",
+      "english": "the port doesn't apply %@"
+    },
+    {
+      "key": "the model's %@ can't be read",
+      "english": "the model's %@ can't be read"
+    },
+    {
+      "key": "%@ · Firmware Model",
+      "english": "%@ · Firmware Model"
+    },
+    {
+      "key": "The firmware model's %@ at its neutral settings.",
+      "english": "The firmware model's %@ at its neutral settings."
+    },
+    {
+      "key": "Baked from the firmware model, an experiment; it stays on this Mac",
+      "english": "Baked from the firmware model, an experiment; it stays on this Mac"
+    },
+    {
+      "key": "ACROS + Yellow",
+      "english": "ACROS + Yellow",
+      "context": "Immutable firmware simulation label; preserve ACROS product name."
+    },
+    {
+      "key": "ACROS + Red",
+      "english": "ACROS + Red",
+      "context": "Immutable firmware simulation label; preserve ACROS product name."
+    },
+    {
+      "key": "ACROS + Green",
+      "english": "ACROS + Green",
+      "context": "Immutable firmware simulation label; preserve ACROS product name."
+    },
+    {
+      "key": "Favorites",
+      "english": "Favorites",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "My Recipes",
+      "english": "My Recipes",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Installed",
+      "english": "Installed",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "In This Photo",
+      "english": "In This Photo",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Adobe Raw",
+      "english": "Adobe Raw",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Camera Matching",
+      "english": "Camera Matching",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Your Profiles",
+      "english": "Your Profiles",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Creative",
+      "english": "Creative",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Film Styles",
+      "english": "Film Styles",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Film Stocks",
+      "english": "Film Stocks",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Firmware Model",
+      "english": "Firmware Model",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Fujifilm LUTs",
+      "english": "Fujifilm LUTs",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Imported",
+      "english": "Imported",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Reproduction",
+      "english": "Reproduction",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Essentials",
+      "english": "Essentials",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Portrait",
+      "english": "Portrait",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Landscape",
+      "english": "Landscape",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Black & White",
+      "english": "Black & White",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Color",
+      "english": "Color",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Borders",
+      "english": "Borders",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Camera Recipes",
+      "english": "Camera Recipes",
+      "context": "App-owned recipe/look section heading; user-authored/imported group names bypass localization."
+    },
+    {
+      "key": "Film-inspired",
+      "english": "Film-inspired",
+      "context": "App-owned recipe/look section labels"
+    },
+    {
+      "key": "Mood",
+      "english": "Mood",
+      "context": "App-owned recipe/look section labels"
+    },
+    {
+      "key": "Night",
+      "english": "Night",
+      "context": "App-owned recipe/look section labels"
+    },
+    {
+      "key": "Street",
+      "english": "Street",
+      "context": "App-owned recipe/look section labels"
+    },
+    {
+      "key": "No image is open.",
+      "english": "No image is open."
+    },
+    {
+      "key": "Another photo was opened before this one could be rendered.",
+      "english": "Another photo was opened before this one could be rendered."
+    },
+    {
+      "key": "%@ is not a supported image.",
+      "english": "%@ is not a supported image."
+    },
+    {
+      "key": "The image could not be decoded: %@",
+      "english": "The image could not be decoded: %@"
+    },
+    {
+      "key": "JPEG XL mosaic DNGs",
+      "english": "JPEG XL mosaic DNGs"
+    },
+    {
+      "key": "%@ aren't supported yet.",
+      "english": "%@ aren't supported yet."
+    },
+    {
+      "key": "No Metal GPU is available.",
+      "english": "No Metal GPU is available."
+    },
+    {
+      "key": "Rendering failed: %@",
+      "english": "Rendering failed: %@"
+    },
+    {
+      "key": "This build has no generative model.",
+      "english": "This build has no generative model."
+    },
+    {
+      "key": "Generative fill's model isn't published yet.",
+      "english": "Generative fill's model isn't published yet."
+    },
+    {
+      "key": "iCloud can't be reached: this photo's original isn't on this Mac",
+      "english": "iCloud can't be reached: this photo's original isn't on this Mac"
+    },
+    {
+      "key": "Apple Photos no longer has this photo",
+      "english": "Apple Photos no longer has this photo"
+    },
+    {
+      "key": "Redlamp isn't allowed to read Photos",
+      "english": "Redlamp isn't allowed to read Photos"
+    },
+    {
+      "key": "cameraBench.summary.001",
+      "english": "Redlamp opened the file.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.002",
+      "english": "Nikon's High Efficiency NEFs (HE and HE*) don't open yet: LibRaw 0.22 can't read them.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.003",
+      "english": "JPEG XL mosaic DNGs don't open yet.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.004",
+      "english": "The camera has no colour matrix, so its colours can't be right.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.005",
+      "english": "The file states no white balance; Redlamp uses a neutral one.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.006",
+      "english": "The colour matrix and the camera's white balance are there.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.007",
+      "english": "Not measured for this sensor.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.008",
+      "english": "No empty strips along the edges.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.009",
+      "english": "Dark along the edges, as the camera's JPEG is: the lens's image circle, not the decode.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.010",
+      "english": "The default edit rendered.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.011",
+      "english": "Redlamp couldn't render the default edit.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.012",
+      "english": "The comparison couldn't be made.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.013",
+      "english": "The file embeds no JPEG to compare with.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.014",
+      "english": "The same way up as the camera's.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.015",
+      "english": "Too few midtones to compare.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.016",
+      "english": "The camera's JPEG is black and white.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.017",
+      "english": "Too few neutral areas to compare.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.018",
+      "english": "No white highlights to compare.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.019",
+      "english": "White where the camera's highlights are white.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.020",
+      "english": "Colours not compared.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.021",
+      "english": "The black level (%@) agrees with the sensor.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.022",
+      "english": "The black level may be wrong: the masked margins sit at %@, not the stated %@.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.023",
+      "english": "The black level may be wrong: many photosites sit %@%% of the range below it.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.024",
+      "english": "The black level may be wrong: the masked margins sit at %@, not the stated %@; many photosites sit %@%% of the range below it.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.025",
+      "english": "The white level (%@) is barely above black (%@).",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.026",
+      "english": "The white level is %@.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.027",
+      "english": "The white level is %@, where the highlights clip.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.028",
+      "english": "Photosites clip at %@ (LibRaw states %@), which Redlamp uses.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.029",
+      "english": "The camera's white balance looks implausible (red %@, blue %@).",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.030",
+      "english": "Redlamp's is turned %@° from the camera's.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.031",
+      "english": "Framed like the camera's (scale %@, offset %@).",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.032",
+      "english": "Framed differently from the camera's: scale %@, offset %@, aspect %@ against %@.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.033",
+      "english": "Framed differently from the camera's: scale %@, offset %@, aspect %@ against %@. Often the camera's own lens correction, which Redlamp doesn't read for every maker.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.034",
+      "english": "The same detail as the camera's (correlation %@).",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.035",
+      "english": "The detail doesn't match the camera's well (correlation %@).",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.036",
+      "english": "Brighter than the camera's by %@ stops in the midtones.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.037",
+      "english": "Darker than the camera's by %@ stops in the midtones.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.038",
+      "english": "Neutral where the camera's is (%@).",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.039",
+      "english": "A colour cast where the camera's is neutral (%@).",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.040",
+      "english": "Tinted where the camera's highlights are white (%@).",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.041",
+      "english": "Colours differ from the camera's by %@ on average, its picture style included.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.042",
+      "english": "Lines at the black level: %@ along the top.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.043",
+      "english": "Lines at the black level: %@ along the bottom.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.044",
+      "english": "Lines at the black level: %@ along the left.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.045",
+      "english": "Lines at the black level: %@ along the right.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.046",
+      "english": "Lines at the black level: %@ along the top, %@ along the bottom.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.047",
+      "english": "Lines at the black level: %@ along the top, %@ along the left.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.048",
+      "english": "Lines at the black level: %@ along the top, %@ along the right.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.049",
+      "english": "Lines at the black level: %@ along the bottom, %@ along the left.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.050",
+      "english": "Lines at the black level: %@ along the bottom, %@ along the right.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.051",
+      "english": "Lines at the black level: %@ along the left, %@ along the right.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.052",
+      "english": "Lines at the black level: %@ along the top, %@ along the bottom, %@ along the left.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.053",
+      "english": "Lines at the black level: %@ along the top, %@ along the bottom, %@ along the right.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.054",
+      "english": "Lines at the black level: %@ along the top, %@ along the left, %@ along the right.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.055",
+      "english": "Lines at the black level: %@ along the bottom, %@ along the left, %@ along the right.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.056",
+      "english": "Lines at the black level: %@ along the top, %@ along the bottom, %@ along the left, %@ along the right.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.057",
+      "english": "Redlamp couldn't open the file: %@.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    },
+    {
+      "key": "cameraBench.summary.058",
+      "english": "%@ aren't supported yet.",
+      "context": "Camera Bench UI summary template only; canonical report summary, check ID/version, measurements, thresholds and decisions stay unchanged. %@ args retain exact original numeric/data strings; %% is literal percent."
+    }
+  ]
+}

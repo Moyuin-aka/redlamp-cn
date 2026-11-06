@@ -1,0 +1,802 @@
+[
+  {
+    "key": " %@ licence%@: ",
+    "source": " %@ licence%@: "
+  },
+  {
+    "key": "%@\nCounts the photos directly in this folder",
+    "source": "%@\nCounts the photos directly in this folder"
+  },
+  {
+    "key": "%@\nCounts the photos in this folder and the folders in it",
+    "source": "%@\nCounts the photos in this folder and the folders in it"
+  },
+  {
+    "key": "%@\nFrom %@: click to bring it back as a new step",
+    "source": "%@\nFrom %@: click to bring it back as a new step"
+  },
+  {
+    "key": "%@\nNo photos directly in this folder. Turn on Show Photos in Subfolders to see the ones below it.",
+    "source": "%@\nNo photos directly in this folder. Turn on Show Photos in Subfolders to see the ones below it."
+  },
+  {
+    "key": "%@\nNo photos in this folder",
+    "source": "%@\nNo photos in this folder"
+  },
+  {
+    "key": "%@\nNo photos in this folder or the folders in it",
+    "source": "%@\nNo photos in this folder or the folders in it"
+  },
+  {
+    "key": "%@\nNot found: it may be on a disk that isn't connected",
+    "source": "%@\nNot found: it may be on a disk that isn't connected"
+  },
+  {
+    "key": "%@\nUndone: click to go back to it",
+    "source": "%@\nUndone: click to go back to it"
+  },
+  {
+    "key": "%@  %@",
+    "source": "%@  %@"
+  },
+  {
+    "key": "%@ %@",
+    "source": "%@ %@"
+  },
+  {
+    "key": "%@ %@ download: %@ the sky that ",
+    "source": "%@ %@ download: %@ the sky that "
+  },
+  {
+    "key": "%@ %@%",
+    "source": "%@ %@%"
+  },
+  {
+    "key": "%@ (%@)",
+    "source": "%@ (%@)"
+  },
+  {
+    "key": "%@ brush",
+    "source": "%@ brush"
+  },
+  {
+    "key": "%@ covers %@ of the photo",
+    "source": "%@ covers %@ of the photo"
+  },
+  {
+    "key": "%@ has %@: ",
+    "source": "%@ has %@: "
+  },
+  {
+    "key": "%@ in the Apple Photos albums your imports follow, not those kept in Photos. Import brings ",
+    "source": "%@ in the Apple Photos albums your imports follow, not those kept in Photos. Import brings "
+  },
+  {
+    "key": "%@ isn't available for this photo",
+    "source": "%@ isn't available for this photo"
+  },
+  {
+    "key": "%@ isn't in the library's folders",
+    "source": "%@ isn't in the library's folders"
+  },
+  {
+    "key": "%@ isn't on this Mac  ·  %@ stands in",
+    "source": "%@ isn't on this Mac  ·  %@ stands in"
+  },
+  {
+    "key": "%@ lens profiles couldn't be read",
+    "source": "%@ lens profiles couldn't be read"
+  },
+  {
+    "key": "%@ masks use %@, a %@ download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+    "source": "%@ masks use %@, a %@ download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models."
+  },
+  {
+    "key": "%@ of %@",
+    "source": "%@ of %@"
+  },
+  {
+    "key": "%@ of %@ samples",
+    "source": "%@ of %@ samples"
+  },
+  {
+    "key": "%@ photo%@",
+    "source": "%@ photo%@"
+  },
+  {
+    "key": "%@ source",
+    "source": "%@ source"
+  },
+  {
+    "key": "%@ step%@",
+    "source": "%@ step%@"
+  },
+  {
+    "key": "%@ to %@",
+    "source": "%@ to %@"
+  },
+  {
+    "key": "%@%",
+    "source": "%@%"
+  },
+  {
+    "key": "%@%@%@",
+    "source": "%@%@%@"
+  },
+  {
+    "key": "%@'s actions",
+    "source": "%@'s actions"
+  },
+  {
+    "key": "%@, from %@",
+    "source": "%@, from %@"
+  },
+  {
+    "key": "%@: choose how it combines",
+    "source": "%@: choose how it combines"
+  },
+  {
+    "key": "%@: drag to move, double-click to reset",
+    "source": "%@: drag to move, double-click to reset"
+  },
+  {
+    "key": "%@: hue %@°, saturation %@. Double-click to reset.",
+    "source": "%@: hue %@°, saturation %@. Double-click to reset."
+  },
+  {
+    "key": ", current step",
+    "source": ", current step"
+  },
+  {
+    "key": ", undone",
+    "source": ", undone"
+  },
+  {
+    "key": ", with its colour fringe correction",
+    "source": ", with its colour fringe correction"
+  },
+  {
+    "key": "1 lens profile couldn't be read",
+    "source": "1 lens profile couldn't be read"
+  },
+  {
+    "key": "21 × 9 or 1080 × 1350",
+    "source": "21 × 9 or 1080 × 1350"
+  },
+  {
+    "key": "A ratio or a size in pixels. It crops as typed, and stays in the Aspect menu.",
+    "source": "A ratio or a size in pixels. It crops as typed, and stays in the Aspect menu."
+  },
+  {
+    "key": "A shared album of Apple Photos kept in place: Photos keeps its photos as reduced copies, not the originals",
+    "source": "A shared album of Apple Photos kept in place: Photos keeps its photos as reduced copies, not the originals"
+  },
+  {
+    "key": "Add a folder of photos with +",
+    "source": "Add a folder of photos with +"
+  },
+  {
+    "key": "Also sets the Base Look: %@",
+    "source": "Also sets the Base Look: %@"
+  },
+  {
+    "key": "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, ",
+    "source": "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, "
+  },
+  {
+    "key": "An earlier session with this photo, started %@",
+    "source": "An earlier session with this photo, started %@"
+  },
+  {
+    "key": "Apply to %@ Selected Photos",
+    "source": "Apply to %@ Selected Photos"
+  },
+  {
+    "key": "Arrives in %@.",
+    "source": "Arrives in %@."
+  },
+  {
+    "key": "Ask for these files to be supported. You can follow the reply in Your Reports.",
+    "source": "Ask for these files to be supported. You can follow the reply in Your Reports."
+  },
+  {
+    "key": "Base Look “%@” isn't installed  ·  Showing the photo without it",
+    "source": "Base Look “%@” isn't installed  ·  Showing the photo without it"
+  },
+  {
+    "key": "Before",
+    "source": "Before"
+  },
+  {
+    "key": "Calibrate %@",
+    "source": "Calibrate %@"
+  },
+  {
+    "key": "Choose Adobe camera profiles (.dcp) and profiles (.xmp), or folders of them. Redlamp reads them where they are, on this Mac only.",
+    "source": "Choose Adobe camera profiles (.dcp) and profiles (.xmp), or folders of them. Redlamp reads them where they are, on this Mac only."
+  },
+  {
+    "key": "Choose folders of photos to add to Folders. Nothing in them is moved or changed.",
+    "source": "Choose folders of photos to add to Folders. Nothing in them is moved or changed."
+  },
+  {
+    "key": "Click a colour to add a Point Color swatch  ·  Esc to cancel",
+    "source": "Click a colour to add a Point Color swatch  ·  Esc to cancel"
+  },
+  {
+    "key": "Click a neutral area to set white balance  ·  Esc to cancel",
+    "source": "Click a neutral area to set white balance  ·  Esc to cancel"
+  },
+  {
+    "key": "Click a point to type its Input and Output",
+    "source": "Click a point to type its Input and Output"
+  },
+  {
+    "key": "Click a target's grey patch to calibrate this camera's exposure, after white balancing on it",
+    "source": "Click a target's grey patch to calibrate this camera's exposure, after white balancing on it"
+  },
+  {
+    "key": "Click an object, or brush over it, to remove it.",
+    "source": "Click an object, or brush over it, to remove it."
+  },
+  {
+    "key": "Click an object, or brush over it, to remove it. Brush over a part the selected one left out to add it.",
+    "source": "Click an object, or brush over it, to remove it. Brush over a part the selected one left out to add it."
+  },
+  {
+    "key": "Click an object, or brush over it, to select it. Click or brush again to add to it, with Option to take away.",
+    "source": "Click an object, or brush over it, to select it. Click or brush again to add to it, with Option to take away."
+  },
+  {
+    "key": "Click an object, or drag a box around it, to remove it.",
+    "source": "Click an object, or drag a box around it, to remove it."
+  },
+  {
+    "key": "Click an object, or drag a box around it, to select it. Click again to add to it, Option-click to take away.",
+    "source": "Click an object, or drag a box around it, to select it. Click again to add to it, Option-click to take away."
+  },
+  {
+    "key": "Click the photo to add a spot, or drag to brush one. Its source is found nearby.",
+    "source": "Click the photo to add a spot, or drag to brush one. Its source is found nearby."
+  },
+  {
+    "key": "Click the target's grey patch to calibrate  ·  Esc to cancel",
+    "source": "Click the target's grey patch to calibrate  ·  Esc to cancel"
+  },
+  {
+    "key": "Collections you make show here: + in this panel's header makes one",
+    "source": "Collections you make show here: + in this panel's header makes one"
+  },
+  {
+    "key": "Color: hue %@°, saturation %@",
+    "source": "Color: hue %@°, saturation %@"
+  },
+  {
+    "key": "Color: none. Click to tint the mask",
+    "source": "Color: none. Click to tint the mask"
+  },
+  {
+    "key": "Content-Aware fills from the photo around the spot; Generative repaints it with an image model on this Mac, for areas too large to fill from the photo",
+    "source": "Content-Aware fills from the photo around the spot; Generative repaints it with an image model on this Mac, for areas too large to fill from the photo"
+  },
+  {
+    "key": "Convert Again replaces this edit with a new conversion of the photo’s XMP, keeping this edit as a snapshot.",
+    "source": "Convert Again replaces this edit with a new conversion of the photo’s XMP, keeping this edit as a snapshot."
+  },
+  {
+    "key": "Copy",
+    "source": "Copy"
+  },
+  {
+    "key": "Copy Settings",
+    "source": "Copy Settings"
+  },
+  {
+    "key": "Copy into a Folder chosen.",
+    "source": "Copy into a Folder chosen."
+  },
+  {
+    "key": "Curve Presets",
+    "source": "Curve Presets"
+  },
+  {
+    "key": "Delete %@",
+    "source": "Delete %@"
+  },
+  {
+    "key": "Delete Effect",
+    "source": "Delete Effect"
+  },
+  {
+    "key": "Delete Preset",
+    "source": "Delete Preset"
+  },
+  {
+    "key": "Distortion and vignetting corrections from %@",
+    "source": "Distortion and vignetting corrections from %@"
+  },
+  {
+    "key": "Download Again",
+    "source": "Download Again"
+  },
+  {
+    "key": "Downloading model… %@%",
+    "source": "Downloading model… %@%"
+  },
+  {
+    "key": "Drag on the photo from full effect to no effect.",
+    "source": "Drag on the photo from full effect to no effect."
+  },
+  {
+    "key": "Drag on the photo to draw a %@  ·  Esc to cancel",
+    "source": "Drag on the photo to draw a %@  ·  Esc to cancel"
+  },
+  {
+    "key": "Drag the spot or its source to move it, or its handle to resize it.",
+    "source": "Drag the spot or its source to move it, or its handle to resize it."
+  },
+  {
+    "key": "Draw up to four guides along edges that should be vertical or horizontal",
+    "source": "Draw up to four guides along edges that should be vertical or horizontal"
+  },
+  {
+    "key": "Edited · %@",
+    "source": "Edited · %@"
+  },
+  {
+    "key": "Edits made before process %@ render without this lens correction",
+    "source": "Edits made before process %@ render without this lens correction"
+  },
+  {
+    "key": "Flip Horizontal",
+    "source": "Flip Horizontal"
+  },
+  {
+    "key": "Flip Vertical",
+    "source": "Flip Vertical"
+  },
+  {
+    "key": "For the Aspect Ratios overlay",
+    "source": "For the Aspect Ratios overlay"
+  },
+  {
+    "key": "Forget the calibration for %@; edits keep the exposure they have",
+    "source": "Forget the calibration for %@; edits keep the exposure they have"
+  },
+  {
+    "key": "From %@.",
+    "source": "From %@."
+  },
+  {
+    "key": "From this photo onto the %@ other selected photos.",
+    "source": "From this photo onto the %@ other selected photos."
+  },
+  {
+    "key": "Generated",
+    "source": "Generated"
+  },
+  {
+    "key": "Generative",
+    "source": "Generative"
+  },
+  {
+    "key": "Generative fill uses %@, a %@ download. It runs on this Mac; your photos are never uploaded. Its training data is undisclosed, so what it makes is labelled as generated fill.",
+    "source": "Generative fill uses %@, a %@ download. It runs on this Mac; your photos are never uploaded. Its training data is undisclosed, so what it makes is labelled as generated fill."
+  },
+  {
+    "key": "Hair",
+    "source": "Hair"
+  },
+  {
+    "key": "Halation",
+    "source": "Halation"
+  },
+  {
+    "key": "Halation and Bloom",
+    "source": "Halation and Bloom"
+  },
+  {
+    "key": "HasSettings",
+    "source": "HasSettings"
+  },
+  {
+    "key": "Heal",
+    "source": "Heal"
+  },
+  {
+    "key": "Heal and Clone",
+    "source": "Heal and Clone"
+  },
+  {
+    "key": "Heal the dust found in the same place on the sensor in several of the selected photos, in all of them",
+    "source": "Heal the dust found in the same place on the sensor in several of the selected photos, in all of them"
+  },
+  {
+    "key": "Healing",
+    "source": "Healing"
+  },
+  {
+    "key": "Hide %@",
+    "source": "Hide %@"
+  },
+  {
+    "key": "Hide All Sections",
+    "source": "Hide All Sections"
+  },
+  {
+    "key": "Hide clipping (J)",
+    "source": "Hide clipping (J)"
+  },
+  {
+    "key": "Hide for this photo",
+    "source": "Hide for this photo"
+  },
+  {
+    "key": "Hide mask. Option-click to show it alone",
+    "source": "Hide mask. Option-click to show it alone"
+  },
+  {
+    "key": "High ISO (3200 or higher)",
+    "source": "High ISO (3200 or higher)"
+  },
+  {
+    "key": "Highlight",
+    "source": "Highlight"
+  },
+  {
+    "key": "Highlight Priority",
+    "source": "Highlight Priority"
+  },
+  {
+    "key": "Highlights",
+    "source": "Highlights"
+  },
+  {
+    "key": "History",
+    "source": "History"
+  },
+  {
+    "key": "Hover to preview, click to apply",
+    "source": "Hover to preview, click to apply"
+  },
+  {
+    "key": "Hover to preview, click to apply with its grain, halation and bloom",
+    "source": "Hover to preview, click to apply with its grain, halation and bloom"
+  },
+  {
+    "key": "How the photo renders. Edits keep the version they were made with; newer versions render better",
+    "source": "How the photo renders. Edits keep the version they were made with; newer versions render better"
+  },
+  {
+    "key": "Hue",
+    "source": "Hue"
+  },
+  {
+    "key": "IIRC",
+    "source": "IIRC"
+  },
+  {
+    "key": "Image on B&W",
+    "source": "Image on B&W"
+  },
+  {
+    "key": "Image on Black",
+    "source": "Image on Black"
+  },
+  {
+    "key": "Image on White",
+    "source": "Image on White"
+  },
+  {
+    "key": "Import",
+    "source": "Import"
+  },
+  {
+    "key": "Import LUT (.cube, .3dl or HaldCLUT)…",
+    "source": "Import LUT (.cube, .3dl or HaldCLUT)…"
+  },
+  {
+    "key": "Import Recipe or Lightroom Preset…",
+    "source": "Import Recipe or Lightroom Preset…"
+  },
+  {
+    "key": "Import a LUT or Choose Camera Profiles",
+    "source": "Import a LUT or Choose Camera Profiles"
+  },
+  {
+    "key": "Imports the new photos with the last import’s settings",
+    "source": "Imports the new photos with the last import’s settings"
+  },
+  {
+    "key": "In %@ Photos",
+    "source": "In %@ Photos"
+  },
+  {
+    "key": "In This Photo",
+    "source": "In This Photo"
+  },
+  {
+    "key": "In your Lens Profiles folder:",
+    "source": "In your Lens Profiles folder:"
+  },
+  {
+    "key": "Instant Mini",
+    "source": "Instant Mini"
+  },
+  {
+    "key": "Instant Square",
+    "source": "Instant Square"
+  },
+  {
+    "key": "Instant Wide",
+    "source": "Instant Wide"
+  },
+  {
+    "key": "Intersect takes one part at a time.",
+    "source": "Intersect takes one part at a time."
+  },
+  {
+    "key": "Intersect takes one region at a time.",
+    "source": "Intersect takes one region at a time."
+  },
+  {
+    "key": "Invert",
+    "source": "Invert"
+  },
+  {
+    "key": "Invert the whole mask",
+    "source": "Invert the whole mask"
+  },
+  {
+    "key": "Iris and Pupil",
+    "source": "Iris and Pupil"
+  },
+  {
+    "key": "JPEG",
+    "source": "JPEG"
+  },
+  {
+    "key": "JPEG XL mosaic DNGs",
+    "source": "JPEG XL mosaic DNGs"
+  },
+  {
+    "key": "Keep this camera's exposure anchor, give it to this photo and set Exposure to 0",
+    "source": "Keep this camera's exposure anchor, give it to this photo and set Exposure to 0"
+  },
+  {
+    "key": "Keeps the brush to colors like the one under its center",
+    "source": "Keeps the brush to colors like the one under its center"
+  },
+  {
+    "key": "Keyline",
+    "source": "Keyline"
+  },
+  {
+    "key": "Landscape",
+    "source": "Landscape"
+  },
+  {
+    "key": "Lens Corrections",
+    "source": "Lens Corrections"
+  },
+  {
+    "key": "LensDefaults",
+    "source": "LensDefaults"
+  },
+  {
+    "key": "Level",
+    "source": "Level"
+  },
+  {
+    "key": "Level the photo and make converging verticals parallel",
+    "source": "Level the photo and make converging verticals parallel"
+  },
+  {
+    "key": "Level the photo by its horizontal and vertical edges",
+    "source": "Level the photo by its horizontal and vertical edges"
+  },
+  {
+    "key": "Level the photo, make verticals parallel and horizontals level",
+    "source": "Level the photo, make verticals parallel and horizontals level"
+  },
+  {
+    "key": "Level, verticals and perspective, balanced so the result still looks natural",
+    "source": "Level, verticals and perspective, balanced so the result still looks natural"
+  },
+  {
+    "key": "Light Leak",
+    "source": "Light Leak"
+  },
+  {
+    "key": "Linear",
+    "source": "Linear"
+  },
+  {
+    "key": "Linear DNG",
+    "source": "Linear DNG"
+  },
+  {
+    "key": "Lips",
+    "source": "Lips"
+  },
+  {
+    "key": "Locate",
+    "source": "Locate"
+  },
+  {
+    "key": "Locate…",
+    "source": "Locate…"
+  },
+  {
+    "key": "Lock the aspect (A)",
+    "source": "Lock the aspect (A)"
+  },
+  {
+    "key": "Look",
+    "source": "Look"
+  },
+  {
+    "key": "Looks and film stocks are in Base Looks",
+    "source": "Looks and film stocks are in Base Looks"
+  },
+  {
+    "key": "Luminance",
+    "source": "Luminance"
+  },
+  {
+    "key": "Luminance %@",
+    "source": "Luminance %@"
+  },
+  {
+    "key": "Luminance Contrast",
+    "source": "Luminance Contrast"
+  },
+  {
+    "key": "Luminance Detail",
+    "source": "Luminance Detail"
+  },
+  {
+    "key": "Luminance Map",
+    "source": "Luminance Map"
+  },
+  {
+    "key": "Luminance Noise Reduction",
+    "source": "Luminance Noise Reduction"
+  },
+  {
+    "key": "Luminance Range",
+    "source": "Luminance Range"
+  },
+  {
+    "key": "MIT",
+    "source": "MIT"
+  },
+  {
+    "key": "Magenta",
+    "source": "Magenta"
+  },
+  {
+    "key": "Magenta/Green",
+    "source": "Magenta/Green"
+  },
+  {
+    "key": "Make",
+    "source": "Make"
+  },
+  {
+    "key": "Make %@ more fills to choose from",
+    "source": "Make %@ more fills to choose from"
+  },
+  {
+    "key": "Make a new mask",
+    "source": "Make a new mask"
+  },
+  {
+    "key": "Manual",
+    "source": "Manual"
+  },
+  {
+    "key": "Manual Distortion and Vignetting",
+    "source": "Manual Distortion and Vignetting"
+  },
+  {
+    "key": "Mask",
+    "source": "Mask"
+  },
+  {
+    "key": "Mask Presets",
+    "source": "Mask Presets"
+  },
+  {
+    "key": "Mask Presets, applied to the %@ selected photos",
+    "source": "Mask Presets, applied to the %@ selected photos"
+  },
+  {
+    "key": "Masking",
+    "source": "Masking"
+  },
+  {
+    "key": "Masks",
+    "source": "Masks"
+  },
+  {
+    "key": "Match Photo",
+    "source": "Match Photo"
+  },
+  {
+    "key": "Matte Fade",
+    "source": "Matte Fade"
+  },
+  {
+    "key": "Measured",
+    "source": "Measured"
+  },
+  {
+    "key": "Medium Contrast",
+    "source": "Medium Contrast"
+  },
+  {
+    "key": "Medium Format",
+    "source": "Medium Format"
+  },
+  {
+    "key": "Mixer",
+    "source": "Mixer"
+  },
+  {
+    "key": "Mode",
+    "source": "Mode"
+  },
+  {
+    "key": "Model",
+    "source": "Model"
+  },
+  {
+    "key": "More",
+    "source": "More"
+  },
+  {
+    "key": "Mountains",
+    "source": "Mountains"
+  },
+  {
+    "key": "Move To",
+    "source": "Move To"
+  },
+  {
+    "key": "Move to Border",
+    "source": "Move to Border"
+  },
+  {
+    "key": "Move to Trash",
+    "source": "Move to Trash"
+  },
+  {
+    "key": "NAVIGATOR",
+    "source": "NAVIGATOR"
+  },
+  {
+    "key": "Name",
+    "source": "Name"
+  },
+  {
+    "key": "Natural Ground",
+    "source": "Natural Ground"
+  },
+  {
+    "key": "Navigator",
+    "source": "Navigator"
+  },
+  {
+    "key": "Needs %@, a %@ download",
+    "source": "Needs %@, a %@ download"
+  },
+  {
+    "key": "New Collection, Smart Collection or Collection Set",
+    "source": "New Collection, Smart Collection or Collection Set"
+  },
+  {
+    "key": "New Mask",
+    "source": "New Mask"
+  }
+]

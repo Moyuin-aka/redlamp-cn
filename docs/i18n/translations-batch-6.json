@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Export",
+    "key": "%@ (edited)",
+    "translation": "%@（已编辑）"
+  },
+  {
+    "table": "Export",
+    "key": "%@ Name",
+    "translation": "%@ 名称"
+  },
+  {
+    "table": "Export",
+    "key": "%@ and %lld more",
+    "translation": "%@ 及另外 %lld 项"
+  },
+  {
+    "table": "Export",
+    "key": "%@ px (full size)",
+    "translation": "%@ 像素（原尺寸）"
+  },
+  {
+    "table": "Export",
+    "key": "%@, border included",
+    "translation": "%@，包含边框"
+  },
+  {
+    "table": "Export",
+    "key": "%lld of the %lld files already exist.",
+    "translation": "%lld 个文件已存在，共 %lld 个。"
+  },
+  {
+    "table": "Export",
+    "key": "%lld of the %lld photos weren't exported.",
+    "translation": "%lld 张照片未导出，共 %lld 张。"
+  },
+  {
+    "table": "Export",
+    "key": "%lld-bit",
+    "translation": "%lld 位"
+  },
+  {
+    "table": "Export",
+    "key": "1 of the %lld files already exists.",
+    "translation": "%lld 个文件中已有 1 个存在。"
+  },
+  {
+    "table": "Export",
+    "key": "1 of the %lld photos wasn't exported.",
+    "translation": "%lld 张照片中有 1 张未导出。"
+  },
+  {
+    "table": "Export",
+    "key": "Add a Number",
+    "translation": "添加编号"
+  },
+  {
+    "table": "Export",
+    "key": "All",
+    "translation": "全部"
+  },
+  {
+    "table": "Export",
+    "key": "All Except Location",
+    "translation": "除地点外的全部信息"
+  },
+  {
+    "table": "Export",
+    "key": "And %@ more.",
+    "translation": "以及另外 %@ 项。"
+  },
+  {
+    "table": "Export",
+    "key": "As Edited keeps each photo's own border; None leaves it out, for a lab or a client; a border from Recipes › Borders goes around every photo exported. Sizes include the border.",
+    "translation": "“按编辑结果”会保留每张照片各自的边框；“无”表示不加边框，适用于冲印店或客户；从“配方 › 边框”选择的边框会应用到所有导出照片。尺寸包含边框。"
+  },
+  {
+    "table": "Export",
+    "key": "Ask",
+    "translation": "询问"
+  },
+  {
+    "table": "Export",
+    "key": "Bit depth",
+    "translation": "位深度"
+  },
+  {
+    "table": "Export",
+    "key": "Border",
+    "translation": "边框"
+  },
+  {
+    "table": "Export",
+    "key": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "table": "Export",
+    "key": "Choose",
+    "translation": "选择"
+  },
+  {
+    "table": "Export",
+    "key": "Choose the folder exports go to.",
+    "translation": "选择导出文件夹。"
+  },
+  {
+    "table": "Export",
+    "key": "Choose…",
+    "translation": "选择…"
+  },
+  {
+    "table": "Export",
+    "key": "Color space",
+    "translation": "色彩空间"
+  },
+  {
+    "table": "Export",
+    "key": "Compression",
+    "translation": "压缩"
+  },
+  {
+    "table": "Export",
+    "key": "Custom",
+    "translation": "自定义"
+  },
+  {
+    "table": "Export",
+    "key": "Custom Text",
+    "translation": "自定义文本"
+  },
+  {
+    "table": "Export",
+    "key": "Delete “%@”",
+    "translation": "删除“%@”"
+  },
+  {
+    "table": "Export",
+    "key": "Email, under 500 KB",
+    "translation": "电子邮件，小于 500 KB"
+  },
+  {
+    "table": "Export",
+    "key": "Enter a size above zero.",
+    "translation": "请输入大于零的尺寸。"
+  },
+  {
+    "table": "Export",
+    "key": "Export",
+    "translation": "导出"
+  },
+  {
+    "table": "Export",
+    "key": "Export %lld Photos",
+    "translation": "导出 %lld 张照片"
+  },
+  {
+    "table": "Export",
+    "key": "Export cancelled: %lld of %lld photo exported",
+    "translation": "导出已取消：已导出 %lld 张照片，共 %lld 张"
+  },
+  {
+    "table": "Export",
+    "key": "Export cancelled: %lld of %lld photos exported",
+    "translation": "导出已取消：已导出 %lld 张照片，共 %lld 张"
+  },
+  {
+    "table": "Export",
+    "key": "Export to",
+    "translation": "导出到"
+  },
+  {
+    "table": "Export",
+    "key": "Exported %lld of %lld photo",
+    "translation": "已导出 %lld 张照片，共 %lld 张"
+  },
+  {
+    "table": "Export",
+    "key": "Exported %lld of %lld photos",
+    "translation": "已导出 %lld 张照片，共 %lld 张"
+  },
+  {
+    "table": "Export",
+    "key": "Exported %lld photo",
+    "translation": "已导出 %lld 张照片"
+  },
+  {
+    "table": "Export",
+    "key": "Exported %lld photos",
+    "translation": "已导出 %lld 张照片"
+  },
+  {
+    "table": "Export",
+    "key": "Exported size",
+    "translation": "导出尺寸"
+  },
+  {
+    "table": "Export",
+    "key": "Exports are developed at full resolution and reduced last, so sharpening and texture look the same at every size. They are never enlarged. Resolution only tells print layouts how large to place the photo.",
+    "translation": "照片以完整分辨率显影，最后才缩小，因此无论尺寸如何，锐化和纹理效果都保持一致。照片不会被放大。分辨率仅用于告知打印版面照片的放置尺寸。"
+  },
+  {
+    "table": "Export",
+    "key": "File",
+    "translation": "文件"
+  },
+  {
+    "table": "Export",
+    "key": "File name",
+    "translation": "文件名"
+  },
+  {
+    "table": "Export",
+    "key": "Format",
+    "translation": "格式"
+  },
+  {
+    "table": "Export",
+    "key": "Full Size",
+    "translation": "原尺寸"
+  },
+  {
+    "table": "Export",
+    "key": "Full Size JPEG",
+    "translation": "原尺寸 JPEG"
+  },
+  {
+    "table": "Export",
+    "key": "Height",
+    "translation": "高度"
+  },
+  {
+    "table": "Export",
+    "key": "If the file exists",
+    "translation": "如果文件已存在"
+  },
+  {
+    "table": "Export",
+    "key": "It's an earlier export. Replace it, keep both and number the new file, or skip its photo.",
+    "translation": "这是较早导出的文件。可以替换文件、保留两者并为新文件编号，或跳过此照片。"
+  },
+  {
+    "table": "Export",
+    "key": "It's in “%@”. Replace it, or keep both and number the new file.",
+    "translation": "文件位于“%@”中。可以替换文件，或保留两者并为新文件编号。"
+  },
+  {
+    "table": "Export",
+    "key": "KB",
+    "translation": "KB"
+  },
+  {
+    "table": "Export",
+    "key": "Keep Both",
+    "translation": "两者都保留"
+  },
+  {
+    "table": "Export",
+    "key": "Limit",
+    "translation": "限制"
+  },
+  {
+    "table": "Export",
+    "key": "Limit file size to",
+    "translation": "文件大小限制为"
+  },
+  {
+    "table": "Export",
+    "key": "Location",
+    "translation": "位置"
+  },
+  {
+    "table": "Export",
+    "key": "Long Edge",
+    "translation": "长边"
+  },
+  {
+    "table": "Export",
+    "key": "Long edge",
+    "translation": "长边"
+  },
+  {
+    "table": "Export",
+    "key": "Lossless",
+    "translation": "无损"
+  },
+  {
+    "table": "Export",
+    "key": "Lossless, for printing and further editing. LZW and ZIP shrink the file without losing anything.",
+    "translation": "无损，适用于打印和后续编辑。LZW 和 ZIP 可在不损失画质的情况下压缩文件。"
+  },
+  {
+    "table": "Export",
+    "key": "Lossless: every pixel kept exactly, 8 or 16 bits, in smaller files than PNG. Read by macOS, Safari and Chrome.",
+    "translation": "无损：精确保留每个像素，支持 8 位或 16 位，文件比 PNG 更小。macOS、Safari 和 Chrome 均可读取。"
+  },
+  {
+    "table": "Export",
+    "key": "Lossless: every pixel kept exactly, in larger files.",
+    "translation": "无损：精确保留每个像素，但文件较大。"
+  },
+  {
+    "table": "Export",
+    "key": "Lossy",
+    "translation": "有损"
+  },
+  {
+    "table": "Export",
+    "key": "Lossy and 8-bit: opens everywhere.",
+    "translation": "有损，8 位：兼容性广。"
+  },
+  {
+    "table": "Export",
+    "key": "Lossy, 8 or 16 bits, in smaller files than JPEG at the same quality. Read by macOS, Safari and Chrome.",
+    "translation": "有损，支持 8 位或 16 位；相同画质下文件比 JPEG 更小。macOS、Safari 和 Chrome 均可读取。"
+  },
+  {
+    "table": "Export",
+    "key": "Lossy, about half the size of a JPEG of the same quality. 10-bit avoids banding in skies.",
+    "translation": "有损，相同画质下文件约为 JPEG 的一半大小。10 位可减少天空中的色带。"
+  },
+  {
+    "table": "Export",
+    "key": "Lossy, smaller still than HEIC, and read by current browsers. 10-bit avoids banding in skies.",
+    "translation": "有损，文件比 HEIC 更小，且当前浏览器均可读取。10 位可减少天空中的色带。"
+  },
+  {
+    "table": "Export",
+    "key": "Megapixels",
+    "translation": "百万像素"
+  },
+  {
+    "table": "Export",
+    "key": "Metadata",
+    "translation": "元数据"
+  },
+  {
+    "table": "Export",
+    "key": "Name",
+    "translation": "名称"
+  },
+  {
+    "table": "Export",
+    "key": "None",
+    "translation": "无"
+  },
+  {
+    "table": "Export",
+    "key": "OK",
+    "translation": "好"
+  },
+  {
+    "table": "Export",
+    "key": "Overwrite",
+    "translation": "覆盖"
+  },
+  {
+    "table": "Export",
+    "key": "Percentage",
+    "translation": "百分比"
+  },
+  {
+    "table": "Export",
+    "key": "Preset",
+    "translation": "预设"
+  },
+  {
+    "table": "Export",
+    "key": "Print, 16-bit TIFF",
+    "translation": "打印，16 位 TIFF"
+  },
+  {
+    "table": "Export",
+    "key": "Quality",
+    "translation": "画质"
+  },
+  {
+    "table": "Export",
+    "key": "Replace",
+    "translation": "替换"
+  },
+  {
+    "table": "Export",
+    "key": "Report This Problem…",
+    "translation": "报告此问题…"
+  },
+  {
+    "table": "Export",
+    "key": "Resize",
+    "translation": "调整大小"
+  },
+  {
+    "table": "Export",
+    "key": "Resolution",
+    "translation": "分辨率"
+  },
+  {
+    "table": "Export",
+    "key": "Same Folder as Original",
+    "translation": "与原片相同的文件夹"
+  },
+  {
+    "table": "Export",
+    "key": "Save",
+    "translation": "保存"
+  },
+  {
+    "table": "Export",
+    "key": "Save Preset",
+    "translation": "保存预设"
+  },
+  {
+    "table": "Export",
+    "key": "Save as Preset…",
+    "translation": "另存为预设…"
+  },
+  {
+    "table": "Export",
+    "key": "Saves as",
+    "translation": "另存为"
+  },
+  {
+    "table": "Export",
+    "key": "Saving under the name of one of your presets replaces it.",
+    "translation": "以现有预设名称保存会替换该预设。"
+  },
+  {
+    "table": "Export",
+    "key": "Short Edge",
+    "translation": "短边"
+  },
+  {
+    "table": "Export",
+    "key": "Short edge",
+    "translation": "短边"
+  },
+  {
+    "table": "Export",
+    "key": "Show in Finder",
+    "translation": "在 Finder 中显示"
+  },
+  {
+    "table": "Export",
+    "key": "Show in Finder after export",
+    "translation": "导出后在 Finder 中显示"
+  },
+  {
+    "table": "Export",
+    "key": "Size",
+    "translation": "尺寸"
+  },
+  {
+    "table": "Export",
+    "key": "Skip",
+    "translation": "跳过"
+  },
+  {
+    "table": "Export",
+    "key": "Start numbers at",
+    "translation": "编号起始于"
+  },
+  {
+    "table": "Export",
+    "key": "The folder “%@” isn't there any more.",
+    "translation": "文件夹“%@”已不存在。"
+  },
+  {
+    "table": "Export",
+    "key": "They're earlier exports. Replace them, keep both and number the new files, or skip their photos.",
+    "translation": "这些文件是较早导出的。可以替换文件、保留两者并为新文件编号，或跳过对应照片。"
+  },
+  {
+    "table": "Export",
+    "key": "Type a name for the file.",
+    "translation": "输入文件名。"
+  },
+  {
+    "table": "Export",
+    "key": "Update “%@”",
+    "translation": "更新“%@”"
+  },
+  {
+    "table": "Export",
+    "key": "Web, 2048 px",
+    "translation": "网页，2048 像素"
+  },
+  {
+    "table": "Export",
+    "key": "Width",
+    "translation": "宽度"
+  },
+  {
+    "table": "Export",
+    "key": "Width & Height",
+    "translation": "宽度和高度"
+  },
+  {
+    "table": "Export",
+    "key": "“%@” already exists.",
+    "translation": "“%@”已存在。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": " and ",
+    "translation": " 和 "
+  },
+  {
+    "table": "LibraryUI",
+    "key": " in ",
+    "translation": " 在 "
+  },
+  {
+    "table": "LibraryUI",
+    "key": " in %@",
+    "translation": " 在 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": " · %@ replace",
+    "translation": " · 替换 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ %@ keywords",
+    "translation": "%@ %@ 关键词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ added",
+    "translation": "%@ 已添加"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ approximated",
+    "translation": "%@ 已估算"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ chosen, about %@.",
+    "translation": "已选择 %@，约 %@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ copied as %@%@, %@ in the library",
+    "translation": "%@ 已复制为 %@%@，%@ 已在照片库中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn't be written: %@.",
+    "translation": "无法写入 %@：%@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ edited in Photos: each original, with Photos’ version stacked over it",
+    "translation": "%@ 张照片在“照片”中编辑过：每张原片上都堆叠着“照片”版本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ edited in Photos: each original, with Photos’ version stacked with it",
+    "translation": "%@ 张照片在“照片”中编辑过：每张原片与“照片”版本一起堆叠"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ from %@",
+    "translation": "%@，来自 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ fully",
+    "translation": "%@ 已全部处理"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ in collections",
+    "translation": "%@ 位于收藏集中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ indexed",
+    "translation": "%@ 已编入索引"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ now",
+    "translation": "%@ 当前"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@",
+    "translation": "%@ / %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ found",
+    "translation": "找到 %@，共 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ photos indexed",
+    "translation": "已为 %@ 张照片编入索引，共 %@ 张"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ on %@ own",
+    "translation": "%@ 单独保存（共 %@）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos indexed",
+    "translation": "%@ 张照片已编入索引"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ picks and rejects",
+    "translation": "%@ 张留用与排除照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ so far",
+    "translation": "目前 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ that %@",
+    "translation": "%@（%@）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ waiting",
+    "translation": "%@ 等待中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ was disconnected: connect it and Import Again brings the rest.",
+    "translation": "%@ 已断开连接：重新连接后，点按“再次导入”可继续导入其余内容。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ with settings left out%@",
+    "translation": "%@（未包含设置%@）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ with their hierarchy and synonyms",
+    "translation": "%@，含其层级和同义词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, %@ and keywords on %@",
+    "translation": "%@、%@ 和关键词：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, as %@ still",
+    "translation": "%@，作为 %@ 静态照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, done",
+    "translation": "%@，已完成"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, waiting",
+    "translation": "%@，等待中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@ shown or picked in Photos, stacked",
+    "translation": "%@：在“照片”中显示或标记为留用的 %@，已堆叠"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@Import Again, or Undo Import.",
+    "translation": "%@再次导入，或撤销导入。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld of %lld",
+    "translation": "%lld / %lld"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld of %lld photos%@",
+    "translation": "%lld 张，共 %lld 张%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld photos%@",
+    "translation": "%lld 张照片%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ left",
+    "translation": "，剩余 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ replacing another value",
+    "translation": "，%@ 将替换另一项"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ with settings left out",
+    "translation": "，%@ 未包含设置"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %lld of them DNG (ProRAW)",
+    "translation": "，其中 %lld 张为 DNG（ProRAW）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", nothing done in the last minute",
+    "translation": "，过去一分钟没有操作"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", paused: %@",
+    "translation": "，已暂停：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", stopping after part %@ of %@",
+    "translation": "，将在第 %@ 部分（共 %@ 部分）后停止"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", stopping after part %lld of %lld",
+    "translation": "，将在第 %lld 部分（共 %lld 部分）后停止"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", with subfolders",
+    "translation": "，包括子文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "; paused for %@ of the last 10 minutes",
+    "translation": "；过去 10 分钟内暂停了 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A filter hides some photos: \\ shows the filter bar in Library, ⌘L turns it off",
+    "translation": "筛选器隐藏了部分照片：在“图库”中按 \\ 显示筛选栏，按 ⌘L 关闭筛选器"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A profile or Screen Time on this Mac keeps apps from reading Photos, so Redlamp can’t add its albums.",
+    "translation": "此 Mac 上的描述文件或“屏幕使用时间”限制了应用读取“照片”，因此 Redlamp 无法添加其中的相簿。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access to Photos is limited for Redlamp: it can read only the photos chosen for it, and none of your albums.",
+    "translation": "Redlamp 对“照片”的访问权限受限：只能读取你为其选定的照片，无法读取你的任何相簿。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access to Photos is limited: Redlamp can read only the photos chosen for it, as one album. Full Access for Redlamp in System Settings › Privacy & Security › Photos shows your albums.",
+    "translation": "“照片”的访问权限受限：Redlamp 只能读取你为其选定的照片（作为一个相簿）。前往“系统设置 › 隐私与安全性 › 照片”为 Redlamp 开启“完全访问权限”即可查看你的相簿。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add %@",
+    "translation": "添加 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add %@ to a Collection",
+    "translation": "将 %@ 添加到收藏集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Added first: %@",
+    "translation": "已先添加：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "All",
+    "translation": "全部"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Allow Access…",
+    "translation": "允许访问…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "As text:",
+    "translation": "文本格式："
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ascending",
+    "translation": "升序"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "At a glance",
+    "translation": "概览"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "By:",
+    "translation": "方式："
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Captions",
+    "translation": "说明"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Catalog read: %@",
+    "translation": "已读取目录：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Change",
+    "translation": "更改"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a photo to see where it goes.",
+    "translation": "选择一张照片以查看其目标位置。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose an album to see where its photos go.",
+    "translation": "选择一个相簿以查看其中照片的目标位置。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Close Group",
+    "translation": "关闭组"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Code Replacements",
+    "translation": "代码替换"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Collection:",
+    "translation": "收藏集："
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Colour labels",
+    "translation": "颜色标签"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Column %lld",
+    "translation": "第 %lld 列"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Connect %@ and ",
+    "translation": "连接 %@ 并"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copyrights",
+    "translation": "版权"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Couldn't read it",
+    "translation": "无法读取"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counted over the %@ the library has; the %@ in folders added first are read once they're indexed.",
+    "translation": "已统计照片库中的 %@；文件夹中的 %@ 会在编入索引后读取。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Create Keyword",
+    "translation": "创建关键词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Creators",
+    "translation": "创作者"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Labels",
+    "translation": "自定义标签"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Text",
+    "translation": "自定义文本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom labels",
+    "translation": "自定义标签"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Did You Mean",
+    "translation": "你是否要找"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Done · now · next",
+    "translation": "完成 · 当前 · 接下来"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Downloading %lld originals from iCloud",
+    "translation": "正在从 iCloud 下载 %lld 张原片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Downloading 1 original from iCloud",
+    "translation": "正在从 iCloud 下载 1 张原片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each copy stands in for its photo kept in Apple Photos, with its edits and metadata",
+    "translation": "每份副本都代替保留在 Apple 照片中的原照片，并包含其编辑和元数据"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each holds the photos its rules find in Photos, now and later.",
+    "translation": "每个智能相簿都会包含“照片”当前及以后按其规则找到的照片。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Capture Time",
+    "translation": "编辑拍摄时间"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Code Replacements…",
+    "translation": "编辑代码替换…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Keyword",
+    "translation": "编辑关键词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Presets…",
+    "translation": "编辑预设…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Smart Collection",
+    "translation": "编辑智能收藏集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Time",
+    "translation": "编辑时间"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edited",
+    "translation": "已编辑"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edits",
+    "translation": "编辑"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edits made since in Redlamp are kept.",
+    "translation": "此后在 Redlamp 中所做的编辑会保留。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Eject %@",
+    "translation": "推出 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Eject cards after importing",
+    "translation": "导入后推出存储卡"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ends once the part being written is done",
+    "translation": "当前部分写入完成后结束"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ends once the photos being copied are done",
+    "translation": "当前照片复制完成后结束"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Every change to this photo repeats on the other selected photos (⌥⇧⌘A)",
+    "translation": "对此照片所做的每项更改都会同步到其他所选照片（⌥⇧⌘A）"
+  }
+]

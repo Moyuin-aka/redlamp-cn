@@ -1,0 +1,590 @@
+{
+  "table": "LibraryUI",
+  "entries": [
+    {
+      "key": "Unreadable",
+      "english": "Unreadable",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:43",
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:185"
+      ]
+    },
+    {
+      "key": "Left Out",
+      "english": "Left Out",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:51"
+      ]
+    },
+    {
+      "key": "To Trash",
+      "english": "To Trash",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:55"
+      ]
+    },
+    {
+      "key": "Keep",
+      "english": "Keep",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:56"
+      ]
+    },
+    {
+      "key": "Name Taken",
+      "english": "Name Taken",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:60"
+      ]
+    },
+    {
+      "key": "Missing",
+      "english": "Missing",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:61"
+      ]
+    },
+    {
+      "key": "Found",
+      "english": "Found",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:62"
+      ]
+    },
+    {
+      "key": "%@: to the Trash",
+      "english": "%@: to the Trash",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:73"
+      ]
+    },
+    {
+      "key": "%@: to the Trash, and %@ stays",
+      "english": "%@: to the Trash, and %@ stays",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:74"
+      ]
+    },
+    {
+      "key": "%@: renamed %@",
+      "english": "%@: renamed %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:78"
+      ]
+    },
+    {
+      "key": "edit",
+      "english": "edit",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:84"
+      ]
+    },
+    {
+      "key": "keywords",
+      "english": "keywords",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:85"
+      ]
+    },
+    {
+      "key": "title",
+      "english": "title",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:86"
+      ]
+    },
+    {
+      "key": "caption",
+      "english": "caption",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:87"
+      ]
+    },
+    {
+      "key": "rating",
+      "english": "rating",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:88"
+      ]
+    },
+    {
+      "key": "flag",
+      "english": "flag",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:89"
+      ]
+    },
+    {
+      "key": "label",
+      "english": "label",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:90"
+      ]
+    },
+    {
+      "key": "%@ and %@",
+      "english": "%@ and %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:94"
+      ]
+    },
+    {
+      "key": "it has its own %@",
+      "english": "it has its own %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:96"
+      ]
+    },
+    {
+      "key": "it's rated, flagged or labelled",
+      "english": "it's rated, flagged or labelled",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:98"
+      ]
+    },
+    {
+      "key": "%@: left out of the batch, as %@",
+      "english": "%@: left out of the batch, as %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:100"
+      ]
+    },
+    {
+      "key": "%@: nothing is proposed, as its format's name is taken in its folder",
+      "english": "%@: nothing is proposed, as its format's name is taken in its folder",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:106"
+      ]
+    },
+    {
+      "key": "%@: Locate… finds it again, and Remove from Library takes it out",
+      "english": "%@: Locate… finds it again, and Remove from Library takes it out",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:108"
+      ]
+    },
+    {
+      "key": "%@: Remove from Library takes it out, and Photos isn't changed",
+      "english": "%@: Remove from Library takes it out, and Photos isn't changed",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:110"
+      ]
+    },
+    {
+      "key": "%@: nothing is proposed, as it isn't damaged",
+      "english": "%@: nothing is proposed, as it isn't damaged",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:112"
+      ]
+    },
+    {
+      "key": "byte-identical to %@",
+      "english": "byte-identical to %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:119"
+      ]
+    },
+    {
+      "key": "the only copy edited or rated",
+      "english": "the only copy edited or rated",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:123"
+      ]
+    },
+    {
+      "key": "the oldest of the %lld edited or rated copies",
+      "english": "the oldest of the %lld edited or rated copies",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:126"
+      ]
+    },
+    {
+      "key": "the oldest",
+      "english": "the oldest",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:127"
+      ]
+    },
+    {
+      "key": "the shortest path of the oldest of the %lld edited or rated copies",
+      "english": "the shortest path of the oldest of the %lld edited or rated copies",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:130"
+      ]
+    },
+    {
+      "key": "the shortest path of the oldest",
+      "english": "the shortest path of the oldest",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:131"
+      ]
+    },
+    {
+      "key": "the copy kept: %@",
+      "english": "the copy kept: %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:133"
+      ]
+    },
+    {
+      "key": "raw",
+      "english": "raw",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:137"
+      ]
+    },
+    {
+      "key": "file",
+      "english": "file",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:142"
+      ]
+    },
+    {
+      "key": "the %@ beside %@",
+      "english": "the %@ beside %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:144"
+      ]
+    },
+    {
+      "key": "can't be read",
+      "english": "can't be read",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:149"
+      ]
+    },
+    {
+      "key": "can't be read: %@",
+      "english": "can't be read: %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:150"
+      ]
+    },
+    {
+      "key": "empty",
+      "english": "empty",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:151"
+      ]
+    },
+    {
+      "key": "doesn't start as any image does",
+      "english": "doesn't start as any image does",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:152"
+      ]
+    },
+    {
+      "key": "ends before its data does",
+      "english": "ends before its data does",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:153"
+      ]
+    },
+    {
+      "key": "ends %@ before its data does",
+      "english": "ends %@ before its data does",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:156"
+      ]
+    },
+    {
+      "key": "gone from %@ since %@",
+      "english": "gone from %@ since %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:161"
+      ]
+    },
+    {
+      "key": "gone from %@",
+      "english": "gone from %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:163"
+      ]
+    },
+    {
+      "key": "no longer in Apple Photos since %@",
+      "english": "no longer in Apple Photos since %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:167"
+      ]
+    },
+    {
+      "key": "no longer in Apple Photos",
+      "english": "no longer in Apple Photos",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:169"
+      ]
+    },
+    {
+      "key": "named .%@, holds %@",
+      "english": "named .%@, holds %@",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:170"
+      ]
+    },
+    {
+      "key": "No Access",
+      "english": "No Access",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:185"
+      ]
+    },
+    {
+      "key": "Empty",
+      "english": "Empty",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:186"
+      ]
+    },
+    {
+      "key": "Not an Image",
+      "english": "Not an Image",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:187"
+      ]
+    },
+    {
+      "key": "Ends Early",
+      "english": "Ends Early",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:188"
+      ]
+    },
+    {
+      "key": "None",
+      "english": "None",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/EditorModel+Groups.swift:326"
+      ]
+    },
+    {
+      "key": "Moment",
+      "english": "Moment",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/EditorModel+Groups.swift:327"
+      ]
+    },
+    {
+      "key": "Day",
+      "english": "Day",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/EditorModel+Groups.swift:328"
+      ]
+    },
+    {
+      "key": "Folder",
+      "english": "Folder",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/EditorModel+Groups.swift:329"
+      ]
+    },
+    {
+      "key": "Camera",
+      "english": "Camera",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/EditorModel+Groups.swift:330"
+      ]
+    },
+    {
+      "key": "Lens",
+      "english": "Lens",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/EditorModel+Groups.swift:331"
+      ]
+    },
+    {
+      "key": "Orientation",
+      "english": "Orientation",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/EditorModel+Groups.swift:332"
+      ]
+    },
+    {
+      "key": "Moment, then Camera",
+      "english": "Moment, then Camera",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/EditorModel+Groups.swift:333"
+      ]
+    },
+    {
+      "key": "%@ photo · no pick yet",
+      "english": "%@ photo · no pick yet",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:147"
+      ]
+    },
+    {
+      "key": "%@ photos · no pick yet",
+      "english": "%@ photos · no pick yet",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:148"
+      ]
+    },
+    {
+      "key": "%@ photo · %@ pick",
+      "english": "%@ photo · %@ pick",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:152"
+      ]
+    },
+    {
+      "key": "%@ photo · %@ picks",
+      "english": "%@ photo · %@ picks",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:153"
+      ]
+    },
+    {
+      "key": "%@ photos · %@ pick",
+      "english": "%@ photos · %@ pick",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:156"
+      ]
+    },
+    {
+      "key": "%@ photos · %@ picks",
+      "english": "%@ photos · %@ picks",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:157"
+      ]
+    },
+    {
+      "key": "%@ (click to open or close, ⌥-click for every group)",
+      "english": "%@ (click to open or close, ⌥-click for every group)",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:180"
+      ]
+    },
+    {
+      "key": "suggested for a focus stack",
+      "english": "suggested for a focus stack",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:190"
+      ]
+    },
+    {
+      "key": "a stack of %lld, open",
+      "english": "a stack of %lld, open",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:197"
+      ]
+    },
+    {
+      "key": "a stack of %lld, closed",
+      "english": "a stack of %lld, closed",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:197"
+      ]
+    },
+    {
+      "key": "a pair, open",
+      "english": "a pair, open",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:201"
+      ]
+    },
+    {
+      "key": "a pair, closed",
+      "english": "a pair, closed",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:201"
+      ]
+    },
+    {
+      "key": "%lld files as one photo, open",
+      "english": "%lld files as one photo, open",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:203"
+      ]
+    },
+    {
+      "key": "%lld files as one photo, closed",
+      "english": "%lld files as one photo, closed",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:203"
+      ]
+    },
+    {
+      "key": "Unedited preview",
+      "english": "Unedited preview",
+      "context": "Library health badge/reason, grouping subtitle/title, or grid accessibility presentation. Preserve filenames, formats, and identifiers in substitutions.",
+      "sources": [
+        "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:230"
+      ]
+    }
+  ]
+}

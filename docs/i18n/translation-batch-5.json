@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Develop",
+    "key": " Colour fringe correction is included.",
+    "source": " Colour fringe correction is included."
+  },
+  {
+    "table": "Develop",
+    "key": " Its licence: %@.",
+    "source": " Its licence: %@."
+  },
+  {
+    "table": "Develop",
+    "key": " No lens correction is used.",
+    "source": " No lens correction is used."
+  },
+  {
+    "table": "Develop",
+    "key": " The lens correction carried by the %@ file is used instead.",
+    "source": " The lens correction carried by the %@ file is used instead."
+  },
+  {
+    "table": "Develop",
+    "key": " The lens profile for %@ is used instead.",
+    "source": " The lens profile for %@ is used instead."
+  },
+  {
+    "table": "Develop",
+    "key": " The profile was made with %@.",
+    "source": " The profile was made with %@."
+  },
+  {
+    "table": "Develop",
+    "key": "%@, in %@",
+    "source": "%@, in %@"
+  },
+  {
+    "table": "Develop",
+    "key": "A landscape crop.",
+    "source": "A landscape crop."
+  },
+  {
+    "table": "Develop",
+    "key": "A portrait crop.",
+    "source": "A portrait crop."
+  },
+  {
+    "table": "Develop",
+    "key": "A square crop.",
+    "source": "A square crop."
+  },
+  {
+    "table": "Develop",
+    "key": "Add to %@",
+    "source": "Add to %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Aspect Ratios",
+    "source": "Aspect Ratios"
+  },
+  {
+    "table": "Develop",
+    "key": "Create %@ Masks",
+    "source": "Create %@ Masks"
+  },
+  {
+    "table": "Develop",
+    "key": "Create Mask",
+    "source": "Create Mask"
+  },
+  {
+    "table": "Develop",
+    "key": "Distortion and vignetting corrections from a lens profile in %@.",
+    "source": "Distortion and vignetting corrections from a lens profile in %@."
+  },
+  {
+    "table": "Develop",
+    "key": "Distortion and vignetting corrections from the %@ file itself.",
+    "source": "Distortion and vignetting corrections from the %@ file itself."
+  },
+  {
+    "table": "Develop",
+    "key": "Distortion and vignetting corrections from the lens profile for %@ in %@.",
+    "source": "Distortion and vignetting corrections from the lens profile for %@ in %@."
+  },
+  {
+    "table": "Develop",
+    "key": "Drawn",
+    "source": "Drawn"
+  },
+  {
+    "table": "Develop",
+    "key": "Everyone",
+    "source": "Everyone"
+  },
+  {
+    "table": "Develop",
+    "key": "Far",
+    "source": "Far"
+  },
+  {
+    "table": "Develop",
+    "key": "Finding %@…",
+    "source": "Finding %@…"
+  },
+  {
+    "table": "Develop",
+    "key": "Input",
+    "source": "Input"
+  },
+  {
+    "table": "Develop",
+    "key": "Intersect with %@",
+    "source": "Intersect with %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Landscape · %@",
+    "source": "Landscape · %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Near",
+    "source": "Near"
+  },
+  {
+    "table": "Develop",
+    "key": "New Landscape Mask",
+    "source": "New Landscape Mask"
+  },
+  {
+    "table": "Develop",
+    "key": "New People Mask",
+    "source": "New People Mask"
+  },
+  {
+    "table": "Develop",
+    "key": "O steps through these",
+    "source": "O steps through these"
+  },
+  {
+    "table": "Develop",
+    "key": "Output",
+    "source": "Output"
+  },
+  {
+    "table": "Develop",
+    "key": "Overlays to Cycle",
+    "source": "Overlays to Cycle"
+  },
+  {
+    "table": "Develop",
+    "key": "People · %@",
+    "source": "People · %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Person %@",
+    "source": "Person %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Profile: %@",
+    "source": "Profile: %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Profile: %@ (%@)",
+    "source": "Profile: %@ (%@)"
+  },
+  {
+    "table": "Develop",
+    "key": "Subtract from %@",
+    "source": "Subtract from %@"
+  },
+  {
+    "table": "Develop",
+    "key": "The lens",
+    "source": "The lens"
+  },
+  {
+    "table": "Develop",
+    "key": "The lens profile",
+    "source": "The lens profile"
+  },
+  {
+    "table": "Develop",
+    "key": "The lens profile in %@ for %@.",
+    "source": "The lens profile in %@ for %@."
+  },
+  {
+    "table": "Develop",
+    "key": "The lens profile “%@” cannot be used on this photo.",
+    "source": "The lens profile “%@” cannot be used on this photo."
+  },
+  {
+    "table": "Develop",
+    "key": "The lens profile “%@” is not on this Mac.",
+    "source": "The lens profile “%@” is not on this Mac."
+  },
+  {
+    "table": "Develop",
+    "key": "The lens's maker",
+    "source": "The lens's maker"
+  },
+  {
+    "table": "Develop",
+    "key": "Updating AI masks…",
+    "source": "Updating AI masks…"
+  },
+  {
+    "table": "Develop",
+    "key": "its lens",
+    "source": "its lens"
+  },
+  {
+    "table": "Develop",
+    "key": "the lens profile",
+    "source": "the lens profile"
+  },
+  {
+    "table": "Design",
+    "key": "Appearance",
+    "source": "Appearance"
+  },
+  {
+    "table": "Design",
+    "key": "Burnt Tape",
+    "source": "Burnt Tape"
+  },
+  {
+    "table": "Design",
+    "key": "Checkboxes, segmented pickers and buttons take the theme's accent instead of the system one",
+    "source": "Checkboxes, segmented pickers and buttons take the theme's accent instead of the system one"
+  },
+  {
+    "table": "Design",
+    "key": "Copper",
+    "source": "Copper"
+  },
+  {
+    "table": "Design",
+    "key": "Dark",
+    "source": "Dark"
+  },
+  {
+    "table": "Design",
+    "key": "Dark or light half of the theme",
+    "source": "Dark or light half of the theme"
+  },
+  {
+    "table": "Design",
+    "key": "Everforest",
+    "source": "Everforest"
+  },
+  {
+    "table": "Design",
+    "key": "How much of the blurred window background shows through the panels. 0 % paints them solid.",
+    "source": "How much of the blurred window background shows through the panels. 0 % paints them solid."
+  },
+  {
+    "table": "Design",
+    "key": "How much of the theme's hue to keep. 0 % keeps its tones in neutral grey.",
+    "source": "How much of the theme's hue to keep. 0 % keeps its tones in neutral grey."
+  },
+  {
+    "table": "Design",
+    "key": "Light",
+    "source": "Light"
+  },
+  {
+    "table": "Design",
+    "key": "Monokai",
+    "source": "Monokai"
+  },
+  {
+    "table": "Design",
+    "key": "Neon Dusk",
+    "source": "Neon Dusk"
+  },
+  {
+    "table": "Design",
+    "key": "Ocean",
+    "source": "Ocean"
+  },
+  {
+    "table": "Design",
+    "key": "One Dark",
+    "source": "One Dark"
+  },
+  {
+    "table": "Design",
+    "key": "Phantom Frequency",
+    "source": "Phantom Frequency"
+  },
+  {
+    "table": "Design",
+    "key": "Rosé Pine",
+    "source": "Rosé Pine"
+  },
+  {
+    "table": "Design",
+    "key": "Sakura",
+    "source": "Sakura"
+  },
+  {
+    "table": "Design",
+    "key": "The theme the panels are drawn in",
+    "source": "The theme the panels are drawn in"
+  },
+  {
+    "table": "Design",
+    "key": "Theme",
+    "source": "Theme"
+  },
+  {
+    "table": "Design",
+    "key": "Tint native controls",
+    "source": "Tint native controls"
+  },
+  {
+    "table": "Design",
+    "key": "Transparency",
+    "source": "Transparency"
+  },
+  {
+    "table": "Design",
+    "key": "Velvet Static",
+    "source": "Velvet Static"
+  },
+  {
+    "table": "Design",
+    "key": "Vinyl Noir",
+    "source": "Vinyl Noir"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ %@",
+    "source": "%@ %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ (%@ cycles)",
+    "source": "%@ (%@ cycles)"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ Apple Photos no longer has",
+    "source": "%@ Apple Photos no longer has"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ Photos couldn’t give",
+    "source": "%@ Photos couldn’t give"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ an earlier import brought",
+    "source": "%@ an earlier import brought"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ copied as %@%@",
+    "source": "%@ copied as %@%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ copied as %@%@, ",
+    "source": "%@ copied as %@%@, "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ copied to a folder already",
+    "source": "%@ copied to a folder already"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn't be written: %@",
+    "source": "%@ couldn't be written: %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn’t be copied: %@",
+    "source": "%@ couldn’t be copied: %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ edited in Photos: each original, with Photos’ version stacked ",
+    "source": "%@ edited in Photos: each original, with Photos’ version stacked "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ from shared albums: reduced copies, not originals",
+    "source": "%@ from shared albums: reduced copies, not originals"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ in folders, chosen with them, stay where %@",
+    "source": "%@ in folders, chosen with them, stay where %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ in more than one album: copied once",
+    "source": "%@ in more than one album: copied once"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ in the library",
+    "source": "%@ in the library"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ indexed; nothing was written",
+    "source": "%@ indexed; nothing was written"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ kept in Apple Photos",
+    "source": "%@ kept in Apple Photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ left in Photos, as Review said",
+    "source": "%@ left in Photos, as Review said"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ not picked in Photos",
+    "source": "%@ not picked in Photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ placed only in Photos: the place stays there",
+    "source": "%@ placed only in Photos: the place stays there"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ was disconnected",
+    "source": "%@ was disconnected"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ without Photos’ version: only the original",
+    "source": "%@ without Photos’ version: only the original"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, %@ and keywords on ",
+    "source": "%@, %@ and keywords on "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, %lld",
+    "source": "%@, %lld"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, as you chose",
+    "source": "%@, as you chose"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, each kept together under one name",
+    "source": "%@, each kept together under one name"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, flagged as picks",
+    "source": "%@, flagged as picks"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@ shown or picked in ",
+    "source": "%@: %@ shown or picked in "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %lld of %lld",
+    "source": "%@: %lld of %lld"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: Include hidden photos brings them",
+    "source": "%@: Include hidden photos brings them"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: Redlamp edits photos",
+    "source": "%@: Redlamp edits photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: click or drag over photos to put keywords on them, ⌥ to take them off",
+    "source": "%@: click or drag over photos to put keywords on them, ⌥ to take them off"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: the frames shown or picked in Photos, stacked",
+    "source": "%@: the frames shown or picked in Photos, stacked"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld photos’ Lightroom edit converted.",
+    "source": "%lld photos’ Lightroom edit converted."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld selected",
+    "source": "%lld selected"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ edited in Photos stacked over the originals",
+    "source": ", %@ edited in Photos stacked over the originals"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ edited in Photos stacked with the originals",
+    "source": ", %@ edited in Photos stacked with the originals"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ of them DNG (ProRAW)",
+    "source": ", %@ of them DNG (ProRAW)"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", in %@ parts of %@",
+    "source": ", in %@ parts of %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "1 photo’s Lightroom edit converted.",
+    "source": "1 photo’s Lightroom edit converted."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "1:1 (%@ or a click)",
+    "source": "1:1 (%@ or a click)"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "; keyword list and collections defined",
+    "source": "; keyword list and collections defined"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A line for each code: the code, a tab, then its text.",
+    "source": "A line for each code: the code, a tab, then its text."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A profile or Screen Time on this Mac keeps apps from reading Photos, so Redlamp can’t add its ",
+    "source": "A profile or Screen Time on this Mac keeps apps from reading Photos, so Redlamp can’t add its "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "AF Point: where the camera focused",
+    "source": "AF Point: where the camera focused"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Accept Proposals",
+    "source": "Accept Proposals"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access for Redlamp in System Settings › Privacy & Security › Photos shows your albums.",
+    "source": "Access for Redlamp in System Settings › Privacy & Security › Photos shows your albums."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access to Photos is limited for Redlamp: it can read only the photos chosen for it, and none of ",
+    "source": "Access to Photos is limited for Redlamp: it can read only the photos chosen for it, and none of "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access to Photos is limited: Redlamp can read only the photos chosen for it, as one album. Full ",
+    "source": "Access to Photos is limited: Redlamp can read only the photos chosen for it, as one album. Full "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access to Photos was turned off for Redlamp, so it can’t see your albums.",
+    "source": "Access to Photos was turned off for Redlamp, so it can’t see your albums."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add",
+    "source": "Add"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Albums",
+    "source": "Add Albums"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Group",
+    "source": "Add Group"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Keywords",
+    "source": "Add Keywords"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Rule",
+    "source": "Add Rule"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Rule Inside",
+    "source": "Add Rule Inside"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Added %@ to Folders: ",
+    "source": "Added %@ to Folders: "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Albums",
+    "source": "Albums"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "All Photographs",
+    "source": "All Photographs"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Allow Access",
+    "source": "Allow Access"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Allow Redlamp to read Photos",
+    "source": "Allow Redlamp to read Photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Apple Photos",
+    "source": "Apple Photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Apply a Preset",
+    "source": "Apply a Preset"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "As Each Photo's File Records",
+    "source": "As Each Photo's File Records"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Attribute",
+    "source": "Attribute"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Auto Advance in the Loupe: off",
+    "source": "Auto Advance in the Loupe: off"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Auto Advance in the Loupe: on",
+    "source": "Auto Advance in the Loupe: on"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Auto Sync",
+    "source": "Auto Sync"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Back",
+    "source": "Back"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Back to what Redlamp found of Lightroom Classic",
+    "source": "Back to what Redlamp found of Lightroom Classic"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Cancel",
+    "source": "Cancel"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Cancel All",
+    "source": "Cancel All"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Cancel Import",
+    "source": "Cancel Import"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Capture Time",
+    "source": "Capture Time"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Carried on: Low Power Mode is off",
+    "source": "Carried on: Low Power Mode is off"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Carried on: the Mac has cooled down",
+    "source": "Carried on: the Mac has cooled down"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Catalog",
+    "source": "Catalog"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Catalog:",
+    "source": "Catalog:"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Change the stack's frames or method",
+    "source": "Change the stack's frames or method"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Checking access to Photos…",
+    "source": "Checking access to Photos…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose",
+    "source": "Choose"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a Lightroom Classic catalog, or a copy of one. It's read, never changed.",
+    "source": "Choose a Lightroom Classic catalog, or a copy of one. It's read, never changed."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a folder in the library to copy %lld photos to.",
+    "source": "Choose a folder in the library to copy %lld photos to."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a folder in the library to copy the photo to.",
+    "source": "Choose a folder in the library to copy the photo to."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a folder in the library to move %lld photos to.",
+    "source": "Choose a folder in the library to move %lld photos to."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a folder in the library to move the photo to.",
+    "source": "Choose a folder in the library to move the photo to."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose folders of photos to import from.",
+    "source": "Choose folders of photos to import from."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose the albums to add.",
+    "source": "Choose the albums to add."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose the albums to add: those In Library are kept already.",
+    "source": "Choose the albums to add: those In Library are kept already."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose the albums to import.",
+    "source": "Choose the albums to import."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose the file of “%@” in the library's folders.",
+    "source": "Choose the file of “%@” in the library's folders."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Chooses every album in this folder",
+    "source": "Chooses every album in this folder"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose…",
+    "source": "Choose…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose… reads another catalog, or a copy of this one.",
+    "source": "Choose… reads another catalog, or a copy of this one."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Collections",
+    "source": "Collections"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Comes across",
+    "source": "Comes across"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Compact",
+    "source": "Compact"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Compare",
+    "source": "Compare"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Completions",
+    "source": "Completions"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Continue",
+    "source": "Continue"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Continue asks macOS for access to Photos.",
+    "source": "Continue asks macOS for access to Photos."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Convert Lightroom Edits",
+    "source": "Convert Lightroom Edits"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Converting…",
+    "source": "Converting…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copied",
+    "source": "Copied"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copied %@%@",
+    "source": "Copied %@%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copied to %@",
+    "source": "Copied to %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copies of a photo, byte for byte, found from their full SHA-256",
+    "source": "Copies of a photo, byte for byte, found from their full SHA-256"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy",
+    "source": "Copy"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy %@",
+    "source": "Copy %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy 1 Photo",
+    "source": "Copy 1 Photo"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy puts them in To’s folder by its templates. Photos is only read: nothing in it changes.",
+    "source": "Copy puts them in To’s folder by its templates. Photos is only read: nothing in it changes."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copying",
+    "source": "Copying"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copying to %@",
+    "source": "Copying to %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Couldn't read “%@”: %@",
+    "source": "Couldn't read “%@”: %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counting what the albums chosen hold…",
+    "source": "Counting what the albums chosen hold…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counting what’s chosen. Nothing is copied until you copy.",
+    "source": "Counting what’s chosen. Nothing is copied until you copy."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counting what’s chosen…",
+    "source": "Counting what’s chosen…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counting…",
+    "source": "Counting…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Create",
+    "source": "Create"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Create Version",
+    "source": "Create Version"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Labels…",
+    "source": "Custom Labels…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Damaged Files",
+    "source": "Damaged Files"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Day",
+    "source": "Day"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Details",
+    "source": "Details"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Dismiss",
+    "source": "Dismiss"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Done",
+    "source": "Done"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Done (%@)",
+    "source": "Done (%@)"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Done shows the albums again.",
+    "source": "Done shows the albums again."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Downloading %@ from iCloud",
+    "source": "Downloading %@ from iCloud"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Downloading %lld of %lld from iCloud",
+    "source": "Downloading %lld of %lld from iCloud"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each album becomes a collection, and Photos’ folders collection sets.",
+    "source": "Each album becomes a collection, and Photos’ folders collection sets."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each becomes a collection of the photos it holds now.",
+    "source": "Each becomes a collection of the photos it holds now."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each carries its edit, versions, history, keywords and collections from Redlamp",
+    "source": "Each carries its edit, versions, history, keywords and collections from Redlamp"
+  }
+]

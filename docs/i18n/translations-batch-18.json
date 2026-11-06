@@ -1,0 +1,1202 @@
+[
+  {
+    "table": "Design",
+    "key": "Midtones",
+    "source": "Midtones",
+    "translation": "中间调"
+  },
+  {
+    "table": "Design",
+    "key": "Global",
+    "source": "Global",
+    "translation": "全局"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Landscape",
+    "source": "Landscape",
+    "translation": "横向"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Portrait",
+    "source": "Portrait",
+    "translation": "纵向"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Square",
+    "source": "Square",
+    "translation": "正方形"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Date",
+    "source": "Date",
+    "translation": "日期"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ISO Speed",
+    "source": "ISO Speed",
+    "translation": "ISO 感光度"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "35 mm Focal Length",
+    "source": "35 mm Focal Length",
+    "translation": "35 毫米焦距"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Widest Aperture",
+    "source": "Widest Aperture",
+    "translation": "最大光圈"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keyword",
+    "source": "Keyword",
+    "translation": "关键词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "File Type",
+    "source": "File Type",
+    "translation": "文件类型"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Orientation",
+    "source": "Orientation",
+    "translation": "方向"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Collection",
+    "source": "Collection",
+    "translation": "收藏集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Label",
+    "source": "Custom Label",
+    "translation": "自定义标签"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Source",
+    "source": "Source",
+    "translation": "来源"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Trait",
+    "source": "Trait",
+    "translation": "特征"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "State or Province",
+    "source": "State or Province",
+    "translation": "州或省"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Long Exposure",
+    "source": "Long Exposure",
+    "translation": "长曝光"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Panorama",
+    "source": "Panorama",
+    "translation": "全景照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "High Resolution",
+    "source": "High Resolution",
+    "translation": "高分辨率"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Low Light",
+    "source": "Low Light",
+    "translation": "弱光"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Location",
+    "source": "No Location",
+    "translation": "无地点信息"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Wide Open",
+    "source": "Wide Open",
+    "translation": "全开光圈"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Telephoto",
+    "source": "Telephoto",
+    "translation": "长焦"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ultra Wide",
+    "source": "Ultra Wide",
+    "translation": "超广角"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moments without a Pick",
+    "source": "Moments without a Pick",
+    "translation": "没有留用照片的时刻"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Proposed Picks",
+    "source": "Proposed Picks",
+    "translation": "建议留用"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Soft Frames",
+    "source": "Soft Frames",
+    "translation": "虚焦帧"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Changed by You",
+    "source": "Changed by You",
+    "translation": "由你更改"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "LibRaw's copyright notice",
+    "source": "LibRaw's copyright notice",
+    "translation": "LibRaw 版权声明"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "MIT License, and the licences it includes",
+    "source": "MIT License, and the licences it includes",
+    "translation": "MIT 许可证及其包含的许可证"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Convert Lightroom Edits of 1 photo",
+    "source": "Convert Lightroom Edits of 1 photo",
+    "translation": "转换 1 张照片的 Lightroom 编辑"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Convert Lightroom Edits of %@ photos",
+    "source": "Convert Lightroom Edits of %@ photos",
+    "translation": "转换 %@ 张照片的 Lightroom 编辑"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "From Lightroom Classic",
+    "source": "From Lightroom Classic",
+    "translation": "来自 Lightroom Classic"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "From Lightroom’s XMP sidecar",
+    "source": "From Lightroom’s XMP sidecar",
+    "translation": "来自 Lightroom 的 XMP 附属文件"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "From Lightroom’s XMP in the photo",
+    "source": "From Lightroom’s XMP in the photo",
+    "translation": "来自照片内嵌的 Lightroom XMP"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "From another app",
+    "source": "From another app",
+    "translation": "来自其他应用"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "every setting converted",
+    "source": "every setting converted",
+    "translation": "所有设置均已转换"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 setting",
+    "source": "1 setting",
+    "translation": "1 项设置"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ settings",
+    "source": "%@ settings",
+    "translation": "%@ 项设置"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ left out",
+    "source": "%@ left out",
+    "translation": "%@ 项未包含"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the %@ selected photos",
+    "source": "the %@ selected photos",
+    "translation": "所选的 %@ 张照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the photo in %@",
+    "source": "the photo in %@",
+    "translation": "位于 %@ 中的照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the %@ photos in %@",
+    "source": "the %@ photos in %@",
+    "translation": "%@ 张照片，位于 %@ 中"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the photo",
+    "source": "the photo",
+    "translation": "此照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the %@ photos",
+    "source": "the %@ photos",
+    "translation": "这 %@ 张照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Standard",
+    "source": "Standard",
+    "translation": "标准"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Vivid Slide",
+    "source": "Vivid Slide",
+    "translation": "鲜艳反转片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Soft Slide",
+    "source": "Soft Slide",
+    "translation": "柔和反转片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Chrome",
+    "source": "Chrome",
+    "translation": "Chrome"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Negative High",
+    "source": "Negative High",
+    "translation": "高反差负片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Negative Standard",
+    "source": "Negative Standard",
+    "translation": "标准负片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Classic Negative",
+    "source": "Classic Negative",
+    "translation": "Classic Negative"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Nostalgic Negative",
+    "source": "Nostalgic Negative",
+    "translation": "怀旧负片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Bleach",
+    "source": "Bleach",
+    "translation": "漂白"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Monochrome",
+    "source": "Monochrome",
+    "translation": "单色"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Monochrome + Yellow",
+    "source": "Monochrome + Yellow",
+    "translation": "单色 + 黄色滤镜"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Monochrome + Red",
+    "source": "Monochrome + Red",
+    "translation": "单色 + 红色滤镜"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Monochrome + Green",
+    "source": "Monochrome + Green",
+    "translation": "单色 + 绿色滤镜"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sepia",
+    "source": "Sepia",
+    "translation": "棕褐色"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "has a table Redlamp can't read: %@",
+    "source": "has a table Redlamp can't read: %@",
+    "translation": "包含 Redlamp 无法读取的查找表：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "isn't a profile Redlamp can read: %@",
+    "source": "isn't a profile Redlamp can read: %@",
+    "translation": "不是 Redlamp 可读取的配置文件：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "names a %@ that isn't in the file",
+    "source": "names a %@ that isn't in the file",
+    "translation": "指定了文件中不存在的 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "can't be read",
+    "source": "can't be read",
+    "translation": "无法读取"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "isn't a camera profile",
+    "source": "isn't a camera profile",
+    "translation": "不是相机配置文件"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "isn't a camera profile Redlamp can read",
+    "source": "isn't a camera profile Redlamp can read",
+    "translation": "不是 Redlamp 可读取的相机配置文件"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "isn't an XMP file",
+    "source": "isn't an XMP file",
+    "translation": "不是 XMP 文件"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "is a preset, not a profile",
+    "source": "is a preset, not a profile",
+    "translation": "是预设，不是配置文件"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "needs the photo's own color tables, which only Camera Raw reads",
+    "source": "needs the photo's own color tables, which only Camera Raw reads",
+    "translation": "需要照片自带的颜色查找表，只有 Camera Raw 能读取"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "has no table or curve Redlamp can render",
+    "source": "has no table or curve Redlamp can render",
+    "translation": "不含 Redlamp 可渲染的查找表或曲线"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp doesn't read this setting.",
+    "source": "Redlamp doesn't read this setting.",
+    "translation": "Redlamp 不读取此设置。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its value can't be read.",
+    "source": "Its value can't be read.",
+    "translation": "无法读取其数值。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp's recipes apply to photos from every camera.",
+    "source": "Redlamp's recipes apply to photos from every camera.",
+    "translation": "Redlamp 配方适用于所有相机拍摄的照片。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp doesn't convert Lightroom's profiles, so the photo keeps its Base Look.",
+    "source": "Redlamp doesn't convert Lightroom's profiles, so the photo keeps its Base Look.",
+    "translation": "Redlamp 不转换 Lightroom 配置文件，因此照片会保留其基础外观。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom works Auto out for each photo, and a recipe holds fixed values.",
+    "source": "Lightroom works Auto out for each photo, and a recipe holds fixed values.",
+    "translation": "Lightroom 会针对每张照片计算“自动”设置，而配方保存的是固定值。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps lens corrections with each photo, so recipes don't carry them.",
+    "source": "Redlamp keeps lens corrections with each photo, so recipes don't carry them.",
+    "translation": "Redlamp 会为每张照片单独保存镜头校正，因此配方不包含镜头校正。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. Redlamp applies a photo's own lens profile unless it's switched off.",
+    "source": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. Redlamp applies a photo's own lens profile unless it's switched off.",
+    "translation": "Redlamp 会为每张照片单独保存镜头校正，因此配方不包含镜头校正。除非关闭镜头配置文件，Redlamp 会使用照片自身的镜头配置文件。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. This preset switches the lens profile off; Redlamp applies it by default.",
+    "source": "Redlamp keeps lens corrections with each photo, so recipes don't carry them. This preset switches the lens profile off; Redlamp applies it by default.",
+    "translation": "Redlamp 会为每张照片单独保存镜头校正，因此配方不包含镜头校正。此预设会关闭镜头配置文件；Redlamp 默认会应用该配置文件。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Upright is worked out for each photo, and Redlamp keeps Transform with each photo, so recipes don't carry it.",
+    "source": "Upright is worked out for each photo, and Redlamp keeps Transform with each photo, so recipes don't carry it.",
+    "translation": "Upright 会针对每张照片单独计算，Redlamp 也会为每张照片单独保存变换设置，因此配方不包含这些设置。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps Transform with each photo, so recipes don't carry it.",
+    "source": "Redlamp keeps Transform with each photo, so recipes don't carry it.",
+    "translation": "Redlamp 会为每张照片单独保存变换设置，因此配方不包含这些设置。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps calibration with each photo, so recipes don't carry it.",
+    "source": "Redlamp keeps calibration with each photo, so recipes don't carry it.",
+    "translation": "Redlamp 会为每张照片单独保存校准设置，因此配方不包含这些设置。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps the crop with each photo, so recipes don't carry it.",
+    "source": "Redlamp keeps the crop with each photo, so recipes don't carry it.",
+    "translation": "Redlamp 会为每张照片单独保存裁剪设置，因此配方不包含这些设置。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The size Camera Raw crops to; Redlamp sets the size when exporting.",
+    "source": "The size Camera Raw crops to; Redlamp sets the size when exporting.",
+    "translation": "Camera Raw 裁剪时使用的尺寸；导出时由 Redlamp 设置尺寸。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps masks with each photo, so recipes don't carry them.",
+    "source": "Redlamp keeps masks with each photo, so recipes don't carry them.",
+    "translation": "Redlamp 会为每张照片单独保存蒙版，因此配方不包含蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp keeps Heal and Clone spots with each photo, so recipes don't carry them.",
+    "source": "Redlamp keeps Heal and Clone spots with each photo, so recipes don't carry them.",
+    "translation": "Redlamp 会为每张照片单独保存修复和克隆点，因此配方不包含这些修复点。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Red-eye corrections belong to each photo, so recipes don't carry them.",
+    "source": "Red-eye corrections belong to each photo, so recipes don't carry them.",
+    "translation": "红眼校正属于单张照片的设置，因此配方不包含红眼校正。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp has no Lens Blur yet.",
+    "source": "Redlamp has no Lens Blur yet.",
+    "translation": "Redlamp 目前尚无镜头模糊功能。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp has no Point Color yet.",
+    "source": "Redlamp has no Point Color yet.",
+    "translation": "Redlamp 目前尚无点颜色功能。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp doesn't edit in HDR yet.",
+    "source": "Redlamp doesn't edit in HDR yet.",
+    "translation": "Redlamp 目前尚不支持 HDR 编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp has one white balance for raw and rendered photos, so the preset's Temperature and Tint are used.",
+    "source": "Redlamp has one white balance for raw and rendered photos, so the preset's Temperature and Tint are used.",
+    "translation": "Redlamp 对 RAW 和渲染后的照片使用同一套白平衡，因此会采用预设中的色温和色调。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom's relative white balance for JPEGs and other rendered photos, carried as Red and Blue Shift, one unit for one (±100 is ±0.3 EV on red or blue, not yet measured against Lightroom). Redlamp applies the shift to raw photos too.",
+    "source": "Lightroom's relative white balance for JPEGs and other rendered photos, carried as Red and Blue Shift, one unit for one (±100 is ±0.3 EV on red or blue, not yet measured against Lightroom). Redlamp applies the shift to raw photos too.",
+    "translation": "Lightroom 为 JPEG 和其他渲染后照片设置的相对白平衡以红色和蓝色偏移表示，数值一一对应（±100 相当于红色或蓝色通道 ±0.3 EV，目前尚未与 Lightroom 校准）。Redlamp 也会将此偏移应用于 RAW 照片。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Custom white balance from IncrementalTemperature and IncrementalTint, carried as Red and Blue Shift.",
+    "source": "Custom white balance from IncrementalTemperature and IncrementalTint, carried as Red and Blue Shift.",
+    "translation": "根据 IncrementalTemperature 和 IncrementalTint 得出的自定义白平衡，以红色和蓝色偏移表示。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Custom white balance, but the preset has no temperature or tint to set.",
+    "source": "Custom white balance, but the preset has no temperature or tint to set.",
+    "translation": "使用自定义白平衡，但预设没有可设置的色温或色调。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp has no separate B&W mix: its Color Mixer's Luminance brightens or darkens each colour before the photo turns grey.",
+    "source": "Redlamp has no separate B&W mix: its Color Mixer's Luminance brightens or darkens each colour before the photo turns grey.",
+    "translation": "Redlamp 没有单独的黑白混合设置：照片转为灰度前，会通过颜色混合器的亮度设置提亮或压暗各颜色。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom applies the B&W mix only to black-and-white photos, and this preset doesn't make one.",
+    "source": "Lightroom applies the B&W mix only to black-and-white photos, and this preset doesn't make one.",
+    "translation": "Lightroom 仅对黑白照片应用黑白混合；此预设不会将照片转换为黑白。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom doesn't apply HSL Luminance to a black-and-white photo; Redlamp's Luminance sliders hold the B&W mix instead.",
+    "source": "Lightroom doesn't apply HSL Luminance to a black-and-white photo; Redlamp's Luminance sliders hold the B&W mix instead.",
+    "translation": "Lightroom 不会对黑白照片应用 HSL 亮度；Redlamp 的亮度滑块则用于黑白混合。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp's point curve holds up to 64 points.",
+    "source": "Redlamp's point curve holds up to 64 points.",
+    "translation": "Redlamp 点曲线最多包含 64 个控制点。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Rendered as Highlight Priority, the only style Redlamp's vignette has.",
+    "source": "Rendered as Highlight Priority, the only style Redlamp's vignette has.",
+    "translation": "以“高光优先”方式渲染，这是 Redlamp 晕影唯一的样式。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not in this Split Toning preset: Lightroom renders Split Toning with Blending at 100.",
+    "source": "Not in this Split Toning preset: Lightroom renders Split Toning with Blending at 100.",
+    "translation": "此分离色调预设中未包含该项：Lightroom 渲染分离色调时会将混合设为 100。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Exposure, which Process 2012 replaced with Exposure2012.",
+    "source": "Process 2010's Exposure, which Process 2012 replaced with Exposure2012.",
+    "translation": "Process 2010 的 Exposure；Process 2012 已将其替换为 Exposure2012。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Recovery, which Process 2012 replaced with Highlights2012.",
+    "source": "Process 2010's Recovery, which Process 2012 replaced with Highlights2012.",
+    "translation": "Process 2010 的 Recovery；Process 2012 已将其替换为 Highlights2012。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Fill Light, which Process 2012 replaced with Shadows2012.",
+    "source": "Process 2010's Fill Light, which Process 2012 replaced with Shadows2012.",
+    "translation": "Process 2010 的 Fill Light；Process 2012 已将其替换为 Shadows2012。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Blacks, which Process 2012 replaced with Blacks2012.",
+    "source": "Process 2010's Blacks, which Process 2012 replaced with Blacks2012.",
+    "translation": "Process 2010 的 Blacks；Process 2012 已将其替换为 Blacks2012。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Contrast, which Process 2012 replaced with Contrast2012.",
+    "source": "Process 2010's Contrast, which Process 2012 replaced with Contrast2012.",
+    "translation": "Process 2010 的 Contrast；Process 2012 已将其替换为 Contrast2012。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's Clarity, which Process 2012 replaced with Clarity2012.",
+    "source": "Process 2010's Clarity, which Process 2012 replaced with Clarity2012.",
+    "translation": "Process 2010 的 Clarity；Process 2012 已将其替换为 Clarity2012。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Process 2010's point curve, which Process 2012 replaced with ToneCurvePV2012.",
+    "source": "Process 2010's point curve, which Process 2012 replaced with ToneCurvePV2012.",
+    "translation": "Process 2010 的点曲线；Process 2012 已将其替换为 ToneCurvePV2012。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The white balance, %@, sets it.",
+    "source": "The white balance, %@, sets it.",
+    "translation": "白平衡模式为 %@，由此模式设定数值。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom's white balance “%@” isn't one Redlamp has.",
+    "source": "Lightroom's white balance “%@” isn't one Redlamp has.",
+    "translation": "Redlamp 不支持 Lightroom 的白平衡模式“%@”。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clamped to %@, the end of Redlamp's range.",
+    "source": "Clamped to %@, the end of Redlamp's range.",
+    "translation": "已限制为 %@，达到 Redlamp 的范围边界。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The profile “%@” isn't carried over: %@",
+    "source": "The profile “%@” isn't carried over: %@",
+    "translation": "配置文件“%@”未被转换：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its sidecar is damaged",
+    "source": "its sidecar is damaged",
+    "translation": "其附属文件已损坏"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its sidecar can't be read",
+    "source": "its sidecar can't be read",
+    "translation": "无法读取其附属文件"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its edit is damaged",
+    "source": "its edit is damaged",
+    "translation": "其编辑已损坏"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "expected %@ rows, found %@",
+    "source": "expected %@ rows, found %@",
+    "translation": "应有 %@ 行，实际为 %@ 行"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "expected %@ rows for the 1D table",
+    "source": "expected %@ rows for the 1D table",
+    "translation": "1D 查找表应有 %@ 行"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the Mesh line gives %@ points, but the mesh has %@",
+    "source": "the Mesh line gives %@ points, but the mesh has %@",
+    "translation": "Mesh 行指定 %@ 个点，但网格实际有 %@ 个点"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a value exceeds the Mesh line's %@ bits",
+    "source": "a value exceeds the Mesh line's %@ bits",
+    "translation": "某个数值超出了 Mesh 行指定的 %@ 位范围"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Needs %@ of memory; this Mac has %@.",
+    "source": "Needs %@ of memory; this Mac has %@.",
+    "translation": "需要 %@ 内存；此 Mac 有 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not tested on Macs with less than %@ of memory; it may be slow or not work on this one (%@).",
+    "source": "Not tested on Macs with less than %@ of memory; it may be slow or not work on this one (%@).",
+    "translation": "尚未在内存少于 %@ 的 Mac 上测试；在此 Mac（%@）上可能运行缓慢或无法运行。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ hasn't been tested on Macs with less than %@ of memory, and may be slow or not work on this one (%@).",
+    "source": "%@ hasn't been tested on Macs with less than %@ of memory, and may be slow or not work on this one (%@).",
+    "translation": "尚未在内存少于 %@ 的 Mac 上测试 %@；在此 Mac（%@）上可能运行缓慢或无法运行。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Generative fill",
+    "source": "Generative fill",
+    "translation": "生成式填充"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The model has been withdrawn.",
+    "source": "The model has been withdrawn.",
+    "translation": "此模型已撤下。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp couldn't reach the model's files; turn this off and on to try again.",
+    "source": "Redlamp couldn't reach the model's files; turn this off and on to try again.",
+    "translation": "Redlamp 无法访问模型文件；请将此选项关闭后再开启以重试。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This build can't open the hosted model.",
+    "source": "This build can't open the hosted model.",
+    "translation": "此版本无法打开托管模型。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The model's file couldn't be opened.",
+    "source": "The model's file couldn't be opened.",
+    "translation": "无法打开模型文件。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the model folder has no %@",
+    "source": "the model folder has no %@",
+    "translation": "模型文件夹中缺少 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the port doesn't apply %@",
+    "source": "the port doesn't apply %@",
+    "translation": "移植版本不适用于 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the model's %@ can't be read",
+    "source": "the model's %@ can't be read",
+    "translation": "无法读取模型的 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ · Firmware Model",
+    "source": "%@ · Firmware Model",
+    "translation": "%@ · 固件模型"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The firmware model's %@ at its neutral settings.",
+    "source": "The firmware model's %@ at its neutral settings.",
+    "translation": "固件模型的 %@（中性设置）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Baked from the firmware model, an experiment; it stays on this Mac",
+    "source": "Baked from the firmware model, an experiment; it stays on this Mac",
+    "translation": "根据固件模型烘焙生成的实验性外观；仅保留在此 Mac 上"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "ACROS + Yellow",
+    "source": "ACROS + Yellow",
+    "translation": "ACROS + Yellow"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "ACROS + Red",
+    "source": "ACROS + Red",
+    "translation": "ACROS + Red"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "ACROS + Green",
+    "source": "ACROS + Green",
+    "translation": "ACROS + Green"
+  },
+  {
+    "table": "Settings",
+    "key": "Last Rename",
+    "source": "Last Rename",
+    "translation": "上次重命名"
+  },
+  {
+    "table": "Palette",
+    "key": "%@ slider",
+    "source": "%@ slider",
+    "translation": "%@ 滑块"
+  },
+  {
+    "table": "Develop",
+    "key": "Opened",
+    "source": "Opened",
+    "translation": "已打开"
+  },
+  {
+    "table": "Develop",
+    "key": "History Cleared",
+    "source": "History Cleared",
+    "translation": "历史记录已清除"
+  },
+  {
+    "table": "Develop",
+    "key": "Restored",
+    "source": "Restored",
+    "translation": "已还原"
+  },
+  {
+    "table": "Develop",
+    "key": "Firmware Model",
+    "source": "Firmware Model",
+    "translation": "固件模型"
+  },
+  {
+    "table": "Develop",
+    "key": "Keyline Color",
+    "source": "Keyline Color",
+    "translation": "描边颜色"
+  },
+  {
+    "table": "Develop",
+    "key": "Border Color",
+    "source": "Border Color",
+    "translation": "边框颜色"
+  },
+  {
+    "table": "Develop",
+    "key": "Move Frame to Border",
+    "source": "Move Frame to Border",
+    "translation": "将画框移至边框"
+  },
+  {
+    "table": "Develop",
+    "key": "Delete Point Color Swatch",
+    "source": "Delete Point Color Swatch",
+    "translation": "删除点颜色色板"
+  },
+  {
+    "table": "Develop",
+    "key": "Add Point Color Swatch",
+    "source": "Add Point Color Swatch",
+    "translation": "添加点颜色色板"
+  },
+  {
+    "table": "Develop",
+    "key": "Pick Point Color",
+    "source": "Pick Point Color",
+    "translation": "取样点颜色"
+  },
+  {
+    "table": "Develop",
+    "key": "Reorder Masks",
+    "source": "Reorder Masks",
+    "translation": "重新排序蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Rename Mask",
+    "source": "Rename Mask",
+    "translation": "重命名蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Show All Masks",
+    "source": "Show All Masks",
+    "translation": "显示所有蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Lens Profile",
+    "source": "Lens Profile",
+    "translation": "镜头配置文件"
+  },
+  {
+    "table": "Develop",
+    "key": "Recipe",
+    "source": "Recipe",
+    "translation": "配方"
+  },
+  {
+    "table": "Develop",
+    "key": "Brush Stroke",
+    "source": "Brush Stroke",
+    "translation": "画笔笔触"
+  },
+  {
+    "table": "Develop",
+    "key": "Edit from Another Mac",
+    "source": "Edit from Another Mac",
+    "translation": "来自另一台 Mac 的编辑"
+  },
+  {
+    "table": "Develop",
+    "key": "White Balance Selector",
+    "source": "White Balance Selector",
+    "translation": "白平衡选择器"
+  },
+  {
+    "table": "Develop",
+    "key": "Auto Settings",
+    "source": "Auto Settings",
+    "translation": "自动设置"
+  },
+  {
+    "table": "Develop",
+    "key": "Snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "table": "Develop",
+    "key": "New Landscape Masks",
+    "source": "New Landscape Masks",
+    "translation": "新建风景蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Remove Everything Found",
+    "source": "Remove Everything Found",
+    "translation": "移除所有查找结果"
+  },
+  {
+    "table": "Develop",
+    "key": "Delete Spot",
+    "source": "Delete Spot",
+    "translation": "删除修复点"
+  },
+  {
+    "table": "Develop",
+    "key": "Delete All Spots",
+    "source": "Delete All Spots",
+    "translation": "删除所有修复点"
+  },
+  {
+    "table": "Develop",
+    "key": "Swap Crop Orientation",
+    "source": "Swap Crop Orientation",
+    "translation": "切换裁剪方向"
+  },
+  {
+    "table": "Develop",
+    "key": "Crop Aspect",
+    "source": "Crop Aspect",
+    "translation": "裁剪长宽比"
+  },
+  {
+    "table": "Develop",
+    "key": "Rotate Right",
+    "source": "Rotate Right",
+    "translation": "向右旋转"
+  },
+  {
+    "table": "Develop",
+    "key": "Rotate Left",
+    "source": "Rotate Left",
+    "translation": "向左旋转"
+  },
+  {
+    "table": "Develop",
+    "key": "Straighten",
+    "source": "Straighten",
+    "translation": "拉直"
+  },
+  {
+    "table": "Develop",
+    "key": "Guided Upright",
+    "source": "Guided Upright",
+    "translation": "引导式透视校正"
+  },
+  {
+    "table": "Develop",
+    "key": "Reset Crop",
+    "source": "Reset Crop",
+    "translation": "重置裁剪"
+  },
+  {
+    "table": "Develop",
+    "key": "New %@",
+    "source": "New %@",
+    "translation": "新建 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "New %@ Masks",
+    "source": "New %@ Masks",
+    "translation": "新建 %@ 蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Add %@",
+    "source": "Add %@",
+    "translation": "添加 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Subtract %@",
+    "source": "Subtract %@",
+    "translation": "从 %@ 中减去"
+  },
+  {
+    "table": "Develop",
+    "key": "Intersect %@",
+    "source": "Intersect %@",
+    "translation": "与 %@ 相交"
+  },
+  {
+    "table": "Develop",
+    "key": "Invert %@",
+    "source": "Invert %@",
+    "translation": "反转 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "%@ Brush",
+    "source": "%@ Brush",
+    "translation": "%@ 画笔"
+  },
+  {
+    "table": "Develop",
+    "key": "35 mm Rebate",
+    "source": "35 mm Rebate",
+    "translation": "35 毫米片基边"
+  },
+  {
+    "table": "Develop",
+    "key": "35 mm Film",
+    "source": "35 mm Film",
+    "translation": "35 毫米胶片"
+  },
+  {
+    "table": "Develop",
+    "key": "Subject",
+    "source": "Subject",
+    "translation": "主体"
+  },
+  {
+    "table": "Develop",
+    "key": "Sky",
+    "source": "Sky",
+    "translation": "天空"
+  },
+  {
+    "table": "Develop",
+    "key": "Background",
+    "source": "Background",
+    "translation": "背景"
+  },
+  {
+    "table": "Develop",
+    "key": "Objects",
+    "source": "Objects",
+    "translation": "对象"
+  },
+  {
+    "table": "Develop",
+    "key": "People",
+    "source": "People",
+    "translation": "人物"
+  },
+  {
+    "table": "Develop",
+    "key": "Linear Gradient",
+    "source": "Linear Gradient",
+    "translation": "线性渐变"
+  },
+  {
+    "table": "Develop",
+    "key": "Radial Gradient",
+    "source": "Radial Gradient",
+    "translation": "径向渐变"
+  },
+  {
+    "table": "Develop",
+    "key": "Color Range",
+    "source": "Color Range",
+    "translation": "颜色范围"
+  },
+  {
+    "table": "Develop",
+    "key": "Existing Mask",
+    "source": "Existing Mask",
+    "translation": "现有蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Subtract",
+    "source": "Subtract",
+    "translation": "减去"
+  },
+  {
+    "table": "Develop",
+    "key": "Intersect",
+    "source": "Intersect",
+    "translation": "相交"
+  },
+  {
+    "table": "Develop",
+    "key": "Rectangle",
+    "source": "Rectangle",
+    "translation": "矩形"
+  },
+  {
+    "table": "Develop",
+    "key": "Spot",
+    "source": "Spot",
+    "translation": "修复点"
+  },
+  {
+    "table": "Develop",
+    "key": "Person",
+    "source": "Person",
+    "translation": "人物"
+  },
+  {
+    "table": "Develop",
+    "key": "Object",
+    "source": "Object",
+    "translation": "对象"
+  },
+  {
+    "table": "Develop",
+    "key": "Parametric",
+    "source": "Parametric",
+    "translation": "参数曲线"
+  },
+  {
+    "table": "Develop",
+    "key": "Point",
+    "source": "Point",
+    "translation": "点曲线"
+  },
+  {
+    "table": "Develop",
+    "key": "Midtones",
+    "source": "Midtones",
+    "translation": "中间调"
+  },
+  {
+    "table": "Develop",
+    "key": "Global",
+    "source": "Global",
+    "translation": "全局"
+  },
+  {
+    "table": "Develop",
+    "key": "Erase",
+    "source": "Erase",
+    "translation": "擦除"
+  },
+  {
+    "table": "Develop",
+    "key": "treatment.color",
+    "source": "Color",
+    "translation": "彩色"
+  },
+  {
+    "table": "Develop",
+    "key": "Border Orientation: %@",
+    "source": "Border Orientation: %@",
+    "translation": "边框方向：%@"
+  },
+  {
+    "table": "Develop",
+    "key": "Border: %@",
+    "source": "Border: %@",
+    "translation": "边框：%@"
+  },
+  {
+    "table": "Develop",
+    "key": "Border Shape: %@",
+    "source": "Border Shape: %@",
+    "translation": "边框形状：%@"
+  }
+]

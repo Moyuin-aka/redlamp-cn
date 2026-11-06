@@ -1,0 +1,47 @@
+{
+  "catalogOwnership": "parent",
+  "sourceState": "ready for final parent review/integration",
+  "deltaUniqueKeys": {
+    "Develop": 212,
+    "Design": 62,
+    "Auxiliary": 408,
+    "Settings": 1,
+    "LibraryUI": 68
+  },
+  "builtInsBaseKeys": 356,
+  "sourceInventoryFiles": 272,
+  "runtimeAppValidation": "NOT RUN: build-mac DNS unavailable; mise missing",
+  "testsAdded": [
+    "GeneratedNamesTests",
+    "AdjustmentSearchLocalizationTests",
+    "KeywordingCompositionTests",
+    "ValueFieldCompositionTests",
+    "CameraProfileLocalizationTests",
+    "RecipePresentationMetadataTests",
+    "CameraBenchPresentationMetadataTests",
+    "CameraProfilePresentationTests"
+  ],
+  "evidence": [
+    "build/i18n/final-parse.json",
+    "build/i18n/owned-validation.json",
+    "build/i18n/generated-name-probe.json",
+    "build/i18n/recipe-issue-probe.json",
+    "build/i18n/bench-metadata-probe.json",
+    "build/i18n/bench-source-parity.json",
+    "build/i18n/grouped-name-foundation-probe.json"
+  ],
+  "knownActionableOwnedSourceOmissions": [],
+  "intentionalBoundaries": [
+    "Saved/user/imported names and raw identifiers/data stay original.",
+    "External release-feed content/video captions are not translated by this source work.",
+    "Official license/product names and license/copyright/trademark bodies stay original.",
+    "Unknown provider errors and stored/unknown diagnostic reports remain verbatim."
+  ],
+  "boundedFinalFollowup": {
+    "newMaskCopySuffix": "localized, original name preserved",
+    "history": "typed retouch modes/constants/Spot labels and exact snapshot mask names; ambiguous payloads unchanged",
+    "manifest": "44 reviewed domains,1583 declared keys,235 reviewed sites; planning check passed",
+    "probe": "build/i18n/mask-copy-name-foundation-probe.json",
+    "format": "NOT RUN: mise missing"
+  }
+}
