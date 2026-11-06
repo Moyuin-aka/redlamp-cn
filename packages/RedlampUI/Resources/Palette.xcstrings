@@ -1781,7 +1781,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "颜色"
+            "value": "彩色"
           }
         }
       }
@@ -1799,6 +1799,91 @@
           "stringUnit": {
             "state": "translated",
             "value": "非 %@"
+          }
+        }
+      }
+    },
+    "%@ slider": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ slider"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 滑块"
+          }
+        }
+      }
+    },
+    "type a value or a name": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "type a value or a name"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入数值或名称"
+          }
+        }
+      }
+    },
+    "Add %lld to It": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add %lld to It"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将 %lld 加到其中"
+          }
+        }
+      }
+    },
+    "Add to %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add to %lld"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加到 %lld"
+          }
+        }
+      }
+    },
+    "exposure 0.7": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "exposure 0.7"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "exposure 0.7"
           }
         }
       }

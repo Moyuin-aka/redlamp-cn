@@ -2278,6 +2278,23 @@
           }
         }
       }
+    },
+    "Last Rename": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last Rename"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次重命名"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

@@ -1679,7 +1679,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "设为精选照片"
+            "value": "设为选定照片"
           }
         }
       }
@@ -3039,7 +3039,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "交换精选照片与候选照片"
+            "value": "交换选定照片与候选照片"
           }
         }
       }

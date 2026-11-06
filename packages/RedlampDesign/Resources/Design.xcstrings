@@ -15,7 +15,8 @@
             "value": "%@ 以参考布局显示，并使用 %@ 渲染。"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Aqua": {
       "localizations": {
@@ -31,7 +32,8 @@
             "value": "水绿色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Bloom": {
       "localizations": {
@@ -47,7 +49,8 @@
             "value": "泛光"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Blue": {
       "localizations": {
@@ -63,7 +66,8 @@
             "value": "蓝色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Blue Primary": {
       "localizations": {
@@ -79,7 +83,8 @@
             "value": "蓝色原色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Border": {
       "localizations": {
@@ -95,7 +100,8 @@
             "value": "边框"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Camera Recipe": {
       "localizations": {
@@ -111,7 +117,8 @@
             "value": "相机配方"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Color Detail": {
       "localizations": {
@@ -127,7 +134,8 @@
             "value": "颜色细节"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Color Noise Reduction": {
       "localizations": {
@@ -143,7 +151,8 @@
             "value": "彩色降噪"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Color Smoothness": {
       "localizations": {
@@ -159,7 +168,8 @@
             "value": "颜色平滑度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Defringe": {
       "localizations": {
@@ -175,7 +185,8 @@
             "value": "去除色边"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Double-click to reset. Shift-drag for fine control. Drag or click the number.": {
       "localizations": {
@@ -191,7 +202,8 @@
             "value": "双击可重置。按住 Shift 并拖动可精细调整。拖动或点按数值进行设置。"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Double-click to reset. Shift-drag for fine control. ⌘-scroll to adjust. Drag or click the number.": {
       "localizations": {
@@ -207,7 +219,8 @@
             "value": "双击可重置。按住 Shift 并拖动可精细调整。按住 ⌘ 滚动以调整。拖动或点按数值进行设置。"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Double-click, or Option-click, to reset %@": {
       "localizations": {
@@ -223,7 +236,8 @@
             "value": "双击或按住 Option 点按以重置 %@"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Dust & Scratches": {
       "localizations": {
@@ -239,7 +253,8 @@
             "value": "灰尘与划痕"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Exposure": {
       "localizations": {
@@ -255,7 +270,8 @@
             "value": "曝光"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Frame": {
       "localizations": {
@@ -271,7 +287,8 @@
             "value": "画框"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Grain": {
       "localizations": {
@@ -287,7 +304,8 @@
             "value": "颗粒"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Grain Size": {
       "localizations": {
@@ -303,7 +321,8 @@
             "value": "颗粒大小"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Green": {
       "localizations": {
@@ -319,7 +338,8 @@
             "value": "绿色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Green Primary": {
       "localizations": {
@@ -335,7 +355,8 @@
             "value": "绿色原色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Halation": {
       "localizations": {
@@ -351,7 +372,8 @@
             "value": "光晕"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Keyline": {
       "localizations": {
@@ -367,7 +389,8 @@
             "value": "描边"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Light Leak": {
       "localizations": {
@@ -383,7 +406,8 @@
             "value": "漏光"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Luminance Contrast": {
       "localizations": {
@@ -399,7 +423,8 @@
             "value": "亮度对比度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Luminance Detail": {
       "localizations": {
@@ -415,7 +440,8 @@
             "value": "亮度细节"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Luminance Noise Reduction": {
       "localizations": {
@@ -431,7 +457,8 @@
             "value": "亮度降噪"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Magenta": {
       "localizations": {
@@ -447,7 +474,8 @@
             "value": "洋红色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Manual": {
       "localizations": {
@@ -463,7 +491,8 @@
             "value": "手动"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Noise Reduction": {
       "localizations": {
@@ -479,7 +508,8 @@
             "value": "降噪"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "None": {
       "localizations": {
@@ -495,7 +525,8 @@
             "value": "无"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Orange": {
       "localizations": {
@@ -511,7 +542,8 @@
             "value": "橙色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Orange Saturation": {
       "localizations": {
@@ -527,7 +559,8 @@
             "value": "橙色饱和度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Post-Crop Vignetting": {
       "localizations": {
@@ -543,7 +576,8 @@
             "value": "裁剪后晕影"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Presence": {
       "localizations": {
@@ -559,7 +593,8 @@
             "value": "质感"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Print Border": {
       "localizations": {
@@ -575,7 +610,8 @@
             "value": "打印边框"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Profile": {
       "localizations": {
@@ -591,7 +627,8 @@
             "value": "配置文件"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Purple": {
       "localizations": {
@@ -607,7 +644,8 @@
             "value": "紫色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "RESET %@": {
       "localizations": {
@@ -623,7 +661,8 @@
             "value": "重置 %@"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Red": {
       "localizations": {
@@ -639,7 +678,8 @@
             "value": "红色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Red Primary": {
       "localizations": {
@@ -655,7 +695,8 @@
             "value": "红色原色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Shadows": {
       "localizations": {
@@ -671,7 +712,8 @@
             "value": "阴影"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Shadows Hue": {
       "localizations": {
@@ -687,7 +729,8 @@
             "value": "阴影色相"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Sharpening": {
       "localizations": {
@@ -703,7 +746,8 @@
             "value": "锐化"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Slide Mount": {
       "localizations": {
@@ -719,7 +763,8 @@
             "value": "幻灯片框"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Tone": {
       "localizations": {
@@ -735,7 +780,8 @@
             "value": "色调"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Vignette Amount": {
       "localizations": {
@@ -751,7 +797,8 @@
             "value": "晕影强度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Vignette Feather": {
       "localizations": {
@@ -767,7 +814,8 @@
             "value": "晕影羽化"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Vignette Highlights": {
       "localizations": {
@@ -783,7 +831,8 @@
             "value": "晕影高光"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Vignette Midpoint": {
       "localizations": {
@@ -799,7 +848,8 @@
             "value": "晕影中点"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Vignette Roundness": {
       "localizations": {
@@ -815,7 +865,8 @@
             "value": "晕影圆度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Yellow": {
       "localizations": {
@@ -831,7 +882,8 @@
             "value": "黄色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "%@ has edits": {
       "localizations": {
@@ -847,7 +899,8 @@
             "value": "%@ 有编辑"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "%@ has %@ edited settings: %@": {
       "localizations": {
@@ -863,7 +916,8 @@
             "value": "%@ 有 %@ 项已编辑设置：%@"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Edited": {
       "localizations": {
@@ -879,7 +933,8 @@
             "value": "已编辑"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Edited · %@": {
       "localizations": {
@@ -895,7 +950,8 @@
             "value": "已编辑 · %@"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Turn %@ off": {
       "localizations": {
@@ -911,7 +967,8 @@
             "value": "关闭 %@"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Turn %@ on": {
       "localizations": {
@@ -927,7 +984,8 @@
             "value": "开启 %@"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Neutral": {
       "localizations": {
@@ -943,7 +1001,8 @@
             "value": "中性"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Kanagawa": {
       "localizations": {
@@ -959,7 +1018,8 @@
             "value": "Kanagawa"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Tokyo Night": {
       "localizations": {
@@ -975,7 +1035,8 @@
             "value": "Tokyo Night"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Moonlight": {
       "localizations": {
@@ -991,7 +1052,8 @@
             "value": "Moonlight"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Nord": {
       "localizations": {
@@ -1007,7 +1069,8 @@
             "value": "Nord"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Solarized": {
       "localizations": {
@@ -1023,7 +1086,8 @@
             "value": "Solarized"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Dracula": {
       "localizations": {
@@ -1039,7 +1103,8 @@
             "value": "Dracula"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Gruvbox": {
       "localizations": {
@@ -1055,7 +1120,8 @@
             "value": "Gruvbox"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Catppuccin": {
       "localizations": {
@@ -1071,7 +1137,8 @@
             "value": "Catppuccin"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Rose Pine": {
       "localizations": {
@@ -1087,7 +1154,8 @@
             "value": "Rose Pine"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Detail": {
       "localizations": {
@@ -1103,7 +1171,8 @@
             "value": "细节"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Basic": {
       "localizations": {
@@ -1119,7 +1188,8 @@
             "value": "基本"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Tone Curve": {
       "localizations": {
@@ -1135,7 +1205,8 @@
             "value": "色调曲线"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Color Mixer": {
       "localizations": {
@@ -1151,7 +1222,8 @@
             "value": "颜色混合器"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Color Grading": {
       "localizations": {
@@ -1167,7 +1239,8 @@
             "value": "色彩分级"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Effects": {
       "localizations": {
@@ -1183,7 +1256,8 @@
             "value": "效果"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Calibration": {
       "localizations": {
@@ -1199,7 +1273,8 @@
             "value": "校准"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Lens Corrections": {
       "localizations": {
@@ -1215,7 +1290,8 @@
             "value": "镜头校正"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Transform": {
       "localizations": {
@@ -1231,7 +1307,8 @@
             "value": "变换"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Masks": {
       "localizations": {
@@ -1247,7 +1324,8 @@
             "value": "蒙版"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "History": {
       "localizations": {
@@ -1263,7 +1341,8 @@
             "value": "历史记录"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Recipes": {
       "localizations": {
@@ -1279,7 +1358,8 @@
             "value": "配方"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Snapshots": {
       "localizations": {
@@ -1295,7 +1375,8 @@
             "value": "快照"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Navigator": {
       "localizations": {
@@ -1311,7 +1392,8 @@
             "value": "导航器"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Purple Hue Low": {
       "localizations": {
@@ -1327,7 +1409,8 @@
             "value": "紫色低色色相"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Saturation Shift": {
       "localizations": {
@@ -1343,7 +1426,8 @@
             "value": "饱和度偏移"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Radius": {
       "localizations": {
@@ -1359,7 +1443,8 @@
             "value": "半径"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Amount": {
       "localizations": {
@@ -1372,10 +1457,11 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "数值"
+            "value": "强度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "X Offset": {
       "localizations": {
@@ -1391,7 +1477,8 @@
             "value": "X 偏移"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Sharpness": {
       "localizations": {
@@ -1407,7 +1494,8 @@
             "value": "锐度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Luminance": {
       "localizations": {
@@ -1423,7 +1511,8 @@
             "value": "亮度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Lights": {
       "localizations": {
@@ -1439,7 +1528,8 @@
             "value": "亮部"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Horizontal": {
       "localizations": {
@@ -1455,7 +1545,8 @@
             "value": "水平"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Shadows split": {
       "localizations": {
@@ -1471,7 +1562,8 @@
             "value": "阴影分割"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Width": {
       "localizations": {
@@ -1487,7 +1579,8 @@
             "value": "宽度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Rotate": {
       "localizations": {
@@ -1503,7 +1596,8 @@
             "value": "旋转"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Hue Shift": {
       "localizations": {
@@ -1519,7 +1613,8 @@
             "value": "色相偏移"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Enable Profile Corrections": {
       "localizations": {
@@ -1535,7 +1630,8 @@
             "value": "启用配置文件校正"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Roughness": {
       "localizations": {
@@ -1551,7 +1647,8 @@
             "value": "粗糙度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Saturation Range": {
       "localizations": {
@@ -1567,7 +1664,8 @@
             "value": "饱和度范围"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Saturation Uniformity": {
       "localizations": {
@@ -1583,7 +1681,8 @@
             "value": "饱和度均匀度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Contrast": {
       "localizations": {
@@ -1599,7 +1698,8 @@
             "value": "对比度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Angle": {
       "localizations": {
@@ -1615,7 +1715,8 @@
             "value": "角度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Aspect": {
       "localizations": {
@@ -1631,7 +1732,8 @@
             "value": "长宽比"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Color Saturation": {
       "localizations": {
@@ -1647,7 +1749,8 @@
             "value": "颜色饱和度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Vibrance": {
       "localizations": {
@@ -1663,7 +1766,8 @@
             "value": "自然饱和度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Refine": {
       "localizations": {
@@ -1679,7 +1783,8 @@
             "value": "优化"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Shape": {
       "localizations": {
@@ -1695,7 +1800,8 @@
             "value": "形状"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Size": {
       "localizations": {
@@ -1711,7 +1817,8 @@
             "value": "大小"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Y Offset": {
       "localizations": {
@@ -1727,7 +1834,8 @@
             "value": "Y 偏移"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Flow": {
       "localizations": {
@@ -1743,7 +1851,8 @@
             "value": "流量"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Color Chrome": {
       "localizations": {
@@ -1759,7 +1868,8 @@
             "value": "Color Chrome"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Warmth": {
       "localizations": {
@@ -1775,7 +1885,8 @@
             "value": "暖度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Hue": {
       "localizations": {
@@ -1791,7 +1902,8 @@
             "value": "色相"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Scratches": {
       "localizations": {
@@ -1807,7 +1919,8 @@
             "value": "划痕"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Saturation": {
       "localizations": {
@@ -1823,7 +1936,8 @@
             "value": "饱和度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Darks": {
       "localizations": {
@@ -1839,7 +1953,8 @@
             "value": "暗部"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Distortion": {
       "localizations": {
@@ -1855,7 +1970,8 @@
             "value": "畸变"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Green Hue High": {
       "localizations": {
@@ -1871,7 +1987,8 @@
             "value": "绿色高色色相"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Blending": {
       "localizations": {
@@ -1887,7 +2004,8 @@
             "value": "混合"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Dynamic Range": {
       "localizations": {
@@ -1903,7 +2021,8 @@
             "value": "动态范围"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Remove Chromatic Aberration": {
       "localizations": {
@@ -1919,7 +2038,8 @@
             "value": "移除色差"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Luminance Range": {
       "localizations": {
@@ -1935,7 +2055,8 @@
             "value": "亮度范围"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Whites": {
       "localizations": {
@@ -1951,7 +2072,8 @@
             "value": "白色色阶"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Variation": {
       "localizations": {
@@ -1967,7 +2089,8 @@
             "value": "变化"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Gap": {
       "localizations": {
@@ -1983,7 +2106,8 @@
             "value": "间距"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Height": {
       "localizations": {
@@ -1999,7 +2123,8 @@
             "value": "高度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Highlights": {
       "localizations": {
@@ -2015,7 +2140,8 @@
             "value": "高光"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Moiré": {
       "localizations": {
@@ -2031,7 +2157,8 @@
             "value": "摩尔纹"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Highlights split": {
       "localizations": {
@@ -2047,7 +2174,8 @@
             "value": "高光分割"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Hue Range": {
       "localizations": {
@@ -2063,7 +2191,8 @@
             "value": "色相范围"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Color Hue": {
       "localizations": {
@@ -2079,7 +2208,8 @@
             "value": "颜色色相"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Edge": {
       "localizations": {
@@ -2095,7 +2225,8 @@
             "value": "边缘"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Midtones split": {
       "localizations": {
@@ -2111,7 +2242,8 @@
             "value": "中间调分割"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Opacity": {
       "localizations": {
@@ -2127,7 +2259,8 @@
             "value": "不透明度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Purple Hue High": {
       "localizations": {
@@ -2143,7 +2276,8 @@
             "value": "紫色高色色相"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Hue Uniformity": {
       "localizations": {
@@ -2159,7 +2293,8 @@
             "value": "色相均匀度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Scale": {
       "localizations": {
@@ -2175,7 +2310,8 @@
             "value": "缩放"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Vignetting": {
       "localizations": {
@@ -2191,7 +2327,8 @@
             "value": "晕影"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Purple Amount": {
       "localizations": {
@@ -2207,7 +2344,8 @@
             "value": "紫色强度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Vertical": {
       "localizations": {
@@ -2223,7 +2361,8 @@
             "value": "垂直"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Chrome FX Blue": {
       "localizations": {
@@ -2239,7 +2378,8 @@
             "value": "Chrome FX Blue"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Midpoint": {
       "localizations": {
@@ -2255,7 +2395,8 @@
             "value": "中点"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Blacks": {
       "localizations": {
@@ -2271,7 +2412,8 @@
             "value": "黑色色阶"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Dust": {
       "localizations": {
@@ -2287,7 +2429,8 @@
             "value": "灰尘"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Visualize": {
       "localizations": {
@@ -2303,7 +2446,8 @@
             "value": "可视化"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Texture": {
       "localizations": {
@@ -2319,7 +2463,8 @@
             "value": "纹理"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Noise": {
       "localizations": {
@@ -2335,7 +2480,8 @@
             "value": "噪点"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Temp": {
       "localizations": {
@@ -2351,7 +2497,8 @@
             "value": "色温"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Feather": {
       "localizations": {
@@ -2367,7 +2514,8 @@
             "value": "羽化"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Tint": {
       "localizations": {
@@ -2383,7 +2531,8 @@
             "value": "色调"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Red Shift": {
       "localizations": {
@@ -2399,7 +2548,8 @@
             "value": "红色偏移"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Color": {
       "localizations": {
@@ -2415,7 +2565,8 @@
             "value": "颜色"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Density": {
       "localizations": {
@@ -2428,10 +2579,11 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "浓度"
+            "value": "密度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Clarity": {
       "localizations": {
@@ -2447,7 +2599,8 @@
             "value": "清晰度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Blue Shift": {
       "localizations": {
@@ -2463,7 +2616,8 @@
             "value": "蓝色偏移"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Luminance Shift": {
       "localizations": {
@@ -2479,7 +2633,8 @@
             "value": "亮度偏移"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Edge Print": {
       "localizations": {
@@ -2495,7 +2650,8 @@
             "value": "边缘标记"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Green Amount": {
       "localizations": {
@@ -2511,7 +2667,8 @@
             "value": "绿色强度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Luminance Uniformity": {
       "localizations": {
@@ -2527,7 +2684,8 @@
             "value": "亮度均匀度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Dehaze": {
       "localizations": {
@@ -2543,7 +2701,8 @@
             "value": "去朦胧"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Smoothness": {
       "localizations": {
@@ -2559,7 +2718,8 @@
             "value": "平滑度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Green Hue Low": {
       "localizations": {
@@ -2575,7 +2735,8 @@
             "value": "绿色低色色相"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Balance": {
       "localizations": {
@@ -2591,7 +2752,8 @@
             "value": "平衡"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Masking": {
       "localizations": {
@@ -2607,7 +2769,8 @@
             "value": "蒙版"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Roundness": {
       "localizations": {
@@ -2623,7 +2786,8 @@
             "value": "圆度"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Orientation": {
       "localizations": {
@@ -2639,7 +2803,8 @@
             "value": "方向"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Style": {
       "localizations": {
@@ -2655,7 +2820,8 @@
             "value": "样式"
           }
         }
-      }
+      },
+      "extractionState": "manual"
     },
     "Appearance": {
       "extractionState": "manual",
@@ -3115,6 +3281,454 @@
           }
         }
       }
+    },
+    "Midtones": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midtones"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中间调"
+          }
+        }
+      }
+    },
+    "Global": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Global"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全局"
+          }
+        }
+      }
+    },
+    "Shift": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shift"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "偏移"
+          }
+        }
+      },
+      "comment": "Canonical PointColorGroup title; localized only in shared subsection header display, never in id or reset name."
+    },
+    "Uniformity": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uniformity"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "均匀度"
+          }
+        }
+      },
+      "comment": "Canonical PointColorGroup title; localized only in shared subsection header display, never in id or reset name."
+    },
+    "Range": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Range"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "范围"
+          }
+        }
+      },
+      "comment": "Canonical PointColorGroup title; localized only in shared subsection header display, never in id or reset name."
+    },
+    "Base Look": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Base Look"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "基础外观"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Basic Tone": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Basic Tone"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "基本色调"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Camera Recipe Settings": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera Recipe Settings"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相机配方设置"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Crop": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crop"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "裁剪"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Crop and Straighten": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Crop and Straighten"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "裁剪与拉直"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Dust and Scratches": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dust and Scratches"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "灰尘与划痕"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Halation and Bloom": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halation and Bloom"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光晕与泛光"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Heal and Clone": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heal and Clone"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "修复与克隆"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Manual Distortion and Vignetting": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manual Distortion and Vignetting"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手动畸变和暗角校正"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Parametric Curve": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parametric Curve"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "参数曲线"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Point Curve": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Point Curve"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点曲线"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Process Version": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Process Version"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "处理版本"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Profile Corrections": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profile Corrections"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "配置文件校正"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Remove": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Rotate and Flip": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rotate and Flip"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "旋转和翻转"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Treatment": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treatment"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "处理方式"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Treatment and Base Look": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Treatment and Base Look"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "处理方式和基础外观"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Upright and Transform": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upright and Transform"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "透视校正和变换"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "Vignette": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vignette"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "晕影"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "White Balance": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "White Balance"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "白平衡"
+          }
+        }
+      },
+      "comment": "SettingsItem/SettingsGroup fixed checklist labels"
     }
   },
   "version": "1.0"
