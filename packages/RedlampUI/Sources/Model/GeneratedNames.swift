@@ -3,7 +3,7 @@ import Foundation
 /// Naming is confined to new objects. Existing names are read to avoid collisions and are never rewritten.
 enum GeneratedNames {
     static func nextNumber(
-        among names: [String], englishPrefix: String, translatedPrefix: String, replacingOccurrences: Bool = false
+        among names: [String], englishPrefix: String, translatedPrefix: String, replacingOccurrences: Bool = false,
     ) -> Int {
         var known = Set([englishPrefix, translatedPrefix])
         if translatedPrefix != englishPrefix {

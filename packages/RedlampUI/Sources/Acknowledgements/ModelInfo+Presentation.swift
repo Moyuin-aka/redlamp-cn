@@ -9,17 +9,29 @@ extension ModelInfo {
 
     var localizedMemoryNote: String? {
         guard !fitsThisMac, let minimumMemory else { return nil }
-        return String(localized: "Needs \(Self.displayMemory(minimumMemory)) of memory; this Mac has \(Self.displayMemory(Int(ProcessInfo.processInfo.physicalMemory))).", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "Needs \(Self.displayMemory(minimumMemory)) of memory; this Mac has \(Self.displayMemory(Int(ProcessInfo.processInfo.physicalMemory))).",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     var localizedUntestedNote: String? {
         guard !testedOnThisMac, let testedMemory else { return nil }
-        return String(localized: "Not tested on Macs with less than \(Self.displayMemory(testedMemory)) of memory; it may be slow or not work on this one (\(Self.displayMemory(Int(ProcessInfo.processInfo.physicalMemory)))).", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "Not tested on Macs with less than \(Self.displayMemory(testedMemory)) of memory; it may be slow or not work on this one (\(Self.displayMemory(Int(ProcessInfo.processInfo.physicalMemory)))).",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     func localizedUntestedCaution(for feature: String) -> String? {
         guard !testedOnThisMac, let testedMemory else { return nil }
-        return String(localized: "\(feature) hasn't been tested on Macs with less than \(Self.displayMemory(testedMemory)) of memory, and may be slow or not work on this one (\(Self.displayMemory(Int(ProcessInfo.processInfo.physicalMemory)))).", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "\(feature) hasn't been tested on Macs with less than \(Self.displayMemory(testedMemory)) of memory, and may be slow or not work on this one (\(Self.displayMemory(Int(ProcessInfo.processInfo.physicalMemory)))).",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     private static func displayMemory(_ bytes: Int) -> String {

@@ -33,7 +33,11 @@ struct RecipeImportSheet: View {
                         PresetReportRow(file: preset.file, imported: preset.imported, isExpanded: presets.count == 1)
                     }
                     if !summary.localizedFailures.isEmpty {
-                        Text(String(localized: "Couldn't import", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.subheadline).foregroundStyle(.secondary).padding(.top, 6)
+                        Text(String(
+                            localized: "Couldn't import",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        )).font(.subheadline).foregroundStyle(.secondary).padding(.top, 6)
                         ForEach(Array(summary.localizedFailures.enumerated()), id: \.offset) { _, failure in
                             Label(failure, systemImage: "exclamationmark.triangle").font(.caption)
                         }
@@ -45,7 +49,8 @@ struct RecipeImportSheet: View {
             .overlayScrollers()
             HStack {
                 Spacer()
-                Button(String(localized: "OK", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: dismiss).keyboardShortcut(.defaultAction)
+                Button(String(localized: "OK", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: dismiss)
+                    .keyboardShortcut(.defaultAction)
             }
         }
         .padding(20)
@@ -68,7 +73,10 @@ private struct PresetReportRow: View {
                     section("Notes", lines: imported.issues.map(\.localizedMessage))
                 }
                 ForEach(report?.sections ?? [], id: \.title) { section in
-                    self.section(section.title, lines: imported.report?.entries(section.outcome).map(\.localizedLine) ?? section.lines)
+                    self.section(
+                        section.title,
+                        lines: imported.report?.entries(section.outcome).map(\.localizedLine) ?? section.lines,
+                    )
                 }
             }
             .frame(maxWidth: .infinity, alignment: .leading)

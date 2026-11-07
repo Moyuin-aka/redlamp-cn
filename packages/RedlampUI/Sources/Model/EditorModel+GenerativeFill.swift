@@ -28,7 +28,11 @@ public extension EditorModel {
         generativeAvailability = await engine.generativeFillAvailability()
         let caution = await engine.generativeFillCaution()
         if caution != nil, let model = await engine.models().first(where: { $0.id == "flux2-klein-4b-fill" }) {
-            generativeCaution = model.localizedUntestedCaution(for: String(localized: "Generative fill", table: "Auxiliary", bundle: RedlampLocalization.bundle)) ?? caution
+            generativeCaution = model.localizedUntestedCaution(for: String(
+                localized: "Generative fill",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )) ?? caution
         } else {
             generativeCaution = caution
         }
@@ -41,7 +45,7 @@ public extension EditorModel {
         generativeDownload = 0
         defer { generativeDownload = nil }
         do {
-            try await engine.downloadModel(model.id) { fraction in
+            try await engine.downloadModel(model.id) { [self] fraction in
                 Task { @MainActor [weak self] in
                     if self?.generativeDownload != nil {
                         self?.generativeDownload = fraction
@@ -49,7 +53,11 @@ public extension EditorModel {
                 }
             }
         } catch {
-            generativeMessage = String(localized: "\(model.name) couldn't be downloaded: \(localizedEditingError(error))", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            generativeMessage = String(
+                localized: "\(model.name) couldn't be downloaded: \(localizedEditingError(error))",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         await loadGenerativeFill()
     }
@@ -78,7 +86,7 @@ public extension EditorModel {
                         let fills = try await engine.generateFills(
                             for: spot, in: recipe, seeds: [Int.random(in: 0 ..< (1 << 31))],
                             options: GenerativeFillOptions(),
-                        ) { fraction in
+                        ) { [self] fraction in
                             Task { @MainActor [weak self] in
                                 if self?.generating?.spot == id {
                                     self?.generating?.progress = (done + fraction) / total
@@ -98,7 +106,11 @@ public extension EditorModel {
                         }
                     } catch {
                         guard !Task.isCancelled, currentVisit == visit else { return }
-                        generativeMessage = String(localized: "The spot couldn't be filled: \(localizedEditingError(error))", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+                        generativeMessage = String(
+                            localized: "The spot couldn't be filled: \(localizedEditingError(error))",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        )
                             + (generativeCaution.map { " \($0)" } ?? "")
                         generating = nil
                         return

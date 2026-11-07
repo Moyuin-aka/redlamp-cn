@@ -47,8 +47,10 @@ struct AppCommands: Commands {
     @CommandsBuilder private var appAndFileMenus: some Commands {
         CommandGroup(after: .appInfo) {
             if let updates {
-                Button(String(localized: "Check for Updates…", table: "Shell", bundle: RedlampLocalization.bundle)) { updates.check() }
-                    .disabled(!updates.canCheck)
+                Button(String(localized: "Check for Updates…", table: "Shell", bundle: RedlampLocalization.bundle)) {
+                    updates.check()
+                }
+                .disabled(!updates.canCheck)
             }
         }
 
@@ -176,8 +178,10 @@ struct AppCommands: Commands {
                 }
                 Divider()
             }
-            Button(String(localized: "Rename Version…", table: "Shell", bundle: RedlampLocalization.bundle)) { model.chooseVersionName() }
-                .disabled(!shown.canRenameVersion)
+            Button(String(localized: "Rename Version…", table: "Shell", bundle: RedlampLocalization.bundle)) {
+                model.chooseVersionName()
+            }
+            .disabled(!shown.canRenameVersion)
             Button(String(localized: "Remove Version…", table: "Shell", bundle: RedlampLocalization.bundle)) {
                 if let open = menu.shown.openVersion {
                     model.confirmRemovingVersion(open)
@@ -247,23 +251,35 @@ struct AppCommands: Commands {
             }
             Divider()
             item(.clearLabel)
-            Button(String(localized: "Custom Labels…", table: "Shell", bundle: RedlampLocalization.bundle)) { model.showCustomLabels() }
-                .disabled(shown.module != .library || shown.isModalDialogOpen)
+            Button(String(localized: "Custom Labels…", table: "Shell", bundle: RedlampLocalization.bundle)) {
+                model.showCustomLabels()
+            }
+            .disabled(shown.module != .library || shown.isModalDialogOpen)
         }
         item(.toggleMark)
         keywordSetMenu
         item(.editCaptureTime)
-        toggle(.autoAdvance, titled: String(localized: "Auto Advance in \(RedlampLocalization.shellTitle(menu.shown.autoAdvancePlace.title))", table: "Shell", bundle: RedlampLocalization.bundle))
+        toggle(
+            .autoAdvance,
+            titled: String(
+                localized: "Auto Advance in \(RedlampLocalization.shellTitle(menu.shown.autoAdvancePlace.title))",
+                table: "Shell",
+                bundle: RedlampLocalization.bundle,
+            ),
+        )
     }
 
     /// Library's keyword set (LIB-21): its nine keywords on the selection, toggled, and the set chosen.
     private var keywordSetMenu: some View {
         let shown = menu.shown
         return Menu(String(localized: "Keyword Set", table: "Shell", bundle: RedlampLocalization.bundle)) {
-            Picker(String(localized: "Keyword Set", table: "Shell", bundle: RedlampLocalization.bundle), selection: Binding(
-                get: { menu.shown.activeKeywordSet },
-                set: { model.libraryPanels.chooseKeywordSet($0) },
-            )) {
+            Picker(
+                String(localized: "Keyword Set", table: "Shell", bundle: RedlampLocalization.bundle),
+                selection: Binding(
+                    get: { menu.shown.activeKeywordSet },
+                    set: { model.libraryPanels.chooseKeywordSet($0) },
+                ),
+            ) {
                 ForEach(shown.keywordSets) { Text($0.name).tag($0.name) }
             }
             .pickerStyle(.inline)
@@ -300,10 +316,13 @@ struct AppCommands: Commands {
         }
         Divider()
         Menu(String(localized: "Grid View Style", table: "Shell", bundle: RedlampLocalization.bundle)) {
-            Picker(String(localized: "Grid View Style", table: "Shell", bundle: RedlampLocalization.bundle), selection: Binding(
-                get: { menu.shown.cellStyle },
-                set: { model.setCellStyle($0) },
-            )) {
+            Picker(
+                String(localized: "Grid View Style", table: "Shell", bundle: RedlampLocalization.bundle),
+                selection: Binding(
+                    get: { menu.shown.cellStyle },
+                    set: { model.setCellStyle($0) },
+                ),
+            ) {
                 ForEach(GridCellStyle.allCases, id: \.self) { Text(RedlampLocalization.shellTitle($0.title)).tag($0) }
             }
             .pickerStyle(.inline)
@@ -381,15 +400,21 @@ struct AppCommands: Commands {
         }
         Menu(String(localized: "Filmstrip", table: "Shell", bundle: RedlampLocalization.bundle)) {
             item(.toggleFilmstrip)
-            Toggle(String(localized: "Hide Automatically", table: "Shell", bundle: RedlampLocalization.bundle), isOn: Binding(
-                get: { menu.shown.filmstripHidesAutomatically },
-                set: { model.filmstripHidesAutomatically = $0 },
-            ))
+            Toggle(
+                String(localized: "Hide Automatically", table: "Shell", bundle: RedlampLocalization.bundle),
+                isOn: Binding(
+                    get: { menu.shown.filmstripHidesAutomatically },
+                    set: { model.filmstripHidesAutomatically = $0 },
+                ),
+            )
             .disabled(shown.isModalDialogOpen)
-            Toggle(String(localized: "Show Info Line", table: "Shell", bundle: RedlampLocalization.bundle), isOn: Binding(
-                get: { menu.shown.filmstripShowsInfoLine },
-                set: { model.filmstripShowsInfoLine = $0 },
-            ))
+            Toggle(
+                String(localized: "Show Info Line", table: "Shell", bundle: RedlampLocalization.bundle),
+                isOn: Binding(
+                    get: { menu.shown.filmstripShowsInfoLine },
+                    set: { model.filmstripShowsInfoLine = $0 },
+                ),
+            )
             .disabled(shown.isModalDialogOpen)
             Divider()
             ForEach(FilmstripSize.allCases, id: \.self) { size in
@@ -415,18 +440,25 @@ struct AppCommands: Commands {
         }
 
         CommandGroup(after: .help) {
-            Button(String(localized: "Welcome to Redlamp", table: "Shell", bundle: RedlampLocalization.bundle), action: onWelcome)
+            Button(
+                String(localized: "Welcome to Redlamp", table: "Shell", bundle: RedlampLocalization.bundle),
+                action: onWelcome,
+            )
             Button(WhatsNewWindowController.title, action: onWhatsNew)
             item(.sendFeedback)
-            Button(String(localized: "Your Reports…", table: "Shell", bundle: RedlampLocalization.bundle)) { FeedbackActions.presentReports(model: model) }
-                .disabled(shown.isModalDialogOpen)
+            Button(String(localized: "Your Reports…", table: "Shell", bundle: RedlampLocalization.bundle)) {
+                FeedbackActions.presentReports(model: model)
+            }
+            .disabled(shown.isModalDialogOpen)
             item(.showShortcuts)
             item(.testCamera)
             Divider()
             Button(AcknowledgementsWindowController.menuTitle) {
                 AcknowledgementsWindowController.show(engine: model.engine)
             }
-            Button(String(localized: "Support Redlamp", table: "Shell", bundle: RedlampLocalization.bundle)) { openURL(SettingsView.supportURL) }
+            Button(String(localized: "Support Redlamp", table: "Shell", bundle: RedlampLocalization.bundle)) {
+                openURL(SettingsView.supportURL)
+            }
         }
     }
 

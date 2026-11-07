@@ -106,9 +106,17 @@ public enum ApplePhotosRemoval {
         }
         guard let window = EditorWindowController.frontWindow, window.attachedSheet == nil else { return false }
         let alert = NSAlert()
-        alert.messageText = String(localized: "Remove “\(album.title)” from the library?", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        alert.messageText = String(
+            localized: "Remove “\(album.title)” from the library?",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         alert.informativeText = message(album, photos: photos)
-        alert.addButton(withTitle: String(localized: "Remove from Library", table: "LibraryUI", bundle: RedlampLocalization.bundle)).setAccessibilityIdentifier("apple-photos.remove")
+        alert.addButton(withTitle: String(
+            localized: "Remove from Library",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )).setAccessibilityIdentifier("apple-photos.remove")
         alert.addButton(withTitle: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         model.isModalDialogOpen = true
         defer { model.isModalDialogOpen = false }
@@ -120,13 +128,29 @@ public enum ApplePhotosRemoval {
     static func message(_ album: ApplePhotosCollection, photos: Int?) -> String {
         switch (album.kind, photos) {
         case (.folder, _):
-            String(localized: "The albums kept in it leave Redlamp's lists until Add Albums from Apple Photos… chooses them again, and their photos with them, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "The albums kept in it leave Redlamp's lists until Add Albums from Apple Photos… chooses them again, and their photos with them, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case (_, 1?):
-            String(localized: "Its photo leaves Redlamp's lists until Add Albums from Apple Photos… chooses the album again, unless another album you've kept holds it. Its edits stay on this Mac. Apple Photos isn't changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "Its photo leaves Redlamp's lists until Add Albums from Apple Photos… chooses the album again, unless another album you've kept holds it. Its edits stay on this Mac. Apple Photos isn't changed.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let (_, count?) where count > 1:
-            String(localized: "Its \(count.formatted()) photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "Its \(count.formatted()) photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         default:
-            String(localized: "Its photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "Its photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 }

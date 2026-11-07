@@ -61,10 +61,14 @@ private struct HighlightsPage: View {
                 }
                 if model.items.count > Self.rows {
                     Develop(delay: 0.2 + 0.15 * Double(Self.rows)) {
-                        Text(String(localized: "And \(String(model.items.count - Self.rows)) more", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                            .font(.system(size: 13))
-                            .foregroundStyle(Brand.paper.opacity(0.5).color)
-                            .padding(.leading, 44)
+                        Text(String(
+                            localized: "And \(String(model.items.count - Self.rows)) more",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ))
+                        .font(.system(size: 13))
+                        .foregroundStyle(Brand.paper.opacity(0.5).color)
+                        .padding(.leading, 44)
                     }
                 }
             }
@@ -72,7 +76,10 @@ private struct HighlightsPage: View {
             .padding(.top, 28)
             Spacer(minLength: 0)
             Develop(delay: 0.8) {
-                PageButton(String(localized: "Continue", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: model.next)
+                PageButton(
+                    String(localized: "Continue", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    action: model.next,
+                )
             }
         }
         .padding(.top, WelcomeView.pageTop)
@@ -99,9 +106,13 @@ private struct ItemPage: View {
                 }
                 Develop(delay: 0.2) {
                     VStack(alignment: .leading, spacing: 10) {
-                        Text(String(localized: "New in \(item.version.short)", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                            .font(.system(size: 12, weight: .medium))
-                            .foregroundStyle(Brand.ring.opacity(0.85).color)
+                        Text(String(
+                            localized: "New in \(item.version.short)",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ))
+                        .font(.system(size: 12, weight: .medium))
+                        .foregroundStyle(Brand.ring.opacity(0.85).color)
                         Text(item.title)
                             .font(.system(size: 22, weight: .semibold))
                             .accessibilityAddTraits(.isHeader)
@@ -132,11 +143,23 @@ private struct ItemPage: View {
                     PageDots(count: model.items.count, current: index)
                 }
                 Spacer()
-                Button(String(localized: "Back", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: model.back)
-                    .buttonStyle(.plain)
-                    .font(.system(size: 13))
-                    .foregroundStyle(Brand.paper.opacity(0.6).color)
-                PageButton(index + 1 < model.items.count ? String(localized: "Next", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: model.next)
+                Button(
+                    String(localized: "Back", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    action: model.back,
+                )
+                .buttonStyle(.plain)
+                .font(.system(size: 13))
+                .foregroundStyle(Brand.paper.opacity(0.6).color)
+                PageButton(
+                    index + 1 < model.items
+                        .count ? String(localized: "Next", table: "Auxiliary", bundle: RedlampLocalization.bundle) :
+                        String(
+                            localized: "Done",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                    action: model.next,
+                )
             }
             .frame(width: Self.screenshot.width + 36 + 340)
         }
@@ -190,6 +213,10 @@ private struct PageDots: View {
             }
         }
         .accessibilityElement()
-        .accessibilityLabel(String(localized: "Page \(String(current + 1)) of \(String(count))", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+        .accessibilityLabel(String(
+            localized: "Page \(String(current + 1)) of \(String(count))",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        ))
     }
 }

@@ -51,9 +51,14 @@ struct CalibrationTargetPopover: View {
     var body: some View {
         let camera = model.info?.isRaw == true ? model.info?.cameraName : nil
         VStack(alignment: .leading, spacing: 10) {
-            Text(String(localized: "Calibrate from Target", table: "Develop", bundle: RedlampLocalization.bundle)).font(.headline)
-            Text(String(localized: "This patch reads L* \(String(describing: String(format: "%.1f", target.lstar))).", table: "Develop", bundle: RedlampLocalization.bundle))
-                .foregroundStyle(Theme.secondaryLabel)
+            Text(String(localized: "Calibrate from Target", table: "Develop", bundle: RedlampLocalization.bundle))
+                .font(.headline)
+            Text(String(
+                localized: "This patch reads L* \(String(describing: String(format: "%.1f", target.lstar))).",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .foregroundStyle(Theme.secondaryLabel)
             HStack(spacing: 8) {
                 Text(String(localized: "Reference L*", table: "Develop", bundle: RedlampLocalization.bundle))
                 TextField(
@@ -64,24 +69,48 @@ struct CalibrationTargetPopover: View {
                 .focused($focused)
                 .onSubmit { submit(calibrating: camera != nil) }
                 .accessibilityIdentifier("calibration.reference")
-                Text(String(localized: "from the target's data sheet", table: "Develop", bundle: RedlampLocalization.bundle)).foregroundStyle(Theme.secondaryLabel)
+                Text(String(
+                    localized: "from the target's data sheet",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )).foregroundStyle(Theme.secondaryLabel)
             }
             HStack(spacing: 8) {
-                Button(String(localized: "Set This Photo's Exposure", table: "Develop", bundle: RedlampLocalization.bundle)) { submit(calibrating: false) }
+                Button(String(
+                    localized: "Set This Photo's Exposure",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )) { submit(calibrating: false) }
                     .disabled(reference == nil)
                     .accessibilityIdentifier("calibration.exposure")
-                    .help(String(localized: "Set Exposure so this patch reads its reference; nothing is kept for the camera", table: "Develop", bundle: RedlampLocalization.bundle))
+                    .help(String(
+                        localized: "Set Exposure so this patch reads its reference; nothing is kept for the camera",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                 Spacer(minLength: 0)
                 if let camera {
-                    Button(String(localized: "Calibrate \(String(describing: camera))", table: "Develop", bundle: RedlampLocalization.bundle)) { submit(calibrating: true) }
+                    Button(String(
+                        localized: "Calibrate \(String(describing: camera))",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    )) { submit(calibrating: true) }
                         .keyboardShortcut(.defaultAction)
                         .disabled(reference == nil)
                         .accessibilityIdentifier("calibration.calibrate")
-                        .help(String(localized: "Keep this camera's exposure anchor, give it to this photo and set Exposure to 0", table: "Develop", bundle: RedlampLocalization.bundle))
+                        .help(String(
+                            localized: "Keep this camera's exposure anchor, give it to this photo and set Exposure to 0",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                 }
             }
-            Text(String(localized: "Use a shot exposed as the meter read, white-balanced on this patch.", table: "Develop", bundle: RedlampLocalization.bundle))
-                .foregroundStyle(Theme.secondaryLabel)
+            Text(String(
+                localized: "Use a shot exposed as the meter read, white-balanced on this patch.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .foregroundStyle(Theme.secondaryLabel)
         }
         .font(Theme.labelFont)
         .padding(14)

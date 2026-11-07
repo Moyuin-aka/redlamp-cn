@@ -11,7 +11,10 @@ enum SensorDescriptionPresentation {
     static func focusStack(_ description: String) -> FocusStack? {
         let pattern = #"^Focus stack of ([1-9][0-9]*), ([^,\r\n]+?)(?:, ([1-9][0-9]*) (frame|frames) couldn't be read)?$"#
         guard let expression = try? NSRegularExpression(pattern: pattern),
-              let match = expression.firstMatch(in: description, range: NSRange(description.startIndex..., in: description)),
+              let match = expression.firstMatch(
+                  in: description,
+                  range: NSRange(description.startIndex..., in: description),
+              ),
               match.range.length == description.utf16.count,
               let countRange = Range(match.range(at: 1), in: description),
               let frames = Int(description[countRange]),

@@ -47,7 +47,11 @@ import AppKit
         alert.addButton(withTitle: String(localized: "Quit", table: "Shell", bundle: RedlampLocalization.bundle))
         alert.addButton(withTitle: String(localized: "Cancel", table: "Shell", bundle: RedlampLocalization.bundle))
         alert.showsSuppressionButton = true
-        alert.suppressionButton?.title = String(localized: "Don't ask again", table: "Shell", bundle: RedlampLocalization.bundle)
+        alert.suppressionButton?.title = String(
+            localized: "Don't ask again",
+            table: "Shell",
+            bundle: RedlampLocalization.bundle,
+        )
         let quits = alert.runModal() == .alertFirstButtonReturn
         if alert.suppressionButton?.state == .on {
             asks = false

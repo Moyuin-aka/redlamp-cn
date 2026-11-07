@@ -17,14 +17,26 @@ enum LibraryGridMenu {
         menu.autoenablesItems = false
         let enabled = !model.isModalDialogOpen
         add([
-            item(String(localized: "Open in Loupe", table: "LibraryUI", bundle: RedlampLocalization.bundle), key: ShortcutAction.loupeView.combos.first, enabled: enabled) {
+            item(
+                String(localized: "Open in Loupe", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                key: ShortcutAction.loupeView.combos.first,
+                enabled: enabled,
+            ) {
                 model.openInLoupe(address)
             },
-            item(String(localized: "Open in Develop", table: "LibraryUI", bundle: RedlampLocalization.bundle), key: ShortcutAction.editTool.combos.first, enabled: enabled) {
+            item(
+                String(localized: "Open in Develop", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                key: ShortcutAction.editTool.combos.first,
+                enabled: enabled,
+            ) {
                 model.openInDevelop(address)
             },
             item(
-                model.library.originals?.owns(photo) == true ? String(localized: "Show in Photos", table: "LibraryUI", bundle: RedlampLocalization.bundle) : ShortcutAction.showInFinder.title,
+                model.library.originals?.owns(photo) == true ? String(
+                    localized: "Show in Photos",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) : ShortcutAction.showInFinder.title,
                 key: ShortcutAction.showInFinder.combos.first, enabled: enabled,
             ) {
                 model.showInFinder(photo)
@@ -58,7 +70,13 @@ enum LibraryGridMenu {
         let menu = NSMenu()
         menu.autoenablesItems = false
         let isOpen = model.gridGroups.isOpen(group)
-        let toggle = NSMenuItem(title: isOpen ? String(localized: "Close Group", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Open Group", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { model.toggleGroup(group) }
+        let toggle = NSMenuItem(title: isOpen ? String(
+            localized: "Close Group",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) : String(localized: "Open Group", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
+            model.toggleGroup(group)
+        }
         toggle.setAccessibilityIdentifier("library.menu.group.toggle")
         add([toggle] + [ShortcutAction.openAllGroups, .closeAllGroups].map { action(model, $0) }, to: menu)
         addView(model: model, to: menu)
@@ -88,7 +106,11 @@ enum LibraryGridMenu {
             }
             keys.addItem(item)
         }
-        let item = NSMenuItem(title: String(localized: "Group By", table: "LibraryUI", bundle: RedlampLocalization.bundle), action: nil, keyEquivalent: "")
+        let item = NSMenuItem(
+            title: String(localized: "Group By", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            action: nil,
+            keyEquivalent: "",
+        )
         item.submenu = keys
         return item
     }
@@ -105,7 +127,11 @@ enum LibraryGridMenu {
         }
         styles.addItem(.separator())
         styles.addItem(action(model, .cycleGridStyle))
-        let style = NSMenuItem(title: String(localized: "Grid View Style", table: "LibraryUI", bundle: RedlampLocalization.bundle), action: nil, keyEquivalent: "")
+        let style = NSMenuItem(
+            title: String(localized: "Grid View Style", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            action: nil,
+            keyEquivalent: "",
+        )
         style.submenu = styles
         add(
             [style, groupBy(model: model), action(model, .largerThumbnails), action(model, .smallerThumbnails)],
@@ -117,7 +143,11 @@ enum LibraryGridMenu {
 
     /// The Photo menu's Stacking (LIB-28), for `photo` or the selection it's in.
     static func stacking(for photo: URL, model: EditorModel) -> NSMenuItem {
-        let stacking = NSMenu(title: String(localized: "Stacking", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        let stacking = NSMenu(title: String(
+            localized: "Stacking",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         stacking.autoenablesItems = false
         let actions: [ShortcutAction?] = [
             .stackPhotos, .unstackPhotos, .removeFromStack, .splitStack, nil, .moveToStackTop, .moveUpInStack,
@@ -138,7 +168,11 @@ enum LibraryGridMenu {
             item.setAccessibilityIdentifier("library.menu.\(action.rawValue)")
             stacking.addItem(item)
         }
-        let item = NSMenuItem(title: String(localized: "Stacking", table: "LibraryUI", bundle: RedlampLocalization.bundle), action: nil, keyEquivalent: "")
+        let item = NSMenuItem(
+            title: String(localized: "Stacking", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            action: nil,
+            keyEquivalent: "",
+        )
         item.submenu = stacking
         item.setAccessibilityIdentifier("library.menu.stacking")
         return item
@@ -153,7 +187,11 @@ enum LibraryGridMenu {
             model.mergeStack(suggestion)
         }
         merge.setAccessibilityIdentifier("library.menu.mergeFocusStack")
-        let dismiss = item(String(localized: "Not a Focus Stack", table: "LibraryUI", bundle: RedlampLocalization.bundle), key: nil, enabled: true) { model.dismissStack(suggestion) }
+        let dismiss = item(
+            String(localized: "Not a Focus Stack", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            key: nil,
+            enabled: true,
+        ) { model.dismissStack(suggestion) }
         dismiss.setAccessibilityIdentifier("library.menu.dismissFocusStack")
         return [merge, dismiss]
     }
@@ -239,12 +277,21 @@ enum LibraryGridMenu {
             .increaseRating,
         ]
         return [
-            submenu(String(localized: "Set Rating", table: "LibraryUI", bundle: RedlampLocalization.bundle), ratings.map { cull($0, photo, model) }),
-            submenu(String(localized: "Set Flag", table: "LibraryUI", bundle: RedlampLocalization.bundle), [ShortcutAction.flagPick, .flagReject, .unflag].map { cull($0, photo, model) }),
-            submenu(String(localized: "Set Color Label", table: "LibraryUI", bundle: RedlampLocalization.bundle), labels(for: photo, model: model).items.map { item in
-                item.menu?.removeItem(item)
-                return item
-            }),
+            submenu(
+                String(localized: "Set Rating", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                ratings.map { cull($0, photo, model) },
+            ),
+            submenu(
+                String(localized: "Set Flag", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                [ShortcutAction.flagPick, .flagReject, .unflag].map { cull($0, photo, model) },
+            ),
+            submenu(
+                String(localized: "Set Color Label", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                labels(for: photo, model: model).items.map { item in
+                    item.menu?.removeItem(item)
+                    return item
+                },
+            ),
             cull(.toggleMark, photo, model),
         ]
     }
@@ -276,7 +323,10 @@ enum LibraryGridMenu {
         }
         menu.addItem(.separator())
         menu.addItem(cull(.clearLabel, photo, model))
-        let labels = NSMenuItem(title: String(localized: "Custom Labels…", table: "LibraryUI", bundle: RedlampLocalization.bundle), state: .off) {
+        let labels = NSMenuItem(
+            title: String(localized: "Custom Labels…", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            state: .off,
+        ) {
             CustomLabelsSheet.present(editor: model, giving: photo)
         }
         labels.setAccessibilityIdentifier("library.menu.customLabels")

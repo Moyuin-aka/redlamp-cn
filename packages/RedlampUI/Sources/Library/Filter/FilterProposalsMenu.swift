@@ -49,9 +49,17 @@ final class FilterProposalsMenu: NSPopUpButton {
         font = Typography.caption.nsFont
         bezelStyle = .flexiblePush
         isBordered = false
-        toolTip = String(localized: "Soft frames: the sharpest frame of each burst or moment at the camera's focus point, proposed until accepted", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        toolTip = String(
+            localized: "Soft frames: the sharpest frame of each burst or moment at the camera's focus point, proposed until accepted",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         let menu = NSMenu()
-        menu.addItem(NSMenuItem(title: String(localized: "Proposals", table: "LibraryUI", bundle: RedlampLocalization.bundle), action: nil, keyEquivalent: ""))
+        menu.addItem(NSMenuItem(
+            title: String(localized: "Proposals", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            action: nil,
+            keyEquivalent: "",
+        ))
         for choice in Choice.allCases {
             if choice == .proposed || choice == .accept {
                 menu.addItem(.separator())

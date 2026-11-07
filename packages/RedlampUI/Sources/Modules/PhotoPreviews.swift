@@ -183,7 +183,7 @@ public final class PhotoPreviews {
         let generation = generation
         decoding[key] = Decode(item: item, completions: completions, generation: generation)
         let (decode, store) = (decode, library?(item))
-        scheduler.submit(lane, key: job(key)) {
+        scheduler.submit(lane, key: job(key)) { [self] in
             let image = Self.load(item, store: store, edit: key.edit, decode: decode)
             Task { @MainActor [weak self] in self?.finish(key, image, generation: generation) }
         }

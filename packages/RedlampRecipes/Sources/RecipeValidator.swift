@@ -81,13 +81,29 @@ public enum RecipeValidator {
     /// reported as warnings; anything unsafe or corrupt is an error.
     public static func decode(_ data: Data, origin: Origin = .user) throws -> (recipe: Recipe, issues: [RecipeIssue]) {
         guard data.count <= maximumFileSize else {
-            throw RecipeValidationError(issues: [RecipeIssue(.error, "the file is larger than 16 MB", presentation: .init(code: "recipe.issue.file-too-large", template: "the file is larger than 16 MB", arguments: []))])
+            throw RecipeValidationError(issues: [RecipeIssue(
+                .error,
+                "the file is larger than 16 MB",
+                presentation: .init(
+                    code: "recipe.issue.file-too-large",
+                    template: "the file is larger than 16 MB",
+                    arguments: [],
+                ),
+            )])
         }
         let recipe: Recipe
         do {
             recipe = try RecipeFile.decoder.decode(Recipe.self, from: data)
         } catch {
-            throw RecipeValidationError(issues: [RecipeIssue(.error, "not a recipe file: \(error)", presentation: .init(code: "recipe.issue.not-a-recipe", template: "not a recipe file: %@", arguments: ["\(error)"]))])
+            throw RecipeValidationError(issues: [RecipeIssue(
+                .error,
+                "not a recipe file: \(error)",
+                presentation: .init(
+                    code: "recipe.issue.not-a-recipe",
+                    template: "not a recipe file: %@",
+                    arguments: ["\(error)"],
+                ),
+            )])
         }
         let (sanitized, issues) = validate(recipe, origin: origin)
         if issues.contains(where: { $0.severity == .error }) {
@@ -111,15 +127,47 @@ public enum RecipeValidator {
     private static func identityIssues(_ recipe: Recipe, origin: Origin) -> [RecipeIssue] {
         var issues: [RecipeIssue] = []
         if !RecipeNamespace.isValid(recipe.id) {
-            issues.append(RecipeIssue(.error, "“\(recipe.id)” is not a valid recipe id (namespace/name, lowercase)", presentation: .init(code: "recipe.issue.invalid-recipe-id", template: "“%@” is not a valid recipe id (namespace/name, lowercase)", arguments: ["\(recipe.id)"])))
+            issues.append(RecipeIssue(
+                .error,
+                "“\(recipe.id)” is not a valid recipe id (namespace/name, lowercase)",
+                presentation: .init(
+                    code: "recipe.issue.invalid-recipe-id",
+                    template: "“%@” is not a valid recipe id (namespace/name, lowercase)",
+                    arguments: ["\(recipe.id)"],
+                ),
+            ))
         } else if recipe.isBundled, origin != .bundled {
-            issues.append(RecipeIssue(.error, "the redlamp/ namespace is reserved for recipes that ship with Redlamp", presentation: .init(code: "recipe.issue.reserved-recipe-namespace", template: "the redlamp/ namespace is reserved for recipes that ship with Redlamp", arguments: [])))
+            issues.append(RecipeIssue(
+                .error,
+                "the redlamp/ namespace is reserved for recipes that ship with Redlamp",
+                presentation: .init(
+                    code: "recipe.issue.reserved-recipe-namespace",
+                    template: "the redlamp/ namespace is reserved for recipes that ship with Redlamp",
+                    arguments: [],
+                ),
+            ))
         }
         if recipe.version < 1 {
-            issues.append(RecipeIssue(.error, "version must be 1 or higher", presentation: .init(code: "recipe.issue.invalid-version", template: "version must be 1 or higher", arguments: [])))
+            issues.append(RecipeIssue(
+                .error,
+                "version must be 1 or higher",
+                presentation: .init(
+                    code: "recipe.issue.invalid-version",
+                    template: "version must be 1 or higher",
+                    arguments: [],
+                ),
+            ))
         }
         if recipe.name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
-            issues.append(RecipeIssue(.error, "the recipe has no name", presentation: .init(code: "recipe.issue.missing-name", template: "the recipe has no name", arguments: [])))
+            issues.append(RecipeIssue(
+                .error,
+                "the recipe has no name",
+                presentation: .init(
+                    code: "recipe.issue.missing-name",
+                    template: "the recipe has no name",
+                    arguments: [],
+                ),
+            ))
         }
         return issues
     }
@@ -128,11 +176,27 @@ public enum RecipeValidator {
         var issues: [RecipeIssue] = []
         if recipe.name.count > maximumNameLength {
             recipe.name = String(recipe.name.prefix(maximumNameLength))
-            issues.append(RecipeIssue(.warning, "the name was shortened to \(maximumNameLength) characters", presentation: .init(code: "recipe.issue.shortened-name", template: "the name was shortened to %@ characters", arguments: ["\(maximumNameLength)"])))
+            issues.append(RecipeIssue(
+                .warning,
+                "the name was shortened to \(maximumNameLength) characters",
+                presentation: .init(
+                    code: "recipe.issue.shortened-name",
+                    template: "the name was shortened to %@ characters",
+                    arguments: ["\(maximumNameLength)"],
+                ),
+            ))
         }
         if recipe.tags.count > maximumTags {
             recipe.tags = Array(recipe.tags.prefix(maximumTags))
-            issues.append(RecipeIssue(.warning, "only the first \(maximumTags) tags were kept", presentation: .init(code: "recipe.issue.trimmed-tags", template: "only the first %@ tags were kept", arguments: ["\(maximumTags)"])))
+            issues.append(RecipeIssue(
+                .warning,
+                "only the first \(maximumTags) tags were kept",
+                presentation: .init(
+                    code: "recipe.issue.trimmed-tags",
+                    template: "only the first %@ tags were kept",
+                    arguments: ["\(maximumTags)"],
+                ),
+            ))
         }
         return issues
     }
@@ -140,20 +204,60 @@ public enum RecipeValidator {
     private static func newerRedlampIssues(_ recipe: Recipe) -> [RecipeIssue] {
         var notes: [RecipeIssue] = []
         if recipe.fileFormat > Recipe.formatVersion {
-            notes.append(RecipeIssue(.warning, "written by a newer Redlamp (format \(recipe.fileFormat)); some settings may be ignored", presentation: .init(code: "recipe.issue.newer-format", template: "written by a newer Redlamp (format %@); some settings may be ignored", arguments: ["\(recipe.fileFormat)"])))
+            notes.append(RecipeIssue(
+                .warning,
+                "written by a newer Redlamp (format \(recipe.fileFormat)); some settings may be ignored",
+                presentation: .init(
+                    code: "recipe.issue.newer-format",
+                    template: "written by a newer Redlamp (format %@); some settings may be ignored",
+                    arguments: ["\(recipe.fileFormat)"],
+                ),
+            ))
         }
         if recipe.processVersion > EditRecipe.currentProcessVersion {
-            notes.append(RecipeIssue(.warning, "tuned with a newer Redlamp's rendering; it may look different here", presentation: .init(code: "recipe.issue.newer-rendering", template: "tuned with a newer Redlamp's rendering; it may look different here", arguments: [])))
+            notes.append(RecipeIssue(
+                .warning,
+                "tuned with a newer Redlamp's rendering; it may look different here",
+                presentation: .init(
+                    code: "recipe.issue.newer-rendering",
+                    template: "tuned with a newer Redlamp's rendering; it may look different here",
+                    arguments: [],
+                ),
+            ))
         }
         if !recipe.settings.unknownValues.isEmpty {
             let names = recipe.settings.unknownValues.keys.sorted().joined(separator: ", ")
-            notes.append(RecipeIssue(.warning, "needs a newer Redlamp for \(names); kept unchanged", presentation: .init(code: "recipe.issue.unknown-values", template: "needs a newer Redlamp for %@; kept unchanged", arguments: ["\(names)"])))
+            notes.append(RecipeIssue(
+                .warning,
+                "needs a newer Redlamp for \(names); kept unchanged",
+                presentation: .init(
+                    code: "recipe.issue.unknown-values",
+                    template: "needs a newer Redlamp for %@; kept unchanged",
+                    arguments: ["\(names)"],
+                ),
+            ))
         }
         if !recipe.settings.unknownIncludes.isEmpty {
-            notes.append(RecipeIssue(.warning, "needs a newer Redlamp for \(recipe.settings.unknownIncludes.joined(separator: ", "))", presentation: .init(code: "recipe.issue.unknown-includes", template: "needs a newer Redlamp for %@", arguments: ["\(recipe.settings.unknownIncludes.joined(separator: ", "))"])))
+            notes.append(RecipeIssue(
+                .warning,
+                "needs a newer Redlamp for \(recipe.settings.unknownIncludes.joined(separator: ", "))",
+                presentation: .init(
+                    code: "recipe.issue.unknown-includes",
+                    template: "needs a newer Redlamp for %@",
+                    arguments: ["\(recipe.settings.unknownIncludes.joined(separator: ", "))"],
+                ),
+            ))
         }
         if !recipe.unknownFields.isEmpty {
-            notes.append(RecipeIssue(.warning, "needs a newer Redlamp for \(recipe.unknownFields.keys.sorted().joined(separator: ", "))", presentation: .init(code: "recipe.issue.unknown-fields", template: "needs a newer Redlamp for %@", arguments: ["\(recipe.unknownFields.keys.sorted().joined(separator: ", "))"])))
+            notes.append(RecipeIssue(
+                .warning,
+                "needs a newer Redlamp for \(recipe.unknownFields.keys.sorted().joined(separator: ", "))",
+                presentation: .init(
+                    code: "recipe.issue.unknown-fields",
+                    template: "needs a newer Redlamp for %@",
+                    arguments: ["\(recipe.unknownFields.keys.sorted().joined(separator: ", "))"],
+                ),
+            ))
         }
         return notes
     }
@@ -165,20 +269,52 @@ public enum RecipeValidator {
         for (parameter, value) in recipe.settings.values {
             let key = parameter.rawValue
             guard value.isFinite else {
-                issues.append(RecipeIssue(.error, "\(key) is not a number", presentation: .init(code: "recipe.issue.value-not-number", template: "%@ is not a number", arguments: ["\(key)"])))
+                issues.append(RecipeIssue(
+                    .error,
+                    "\(key) is not a number",
+                    presentation: .init(
+                        code: "recipe.issue.value-not-number",
+                        template: "%@ is not a number",
+                        arguments: ["\(key)"],
+                    ),
+                ))
                 continue
             }
             guard let group = RecipeSettingGroup(parameter: parameter) else {
-                issues.append(RecipeIssue(.warning, "\(key) can't be part of a recipe and was dropped", presentation: .init(code: "recipe.issue.unsupported-value", template: "%@ can't be part of a recipe and was dropped", arguments: ["\(key)"])))
+                issues.append(RecipeIssue(
+                    .warning,
+                    "\(key) can't be part of a recipe and was dropped",
+                    presentation: .init(
+                        code: "recipe.issue.unsupported-value",
+                        template: "%@ can't be part of a recipe and was dropped",
+                        arguments: ["\(key)"],
+                    ),
+                ))
                 continue
             }
             guard recipe.includes.contains(group) else {
-                issues.append(RecipeIssue(.warning, "\(key) is outside the included settings and was dropped", presentation: .init(code: "recipe.issue.excluded-value", template: "%@ is outside the included settings and was dropped", arguments: ["\(key)"])))
+                issues.append(RecipeIssue(
+                    .warning,
+                    "\(key) is outside the included settings and was dropped",
+                    presentation: .init(
+                        code: "recipe.issue.excluded-value",
+                        template: "%@ is outside the included settings and was dropped",
+                        arguments: ["\(key)"],
+                    ),
+                ))
                 continue
             }
             let clamped = parameter.spec.clamp(value)
             if clamped != value {
-                issues.append(RecipeIssue(.warning, "\(key) was clamped to \(parameter.spec.formatted(clamped))", presentation: .init(code: "recipe.issue.clamped-value", template: "%@ was clamped to %@", arguments: ["\(key)", "\(parameter.spec.formatted(clamped))"])))
+                issues.append(RecipeIssue(
+                    .warning,
+                    "\(key) was clamped to \(parameter.spec.formatted(clamped))",
+                    presentation: .init(
+                        code: "recipe.issue.clamped-value",
+                        template: "%@ was clamped to %@",
+                        arguments: ["\(key)", "\(parameter.spec.formatted(clamped))"],
+                    ),
+                ))
             }
             values[parameter] = clamped
         }
@@ -198,7 +334,15 @@ public enum RecipeValidator {
             if let curve = sanitized(curve) {
                 recipe.settings.pointCurve = curve
             } else {
-                issues.append(RecipeIssue(.error, "the point curve is invalid", presentation: .init(code: "recipe.issue.invalid-point-curve", template: "the point curve is invalid", arguments: [])))
+                issues.append(RecipeIssue(
+                    .error,
+                    "the point curve is invalid",
+                    presentation: .init(
+                        code: "recipe.issue.invalid-point-curve",
+                        template: "the point curve is invalid",
+                        arguments: [],
+                    ),
+                ))
             }
         }
         for channel in CurveChannel.colors {
@@ -206,12 +350,28 @@ public enum RecipeValidator {
             if let curve = sanitized(curve) {
                 recipe.settings.channelCurves[channel] = curve
             } else {
-                issues.append(RecipeIssue(.error, "the \(channel.name.lowercased()) curve is invalid", presentation: .init(code: "recipe.issue.invalid-channel-curve", template: "the %@ curve is invalid", arguments: ["\(channel.name.lowercased())"])))
+                issues.append(RecipeIssue(
+                    .error,
+                    "the \(channel.name.lowercased()) curve is invalid",
+                    presentation: .init(
+                        code: "recipe.issue.invalid-channel-curve",
+                        template: "the %@ curve is invalid",
+                        arguments: ["\(channel.name.lowercased())"],
+                    ),
+                ))
             }
         }
         if let look = recipe.baseLook {
             if !look.amount.isFinite {
-                issues.append(RecipeIssue(.error, "the base look amount is not a number", presentation: .init(code: "recipe.issue.look-amount-not-number", template: "the base look amount is not a number", arguments: [])))
+                issues.append(RecipeIssue(
+                    .error,
+                    "the base look amount is not a number",
+                    presentation: .init(
+                        code: "recipe.issue.look-amount-not-number",
+                        template: "the base look amount is not a number",
+                        arguments: [],
+                    ),
+                ))
             }
             recipe.baseLook = look.withAmount(look.amount.isFinite ? look.amount : 100)
         }
@@ -221,7 +381,15 @@ public enum RecipeValidator {
     private static func embeddedLookIssues(_ recipe: Recipe, origin: Origin) -> [RecipeIssue] {
         var issues: [RecipeIssue] = []
         if recipe.embeddedBaseLooks.count > maximumEmbeddedLooks {
-            issues.append(RecipeIssue(.error, "a recipe can carry at most \(maximumEmbeddedLooks) base looks", presentation: .init(code: "recipe.issue.too-many-looks", template: "a recipe can carry at most %@ base looks", arguments: ["\(maximumEmbeddedLooks)"])))
+            issues.append(RecipeIssue(
+                .error,
+                "a recipe can carry at most \(maximumEmbeddedLooks) base looks",
+                presentation: .init(
+                    code: "recipe.issue.too-many-looks",
+                    template: "a recipe can carry at most %@ base looks",
+                    arguments: ["\(maximumEmbeddedLooks)"],
+                ),
+            ))
         }
         for package in recipe.embeddedBaseLooks {
             issues += packageIssues(package, origin: origin)
@@ -230,7 +398,11 @@ public enum RecipeValidator {
            !recipe.embeddedBaseLooks.contains(where: { $0.matches(look) }) {
             issues.append(RecipeIssue(
                 .warning,
-                "the base look “\(look.name)” isn't included; it must already be installed", presentation: .init(code: "recipe.issue.missing-look", template: "the base look “%@” isn't included; it must already be installed", arguments: ["\(look.name)"]),
+                "the base look “\(look.name)” isn't included; it must already be installed", presentation: .init(
+                    code: "recipe.issue.missing-look",
+                    template: "the base look “%@” isn't included; it must already be installed",
+                    arguments: ["\(look.name)"],
+                ),
             ))
         }
         return issues
@@ -239,31 +411,63 @@ public enum RecipeValidator {
     private static func packageIssues(_ package: BaseLookPackage, origin: Origin) -> [RecipeIssue] {
         var issues: [RecipeIssue] = []
         if !RecipeNamespace.isValid(package.id) {
-            issues.append(RecipeIssue(.error, "“\(package.id)” is not a valid base look id", presentation: .init(code: "recipe.issue.invalid-look-id", template: "“%@” is not a valid base look id", arguments: ["\(package.id)"])))
+            issues.append(RecipeIssue(
+                .error,
+                "“\(package.id)” is not a valid base look id",
+                presentation: .init(
+                    code: "recipe.issue.invalid-look-id",
+                    template: "“%@” is not a valid base look id",
+                    arguments: ["\(package.id)"],
+                ),
+            ))
         } else if package.id.hasPrefix(RecipeNamespace.bundled + "/"), origin != .bundled,
                   BuiltInBaseLooks.package(id: package.id, version: package.version) != package {
             issues.append(RecipeIssue(
                 .error,
-                "the redlamp/ namespace is reserved for base looks that ship with Redlamp", presentation: .init(code: "recipe.issue.reserved-look-namespace", template: "the redlamp/ namespace is reserved for base looks that ship with Redlamp", arguments: []),
+                "the redlamp/ namespace is reserved for base looks that ship with Redlamp", presentation: .init(
+                    code: "recipe.issue.reserved-look-namespace",
+                    template: "the redlamp/ namespace is reserved for base looks that ship with Redlamp",
+                    arguments: [],
+                ),
             ))
         }
         let p = package.parameters
         let finite = [p.contrast, p.saturation, p.warmth, p.greenBoost, p.skinSoftening].allSatisfy(\.isFinite)
         if !finite || !(0 ... 3).contains(p.contrast) || !(0 ... 3).contains(p.saturation) || abs(p.warmth) > 0.2 {
-            issues.append(RecipeIssue(.error, "base look “\(package.name)” has out-of-range parameters", presentation: .init(code: "recipe.issue.look-parameters-out-of-range", template: "base look “%@” has out-of-range parameters", arguments: ["\(package.name)"])))
+            issues.append(RecipeIssue(
+                .error,
+                "base look “\(package.name)” has out-of-range parameters",
+                presentation: .init(
+                    code: "recipe.issue.look-parameters-out-of-range",
+                    template: "base look “%@” has out-of-range parameters",
+                    arguments: ["\(package.name)"],
+                ),
+            ))
         }
         guard let table = package.table else { return issues }
         guard table.isSupported else {
             issues.append(RecipeIssue(
                 .warning,
-                "base look “\(package.name)” uses \(table.space), which needs a newer Redlamp", presentation: .init(code: "recipe.issue.unsupported-look-space", template: "base look “%@” uses %@, which needs a newer Redlamp", arguments: ["\(package.name)", "\(table.space)"]),
+                "base look “\(package.name)” uses \(table.space), which needs a newer Redlamp", presentation: .init(
+                    code: "recipe.issue.unsupported-look-space",
+                    template: "base look “%@” uses %@, which needs a newer Redlamp",
+                    arguments: ["\(package.name)", "\(table.space)"],
+                ),
             ))
             return issues
         }
         do {
             _ = try table.decode()
         } catch {
-            issues.append(RecipeIssue(.error, "base look “\(package.name)”: \(error)", presentation: .init(code: "recipe.issue.look-error", template: "base look “%@”: %@", arguments: ["\(package.name)", "\(error)"])))
+            issues.append(RecipeIssue(
+                .error,
+                "base look “\(package.name)”: \(error)",
+                presentation: .init(
+                    code: "recipe.issue.look-error",
+                    template: "base look “%@”: %@",
+                    arguments: ["\(package.name)", "\(error)"],
+                ),
+            ))
         }
         return issues
     }

@@ -19,11 +19,20 @@ import SwiftUI
             ControlRowView(label: label, controls: [HostedControl(model: model, view)])
         }
         return PanelSectionView(panel: .basic, model: model, rows: [
-            controls(String(localized: "Treatment", table: "Develop", bundle: RedlampLocalization.bundle), TreatmentPicker()),
-            controls(String(localized: "Base Look", table: "Develop", bundle: RedlampLocalization.bundle), BaseLookMenu()),
+            controls(
+                String(localized: "Treatment", table: "Develop", bundle: RedlampLocalization.bundle),
+                TreatmentPicker(),
+            ),
+            controls(
+                String(localized: "Base Look", table: "Develop", bundle: RedlampLocalization.bundle),
+                BaseLookMenu(),
+            ),
             baseLookAmount(model),
             HostedControl(model: model, ReproductionStatusRow(), shown: { model.baseLook.isReproduction }),
-            controls(String(localized: "White Balance", table: "Develop", bundle: RedlampLocalization.bundle), WhiteBalanceControls()),
+            controls(
+                String(localized: "White Balance", table: "Develop", bundle: RedlampLocalization.bundle),
+                WhiteBalanceControls(),
+            ),
             slider(.temperature, enabled: whiteBalanceSupported),
             slider(.tint, enabled: whiteBalanceSupported),
             SubsectionHeaderView(
@@ -59,7 +68,8 @@ import SwiftUI
         let end = { model.endEdit(.baseLook, "Base Look Amount", value: EditorModel.baseLookAmountText) }
         let row = SliderRowView(
             SliderValue(
-                label: String(localized: "Amount", table: "Develop", bundle: RedlampLocalization.bundle), spec: BaseLookAmountRow.amountSpec, defaultValue: BaseLookAmountRow.defaultAmount,
+                label: String(localized: "Amount", table: "Develop", bundle: RedlampLocalization.bundle),
+                spec: BaseLookAmountRow.amountSpec, defaultValue: BaseLookAmountRow.defaultAmount,
                 current: { model.baseLook.amount },
                 begin: { model.beginEdit() }, change: { model.setBaseLookAmount($0) }, end: end,
                 set: { model.setBaseLookAmount($0) },
@@ -67,7 +77,11 @@ import SwiftUI
             identifier: "baseLook.amount",
         )
         row.toolTip = BaseLookAmountRow.help
-        row.setAccessibilityLabel(String(localized: "Base Look Amount", table: "Develop", bundle: RedlampLocalization.bundle))
+        row.setAccessibilityLabel(String(
+            localized: "Base Look Amount",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ))
         return row
     }
 }

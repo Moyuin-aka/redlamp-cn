@@ -10,10 +10,24 @@ struct ImportSettingsView: View {
     var body: some View {
         Form {
             Section {
-                Toggle(String(localized: "Show the import window when a card is inserted", table: "Settings", bundle: RedlampLocalization.bundle), isOn: $preferences.showsWindowWhenCardInserted)
-                    .accessibilityIdentifier("settings.import.card-inserted")
-                Toggle(String(localized: "Eject cards after importing", table: "Settings", bundle: RedlampLocalization.bundle), isOn: $preferences.ejectsAfterImport)
-                    .accessibilityIdentifier("settings.import.eject-after")
+                Toggle(
+                    String(
+                        localized: "Show the import window when a card is inserted",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: $preferences.showsWindowWhenCardInserted,
+                )
+                .accessibilityIdentifier("settings.import.card-inserted")
+                Toggle(
+                    String(
+                        localized: "Eject cards after importing",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: $preferences.ejectsAfterImport,
+                )
+                .accessibilityIdentifier("settings.import.eject-after")
             } header: {
                 Text(String(localized: "Cards", table: "Settings", bundle: RedlampLocalization.bundle))
             } footer: {
@@ -22,7 +36,7 @@ struct ImportSettingsView: View {
                 A card is ejected only once every photo copied from it is verified at the destination \
                 and the backup.
                 """, table: "Settings", bundle: RedlampLocalization.bundle))
-                .formFooter()
+                    .formFooter()
             }
         }
         .overlayScrollers()

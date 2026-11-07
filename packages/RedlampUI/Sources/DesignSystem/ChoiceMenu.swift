@@ -8,7 +8,9 @@ protocol MenuChoice: Hashable {
 }
 
 extension MenuChoice {
-    var localizedName: String { developText(name) }
+    var localizedName: String {
+        developText(name)
+    }
 }
 
 /// A choice among a few options, as a pop-up menu showing each option's glyph beside its name:

@@ -37,7 +37,11 @@ final class JudgingBar: NSView, ThemeFollowing {
                 identifier: "\(prefix).loupe.\(magnification.rawValue)",
                 small: true,
             )
-            button.toolTip = String(localized: "Loupe at \(magnification.title)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            button.toolTip = String(
+                localized: "Loupe at \(magnification.title)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             button.onPress = { model.setFollowingLoupe(magnification) }
             magnifications[magnification] = button
         }
@@ -45,10 +49,26 @@ final class JudgingBar: NSView, ThemeFollowing {
         super.init(frame: CGRect(x: 0, y: 0, width: 160, height: Self.height))
         let key = ShortcutAction.rawClipping.combos.first?.display ?? ""
         clipping.toolTip = "\(ShortcutAction.rawClipping.title) (\(key))"
-        histogram.toolTip = String(localized: "Raw Histogram: what the sensor clipped in each channel", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        peaking.toolTip = String(localized: "Focus Peaking: the sharp edges marked", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        afPoint.toolTip = String(localized: "AF Point: where the camera focused", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        loupe.toolTip = String(localized: "Loupe: magnifies the photo under the pointer", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        histogram.toolTip = String(
+            localized: "Raw Histogram: what the sensor clipped in each channel",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        peaking.toolTip = String(
+            localized: "Focus Peaking: the sharp edges marked",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        afPoint.toolTip = String(
+            localized: "AF Point: where the camera focused",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        loupe.toolTip = String(
+            localized: "Loupe: magnifies the photo under the pointer",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         clipping.onPress = { model.toggleSensorClipping() }
         histogram.onPress = { model.toggleRawHistogram() }
         peaking.onPress = { model.toggleFocusPeaking() }
@@ -63,7 +83,11 @@ final class JudgingBar: NSView, ThemeFollowing {
         ToolbarLook.install(magnificationsGroup, in: self, tokens: LibraryLook.surroundTokens)
         setAccessibilityElement(true)
         setAccessibilityRole(.group)
-        setAccessibilityLabel(String(localized: "Judging Tools", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        setAccessibilityLabel(String(
+            localized: "Judging Tools",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         setAccessibilityIdentifier(prefix)
     }
 

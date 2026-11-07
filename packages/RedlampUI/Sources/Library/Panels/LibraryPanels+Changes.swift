@@ -9,7 +9,10 @@ import Synchronization
 final class PanelStep {
     let title: String
     let displayTitle: String?
-    var localizedTitle: String { displayTitle ?? title }
+    var localizedTitle: String {
+        displayTitle ?? title
+    }
+
     let changes: [PanelChange]
     /// The photos it's made on, for their saves and Develop's open photo, and their IDs in the index. A large
     /// source's whose rows aren't read have no URL here.
@@ -66,7 +69,11 @@ public extension LibraryPanels {
         var overlay = PanelOverlay(ids: ids)
         overlay.adding = keywords
         return make(
-            [.keywords(.add(keywords, to: ids))], title: Self.title("Add", keywords, ids.count), displayTitle: Self.localizedTitle(keywords, ids.count), overlay: overlay,
+            [.keywords(.add(keywords, to: ids))], title: Self.title("Add", keywords, ids.count),
+            displayTitle: Self.localizedTitle(
+                keywords,
+                ids.count,
+            ), overlay: overlay,
         )
     }
 
@@ -115,7 +122,15 @@ public extension LibraryPanels {
         tail = Task { [weak self] in
             await previous?.value
             let outcome = await service.setKeywordSets(custom, active: active)
-            self?.reportFailure(outcome, of: "Choose the keyword set “\(name)”", displayTitle: String(localized: "Choose the keyword set “\(name)”", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            self?.reportFailure(
+                outcome,
+                of: "Choose the keyword set “\(name)”",
+                displayTitle: String(
+                    localized: "Choose the keyword set “\(name)”",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            )
             self?.refreshKeywords()
         }
     }
@@ -136,7 +151,16 @@ public extension LibraryPanels {
             changes.append(.keywords(.define(renamed, options)))
         }
         guard !changes.isEmpty else { return false }
-        return make(changes, title: "Edit “\(keyword.displayName)”", displayTitle: String(localized: "Edit “\(keyword.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle), onSelection: false)
+        return make(
+            changes,
+            title: "Edit “\(keyword.displayName)”",
+            displayTitle: String(
+                localized: "Edit “\(keyword.displayName)”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+            onSelection: false,
+        )
     }
 
     /// Merges `source` into `target`: its photos get `target` instead, the keywords inside it go inside
@@ -146,14 +170,27 @@ public extension LibraryPanels {
         guard source != target else { return false }
         return make(
             [.keywords(.merge([source], into: target))],
-            title: "Merge “\(source.displayName)” into “\(target.displayName)”", displayTitle: String(localized: "Merge “\(source.displayName)” into “\(target.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle), onSelection: false,
+            title: "Merge “\(source.displayName)” into “\(target.displayName)”", displayTitle: String(
+                localized: "Merge “\(source.displayName)” into “\(target.displayName)”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ), onSelection: false,
         )
     }
 
     /// Takes `keyword` and every keyword inside it off every photo and out of the list.
     @discardableResult
     func delete(_ keyword: KeywordPath) -> Bool {
-        make([.keywords(.delete([keyword]))], title: "Delete “\(keyword.displayName)”", displayTitle: String(localized: "Delete “\(keyword.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle), onSelection: false)
+        make(
+            [.keywords(.delete([keyword]))],
+            title: "Delete “\(keyword.displayName)”",
+            displayTitle: String(
+                localized: "Delete “\(keyword.displayName)”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+            onSelection: false,
+        )
     }
 
     /// Puts the keywords `text` names in the list, with no photos yet.
@@ -163,7 +200,11 @@ public extension LibraryPanels {
         let keywords = list.entered(text).filter { list[$0] == nil }
         guard !keywords.isEmpty else { return false }
         return make(
-            keywords.map { .keywords(.define($0, KeywordOptions())) }, title: Self.title("Create", keywords, nil), displayTitle: Self.localizedTitle(keywords, nil),
+            keywords.map { .keywords(.define($0, KeywordOptions())) }, title: Self.title("Create", keywords, nil),
+            displayTitle: Self.localizedTitle(
+                keywords,
+                nil,
+            ),
             onSelection: false,
         )
     }
@@ -171,7 +212,16 @@ public extension LibraryPanels {
     /// Drops the keywords no photo has, nor any keyword inside them, from the list.
     @discardableResult
     func purgeUnusedKeywords() -> Bool {
-        make([.keywords(.purgeUnused)], title: "Purge Unused Keywords", displayTitle: String(localized: "Purge Unused Keywords", table: "LibraryUI", bundle: RedlampLocalization.bundle), onSelection: false)
+        make(
+            [.keywords(.purgeUnused)],
+            title: "Purge Unused Keywords",
+            displayTitle: String(
+                localized: "Purge Unused Keywords",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+            onSelection: false,
+        )
     }
 
     /// A keyword list row's arrow: the photos of the source shown that have `keyword` or one inside it,
@@ -195,12 +245,25 @@ public extension LibraryPanels {
         case let .success(keywords):
             guard !keywords.isEmpty else { return 0 }
             let title = "Import \(keywords.count == 1 ? "a keyword" : "\(keywords.count) keywords")"
-            guard make([.keywords(.importList(keywords))], title: title, displayTitle: String(localized: "Import \(RedlampLocalization.libraryCount(keywords.count, "keyword"))", table: "LibraryUI", bundle: RedlampLocalization.bundle), onSelection: false) else { return nil }
+            guard make(
+                [.keywords(.importList(keywords))],
+                title: title,
+                displayTitle: String(
+                    localized: "Import \(RedlampLocalization.libraryCount(keywords.count, "keyword"))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                onSelection: false,
+            ) else { return nil }
             await written()
             return problem == nil ? keywords.count : nil
         case let .failure(error):
             problem = "\(url.lastPathComponent) isn't a keyword list: \(error)"
-            presentationProblem = String(localized: "\(url.lastPathComponent) isn't a keyword list: \(String(describing: error))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            presentationProblem = String(
+                localized: "\(url.lastPathComponent) isn't a keyword list: \(String(describing: error))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             model?.activity.record(.error, problem ?? "")
             return nil
         }
@@ -216,7 +279,11 @@ public extension LibraryPanels {
             return export
         case let .failure(error):
             problem = "The keywords weren't exported: \(error)"
-            presentationProblem = String(localized: "The keywords weren't exported: \(String(describing: error))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            presentationProblem = String(
+                localized: "The keywords weren't exported: \(String(describing: error))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             model?.activity.record(.error, problem ?? "")
             return nil
         }
@@ -247,7 +314,11 @@ public extension LibraryPanels {
         return make(
             [.metadata(.set([metadataField], on: ids))],
             title: "Set \(Self.name(of: field)) of \(Self.count(ids.count))",
-            displayTitle: String(localized: "Set \(RedlampLocalization.libraryTitle(Self.name(of: field))) of \(Self.localizedCount(ids.count))", table: "LibraryUI", bundle: RedlampLocalization.bundle), overlay: overlay,
+            displayTitle: String(
+                localized: "Set \(RedlampLocalization.libraryTitle(Self.name(of: field))) of \(Self.localizedCount(ids.count))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ), overlay: overlay,
         )
     }
 
@@ -259,7 +330,11 @@ public extension LibraryPanels {
         guard !ids.isEmpty, !preset.fields.isEmpty else { return false }
         return make(
             [.metadata(.preset(preset, to: ids, codes: codes))],
-            title: "Apply “\(preset.name)” to \(Self.count(ids.count))", displayTitle: String(localized: "Apply “\(preset.name)” to \(Self.localizedCount(ids.count))", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            title: "Apply “\(preset.name)” to \(Self.count(ids.count))", displayTitle: String(
+                localized: "Apply “\(preset.name)” to \(Self.localizedCount(ids.count))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
         )
     }
 
@@ -271,7 +346,11 @@ public extension LibraryPanels {
             showCodeReplacements(text)
         } else {
             problem = "The code replacements weren't kept"
-            presentationProblem = String(localized: "The code replacements weren't kept", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            presentationProblem = String(
+                localized: "The code replacements weren't kept",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             model?.activity.record(.error, problem ?? "")
         }
         return saved
@@ -299,7 +378,12 @@ public extension LibraryPanels {
         guard !ids.isEmpty, seconds != 0 else { return false }
         return make(
             [.captureTime(.shift(ids, by: seconds))],
-            title: "Shift the capture time of \(Self.count(ids.count)) by \(CaptureTimeChange.describe(shift: seconds))", displayTitle: String(localized: "Shift the capture time of \(Self.localizedCount(ids.count)) by \(CaptureTimeChange.describe(shift: seconds))", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            title: "Shift the capture time of \(Self.count(ids.count)) by \(CaptureTimeChange.describe(shift: seconds))",
+            displayTitle: String(
+                localized: "Shift the capture time of \(Self.localizedCount(ids.count)) by \(CaptureTimeChange.describe(shift: seconds))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
         )
     }
 
@@ -311,7 +395,12 @@ public extension LibraryPanels {
         let others = selection.ids.filter { $0 != id }
         return make(
             [.captureTime(.set(id, to: time, shifting: others))],
-            title: "Set the capture time of \(Self.count(others.count + 1)) to \(CaptureTimeChange.describe(time: time))", displayTitle: String(localized: "Set the capture time of \(Self.localizedCount(others.count + 1)) to \(CaptureTimeChange.describe(time: time))", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            title: "Set the capture time of \(Self.count(others.count + 1)) to \(CaptureTimeChange.describe(time: time))",
+            displayTitle: String(
+                localized: "Set the capture time of \(Self.localizedCount(others.count + 1)) to \(CaptureTimeChange.describe(time: time))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
         )
     }
 
@@ -325,8 +414,16 @@ public extension LibraryPanels {
         let title = offset.map { "Set the camera's zone of \(photos) to \(CaptureTimeChange.describe(zone: $0))" }
             ?? "Give \(photos) the zones their files record"
         let displayTitle = offset.map {
-            String(localized: "Set the camera's zone of \(Self.localizedCount(ids.count)) to \(CaptureTimeChange.describe(zone: $0))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        } ?? String(localized: "Give \(Self.localizedCount(ids.count)) the zones their files record", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "Set the camera's zone of \(Self.localizedCount(ids.count)) to \(CaptureTimeChange.describe(zone: $0))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        } ?? String(
+            localized: "Give \(Self.localizedCount(ids.count)) the zones their files record",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         return make([.captureTime(.zone(ids, offset: offset))], title: title, displayTitle: displayTitle)
     }
 
@@ -393,7 +490,8 @@ extension LibraryPanels {
     /// aren't read are known by their IDs alone (`waitForSaves`), so a step on a million starts at once.
     @discardableResult
     func make(
-        _ changes: [PanelChange], title: String, displayTitle: String? = nil, overlay: PanelOverlay? = nil, onSelection: Bool = true,
+        _ changes: [PanelChange], title: String, displayTitle: String? = nil, overlay: PanelOverlay? = nil,
+        onSelection: Bool = true,
         photos: (urls: [URL], ids: [Int64])? = nil,
     ) -> Bool {
         guard let model, model.library.service?.isReady == true else { return false }
@@ -459,8 +557,8 @@ extension LibraryPanels {
         let displayTitle = making == .undo
             ? String(localized: "Undo \(step.localizedTitle)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             : making == .redo
-                ? String(localized: "Redo \(step.localizedTitle)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : step.localizedTitle
+            ? String(localized: "Redo \(step.localizedTitle)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            : step.localizedTitle
         let report = progressReport(displayTitle, total: max(step.ids.count, 1))
         var reasons: [String: String] = [:]
         var failure: String?
@@ -495,7 +593,11 @@ extension LibraryPanels {
         }
         if let failure {
             problem = "\(title) wasn't made: \(failure)"
-            presentationProblem = String(localized: "\(displayTitle) wasn't made: \(failure)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            presentationProblem = String(
+                localized: "\(displayTitle) wasn't made: \(failure)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             model.activity.record(.error, problem ?? "")
             if making == .change, step.batches.allSatisfy({ $0 == nil }) {
                 undoSteps.removeAll { $0 === step }
@@ -559,7 +661,11 @@ extension LibraryPanels {
     func reportFailure(_ outcome: PanelOutcome, of title: String, displayTitle: String? = nil) {
         guard let error = outcome.error else { return }
         problem = "\(title) wasn't made: \(error)"
-        presentationProblem = String(localized: "\(displayTitle ?? title) wasn't made: \(error)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        presentationProblem = String(
+            localized: "\(displayTitle ?? title) wasn't made: \(error)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         model?.activity.record(.error, problem ?? "")
     }
 
@@ -572,13 +678,25 @@ extension LibraryPanels {
             return String(localized: "Create \(what)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         return from
-            ? String(localized: "Remove \(what) from \(localizedCount(photos))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "Add \(what) to \(localizedCount(photos))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "Remove \(what) from \(localizedCount(photos))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "Add \(what) to \(localizedCount(photos))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     static func localizedCount(_ photos: Int) -> String {
         photos == 1 ? String(localized: "a photo", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "\(photos.formatted(.number.locale(Locale(identifier: "en_US")))) photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            : String(
+                localized: "\(photos.formatted(.number.locale(Locale(identifier: "en_US")))) photos",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     /// `Add “Places › Portugal › Lisbon” to 120 photos`, `Remove 3 keywords from a photo`.

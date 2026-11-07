@@ -49,16 +49,32 @@ private struct FeedbackNote: View {
                 .font(.title2.weight(.semibold))
             VStack(alignment: .leading, spacing: 14) {
                 Text(
-                    String(localized: "Redlamp is made by one person, and every report is read by that person. Bugs get looked into, and ideas shape what comes next.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    String(
+                        localized: "Redlamp is made by one person, and every report is read by that person. Bugs get looked into, and ideas shape what comes next.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 )
                 Text(
-                    String(localized: "Reports are posted on GitHub, in Redlamp's public issues, where anyone can read them. You'll see everything a report holds before you send it, and nothing that names you, your files or where they are goes with it unless you add it.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    String(
+                        localized: "Reports are posted on GitHub, in Redlamp's public issues, where anyone can read them. You'll see everything a report holds before you send it, and nothing that names you, your files or where they are goes with it unless you add it.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 )
                 Text(
-                    String(localized: "Please keep it friendly and constructive. Saying what you saw, and what you expected instead, helps most.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    String(
+                        localized: "Please keep it friendly and constructive. Saying what you saw, and what you expected instead, helps most.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 )
-                Text(String(localized: "Thank you for helping make Redlamp better.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                    .fontWeight(.medium)
+                Text(String(
+                    localized: "Thank you for helping make Redlamp better.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .fontWeight(.medium)
             }
             .font(.callout)
             .foregroundStyle(.secondary)
@@ -67,8 +83,15 @@ private struct FeedbackNote: View {
             Spacer()
             HStack {
                 Spacer()
-                Button(String(localized: "Cancel", table: "Auxiliary", bundle: RedlampLocalization.bundle), role: .cancel, action: dismiss).keyboardShortcut(.cancelAction)
-                Button(String(localized: "Continue", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: accept).keyboardShortcut(.defaultAction)
+                Button(
+                    String(localized: "Cancel", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    role: .cancel,
+                    action: dismiss,
+                ).keyboardShortcut(.cancelAction)
+                Button(
+                    String(localized: "Continue", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    action: accept,
+                ).keyboardShortcut(.defaultAction)
             }
         }
         .padding(24)
@@ -120,14 +143,24 @@ private struct FeedbackForm: View {
         if sheet.restoredDraft {
             Section {
                 HStack {
-                    Text(String(localized: "Your unsent report is back as you left it.", table: "Auxiliary", bundle: RedlampLocalization.bundle)).foregroundStyle(.secondary)
+                    Text(String(
+                        localized: "Your unsent report is back as you left it.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )).foregroundStyle(.secondary)
                     Spacer()
-                    Button(String(localized: "Start Over", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: sheet.startOver)
+                    Button(
+                        String(localized: "Start Over", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        action: sheet.startOver,
+                    )
                 }
             }
         }
         Section {
-            Picker(String(localized: "Kind", table: "Auxiliary", bundle: RedlampLocalization.bundle), selection: $sheet.report.kind) {
+            Picker(
+                String(localized: "Kind", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                selection: $sheet.report.kind,
+            ) {
                 ForEach(FeedbackReport.Kind.allCases) { Text(auxiliaryText($0.title)).tag($0) }
             }
             .pickerStyle(.segmented)
@@ -136,7 +169,11 @@ private struct FeedbackForm: View {
                     choosingArea = true
                 } label: {
                     HStack(spacing: 4) {
-                        Text(sheet.report.topic?.localizedPath ?? String(localized: "Choose an area…", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                        Text(sheet.report.topic?.localizedPath ?? String(
+                            localized: "Choose an area…",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                         Image(systemName: "chevron.up.chevron.down").font(.caption2)
                     }
                 }
@@ -150,7 +187,11 @@ private struct FeedbackForm: View {
             }
         } footer: {
             if sheet.isSuggested {
-                Text(String(localized: "Suggested from what you were doing. Change it if it's about something else.", table: "Auxiliary", bundle: RedlampLocalization.bundle)).formFooter()
+                Text(String(
+                    localized: "Suggested from what you were doing. Change it if it's about something else.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )).formFooter()
             }
         }
 
@@ -159,26 +200,57 @@ private struct FeedbackForm: View {
             WordsField(label: bodyLabel, text: $sheet.report.body, height: 96)
             if kind != .question {
                 WordsField(
-                    label: kind == .bug ? String(localized: "What did you expect?", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "How could it work?", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    label: kind == .bug ? String(
+                        localized: "What did you expect?",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ) : String(localized: "How could it work?", table: "Auxiliary", bundle: RedlampLocalization.bundle),
                     text: $sheet.report.expected,
                     height: 60,
                 )
             }
             if kind == .bug {
-                WordsField(label: String(localized: "Steps to reproduce", table: "Auxiliary", bundle: RedlampLocalization.bundle), text: $sheet.report.steps, height: 70)
+                WordsField(
+                    label: String(
+                        localized: "Steps to reproduce",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    text: $sheet.report.steps,
+                    height: 70,
+                )
                 HStack {
                     Spacer()
-                    Button(String(localized: "Insert Recent Steps", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: sheet.insertRecentSteps)
-                        .help(String(localized: "Adds the last things you did, from the activity this report includes", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                        .disabled(sheet.context.activity.isEmpty)
+                    Button(
+                        String(
+                            localized: "Insert Recent Steps",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                        action: sheet.insertRecentSteps,
+                    )
+                    .help(String(
+                        localized: "Adds the last things you did, from the activity this report includes",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .disabled(sheet.context.activity.isEmpty)
                 }
-                Picker(String(localized: "How often?", table: "Auxiliary", bundle: RedlampLocalization.bundle), selection: $sheet.report.frequency) {
-                    Text(String(localized: "Not sure", table: "Auxiliary", bundle: RedlampLocalization.bundle)).tag(FeedbackReport.Frequency?.none)
+                Picker(
+                    String(localized: "How often?", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    selection: $sheet.report.frequency,
+                ) {
+                    Text(String(localized: "Not sure", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                        .tag(FeedbackReport.Frequency?.none)
                     ForEach(FeedbackReport.Frequency.allCases) { Text(auxiliaryText($0.title)).tag(Optional($0)) }
                 }
                 if sheet.context.photo != nil {
-                    Picker(String(localized: "Other photos too?", table: "Auxiliary", bundle: RedlampLocalization.bundle), selection: $sheet.report.otherPhotos) {
-                        Text(String(localized: "Not sure", table: "Auxiliary", bundle: RedlampLocalization.bundle)).tag(FeedbackReport.OtherPhotos?.none)
+                    Picker(
+                        String(localized: "Other photos too?", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        selection: $sheet.report.otherPhotos,
+                    ) {
+                        Text(String(localized: "Not sure", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                            .tag(FeedbackReport.OtherPhotos?.none)
                         ForEach(FeedbackReport.OtherPhotos.allCases) { Text(auxiliaryText($0.title)).tag(Optional($0)) }
                     }
                 }
@@ -188,48 +260,106 @@ private struct FeedbackForm: View {
         ScreenshotsSection(sheet: sheet)
 
         Section {
-            Toggle(String(localized: "About what I was doing just now", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $sheet.aboutSession)
+            Toggle(
+                String(
+                    localized: "About what I was doing just now",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                isOn: $sheet.aboutSession,
+            )
             Group {
-                Toggle(String(localized: "The photo, its edit and its history", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $sheet.report.details.photo)
-                    .disabled(sheet.context.photo == nil)
+                Toggle(
+                    String(
+                        localized: "The photo, its edit and its history",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: $sheet.report.details.photo,
+                )
+                .disabled(sheet.context.photo == nil)
                 Toggle(
                     sheet.context.activityLog
-                        ? String(localized: "What I did in the last 15 minutes, and the editor's state", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-                        : String(localized: "The editor's state and the messages on screen", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        ? String(
+                            localized: "What I did in the last 15 minutes, and the editor's state",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        )
+                        : String(
+                            localized: "The editor's state and the messages on screen",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
                     isOn: $sheet.report.details.activity,
                 )
                 .automationIdentifier("feedback.details.activity")
-                Toggle(String(localized: "Redlamp's log", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $sheet.report.details.log)
+                Toggle(
+                    String(localized: "Redlamp's log", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    isOn: $sheet.report.details.log,
+                )
             }
             .padding(.leading, 18)
-            Toggle(String(localized: "The Mac and the Redlamp build", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $sheet.report.details.system)
-            Toggle(String(localized: "File names (otherwise Photo A, Photo B)", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $sheet.report.details.fileNames)
+            Toggle(
+                String(
+                    localized: "The Mac and the Redlamp build",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                isOn: $sheet.report.details.system,
+            )
+            Toggle(
+                String(
+                    localized: "File names (otherwise Photo A, Photo B)",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                isOn: $sheet.report.details.fileNames,
+            )
             HStack {
                 Spacer()
-                Button(String(localized: "Preview the Report…", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { previewing = true }
+                Button(String(
+                    localized: "Preview the Report…",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )) { previewing = true }
             }
         } header: {
             Text(String(localized: "Included with your report", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         } footer: {
             VStack(alignment: .leading, spacing: 6) {
                 ActivityLogNote(isOn: sheet.context.activityLog)
-                Text(String(localized: "Paths, folder names, location and serial numbers are never included.", table: "Auxiliary", bundle: RedlampLocalization.bundle)).formFooter()
+                Text(String(
+                    localized: "Paths, folder names, location and serial numbers are never included.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )).formFooter()
             }
         }
     }
 
     private var hearingBack: some View {
         Section {
-            TextField(String(localized: "GitHub username", table: "Auxiliary", bundle: RedlampLocalization.bundle), text: $sheet.report.githubUsername, prompt: Text(String(localized: "Optional", table: "Auxiliary", bundle: RedlampLocalization.bundle)))
+            TextField(
+                String(localized: "GitHub username", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                text: $sheet.report.githubUsername,
+                prompt: Text(String(localized: "Optional", table: "Auxiliary", bundle: RedlampLocalization.bundle)),
+            )
             HStack {
                 Spacer()
-                Button(String(localized: "Your Reports…", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: showReports)
+                Button(
+                    String(localized: "Your Reports…", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    action: showReports,
+                )
             }
         } header: {
             Text(String(localized: "Hearing back", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         } footer: {
             Text(
-                String(localized: "With a GitHub account, you're mentioned in the report and notified of replies. Either way, Help › Your Reports lists what you've sent, with a link to each report.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                String(
+                    localized: "With a GitHub account, you're mentioned in the report and notified of replies. Either way, Help › Your Reports lists what you've sent, with a link to each report.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
             .formFooter()
         }
@@ -243,28 +373,69 @@ private struct FeedbackForm: View {
                     .font(.callout)
                 HStack {
                     if sheet.unreachable {
-                        Button(String(localized: "Send When Online", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: sheet.queue)
-                            .help(String(localized: "Keep the report and send it the next time Redlamp can reach redlamp.app", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                        Button(
+                            String(
+                                localized: "Send When Online",
+                                table: "Auxiliary",
+                                bundle: RedlampLocalization.bundle,
+                            ),
+                            action: sheet.queue,
+                        )
+                        .help(String(
+                            localized: "Keep the report and send it the next time Redlamp can reach redlamp.app",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                     }
-                    Button(String(localized: "Save Report…", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: saveReport)
-                    Button(String(localized: "File on GitHub Instead…", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: fileOnGitHub)
-                        .help(String(localized: "Opens GitHub's new-issue page and copies the whole report; needs a GitHub account", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    Button(
+                        String(localized: "Save Report…", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        action: saveReport,
+                    )
+                    Button(
+                        String(
+                            localized: "File on GitHub Instead…",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                        action: fileOnGitHub,
+                    )
+                    .help(String(
+                        localized: "Opens GitHub's new-issue page and copies the whole report; needs a GitHub account",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                 }
             }
             HStack {
                 Text(sheet.dryRun
-                    ? String(localized: "Debug build: sending is a dry run, and files nothing.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-                    : String(localized: "Reports are public. Please be kind: a person reads every one.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    ? String(
+                        localized: "Debug build: sending is a dry run, and files nothing.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )
+                    : String(
+                        localized: "Reports are public. Please be kind: a person reads every one.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                     .font(.caption)
                     .foregroundStyle(.secondary)
                 Spacer()
                 if sheet.phase == .sending {
                     ProgressView().controlSize(.small)
                 }
-                Button(String(localized: "Cancel", table: "Auxiliary", bundle: RedlampLocalization.bundle), role: .cancel, action: dismiss)
-                    .keyboardShortcut(.cancelAction)
-                    .automationIdentifier("feedback.cancel")
-                Button(sheet.error == nil ? String(localized: "Send Report", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "Try Again", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                Button(
+                    String(localized: "Cancel", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    role: .cancel,
+                    action: dismiss,
+                )
+                .keyboardShortcut(.cancelAction)
+                .automationIdentifier("feedback.cancel")
+                Button(sheet.error == nil ? String(
+                    localized: "Send Report",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(localized: "Try Again", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
                     Task { await sheet.send() }
                 }
                 .keyboardShortcut(.defaultAction)
@@ -278,12 +449,20 @@ private struct FeedbackForm: View {
         guard let submission = try? sheet.submission() else { return }
         let panel = NSSavePanel()
         panel.nameFieldStringValue = "Redlamp Report \(Date().formatted(.iso8601.year().month().day()))"
-        panel.message = String(localized: "Saves the report as a folder: report.md, its screenshots and diagnostics.json.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        panel.message = String(
+            localized: "Saves the report as a folder: report.md, its screenshots and diagnostics.json.",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
         guard panel.runModal() == .OK, let url = panel.url else { return }
         do {
             try FeedbackFallbacks.save(submission, to: url)
         } catch {
-            sheet.error = String(localized: "The report couldn't be saved: \(error.localizedDescription)", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            sheet.error = String(
+                localized: "The report couldn't be saved: \(error.localizedDescription)",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
@@ -300,17 +479,37 @@ private struct FeedbackForm: View {
 
     private var titlePlaceholder: String {
         switch kind {
-        case .bug: String(localized: "What went wrong, in a line", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-        case .idea: String(localized: "What you'd like, in a line", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-        case .question: String(localized: "Your question, in a line", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        case .bug: String(
+                localized: "What went wrong, in a line",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .idea: String(
+                localized: "What you'd like, in a line",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .question: String(
+                localized: "Your question, in a line",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
     private var bodyLabel: String {
         switch kind {
         case .bug: String(localized: "What happened?", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-        case .idea: String(localized: "What would you like to do?", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-        case .question: String(localized: "Your question or message", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        case .idea: String(
+                localized: "What would you like to do?",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .question: String(
+                localized: "Your question or message",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 }
@@ -332,39 +531,97 @@ private struct IncidentSections: View {
                     Text(about).font(.callout).foregroundStyle(.secondary)
                 }
             }
-            Picker(String(localized: "Kind", table: "Auxiliary", bundle: RedlampLocalization.bundle), selection: $sheet.report.kind) {
+            Picker(
+                String(localized: "Kind", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                selection: $sheet.report.kind,
+            ) {
                 ForEach(FeedbackReport.Kind.allCases) { Text(auxiliaryText($0.title)).tag($0) }
             }
             .pickerStyle(.segmented)
             .disabled(true)
-            .help(String(localized: "A report on a crash or a hang is a bug", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-            LabeledContent(String(localized: "Area", table: "Auxiliary", bundle: RedlampLocalization.bundle), value: sheet.report.topic?.localizedPath ?? "")
+            .help(String(
+                localized: "A report on a crash or a hang is a bug",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
+            LabeledContent(
+                String(localized: "Area", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                value: sheet.report.topic?.localizedPath ?? "",
+            )
         }
 
         Section {
-            TextField(String(localized: "Title", table: "Auxiliary", bundle: RedlampLocalization.bundle), text: $sheet.report.title, prompt: Text(String(localized: "What went wrong, in a line", table: "Auxiliary", bundle: RedlampLocalization.bundle)))
-                .automationIdentifier("feedback.title")
-            WordsField(label: String(localized: "What were you doing?", table: "Auxiliary", bundle: RedlampLocalization.bundle), text: $sheet.report.body, height: 80)
-                .automationIdentifier("feedback.words")
+            TextField(
+                String(localized: "Title", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                text: $sheet.report.title,
+                prompt: Text(String(
+                    localized: "What went wrong, in a line",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )),
+            )
+            .automationIdentifier("feedback.title")
+            WordsField(
+                label: String(
+                    localized: "What were you doing?",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                text: $sheet.report.body,
+                height: 80,
+            )
+            .automationIdentifier("feedback.words")
         } footer: {
             Text(sheet.report.details.incident
-                ? String(localized: "Optional. Anything you remember about what led to it helps.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-                : String(localized: "Without what happened, the report needs your own words.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                ? String(
+                    localized: "Optional. Anything you remember about what led to it helps.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Without what happened, the report needs your own words.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 .formFooter()
         }
 
         Section {
-            Toggle(String(localized: "What happened, with the threads' stacks", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $sheet.report.details.incident)
-                .automationIdentifier("feedback.details.incident")
-            Toggle(String(localized: "What I did in the 15 minutes before it", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $sheet.report.details.activity)
-                .disabled(!sheet.context.activityLog)
-                .automationIdentifier("feedback.details.activity")
-            Toggle(String(localized: "The Mac and the Redlamp build", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $sheet.report.details.system)
-                .automationIdentifier("feedback.details.system")
+            Toggle(
+                String(
+                    localized: "What happened, with the threads' stacks",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                isOn: $sheet.report.details.incident,
+            )
+            .automationIdentifier("feedback.details.incident")
+            Toggle(
+                String(
+                    localized: "What I did in the 15 minutes before it",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                isOn: $sheet.report.details.activity,
+            )
+            .disabled(!sheet.context.activityLog)
+            .automationIdentifier("feedback.details.activity")
+            Toggle(
+                String(
+                    localized: "The Mac and the Redlamp build",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                isOn: $sheet.report.details.system,
+            )
+            .automationIdentifier("feedback.details.system")
             HStack {
                 Spacer()
-                Button(String(localized: "Preview the Report…", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: preview)
-                    .automationIdentifier("feedback.preview")
+                Button(
+                    String(localized: "Preview the Report…", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    action: preview,
+                )
+                .automationIdentifier("feedback.preview")
             }
         } header: {
             Text(String(localized: "Included with your report", table: "Auxiliary", bundle: RedlampLocalization.bundle))
@@ -372,7 +629,11 @@ private struct IncidentSections: View {
             VStack(alignment: .leading, spacing: 6) {
                 ActivityLogNote(isOn: sheet.context.activityLog)
                 Text(
-                    String(localized: "Photos are named Photo A, Photo B. Paths, folder names, location and serial numbers are never included.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    String(
+                        localized: "Photos are named Photo A, Photo B. Paths, folder names, location and serial numbers are never included.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 )
                 .formFooter()
             }
@@ -400,8 +661,16 @@ private struct ActivityLogNote: View {
             .automationIdentifier(isOn ? "feedback.activity-log.on" : "feedback.activity-log.off")
     }
 
-    static let on = String(localized: "What you did comes from Redlamp's activity log: the tools, panels and edits you used, the messages Redlamp showed and the photos you opened, named Photo A, Photo B. The log stays on this Mac and leaves it only in a report you send. Settings › Privacy turns it off.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-    static let off = String(localized: "The activity log is off in Settings › Privacy, so nothing you did goes with this report.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+    static let on = String(
+        localized: "What you did comes from Redlamp's activity log: the tools, panels and edits you used, the messages Redlamp showed and the photos you opened, named Photo A, Photo B. The log stays on this Mac and leaves it only in a report you send. Settings › Privacy turns it off.",
+        table: "Auxiliary",
+        bundle: RedlampLocalization.bundle,
+    )
+    static let off = String(
+        localized: "The activity log is off in Settings › Privacy, so nothing you did goes with this report.",
+        table: "Auxiliary",
+        bundle: RedlampLocalization.bundle,
+    )
 }
 
 /// A labelled text box for the person's own words.
@@ -434,9 +703,20 @@ private struct ScreenshotsSection: View {
                 HStack(alignment: .top, spacing: 12) {
                     Thumbnail(jpeg: shot.jpeg)
                     VStack(alignment: .leading, spacing: 4) {
-                        Toggle(String(localized: "Include this screenshot of Redlamp's window", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $sheet.includesWindowShot)
+                        Toggle(
+                            String(
+                                localized: "Include this screenshot of Redlamp's window",
+                                table: "Auxiliary",
+                                bundle: RedlampLocalization.bundle,
+                            ),
+                            isOn: $sheet.includesWindowShot,
+                        )
                         Text(
-                            String(localized: "It shows your photo and its file name, as they were when you opened this, and it will be public.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                            String(
+                                localized: "It shows your photo and its file name, as they were when you opened this, and it will be public.",
+                                table: "Auxiliary",
+                                bundle: RedlampLocalization.bundle,
+                            ),
                         )
                         .font(.caption)
                         .foregroundStyle(.secondary)
@@ -448,25 +728,38 @@ private struct ScreenshotsSection: View {
                     Thumbnail(jpeg: shot.jpeg)
                     Text(shot.source).lineLimit(1).truncationMode(.middle)
                     Spacer()
-                    Button(String(localized: "Remove", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { sheet.removeScreenshot(shot.id) }
+                    Button(String(localized: "Remove", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                        sheet.removeScreenshot(shot.id)
+                    }
                 }
             }
             HStack {
-                Button(String(localized: "Add Image…", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: chooseImages)
+                Button(
+                    String(localized: "Add Image…", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    action: chooseImages,
+                )
                 Button(String(localized: "Paste", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
                     if let shot = Screenshots.fromPasteboard() {
                         sheet.add(shot)
                     }
                 }
                 Spacer()
-                Text(String(localized: "Up to \(String(FeedbackReport.screenshotLimit))", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.caption).foregroundStyle(.secondary)
+                Text(String(
+                    localized: "Up to \(String(FeedbackReport.screenshotLimit))",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )).font(.caption).foregroundStyle(.secondary)
             }
             .disabled(!sheet.canAddScreenshot)
         } header: {
             Text(String(localized: "Screenshots", table: "Auxiliary", bundle: RedlampLocalization.bundle))
         } footer: {
             Text(
-                String(localized: "Images lose their metadata, location included, before they're sent. To show a video, add it to the report on GitHub once it's sent.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                String(
+                    localized: "Images lose their metadata, location included, before they're sent. To show a video, add it to the report on GitHub once it's sent.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
             .formFooter()
         }
@@ -514,7 +807,11 @@ private struct ReportPreview: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text(String(localized: "The report, as it will appear on GitHub", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.headline)
+            Text(String(
+                localized: "The report, as it will appear on GitHub",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )).font(.headline)
             Text(title).font(.title3.weight(.semibold)).textSelection(.enabled)
             HStack(spacing: 6) {
                 ForEach(labels, id: \.self) { label in
@@ -526,7 +823,11 @@ private struct ReportPreview: View {
                 }
             }
             if !attachments.isEmpty {
-                Text(String(localized: "Attached: \(attachments.joined(separator: ", "))", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.caption).foregroundStyle(.secondary)
+                Text(String(
+                    localized: "Attached: \(attachments.joined(separator: ", "))",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )).font(.caption).foregroundStyle(.secondary)
             }
             ScrollView {
                 Text(issue)
@@ -543,7 +844,8 @@ private struct ReportPreview: View {
                     NSPasteboard.general.setString("# \(title)\n\n\(issue)", forType: .string)
                 }
                 Spacer()
-                Button(String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: done).keyboardShortcut(.defaultAction)
+                Button(String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: done)
+                    .keyboardShortcut(.defaultAction)
             }
         }
         .padding(20)
@@ -561,17 +863,28 @@ private struct FeedbackQueued: View {
             Image(systemName: "tray.and.arrow.up")
                 .font(.system(size: 40, weight: .light))
                 .foregroundStyle(.secondary)
-            Text(String(localized: "Saved, to send later", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.title2.weight(.semibold))
-            Text(String(localized: "Redlamp sends it the next time it can reach redlamp.app. Until then it waits in Your Reports.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                .font(.callout)
-                .foregroundStyle(.secondary)
-                .frame(maxWidth: 420)
-                .multilineTextAlignment(.center)
+            Text(String(localized: "Saved, to send later", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                .font(.title2.weight(.semibold))
+            Text(String(
+                localized: "Redlamp sends it the next time it can reach redlamp.app. Until then it waits in Your Reports.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .font(.callout)
+            .foregroundStyle(.secondary)
+            .frame(maxWidth: 420)
+            .multilineTextAlignment(.center)
             Spacer()
             HStack {
-                Button(String(localized: "Your Reports…", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: showReports)
+                Button(
+                    String(localized: "Your Reports…", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    action: showReports,
+                )
                 Spacer()
-                Button(String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: dismiss).keyboardShortcut(.defaultAction)
+                Button(
+                    String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    action: dismiss,
+                ).keyboardShortcut(.defaultAction)
             }
         }
         .padding(24)
@@ -591,14 +904,26 @@ private struct FeedbackSent: View {
                 Image(systemName: "checkmark.circle")
                     .font(.system(size: 44, weight: .light))
                     .foregroundStyle(.green)
-                Text(String(localized: "Thank you. Report #\(String(number)) is on GitHub.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                    .font(.title2.weight(.semibold))
+                Text(String(
+                    localized: "Thank you. Report #\(String(number)) is on GitHub.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(.title2.weight(.semibold))
                 VStack(alignment: .leading, spacing: 10) {
                     Text(
-                        String(localized: "Help › Your Reports lists it with its status, and links to it. You don't need a GitHub account to read it or its replies.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        String(
+                            localized: "Help › Your Reports lists it with its status, and links to it. You don't need a GitHub account to read it or its replies.",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
                     )
                     Text(
-                        String(localized: "To add a video, open the report on GitHub and drag the video into a comment. That needs a GitHub account.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        String(
+                            localized: "To add a video, open the report on GitHub and drag the video into a comment. That needs a GitHub account.",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
                     )
                 }
                 .font(.callout)
@@ -609,14 +934,28 @@ private struct FeedbackSent: View {
                         NSPasteboard.general.clearContents()
                         NSPasteboard.general.setString(url.absoluteString, forType: .string)
                     }
-                    Button(String(localized: "Open on GitHub", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { openURL(url) }
+                    Button(String(
+                        localized: "Open on GitHub",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )) {
+                        openURL(url)
+                    }
                 }
                 Spacer()
             case let .dryRun(title, body, labels):
-                Text(String(localized: "Dry run: nothing was filed", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.title3.weight(.semibold))
-                Text(String(localized: "The relay would have filed this issue, labelled \(labels.joined(separator: ", ")).", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                    .font(.callout)
-                    .foregroundStyle(.secondary)
+                Text(String(
+                    localized: "Dry run: nothing was filed",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )).font(.title3.weight(.semibold))
+                Text(String(
+                    localized: "The relay would have filed this issue, labelled \(labels.joined(separator: ", ")).",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(.callout)
+                .foregroundStyle(.secondary)
                 ScrollView {
                     Text("# \(title)\n\n\(body)")
                         .font(.system(size: 11, design: .monospaced))
@@ -629,7 +968,10 @@ private struct FeedbackSent: View {
             }
             HStack {
                 Spacer()
-                Button(String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: dismiss).keyboardShortcut(.defaultAction)
+                Button(
+                    String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    action: dismiss,
+                ).keyboardShortcut(.defaultAction)
             }
         }
         .padding(24)

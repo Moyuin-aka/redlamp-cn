@@ -84,7 +84,12 @@ extension Treatment: MenuChoice {
     var localizedName: String {
         switch self {
         case .color:
-            String(localized: "treatment.color", defaultValue: "Color", table: "Develop", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "treatment.color",
+                defaultValue: "Color",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         case .blackAndWhite:
             developText(name)
         }

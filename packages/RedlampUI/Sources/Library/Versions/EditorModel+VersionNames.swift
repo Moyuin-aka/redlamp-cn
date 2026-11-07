@@ -102,8 +102,16 @@ extension EditorModel {
     func askForVersionName(_ current: String, then rename: @escaping @MainActor (String) -> Void) {
         guard let window = EditorWindowController.frontWindow else { return }
         let alert = NSAlert()
-        alert.messageText = String(localized: "Rename “\(current)”", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        alert.informativeText = String(localized: "The version's new name.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        alert.messageText = String(
+            localized: "Rename “\(current)”",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        alert.informativeText = String(
+            localized: "The version's new name.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         let field = NSTextField(string: current)
         field.frame = NSRect(x: 0, y: 0, width: 260, height: 24)
         field.setAccessibilityIdentifier("versions.rename.name")

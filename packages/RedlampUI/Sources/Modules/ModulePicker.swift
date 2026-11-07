@@ -181,7 +181,11 @@ enum ModulePicker {
         let item = NSToolbarItem(itemIdentifier: identifier)
         item.label = String(localized: "Module", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         let picker = ModulePickerView(model: model)
-        picker.toolTip = String(localized: "Library (⌥⌘1) or Develop (⌥⌘2)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        picker.toolTip = String(
+            localized: "Library (⌥⌘1) or Develop (⌥⌘2)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         item.view = ModulePickerSlot(picker: picker)
         item.isBordered = false
         return item

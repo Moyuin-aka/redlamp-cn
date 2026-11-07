@@ -766,7 +766,7 @@ extension LibraryGridView {
         cell.setText(nil, for: key)
         guard drawingHeaderTexts.insert(key).inserted else { return }
         let space = thumbnails.colorSpace
-        model.library.scheduler.submit(.onScreen) {
+        model.library.scheduler.submit(.onScreen) { [self] in
             let image = GroupHeaderText.render(key, in: space)
             Task { @MainActor [weak self] in self?.drewHeader(key, image) }
         }

@@ -131,7 +131,19 @@ extension EditorModel {
     ) async {
         let stop = FileStop()
         let shown = moveProgress
-        let token = shown.begin((copying ? String(localized: "Copying to \(folder.lastPathComponent)", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Moving to \(folder.lastPathComponent)", table: "Develop", bundle: RedlampLocalization.bundle)), stop: stop)
+        let token = shown.begin(
+            copying ?
+                String(
+                    localized: "Copying to \(folder.lastPathComponent)",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(
+                    localized: "Moving to \(folder.lastPathComponent)",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            stop: stop,
+        )
         isModalDialogOpen = true
         let done: @MainActor () -> Void = { [weak self] in
             if shown.end(token) {
@@ -142,7 +154,15 @@ extension EditorModel {
         done()
         guard let error, let window = EditorWindowController.frontWindow else { return }
         let alert = NSAlert()
-        alert.messageText = copying ? String(localized: "The photos weren't copied to \(folder.lastPathComponent)", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "The photos weren't moved to \(folder.lastPathComponent)", table: "Develop", bundle: RedlampLocalization.bundle)
+        alert.messageText = copying ? String(
+            localized: "The photos weren't copied to \(folder.lastPathComponent)",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) : String(
+            localized: "The photos weren't moved to \(folder.lastPathComponent)",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
         alert.informativeText = error
         alert.beginSheetModal(for: window, completionHandler: nil)
     }
@@ -190,9 +210,17 @@ extension EditorModel {
             return "The library isn't open"
         }
         guard MoveFolderPanel.isInLibrary(folder, roots: library.roots.map(\.url)) else {
-            return String(localized: "\(String(describing: folder.lastPathComponent)) isn't in the library's folders", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\(String(describing: folder.lastPathComponent)) isn't in the library's folders",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        guard !ids.isEmpty else { return String(localized: "The library hasn't read these photos yet", table: "Develop", bundle: RedlampLocalization.bundle) }
+        guard !ids.isEmpty else { return String(
+            localized: "The library hasn't read these photos yet",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) }
         let destination = LibraryService.path(folder)
         let indexed = await (try? core.index.read { reader in
             try LibraryService.folder(at: destination, in: reader)?.path

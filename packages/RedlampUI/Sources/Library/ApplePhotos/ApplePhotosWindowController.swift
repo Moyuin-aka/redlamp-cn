@@ -16,6 +16,7 @@ public final class ApplePhotosWindowController: NSWindowController, NSWindowDele
     public nonisolated static var title: String {
         String(localized: "Add Albums from Apple Photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
     }
+
     /// The window open now.
     @_spi(Harness) public private(set) static var current: ApplePhotosWindowController?
     /// The window as it opens, and at its smallest: within the 700 points of height CI's screen leaves.
@@ -41,8 +42,16 @@ public final class ApplePhotosWindowController: NSWindowController, NSWindowDele
     init(model: ApplePhotosImportModel) {
         self.model = model
         destinationView = ImportDestinationViewController(
-            model: model.destination, showsCard: false, noExample: String(localized: "Choose an album to see where its photos go.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
-            noDestination: String(localized: "Not chosen yet: Review asks for it", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            model: model.destination, showsCard: false, noExample: String(
+                localized: "Choose an album to see where its photos go.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+            noDestination: String(
+                localized: "Not chosen yet: Review asks for it",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
         )
         shown = ApplePhotosScreenBox(screen: model.screen)
         let window = NSWindow(
@@ -121,9 +130,17 @@ public final class ApplePhotosWindowController: NSWindowController, NSWindowDele
             button.isHidden = true
             return (kind, button)
         }
-        buttons.first { $0.kind == .stop }?.button.toolTip = String(localized: "Ends once the photos being copied are done", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        buttons.first { $0.kind == .stop }?.button.toolTip = String(
+            localized: "Ends once the photos being copied are done",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         buttons.first { $0.kind == .undo }?.button.toolTip =
-            String(localized: "Moves the import's copies to the Trash and takes them out of the library", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "Moves the import's copies to the Trash and takes them out of the library",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         let bar = NSStackView(views: [status] + buttons.map(\.button))
         bar.orientation = .horizontal
         bar.alignment = .centerY
@@ -183,14 +200,30 @@ public final class ApplePhotosWindowController: NSWindowController, NSWindowDele
 
     /// What keeping the albums in Photos means, in place of To: nothing to set.
     private static func makeKeepNote() -> NSView {
-        let nothing = NSTextField(wrappingLabelWithString: String(localized: "Nothing is copied.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-        let shown = NSTextField(wrappingLabelWithString: String(localized: "The albums appear in the Apple Photos section, shown from Photos’ own thumbnails. An original is downloaded from iCloud only to see it at full size, edit or export it, and Redlamp keeps its edits on this Mac.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        let nothing = NSTextField(wrappingLabelWithString: String(
+            localized: "Nothing is copied.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
+        let shown = NSTextField(wrappingLabelWithString: String(
+            localized: "The albums appear in the Apple Photos section, shown from Photos’ own thumbnails. An original is downloaded from iCloud only to see it at full size, edit or export it, and Redlamp keeps its edits on this Mac.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         shown.textColor = .secondaryLabelColor
         let following = ImportDestinationViewController.note(
-            String(localized: "The albums follow Photos: new photos come in, and photos deleted in Photos are listed by Library Health.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            String(
+                localized: "The albums follow Photos: new photos come in, and photos deleted in Photos are listed by Library Health.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
         )
         let labels = [nothing, shown, following]
-        let stack = NSStackView(views: [ImportDestinationViewController.heading(String(localized: "Keep in Photos", table: "LibraryUI", bundle: RedlampLocalization.bundle))] + labels)
+        let stack = NSStackView(views: [ImportDestinationViewController.heading(String(
+            localized: "Keep in Photos",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))] + labels)
         stack.orientation = .vertical
         stack.alignment = .leading
         stack.spacing = 6
@@ -338,7 +371,15 @@ public final class ApplePhotosWindowController: NSWindowController, NSWindowDele
         panel.canChooseFiles = false
         panel.canCreateDirectories = true
         panel.prompt = String(localized: "Choose", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        panel.message = backup ? String(localized: "Choose where the backup copies go.", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Choose where the photos are copied to.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = backup ? String(
+            localized: "Choose where the backup copies go.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) : String(
+            localized: "Choose where the photos are copied to.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         panel.directoryURL = backup ? destination.settings.backup : destination.settings.destination
         panel.beginSheetModal(for: window) { [weak self] response in
             guard response == .OK, let url = panel.url else {

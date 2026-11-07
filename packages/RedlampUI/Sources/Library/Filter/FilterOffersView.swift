@@ -20,8 +20,20 @@ final class FilterOffersView: NSView {
     init(model: EditorModel) {
         self.model = model
         buttons = [
-            (.suggestion, FilterBarButton(identifier: "library.filter.suggestion", tip: String(localized: "Did You Mean", table: "LibraryUI", bundle: RedlampLocalization.bundle))),
-            (.removal, FilterBarButton(identifier: "library.filter.removal", tip: String(localized: "Remove", table: "LibraryUI", bundle: RedlampLocalization.bundle))),
+            (
+                .suggestion,
+                FilterBarButton(
+                    identifier: "library.filter.suggestion",
+                    tip: String(localized: "Did You Mean", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                ),
+            ),
+            (
+                .removal,
+                FilterBarButton(
+                    identifier: "library.filter.removal",
+                    tip: String(localized: "Remove", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                ),
+            ),
         ]
         super.init(frame: .zero)
         for (kind, button) in buttons {

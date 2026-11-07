@@ -51,27 +51,45 @@ private enum LightroomNoteText {
     ]
 
     static func localized(_ note: String) -> String? {
-        if known.contains(note) { return auxiliaryText(note) }
+        if known.contains(note) {
+            return auxiliaryText(note)
+        }
         for mode in WhiteBalanceMode.allCases where note == "The white balance, \(mode.name), sets it." {
-            return String(localized: "The white balance, \(developText(mode.name)), sets it.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "The white balance, \(developText(mode.name)), sets it.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let balancePrefix = "Lightroom's white balance “"
         let balanceSuffix = "” isn't one Redlamp has."
         if note.hasPrefix(balancePrefix), note.hasSuffix(balanceSuffix) {
             let name = String(note.dropFirst(balancePrefix.count).dropLast(balanceSuffix.count))
-            return String(localized: "Lightroom's white balance “\(name)” isn't one Redlamp has.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Lightroom's white balance “\(name)” isn't one Redlamp has.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let clampPrefix = "Clamped to "
         let clampSuffix = ", the end of Redlamp's range."
         if note.hasPrefix(clampPrefix), note.hasSuffix(clampSuffix) {
             let value = String(note.dropFirst(clampPrefix.count).dropLast(clampSuffix.count))
-            return String(localized: "Clamped to \(value), the end of Redlamp's range.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Clamped to \(value), the end of Redlamp's range.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let profilePrefix = "The profile “"
         let profileSuffix = "” isn't carried over: Redlamp doesn't convert Lightroom's profiles, so the photo keeps its Base Look."
         if note.hasPrefix(profilePrefix), note.hasSuffix(profileSuffix) {
             let name = String(note.dropFirst(profilePrefix.count).dropLast(profileSuffix.count))
-            return String(localized: "The profile “\(name)” isn't carried over: \(auxiliaryText("Redlamp doesn't convert Lightroom's profiles, so the photo keeps its Base Look."))", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "The profile “\(name)” isn't carried over: \(auxiliaryText("Redlamp doesn't convert Lightroom's profiles, so the photo keeps its Base Look."))",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         for first in known.sorted(by: { $0.count > $1.count }) where note.hasPrefix(first + " ") {
             if let rest = localized(String(note.dropFirst(first.count + 1))) {

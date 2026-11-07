@@ -28,9 +28,23 @@ import Foundation
     public var parts: [String] {
         switch self {
         case .measuring: []
-        case let .steady(rate, left): [ProgressText.localizedRate(rate), String(localized: "\(ProgressText.localizedTimeLeft(left)) left", table: "Auxiliary", bundle: RedlampLocalization.bundle)]
-        case .idle: [String(localized: "Nothing done in the last minute", table: "Auxiliary", bundle: RedlampLocalization.bundle)]
-        case let .paused(reason): [String(localized: "Paused", table: "Auxiliary", bundle: RedlampLocalization.bundle), auxiliaryText(reason.short)]
+        case let .steady(rate, left): [
+                ProgressText.localizedRate(rate),
+                String(
+                    localized: "\(ProgressText.localizedTimeLeft(left)) left",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            ]
+        case .idle: [String(
+                localized: "Nothing done in the last minute",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )]
+        case let .paused(reason): [
+                String(localized: "Paused", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                auxiliaryText(reason.short),
+            ]
         }
     }
 }
@@ -230,20 +244,54 @@ extension ProgressText {
     /// Progress UI words; canonical formatters remain available to activity logs.
     static func localizedRate(_ perSecond: Double) -> String {
         if perSecond >= 9.5 {
-            return String(localized: "\(count(Int(perSecond.rounded()))) a second", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\(count(Int(perSecond.rounded()))) a second",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let tenths = (perSecond * 10).rounded() / 10
-        return tenths < 0.1 ? String(localized: "less than 1 a second", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "\(tenths.formatted(.number.locale(Locale(identifier: "en_US")))) a second", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        return tenths < 0.1 ? String(
+            localized: "less than 1 a second",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        ) : String(
+            localized: "\(tenths.formatted(.number.locale(Locale(identifier: "en_US")))) a second",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     static func localizedTimeLeft(_ seconds: TimeInterval) -> String {
-        if seconds < 60 { return String(localized: "less than a minute", table: "Auxiliary", bundle: RedlampLocalization.bundle) }
+        if seconds < 60 {
+            return String(
+                localized: "less than a minute",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
+        }
         let minutes = Int((seconds / 60).rounded())
         if minutes < 60 {
-            return minutes == 1 ? String(localized: "about a minute", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "about \(String(minutes)) minutes", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            return minutes == 1 ? String(
+                localized: "about a minute",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "about \(String(minutes)) minutes",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let rounded = Int((Double(minutes) / 5).rounded()) * 5
         let hours = rounded / 60, rest = rounded % 60
-        return rest == 0 ? String(localized: "about \(String(hours)) h", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "about \(String(hours)) h \(String(rest)) min", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        return rest == 0 ? String(
+            localized: "about \(String(hours)) h",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        ) : String(
+            localized: "about \(String(hours)) h \(String(rest)) min",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 }

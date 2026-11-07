@@ -322,13 +322,31 @@ final class PanelHeaderView: NSView, NSViewToolTipOwner {
     /// What VoiceOver hears: "Detail has 2 edited settings: Sharpening, Noise Reduction".
     static func editedHelp(_ title: String, isEdited: Bool, items: [String]) -> String? {
         guard isEdited else { return nil }
-        guard !items.isEmpty else { return String(localized: "\(DesignLocalization.text(title)) has edits", table: "Design", bundle: DesignLocalization.bundle) }
-        return String(localized: "\(DesignLocalization.text(title)) has \(String(items.count)) edited settings: \(items.map(DesignLocalization.text).joined(separator: ", "))", table: "Design", bundle: DesignLocalization.bundle)
+        guard !items.isEmpty else { return String(
+            localized: "\(DesignLocalization.text(title)) has edits",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        ) }
+        if items.count == 1 {
+            return String(
+                localized: "\(DesignLocalization.text(title)) has 1 edited setting: \(items.map(DesignLocalization.text).joined(separator: ", "))",
+                table: "Design", bundle: DesignLocalization.bundle,
+            )
+        }
+        return String(
+            localized: "\(DesignLocalization.text(title)) has \(String(items.count)) edited settings: \(items.map(DesignLocalization.text).joined(separator: ", "))",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        )
     }
 
     /// The chip's text: "Edited · 2", with thin spaces around the dot.
     var editedChipTitle: String {
-        editedItems.isEmpty ? String(localized: "Edited", table: "Design", bundle: DesignLocalization.bundle) : String(localized: "Edited · \(String(editedItems.count))", table: "Design", bundle: DesignLocalization.bundle)
+        editedItems.isEmpty ? String(localized: "Edited", table: "Design", bundle: DesignLocalization.bundle) : String(
+            localized: "Edited · \(String(editedItems.count))",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        )
     }
 
     /// The chip's place: its right edge where the dot's was, so the chips of a column line up
@@ -566,7 +584,15 @@ final class PanelEyeView: NSView {
     }
 
     static func toolTip(_ title: String, on: Bool) -> String {
-        on ? String(localized: "Turn \(DesignLocalization.text(title)) off", table: "Design", bundle: DesignLocalization.bundle) : String(localized: "Turn \(DesignLocalization.text(title)) on", table: "Design", bundle: DesignLocalization.bundle)
+        on ? String(
+            localized: "Turn \(DesignLocalization.text(title)) off",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        ) : String(
+            localized: "Turn \(DesignLocalization.text(title)) on",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        )
     }
 
     override var isFlipped: Bool {

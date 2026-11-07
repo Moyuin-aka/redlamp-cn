@@ -219,7 +219,7 @@ public final class ThumbnailLoader {
         waiting[key] = [id: completion]
         lanes[key] = lane
         let (packs, decode) = (packs, decode)
-        scheduler.submit(lane, key: job(key)) {
+        scheduler.submit(lane, key: job(key)) { [self] in
             let loaded = Self.load(
                 item, store: store, edit: key.edit, longEdge: key.longEdge, packs: packs, decode: decode,
             )
@@ -240,7 +240,7 @@ public final class ThumbnailLoader {
                 let id = request(item, lane: lane) { continuation.resume(returning: $0) }
                 ticket.id.withLock { $0 = id }
             }
-        } onCancel: {
+        } onCancel: { [self] in
             Task { @MainActor [weak self] in
                 if let id = ticket.id.withLock({ $0 }) {
                     self?.cancel(id)
@@ -442,8 +442,8 @@ public final class ThumbnailLoader {
             warming += 1
             scheduler.submit(
                 .background, key: keyPrefix + "warm:\(generation):\(warmHead)",
-                onCancel: { Task { @MainActor [weak self] in self?.warmed(generation) } },
-                {
+                onCancel: { [self] in Task { @MainActor [weak self] in self?.warmed(generation) } },
+                { [self] in
                     for item in batch where !packs.contains(item.url, size: item.size, modified: item.modified) {
                         _ = Self.load(item, packs: packs, decode: decode, keep: false)
                     }

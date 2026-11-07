@@ -309,8 +309,10 @@ extension NamingTemplateTests {
     @Test func `date format error metadata preserves its source character and range`() throws {
         let error = try #require(Self.error("{date:yyyyQQ}"))
         #expect(error.range == 10 ..< 12)
-        #expect(error.message == "Q isn't part of a date: use yyyy, MM, dd, HH, mm, ss or SSS, and put text in 'quotes'")
-        #expect(error.presentation?.key == "%@ isn't part of a date: use yyyy, MM, dd, HH, mm, ss or SSS, and put text in 'quotes'")
+        #expect(error
+            .message == "Q isn't part of a date: use yyyy, MM, dd, HH, mm, ss or SSS, and put text in 'quotes'")
+        #expect(error.presentation?
+            .key == "%@ isn't part of a date: use yyyy, MM, dd, HH, mm, ss or SSS, and put text in 'quotes'")
         #expect(error.presentation?.arguments == ["Q"])
     }
 

@@ -1111,7 +1111,7 @@ public final class EditorModel {
         download = OriginalDownload(url: url, state: .downloading(nil))
         openTask = Task {
             do {
-                try await originals.local(url, priority: .open) { progress in
+                try await originals.local(url, priority: .open) { [self] progress in
                     Task { @MainActor [weak self] in
                         guard self?.download?.url == url, self?.download?.isDownloading == true else { return }
                         self?.download?.state = .downloading(progress)

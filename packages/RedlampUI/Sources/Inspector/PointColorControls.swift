@@ -63,8 +63,16 @@ struct PointColorSwatches: View {
             .buttonStyle(.plain)
             .accessibilityIdentifier("pointColor.eyedropper")
             .help(full
-                ? String(localized: "Point Color Selector: click the photo to pick the selected swatch's colour again", table: "Develop", bundle: RedlampLocalization.bundle)
-                : String(localized: "Point Color Selector: click a colour on the photo to add a swatch", table: "Develop", bundle: RedlampLocalization.bundle))
+                ? String(
+                    localized: "Point Color Selector: click the photo to pick the selected swatch's colour again",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Point Color Selector: click a colour on the photo to add a swatch",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
 
             if ownColor {
                 Button {
@@ -78,7 +86,11 @@ struct PointColorSwatches: View {
                 .buttonStyle(.plain)
                 .disabled(full)
                 .accessibilityIdentifier("pointColor.maskColor")
-                .help(String(localized: "Add a swatch of the mask's own colour: the median of the colours under it, for each photo", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(String(
+                    localized: "Add a swatch of the mask's own colour: the median of the colours under it, for each photo",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
 
             ForEach(swatches) { swatch in
@@ -96,7 +108,11 @@ struct PointColorSwatches: View {
                         .frame(width: 22, height: 22)
                 }
                 .buttonStyle(.plain)
-                .help(String(localized: "A Point Color swatch: click to edit it", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(String(
+                    localized: "A Point Color swatch: click to edit it",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
 
             Spacer(minLength: 0)
@@ -147,11 +163,18 @@ struct PointColorVisualizeToggle: View {
 
     var body: some View {
         @Bindable var model = model
-        Toggle(String(localized: "Visualize Range", table: "Develop", bundle: RedlampLocalization.bundle), isOn: $model.visualizePointColorRange)
-            .toggleStyle(.checkbox)
-            .font(Theme.labelFont)
-            .disabled(model.selectedPointColorSwatch == nil)
-            .help(String(localized: "Show what the selected swatch selects in colour, and the rest of the photo in grey", table: "Develop", bundle: RedlampLocalization.bundle))
+        Toggle(
+            String(localized: "Visualize Range", table: "Develop", bundle: RedlampLocalization.bundle),
+            isOn: $model.visualizePointColorRange,
+        )
+        .toggleStyle(.checkbox)
+        .font(Theme.labelFont)
+        .disabled(model.selectedPointColorSwatch == nil)
+        .help(String(
+            localized: "Show what the selected swatch selects in colour, and the rest of the photo in grey",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ))
     }
 }
 

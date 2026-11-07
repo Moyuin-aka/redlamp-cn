@@ -12,10 +12,18 @@ struct LightroomImportProgressView: View {
         if let run = screen.run {
             HStack(alignment: .top, spacing: 10) {
                 progress
-                LightroomSection(String(localized: "Photos a second", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
+                LightroomSection(String(
+                    localized: "Photos a second",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )) {
                     ThroughputChart(bins: run.throughput)
                         .accessibilityElement(children: .ignore)
-                        .accessibilityLabel(String(localized: "Photos a second", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                        .accessibilityLabel(String(
+                            localized: "Photos a second",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                         .accessibilityValue(screen.throughputAccessibilityValue)
                     Text(screen.throughputCaption)
                         .font(Typography.caption.font)
@@ -28,11 +36,24 @@ struct LightroomImportProgressView: View {
             }
             .fixedSize(horizontal: false, vertical: true)
             if let lines = screen.doneNowNext {
-                LightroomSection(String(localized: "Done · now · next", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
+                LightroomSection(String(
+                    localized: "Done · now · next",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )) {
                     HStack(alignment: .top, spacing: 10) {
-                        column(String(localized: "Done", table: "LibraryUI", bundle: RedlampLocalization.bundle), lines.done)
-                        column(String(localized: "Now", table: "LibraryUI", bundle: RedlampLocalization.bundle), lines.now)
-                        column(String(localized: "Next", table: "LibraryUI", bundle: RedlampLocalization.bundle), lines.next)
+                        column(
+                            String(localized: "Done", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                            lines.done,
+                        )
+                        column(
+                            String(localized: "Now", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                            lines.now,
+                        )
+                        column(
+                            String(localized: "Next", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                            lines.next,
+                        )
                     }
                 }
                 .fixedSize(horizontal: false, vertical: true)

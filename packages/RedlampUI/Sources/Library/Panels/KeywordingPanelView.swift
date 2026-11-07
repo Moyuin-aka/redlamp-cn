@@ -14,7 +14,11 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
     private let tokens = KeywordTokensView()
     /// Below the tokens, how many keywords they leave out.
     private let more = PanelControls.note("")
-    private let entry = PanelControls.field(placeholder: String(localized: "Add Keywords", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+    private let entry = PanelControls.field(placeholder: String(
+        localized: "Add Keywords",
+        table: "LibraryUI",
+        bundle: RedlampLocalization.bundle,
+    ))
     private let completions = KeywordCompletionList()
     private let sets = NSPopUpButton()
     private let setButtons: [ActionButton]
@@ -51,7 +55,11 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
         tokens.onHeightChange = { [weak self] delta in self?.rowsChanged(by: delta) }
         entry.delegate = self
         entry.setAccessibilityIdentifier("keywording.entry")
-        entry.toolTip = String(localized: "Keywords separated by commas; a keyword inside another as Places > Portugal", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        entry.toolTip = String(
+            localized: "Keywords separated by commas; a keyword inside another as Places > Portugal",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         completions.isHidden = true
         completions.onChoose = { [weak self] place in
             guard let self, matches.indices.contains(place) else { return }
@@ -82,7 +90,10 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
         sets.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         painter.setContentCompressionResistancePriority(.required, for: .horizontal)
         painter.setContentHuggingPriority(.required, for: .horizontal)
-        addFullWidth(PanelControls.form([(String(localized: "Keyword Set", table: "LibraryUI", bundle: RedlampLocalization.bundle), PanelControls.row([sets, painter]))]))
+        addFullWidth(PanelControls.form([(
+            String(localized: "Keyword Set", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            PanelControls.row([sets, painter]),
+        )]))
         addFullWidth(grid)
         stack.setCustomSpacing(4, after: progress)
         stack.setCustomSpacing(4, after: tokens)
@@ -135,7 +146,11 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
         guard rows != shown.rows else { return }
         shown.rows = rows
         tokens.show(ordered, of: selection.ids.count)
-        more.stringValue = String(localized: "and \(String(all.count - ordered.count)) more, in the Keyword List", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        more.stringValue = String(
+            localized: "and \(String(all.count - ordered.count)) more, in the Keyword List",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         let hidesMore = all.count <= ordered.count
         if more.isHidden != hidesMore {
             more.isHidden = hidesMore
@@ -148,25 +163,34 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
 
     static func summary(of selection: PanelSelection) -> String {
         if !selection.isAvailable {
-            return selection.count == 0 ? String(localized: "No photo selected", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Keywords need the folder in the library", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return selection.count == 0 ? String(
+                localized: "No photo selected",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "Keywords need the folder in the library",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let count = selection.ids.count
         switch count {
         case 0: return String(localized: "No photo selected", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case 1: return selection.count > 1 ? String(localized: "On 1 of \(String(selection.count)) selected photos", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "On the active photo", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        default: return String(localized: "On \(count.formatted()) selected photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case 1: return selection.count > 1 ? String(
+                localized: "On 1 of \(String(selection.count)) selected photos",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "On the active photo", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        default: return String(
+                localized: "On \(count.formatted()) selected photos",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
     private func showSets(_ all: [KeywordSet], active: KeywordSet?, selection: PanelSelection) {
-        let names = all.map(\.name)
-        if names != sets.itemTitles {
-            sets.removeAllItems()
-            sets.addItems(withTitles: names)
-        }
-        if let active, sets.titleOfSelectedItem != active.name {
-            sets.selectItem(withTitle: active.name)
-        }
+        Self.showSets(all, active: active, in: sets)
         for (place, button) in setButtons.enumerated() {
             let keyword = active?.keyword(forShortcut: place + 1)
             let enabled = keyword != nil && !selection.ids.isEmpty
@@ -177,6 +201,41 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
             button.toolTip = keyword.map { "⌥\(place + 1): \($0.displayName)" }
             button.isEnabled = enabled
             button.state = keyword.flatMap(selection.hasEverywhere) == true ? .on : .off
+        }
+    }
+
+    static func showSets(
+        _ all: [KeywordSet], active: KeywordSet?, in popup: NSPopUpButton,
+        bundle: Bundle = RedlampLocalization.bundle,
+    ) {
+        let titles = all.map { displayName($0, bundle: bundle) }
+        let names = all.map(\.name)
+        if titles != popup.itemTitles || names != popup.itemArray.compactMap({ $0.representedObject as? String }) {
+            popup.removeAllItems()
+            for (set, title) in zip(all, titles) {
+                let item = NSMenuItem(title: title, action: nil, keyEquivalent: "")
+                item.representedObject = set.name
+                popup.menu?.addItem(item)
+            }
+        }
+        if let active, let item = popup.itemArray.first(where: { $0.representedObject as? String == active.name }) {
+            popup.select(item)
+        }
+    }
+
+    static func displayName(_ set: KeywordSet, bundle: Bundle = RedlampLocalization.bundle) -> String {
+        if set.id == KeywordSet.recentName {
+            return String(localized: "Recent Keywords", table: "LibraryUI", bundle: bundle)
+        }
+        guard KeywordSet.builtIn.contains(set) else { return set.name }
+        switch set.id {
+        case "Outdoor Photography":
+            return String(localized: "Outdoor Photography", table: "LibraryUI", bundle: bundle)
+        case "Portrait Photography":
+            return String(localized: "Portrait Photography", table: "LibraryUI", bundle: bundle)
+        case "Wedding Photography":
+            return String(localized: "Wedding Photography", table: "LibraryUI", bundle: bundle)
+        default: return set.name
         }
     }
 
@@ -204,12 +263,16 @@ final class KeywordingPanelView: PanelStackView, NSTextFieldDelegate {
         if let shown {
             progress.maxValue = Double(max(shown.total, 1))
             progress.doubleValue = Double(shown.done)
-            progress.toolTip = String(localized: "\(shown.title): \(shown.done) of \(shown.total)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            progress.toolTip = String(
+                localized: "\(shown.title): \(shown.done) of \(shown.total)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
     @objc private func chooseSet() {
-        guard let name = sets.titleOfSelectedItem else { return }
+        guard let name = sets.selectedItem?.representedObject as? String else { return }
         panels.chooseKeywordSet(name)
     }
 

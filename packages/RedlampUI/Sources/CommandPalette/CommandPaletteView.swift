@@ -188,10 +188,22 @@ private struct PaletteList: View {
             return String(localized: "Search \(page.title)…", table: "Palette", bundle: RedlampLocalization.bundle)
         }
         if palette.scope == .sliders {
-            return String(localized: "Find a slider (for example “haze”)", table: "Palette", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Find a slider (for example “haze”)",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        return palette.editor.library.service == nil ? String(localized: "Search commands, sliders and looks…", table: "Palette", bundle: RedlampLocalization.bundle)
-            : String(localized: "Search commands, sliders, looks and the library…", table: "Palette", bundle: RedlampLocalization.bundle)
+        return palette.editor.library.service == nil ? String(
+            localized: "Search commands, sliders and looks…",
+            table: "Palette",
+            bundle: RedlampLocalization.bundle,
+        )
+            : String(
+                localized: "Search commands, sliders, looks and the library…",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 }
 
@@ -262,9 +274,17 @@ extension CommandPaletteModel {
     var nothingFound: String {
         switch (text.isEmpty, editor.library.libraryWaiting) {
         case let (true, waiting?): "\(waiting)…"
-        case let (false, waiting?): String(localized: "No matches for “\(text)” yet. \(waiting)…", table: "Palette", bundle: RedlampLocalization.bundle)
+        case let (false, waiting?): String(
+                localized: "No matches for “\(text)” yet. \(waiting)…",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
         case (true, nil): String(localized: "Nothing here yet.", table: "Palette", bundle: RedlampLocalization.bundle)
-        case (false, nil): library.isSearching ? String(localized: "Searching the library…", table: "Palette", bundle: RedlampLocalization.bundle) : String(localized: "No matches for “\(text)”.", table: "Palette", bundle: RedlampLocalization.bundle)
+        case (false, nil): library.isSearching ? String(
+                localized: "Searching the library…",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "No matches for “\(text)”.", table: "Palette", bundle: RedlampLocalization.bundle)
         }
     }
 }

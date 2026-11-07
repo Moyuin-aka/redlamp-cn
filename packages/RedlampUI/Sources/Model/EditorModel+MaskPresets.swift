@@ -109,7 +109,8 @@ public extension EditorModel {
         }
         guard !components.isEmpty else { return nil }
         var mask = MaskLayer(
-            name: preset.localizedName, components: components, amount: preset.amount, adjustments: preset.localAdjustments,
+            name: preset.localizedName, components: components, amount: preset.amount,
+            adjustments: preset.localAdjustments,
         )
         mask.inverted = preset.inverted ?? false
         mask.detail = preset.detail
@@ -139,7 +140,11 @@ public extension EditorModel {
             updateComponent(componentID, in: maskID, shape: .ai(mask), name: "Refine Edges")
         } catch {
             guard currentVisit == visit else { return }
-            maskMessage = String(localized: "The edges couldn't be refined: \(String(describing: error))", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            maskMessage = String(
+                localized: "The edges couldn't be refined: \(String(describing: error))",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 }

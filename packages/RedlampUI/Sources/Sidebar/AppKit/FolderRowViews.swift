@@ -62,25 +62,61 @@ extension SidebarCellView {
     static func folderDecoration(_ row: FolderRow) -> FolderDecoration {
         let dimmed = row.isMissing || row.isEmpty
         let help = if row.isMissing {
-            String(localized: "\(String(describing: row.root.path))\nNot found: it may be on a disk that isn't connected", table: "Develop", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "\(String(describing: row.root.path))\nNot found: it may be on a disk that isn't connected",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         } else if row.isEmpty {
             row.hasSubfolders && !row.includesSubfolders
-                ? String(localized: "\(String(describing: row.url.path))\nNo photos directly in this folder. Turn on Show Photos in Subfolders to see the ones below it.", table: "Develop", bundle: RedlampLocalization.bundle)
-                : row.hasSubfolders ? String(localized: "\(String(describing: row.url.path))\nNo photos in this folder or the folders in it", table: "Develop", bundle: RedlampLocalization.bundle)
-                : String(localized: "\(String(describing: row.url.path))\nNo photos in this folder", table: "Develop", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "\(String(describing: row.url.path))\nNo photos directly in this folder. Turn on Show Photos in Subfolders to see the ones below it.",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : row.hasSubfolders ? String(
+                    localized: "\(String(describing: row.url.path))\nNo photos in this folder or the folders in it",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "\(String(describing: row.url.path))\nNo photos in this folder",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )
         } else if row.hasSubfolders {
             row.includesSubfolders
-                ? String(localized: "\(String(describing: row.url.path))\nCounts the photos in this folder and the folders in it", table: "Develop", bundle: RedlampLocalization.bundle)
-                : String(localized: "\(String(describing: row.url.path))\nCounts the photos directly in this folder", table: "Develop", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "\(String(describing: row.url.path))\nCounts the photos in this folder and the folders in it",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "\(String(describing: row.url.path))\nCounts the photos directly in this folder",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )
         } else {
             row.url.path
         }
-        let description = row.isMissing ? String(localized: "\(row.name), missing", table: "Develop", bundle: RedlampLocalization.bundle) : row.isEmpty ? String(localized: "\(row.name), no photos", table: "Develop", bundle: RedlampLocalization.bundle) : row.name + (row.count.map { ", " + Self.photos($0) } ?? "")
+        let description = row.isMissing ? String(
+            localized: "\(row.name), missing",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) : row.isEmpty ? String(
+            localized: "\(row.name), no photos",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) : row.name + (row.count.map { ", " + Self.photos($0) } ?? "")
         return FolderDecoration(
             name: row.name,
             nameTone: dimmed ? .dimmed : row.isOpen ? .emphasized : .primary,
             help: help,
-            accessibilityLabel: row.isOpen ? String(localized: "\(description), open", table: "Develop", bundle: RedlampLocalization.bundle) : description,
+            accessibilityLabel: row.isOpen ? String(
+                localized: "\(description), open",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : description,
             symbol: row.isMissing ? "folder.badge.questionmark" : row.isOpen ? "folder.fill" : "folder",
             iconTone: dimmed ? .dimmed : .primary,
             count: row.isMissing ? nil : row.count?.formatted(), isMissing: row.isMissing,
@@ -89,7 +125,11 @@ extension SidebarCellView {
 
     /// "1 photo", "1,204 photos".
     static func photos(_ count: Int) -> String {
-        count == 1 ? String(localized: "1 photo", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "\(String(count.formatted())) photos", table: "Develop", bundle: RedlampLocalization.bundle)
+        count == 1 ? String(localized: "1 photo", table: "Develop", bundle: RedlampLocalization.bundle) : String(
+            localized: "\(String(count.formatted())) photos",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     /// Show in Finder, Show Summary… (beside `anchor`, its row), Show Photos in Subfolders, and for a root, Move Edits
@@ -107,7 +147,11 @@ extension SidebarCellView {
 
     /// Show in Finder, Show Summary… with the library open, and Show Photos in Subfolders.
     private static func addFolderItems(_ row: FolderRow, model: EditorModel, anchor: NSView, to menu: NSMenu) {
-        menu.addItem(NSMenuItem(title: String(localized: "Show in Finder", table: "Develop", bundle: RedlampLocalization.bundle)) {
+        menu.addItem(NSMenuItem(title: String(
+            localized: "Show in Finder",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )) {
             NSWorkspace.shared.activateFileViewerSelecting([row.url])
         })
         if let service = model.library.service, service.isReady {
@@ -134,13 +178,21 @@ extension SidebarCellView {
     private static func addRootItems(_ row: FolderRow, model: EditorModel, to menu: NSMenu) {
         menu.addItem(.separator())
         if row.isMissing {
-            menu.addItem(NSMenuItem(title: String(localized: "Locate…", table: "Develop", bundle: RedlampLocalization.bundle)) { FolderActions.locate(row.root, model: model) })
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Locate…",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { FolderActions.locate(row.root, model: model) })
         } else if model.library.service?.isReady == true {
             menu.addItem(NSMenuItem(title: ShortcutAction.moveEditsAndMetadata.title) {
                 FolderActions.moveEdits(row.root, model: model)
             })
         }
-        menu.addItem(NSMenuItem(title: String(localized: "Remove from Folders", table: "Develop", bundle: RedlampLocalization.bundle)) { FolderActions.remove(row.root, model: model) })
+        menu.addItem(NSMenuItem(title: String(
+            localized: "Remove from Folders",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )) { FolderActions.remove(row.root, model: model) })
     }
 }
 
@@ -154,7 +206,11 @@ enum FolderActions {
         panel.canChooseFiles = false
         panel.allowsMultipleSelection = true
         panel.prompt = String(localized: "Add", table: "Develop", bundle: RedlampLocalization.bundle)
-        panel.message = String(localized: "Choose folders of photos to add to Folders. Nothing in them is moved or changed.", table: "Develop", bundle: RedlampLocalization.bundle)
+        panel.message = String(
+            localized: "Choose folders of photos to add to Folders. Nothing in them is moved or changed.",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
         if panel.runModal() == .OK {
             model.open(panel.urls)
         }
@@ -179,7 +235,11 @@ enum FolderActions {
         panel.canChooseDirectories = true
         panel.canChooseFiles = false
         panel.prompt = String(localized: "Locate", table: "Develop", bundle: RedlampLocalization.bundle)
-        panel.message = String(localized: "Where is “\(String(describing: root.name))” now? It was at \(String(describing: root.path)).", table: "Develop", bundle: RedlampLocalization.bundle)
+        panel.message = String(
+            localized: "Where is “\(String(describing: root.name))” now? It was at \(String(describing: root.path)).",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
         if panel.runModal() == .OK, let url = panel.url {
             model.library.locate(root, at: url)
         }

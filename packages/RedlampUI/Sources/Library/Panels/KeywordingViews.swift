@@ -111,7 +111,11 @@ final class KeywordToken: NSView {
         partial.textColor = Palette.secondaryLabel.nsColor
         remove.image = PixelSymbol.image(
             "xmark", pointSize: 8, weight: .bold, size: CGSize(width: Self.removeSide, height: Self.removeSide),
-            accessibilityDescription: String(localized: "Remove", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            accessibilityDescription: String(
+                localized: "Remove",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
         )
         remove.isBordered = false
         remove.imagePosition = .imageOnly
@@ -136,7 +140,11 @@ final class KeywordToken: NSView {
     func show(_ path: KeywordPath, on count: Int, of selected: Int) {
         isHidden = false
         let isPartial = count < selected
-        let counted = String(localized: "\(String(count)) of \(String(selected))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        let counted = String(
+            localized: "\(String(count)) of \(String(selected))",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         guard path != self.path || isPartial != self.isPartial || isPartial && counted != partial.stringValue
         else { return }
         self.path = path
@@ -144,9 +152,17 @@ final class KeywordToken: NSView {
         name.stringValue = path.displayName
         partial.stringValue = counted
         partial.isHidden = !isPartial
-        toolTip = isPartial ? String(localized: "On \(String(count)) of \(String(selected)) photos", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "On every photo selected", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        toolTip = isPartial ? String(
+            localized: "On \(String(count)) of \(String(selected)) photos",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) : String(localized: "On every photo selected", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         name.setAccessibilityIdentifier("keywording.keyword.\(path.text)")
-        let description = String(localized: "Remove “\(path.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        let description = String(
+            localized: "Remove “\(path.displayName)”",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         remove.toolTip = description
         remove.setAccessibilityLabel(description)
         remove.setAccessibilityIdentifier("keywording.remove.\(path.text)")
@@ -351,7 +367,11 @@ final class KeywordCompletionRow: NSButton {
         let line = NSMutableAttributedString(string: match.synonym ?? match.path.name, attributes: [
             .font: PanelControls.font, .foregroundColor: primary,
         ])
-        let detail = match.synonym.map { _ in String(localized: "synonym of \(match.path.name)", table: "LibraryUI", bundle: RedlampLocalization.bundle) } ?? match.path.parent?.displayName
+        let detail = match.synonym.map { _ in String(
+            localized: "synonym of \(match.path.name)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) } ?? match.path.parent?.displayName
         if let detail {
             line.append(NSAttributedString(string: "  " + detail, attributes: [
                 .font: PanelControls.noteFont, .foregroundColor: secondary,

@@ -190,7 +190,6 @@ public struct BenchCheck: Codable, Sendable, Hashable {
         hasher.combine(summary)
         hasher.combine(tracker)
     }
-
 }
 
 /// The conditions the evidence checklist asks each camera mode to be tested in (DEC-28).

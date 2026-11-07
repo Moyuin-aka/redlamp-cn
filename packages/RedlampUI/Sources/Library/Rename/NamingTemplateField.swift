@@ -113,14 +113,26 @@ final class NamingTemplateField: NSObject, NSTextFieldDelegate {
             if index == builtIn.count, index > 0 {
                 menu.addItem(.separator())
             }
-            menu.addItem(Self.item(preset.saved == nil ? RedlampLocalization.libraryTitle(preset.title) : preset.title, tag: index))
+            menu.addItem(Self.item(
+                preset.saved == nil ? RedlampLocalization.libraryTitle(preset.title) : preset.title,
+                tag: index,
+            ))
         }
         menu.addItem(.separator())
-        menu.addItem(Self.item(String(localized: "Custom", table: "LibraryUI", bundle: RedlampLocalization.bundle), tag: Self.custom))
+        menu.addItem(Self.item(
+            String(localized: "Custom", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            tag: Self.custom,
+        ))
         if store != nil {
             menu.addItem(.separator())
-            menu.addItem(Self.item(String(localized: "Save as Preset…", table: "LibraryUI", bundle: RedlampLocalization.bundle), tag: Self.saveItem))
-            menu.addItem(Self.item(String(localized: "Delete Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle), tag: Self.deleteItem))
+            menu.addItem(Self.item(
+                String(localized: "Save as Preset…", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                tag: Self.saveItem,
+            ))
+            menu.addItem(Self.item(
+                String(localized: "Delete Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                tag: Self.deleteItem,
+            ))
         }
         presets.menu = menu
         presets.autoenablesItems = false
@@ -178,10 +190,22 @@ final class NamingTemplateField: NSObject, NSTextFieldDelegate {
             return askName(named)
         }
         let alert = NSAlert()
-        alert.messageText = String(localized: "Save the Template as a Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        alert.informativeText = String(localized: "The preset keeps the template and its options.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        alert.messageText = String(
+            localized: "Save the Template as a Preset",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        alert.informativeText = String(
+            localized: "The preset keeps the template and its options.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         let name = NSTextField(frame: NSRect(x: 0, y: 0, width: 240, height: 24))
-        name.placeholderString = String(localized: "Preset Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        name.placeholderString = String(
+            localized: "Preset Name",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         alert.accessoryView = name
         alert.addButton(withTitle: String(localized: "Save", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         alert.addButton(withTitle: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle))
@@ -207,20 +231,31 @@ final class NamingTemplateField: NSObject, NSTextFieldDelegate {
     /// Each token in its group, then the modifiers: the item puts the token's example in, which shows its values.
     private func tokenMenu() -> NSMenu {
         let menu = NSMenu()
-        menu.addItem(NSMenuItem(title: String(localized: "Insert Token", table: "LibraryUI", bundle: RedlampLocalization.bundle), action: nil, keyEquivalent: ""))
+        menu.addItem(NSMenuItem(
+            title: String(localized: "Insert Token", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            action: nil,
+            keyEquivalent: "",
+        ))
         for category in NamingField.Category.allCases {
             let submenu = NSMenu(title: Self.title(of: category))
             for field in NamingField.allCases where field.category == category {
                 submenu.addItem(insertItem(Self.title(of: field), field.example))
                 if field == .text {
-                    submenu.addItem(insertItem(String(localized: "Shoot Name", table: "LibraryUI", bundle: RedlampLocalization.bundle), "{text:shoot}"))
+                    submenu.addItem(insertItem(
+                        String(localized: "Shoot Name", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                        "{text:shoot}",
+                    ))
                 }
             }
             let item = NSMenuItem(title: submenu.title, action: nil, keyEquivalent: "")
             item.submenu = submenu
             menu.addItem(item)
         }
-        let modifiers = NSMenu(title: String(localized: "Modifiers", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        let modifiers = NSMenu(title: String(
+            localized: "Modifiers",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         for (title, text) in Self.modifiers {
             modifiers.addItem(insertItem(RedlampLocalization.libraryTitle(title), text))
         }
@@ -360,7 +395,11 @@ final class NamingTemplateField: NSObject, NSTextFieldDelegate {
         switch field {
         case .name: String(localized: "File Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .original: String(localized: "Original File Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case .number: String(localized: "Original Number Suffix", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .number: String(
+                localized: "Original Number Suffix",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case .ext: String(localized: "Extension", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .folder: String(localized: "Folder Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .version: String(localized: "Version Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)

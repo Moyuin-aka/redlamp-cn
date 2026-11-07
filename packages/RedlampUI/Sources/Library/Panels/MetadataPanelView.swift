@@ -37,7 +37,10 @@ final class MetadataPanelView: PanelStackView, NSTextFieldDelegate {
     init(model: EditorModel, panels: LibraryPanels) {
         self.model = model
         self.panels = panels
-        editTime = PanelControls.button(String(localized: "Edit…", table: "LibraryUI", bundle: RedlampLocalization.bundle), identifier: "metadata.editCaptureTime") {
+        editTime = PanelControls.button(
+            String(localized: "Edit…", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            identifier: "metadata.editCaptureTime",
+        ) {
             _ = model.perform(.editCaptureTime)
         }
         super.init(spacing: 10)
@@ -47,7 +50,10 @@ final class MetadataPanelView: PanelStackView, NSTextFieldDelegate {
         presets.setAccessibilityIdentifier("metadata.presets")
         copyName.delegate = self
         copyName.setAccessibilityIdentifier("metadata.copyName")
-        var rows: [(label: String?, control: NSView)] = [(String(localized: "Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle), presets), (String(localized: "Copy Name", table: "LibraryUI", bundle: RedlampLocalization.bundle), copyName)]
+        var rows: [(label: String?, control: NSView)] = [
+            (String(localized: "Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle), presets),
+            (String(localized: "Copy Name", table: "LibraryUI", bundle: RedlampLocalization.bundle), copyName),
+        ]
         var starts = [1]
         for group in Self.groups {
             starts.append(rows.count)
@@ -62,7 +68,10 @@ final class MetadataPanelView: PanelStackView, NSTextFieldDelegate {
         starts.append(rows.count)
         captured.font = PanelControls.font
         captured.lineBreakMode = .byTruncatingTail
-        rows.append((String(localized: "Capture Time", table: "LibraryUI", bundle: RedlampLocalization.bundle), captured))
+        rows.append((
+            String(localized: "Capture Time", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            captured,
+        ))
         rows.append((nil, editTime))
         let form = PanelControls.form(rows)
         for start in starts {
@@ -161,7 +170,11 @@ final class MetadataPanelView: PanelStackView, NSTextFieldDelegate {
         }
         Self.set(captured, to: Self.describe(selection.fields))
         let whole = selection.fields.captured.map { range in
-            range.lowerBound == range.upperBound ? CaptureTimeChange.describe(time: range.lowerBound) : String(localized: "\(CaptureTimeChange.describe(time: range.lowerBound)) to \(CaptureTimeChange.describe(time: range.upperBound))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            range.lowerBound == range.upperBound ? CaptureTimeChange.describe(time: range.lowerBound) : String(
+                localized: "\(CaptureTimeChange.describe(time: range.lowerBound)) to \(CaptureTimeChange.describe(time: range.upperBound))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if captured.toolTip != whole {
             captured.toolTip = whole
@@ -178,7 +191,11 @@ final class MetadataPanelView: PanelStackView, NSTextFieldDelegate {
     /// `2007-06-01 15:30:00`, or the first and last when they differ, the last's day left out when it's the first's,
     /// or None.
     static func describe(_ fields: SelectionFields) -> String {
-        guard let range = fields.captured else { return fields.photos == 0 ? "—" : String(localized: "None", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+        guard let range = fields.captured else { return fields.photos == 0 ? "—" : String(
+            localized: "None",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) }
         let first = CaptureTimeChange.describe(time: range.lowerBound)
         guard range.lowerBound != range.upperBound else { return first }
         let last = CaptureTimeChange.describe(time: range.upperBound)
@@ -188,18 +205,34 @@ final class MetadataPanelView: PanelStackView, NSTextFieldDelegate {
 
     private func showPresets(_ all: [MetadataPreset]) {
         presets.removeAllItems()
-        presets.addItem(withTitle: String(localized: "Apply a Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        presets.addItem(withTitle: String(
+            localized: "Apply a Preset",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         for preset in all {
             let item = ClosureMenuItem(title: preset.name) { [weak panels] in _ = panels?.apply(preset) }
             presets.menu?.addItem(item)
         }
         presets.menu?.addItem(.separator())
-        presets.menu?.addItem(ClosureMenuItem(title: String(localized: "New Preset from These Fields…", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { [weak self] in
+        presets.menu?.addItem(ClosureMenuItem(title: String(
+            localized: "New Preset from These Fields…",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )) { [weak self] in
             self?.editPresets(starting: self?.presetFromFields())
         })
         presets.menu?
-            .addItem(ClosureMenuItem(title: String(localized: "Edit Presets…", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { [weak self] in self?.editPresets(starting: nil) })
-        presets.menu?.addItem(ClosureMenuItem(title: String(localized: "Edit Code Replacements…", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { [weak self] in
+            .addItem(ClosureMenuItem(title: String(
+                localized: "Edit Presets…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )) { [weak self] in self?.editPresets(starting: nil) })
+        presets.menu?.addItem(ClosureMenuItem(title: String(
+            localized: "Edit Code Replacements…",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )) { [weak self] in
             guard let self else { return }
             PanelSheets.editCodeReplacements(model: model)
         })
@@ -207,7 +240,10 @@ final class MetadataPanelView: PanelStackView, NSTextFieldDelegate {
 
     /// A preset ticking the fields the photos share, replacing.
     private func presetFromFields() -> MetadataPreset {
-        var preset = MetadataPreset(name: String(localized: "Untitled Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle), fields: [:])
+        var preset = MetadataPreset(
+            name: String(localized: "Untitled Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            fields: [:],
+        )
         for field in MetadataPreset.Field.allCases {
             if let text = panels.selection.fields[field].text {
                 preset.fields[field] = MetadataPreset.Entry(text)
@@ -251,19 +287,36 @@ enum PanelSheets {
     /// written in the library's definitions as they're typed, or taken from a file of them.
     static func editCodeReplacements(model: EditorModel) {
         let panels = model.libraryPanels
-        let sheet = PanelSheet(title: String(localized: "Code Replacements", table: "LibraryUI", bundle: RedlampLocalization.bundle), model: model)
+        let sheet = PanelSheet(
+            title: String(localized: "Code Replacements", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            model: model,
+        )
         let editor = CodeReplacementsEditor(text: panels.codeReplacementsText)
-        let importFile = PanelControls.button(String(localized: "Import File…", table: "LibraryUI", bundle: RedlampLocalization.bundle), identifier: "codes.import") { [weak sheet] in
+        let importFile = PanelControls.button(
+            String(localized: "Import File…", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            identifier: "codes.import",
+        ) { [weak sheet] in
             guard let window = sheet?.window else { return }
             editor.importFile(over: window)
         }
-        sheet.add(nil, NSTextField(labelWithString: String(localized: "A line for each code: the code, a tab, then its text.", table: "LibraryUI", bundle: RedlampLocalization.bundle)))
+        sheet.add(
+            nil,
+            NSTextField(labelWithString: String(
+                localized: "A line for each code: the code, a tab, then its text.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )),
+        )
         sheet.add(nil, editor.scroll)
         sheet.add(nil, editor.summary)
         sheet.add(String(localized: "Try:", table: "LibraryUI", bundle: RedlampLocalization.bundle), editor.trial)
         sheet.add(nil, editor.expansion)
         sheet.leadingButtons = [importFile]
-        sheet.begin(button: String(localized: "Save", table: "LibraryUI", bundle: RedlampLocalization.bundle), first: editor.text, lines: true) {
+        sheet.begin(
+            button: String(localized: "Save", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            first: editor.text,
+            lines: true,
+        ) {
             let text = editor.text.string
             Task { _ = await panels.saveCodeReplacements(text) }
             return true
@@ -277,18 +330,37 @@ enum PanelSheets {
     static func editCaptureTime(model: EditorModel) -> Bool {
         let panels = model.libraryPanels
         guard !panels.selection.ids.isEmpty else { return false }
-        let sheet = PanelSheet(title: String(localized: "Edit Capture Time", table: "LibraryUI", bundle: RedlampLocalization.bundle), model: model)
-        let shift = NSButton(radioButtonWithTitle: String(localized: "Shift every photo by", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+        let sheet = PanelSheet(
+            title: String(localized: "Edit Capture Time", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            model: model,
+        )
+        let shift = NSButton(
+            radioButtonWithTitle: String(
+                localized: "Shift every photo by",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+            target: nil,
+            action: nil,
+        )
         shift.state = .on
         shift.setAccessibilityIdentifier("captureTime.shift")
         let set = NSButton(
-            radioButtonWithTitle: String(localized: "Set the active photo to, shifting the others alike", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            radioButtonWithTitle: String(
+                localized: "Set the active photo to, shifting the others alike",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
             target: nil,
             action: nil,
         )
         set.setAccessibilityIdentifier("captureTime.set")
         let zone = NSButton(
-            radioButtonWithTitle: String(localized: "Set the camera's time zone of every photo to", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            radioButtonWithTitle: String(
+                localized: "Set the camera's time zone of every photo to",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
             target: nil,
             action: nil,
         )
@@ -306,8 +378,20 @@ enum PanelSheets {
             return field
         }
         let amount = NSStackView(views: [
-            sign, parts[0], NSTextField(labelWithString: String(localized: "h", table: "LibraryUI", bundle: RedlampLocalization.bundle)), parts[1], NSTextField(labelWithString: String(localized: "min", table: "LibraryUI", bundle: RedlampLocalization.bundle)), parts[2],
-            NSTextField(labelWithString: String(localized: "s", table: "LibraryUI", bundle: RedlampLocalization.bundle)),
+            sign, parts[0], NSTextField(labelWithString: String(
+                localized: "h",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )), parts[1], NSTextField(labelWithString: String(
+                localized: "min",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )), parts[2],
+            NSTextField(labelWithString: String(
+                localized: "s",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )),
         ])
         let picker = NSDatePicker()
         picker.datePickerStyle = .textFieldAndStepper
@@ -317,7 +401,15 @@ enum PanelSheets {
         picker.setAccessibilityIdentifier("captureTime.date")
         let zones = NSPopUpButton()
         zones.setAccessibilityIdentifier("captureTime.zones")
-        let filesZone = NSMenuItem(title: String(localized: "As Each Photo's File Records", table: "LibraryUI", bundle: RedlampLocalization.bundle), action: nil, keyEquivalent: "")
+        let filesZone = NSMenuItem(
+            title: String(
+                localized: "As Each Photo's File Records",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+            action: nil,
+            keyEquivalent: "",
+        )
         zones.menu?.addItem(filesZone)
         zones.menu?.addItem(.separator())
         for offset in CaptureZones.inUse {
@@ -343,8 +435,18 @@ enum PanelSheets {
         sheet.add(nil, zone)
         sheet.add(String(localized: "Zone:", table: "LibraryUI", bundle: RedlampLocalization.bundle), zones)
         sheet.add(nil, zoneNote)
-        sheet.add(nil, NSTextField(labelWithString: String(localized: "Times are the camera's clock. Photos' files are never changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)))
-        return sheet.begin(button: String(localized: "Change", table: "LibraryUI", bundle: RedlampLocalization.bundle), first: parts[0]) {
+        sheet.add(
+            nil,
+            NSTextField(labelWithString: String(
+                localized: "Times are the camera's clock. Photos' files are never changed.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )),
+        )
+        return sheet.begin(
+            button: String(localized: "Change", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            first: parts[0],
+        ) {
             _ = radios
             if set.state == .on {
                 return panels.setCaptureTime(picker.dateValue)
@@ -362,12 +464,19 @@ enum PanelSheets {
     /// photo has. Starting from `preset`, or the first the library keeps.
     static func editPresets(model: EditorModel, starting preset: MetadataPreset?) {
         let panels = model.libraryPanels
-        let sheet = PanelSheet(title: String(localized: "Metadata Presets", table: "LibraryUI", bundle: RedlampLocalization.bundle), model: model)
+        let sheet = PanelSheet(
+            title: String(localized: "Metadata Presets", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            model: model,
+        )
         let existing = panels.presets
         let chooser = NSPopUpButton()
         chooser.addItems(withTitles: existing.map(\.name))
         if preset != nil || existing.isEmpty {
-            chooser.addItem(withTitle: preset?.name ?? String(localized: "Untitled Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            chooser.addItem(withTitle: preset?.name ?? String(
+                localized: "Untitled Preset",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         chooser.setAccessibilityIdentifier("presets.chooser")
         let name = NSTextField(string: "")
@@ -402,14 +511,20 @@ enum PanelSheets {
         }
         chooser.target = choose
         chooser.action = #selector(ClosureTarget.run)
-        let delete = PanelControls.button(String(localized: "Delete Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle), identifier: "presets.delete") {
+        let delete = PanelControls.button(
+            String(localized: "Delete Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            identifier: "presets.delete",
+        ) {
             let doomed = editor.editing.name
             Task { _ = await panels.deletePreset(named: doomed) }
             sheet.end()
         }
         delete.isEnabled = existing.contains { $0.name == editor.editing.name }
         sheet.leadingButtons = [delete]
-        sheet.begin(button: String(localized: "Save", table: "LibraryUI", bundle: RedlampLocalization.bundle), first: name) {
+        sheet.begin(
+            button: String(localized: "Save", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            first: name,
+        ) {
             _ = choose
             guard let saved = editor.preset() else { return false }
             let replacing = existing.contains { $0.name == editor.editing.name } ? editor.editing.name : nil
@@ -483,17 +598,33 @@ final class CodeReplacementsEditor: NSObject, NSTextViewDelegate, NSTextFieldDel
     private func update() {
         summary.stringValue = Self.describe(text.string)
         let tried = trial.stringValue
-        expansion.stringValue = tried.isEmpty ? "" : String(localized: "Becomes: \(CodeReplacements(text: text.string).expanded(tried))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        expansion.stringValue = tried.isEmpty ? "" : String(
+            localized: "Becomes: \(CodeReplacements(text: text.string).expanded(tried))",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     /// `12 codes; line 4 isn't one: a code, a tab and its text, each code once.`
     static func describe(_ text: String) -> String {
         let count = CodeReplacements(text: text).codes.count
         let ignored = CodeReplacements.ignoredLines(in: text)
-        let summary = count == 0 ? String(localized: "No codes yet", table: "LibraryUI", bundle: RedlampLocalization.bundle) : count == 1 ? String(localized: "1 code", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "\(count.formatted()) codes", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        let summary = count == 0 ? String(
+            localized: "No codes yet",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) : count == 1 ? String(localized: "1 code", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(
+            localized: "\(count.formatted()) codes",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         guard !ignored.isEmpty else { return summary + "." }
         let lines = ListFormatter.localizedString(byJoining: ignored.map(String.init))
-        return String(localized: "\(summary); lines \(lines) are not valid: a code, a tab and its text, each code once.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "\(summary); lines \(lines) are not valid: a code, a tab and its text, each code once.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     /// Puts a file of code replacements, Photo Mechanic's, in place of the text, which Undo gives back.
@@ -502,9 +633,13 @@ final class CodeReplacementsEditor: NSObject, NSTextViewDelegate, NSTextFieldDel
         panel.canChooseDirectories = false
         panel.allowsMultipleSelection = false
         panel.allowedContentTypes = [.plainText, .tabSeparatedText]
-        panel.message = String(localized: "Choose a file of code replacements: a code, a tab and its text on each line", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = String(
+            localized: "Choose a file of code replacements: a code, a tab and its text on each line",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         panel.beginSheetModal(for: window) { response in
-            MainActor.assumeIsolated {
+            MainActor.assumeIsolated { [self] in
                 guard response == .OK, let url = panel.url else { return }
                 Task { [weak self] in
                     let read = await Task.detached { try? CodeReplacements.text(contentsOf: url) }.value
@@ -553,13 +688,29 @@ enum CaptureZones {
 
     /// `The active photo's camera: UTC+09:00, given in Redlamp; its file records UTC+01:00.`
     static func describe(_ zone: PanelCaptureZone) -> String {
-        guard let shown = zone.shown else { return String(localized: "The active photo's file records no zone.", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+        guard let shown = zone.shown else { return String(
+            localized: "The active photo's file records no zone.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) }
         let shownZone = CaptureTimeChange.describe(zone: shown)
-        guard shown != zone.file else { return String(localized: "The active photo's camera: \(shownZone), as its file records.", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+        guard shown != zone.file else { return String(
+            localized: "The active photo's camera: \(shownZone), as its file records.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) }
         if let file = zone.file {
-            return String(localized: "The active photo's camera: \(shownZone), given in Redlamp; its file records \(CaptureTimeChange.describe(zone: file)).", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "The active photo's camera: \(shownZone), given in Redlamp; its file records \(CaptureTimeChange.describe(zone: file)).",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        return String(localized: "The active photo's camera: \(shownZone), given in Redlamp; its file records none.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "The active photo's camera: \(shownZone), given in Redlamp; its file records none.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 }
 
@@ -576,7 +727,11 @@ final class PresetRow {
         tick.setAccessibilityIdentifier("presets.\(field.rawValue).tick")
         text.setAccessibilityIdentifier("presets.\(field.rawValue)")
         text.widthAnchor.constraint(equalToConstant: 200).isActive = true
-        mode.addItems(withTitles: [String(localized: "Replace", table: "LibraryUI", bundle: RedlampLocalization.bundle), String(localized: "Append", table: "LibraryUI", bundle: RedlampLocalization.bundle), String(localized: "Prefix", table: "LibraryUI", bundle: RedlampLocalization.bundle)])
+        mode.addItems(withTitles: [
+            String(localized: "Replace", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            String(localized: "Append", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            String(localized: "Prefix", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        ])
         mode.setAccessibilityIdentifier("presets.\(field.rawValue).mode")
     }
 }
@@ -696,8 +851,16 @@ public enum KeywordFiles {
             panel = open
         }
         panel.allowedContentTypes = [.plainText]
-        panel.message = saving ? String(localized: "Export the keyword list as Lightroom Classic's keyword-list file", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "Choose a keyword-list file, as Lightroom Classic exports them", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = saving ? String(
+            localized: "Export the keyword list as Lightroom Classic's keyword-list file",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+            : String(
+                localized: "Choose a keyword-list file, as Lightroom Classic exports them",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         model.isModalDialogOpen = true
         panel.beginSheetModal(for: window) { response in
             MainActor.assumeIsolated {

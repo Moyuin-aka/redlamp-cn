@@ -48,8 +48,12 @@ final class ApplePhotosCopyModel {
     private(set) var problem: String? {
         didSet { presentationProblem = nil }
     }
+
     private var presentationProblem: String?
-    var localizedProblem: String? { problem == nil ? nil : (presentationProblem ?? problem) }
+    var localizedProblem: String? {
+        problem == nil ? nil : (presentationProblem ?? problem)
+    }
+
     private var work: Task<Void, Never>?
     private var started: ContinuousClock.Instant?
     private(set) var elapsed: Duration?
@@ -124,7 +128,11 @@ final class ApplePhotosCopyModel {
             self.census = census
         case let .failure(error):
             problem = "The photos couldn’t be counted: \(error)"
-            presentationProblem = String(localized: "The photos couldn’t be counted: \(String(describing: error))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            presentationProblem = String(
+                localized: "The photos couldn’t be counted: \(String(describing: error))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         phase = .choosing
         destination.updateExample()
@@ -227,7 +235,11 @@ final class ApplePhotosCopyModel {
             }
         case let .failure(error):
             problem = "The copy stopped: \(error)"
-            presentationProblem = String(localized: "The copy stopped: \(String(describing: error))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            presentationProblem = String(
+                localized: "The copy stopped: \(String(describing: error))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             editor?.activity.record(.error, problem ?? "")
         }
         progress = nil
@@ -274,7 +286,11 @@ final class ApplePhotosCopyModel {
             phase = .undone
         case let .failure(error):
             problem = "Undo Copy stopped: \(error)"
-            presentationProblem = String(localized: "Undo Copy stopped: \(String(describing: error))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            presentationProblem = String(
+                localized: "Undo Copy stopped: \(String(describing: error))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             editor?.activity.record(.error, problem ?? "")
             phase = .copied
         }
@@ -360,23 +376,47 @@ extension ApplePhotosCopyModel {
 
     private var setupScreen: ApplePhotosCopyScreen {
         let photos = census?.report.photos ?? request.assets.count
-        let what = String(localized: "\(RedlampLocalization.libraryCount(photos, "photo")) kept in Apple Photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        let what = String(
+            localized: "\(RedlampLocalization.libraryCount(photos, "photo")) kept in Apple Photos",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         var chosen = ApplePhotosScreen(
             page: phase == .counting ? .working : .review,
-            heading: phase == .counting ? String(localized: "Counting what’s chosen…", table: "LibraryUI", bundle: RedlampLocalization.bundle) : request.albumTitle.map { "“\($0)”: " + what }
+            heading: phase == .counting ? String(
+                localized: "Counting what’s chosen…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : request.albumTitle.map { "“\($0)”: " + what }
                 ?? what,
         )
         chosen.problem = localizedProblem
         if let report = census?.report {
             chosen.sections = Self.chosenSections(report, asked: request.assets.count, inFolders: request.inFolders)
         }
-        let title = photos == 1 ? String(localized: "Copy 1 Photo", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Copy \(RedlampLocalization.libraryCount(photos, "Photo"))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        let title = photos == 1 ? String(
+            localized: "Copy 1 Photo",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) : String(
+            localized: "Copy \(RedlampLocalization.libraryCount(photos, "Photo"))",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         return ApplePhotosCopyScreen(
             page: ApplePhotosScreen(page: .setup), chosen: chosen,
             buttons: [.init(kind: .copy, title: title, isEnabled: canCopy, isDefault: true)],
             barNote: phase == .counting
-                ? String(localized: "Counting what’s chosen. Nothing is copied until you copy.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Copy puts them in To’s folder by its templates. Photos is only read: nothing in it changes.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                ? String(
+                    localized: "Counting what’s chosen. Nothing is copied until you copy.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Copy puts them in To’s folder by its templates. Photos is only read: nothing in it changes.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
         )
     }
 
@@ -386,49 +426,109 @@ extension ApplePhotosCopyModel {
     ) -> [ApplePhotosScreen.Section] {
         var across: [String] = []
         let size = report.bytes.map { ", " + ImportFormat.size($0) } ?? ""
-        across.append(String(localized: "\(RedlampLocalization.libraryCount(report.photos, "photo")) copied as \(RedlampLocalization.libraryCount(report.files, "file"))\(size)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        across.append(String(
+            localized: "\(RedlampLocalization.libraryCount(report.photos, "photo")) copied as \(RedlampLocalization.libraryCount(report.files, "file"))\(size)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         if report.pairs > 0 {
-            across.append(String(localized: "\(RedlampLocalization.libraryCount(report.pairs, "RAW+JPEG pair")), each kept together under one name", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            across.append(String(
+                localized: "\(RedlampLocalization.libraryCount(report.pairs, "RAW+JPEG pair")), each kept together under one name",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if report.edited > 0 {
             across.append(
-                String(localized: "\(RedlampLocalization.libraryCount(report.edited, "photo")) edited in Photos: each original, with Photos’ version stacked with it", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                String(
+                    localized: "\(RedlampLocalization.libraryCount(report.edited, "photo")) edited in Photos: each original, with Photos’ version stacked with it",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
         }
         if report.livePhotos > 0 {
             across.append(
-                String(localized: "\(RedlampLocalization.libraryCount(report.livePhotos, "Live Photo")), as \(report.livePhotos == 1 ? String(localized: "its", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "their", table: "LibraryUI", bundle: RedlampLocalization.bundle)) still", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                String(
+                    localized: "\(RedlampLocalization.libraryCount(report.livePhotos, "Live Photo")), as \(report.livePhotos == 1 ? String(localized: "its", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "their", table: "LibraryUI", bundle: RedlampLocalization.bundle)) still",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
         }
         if report.bursts > 0 {
-            across.append(String(localized: "\(RedlampLocalization.libraryCount(report.bursts, "burst")): the frames shown or picked in Photos, stacked", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            across.append(String(
+                localized: "\(RedlampLocalization.libraryCount(report.bursts, "burst")): the frames shown or picked in Photos, stacked",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
-        across.append(String(localized: "Each carries its edit, versions, history, keywords and collections from Redlamp", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-        across.append(String(localized: "Originals that aren’t on this Mac are downloaded from iCloud first", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-        across.append(String(localized: "In the library the copies then stand in for these photos", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        across.append(String(
+            localized: "Each carries its edit, versions, history, keywords and collections from Redlamp",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
+        across.append(String(
+            localized: "Originals that aren’t on this Mac are downloaded from iCloud first",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
+        across.append(String(
+            localized: "In the library the copies then stand in for these photos",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
 
         var left: [String] = []
         if report.videosLeft > 0 {
-            left.append(String(localized: "\(RedlampLocalization.libraryCount(report.videosLeft, "video")): Redlamp edits photos", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            left.append(String(
+                localized: "\(RedlampLocalization.libraryCount(report.videosLeft, "video")): Redlamp edits photos",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if report.alreadyImported > 0 {
-            left.append(String(localized: "\(RedlampLocalization.libraryCount(report.alreadyImported, "photo")) copied to a folder already", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            left.append(String(
+                localized: "\(RedlampLocalization.libraryCount(report.alreadyImported, "photo")) copied to a folder already",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         let gone = asked - report.assets
         if gone > 0 {
-            left.append(String(localized: "No longer in Apple Photos: \(RedlampLocalization.libraryCount(gone, "photo"))", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            left.append(String(
+                localized: "No longer in Apple Photos: \(RedlampLocalization.libraryCount(gone, "photo"))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if inFolders > 0 {
             left.append(
-                String(localized: "\(RedlampLocalization.libraryCount(inFolders, "photo")) in folders, chosen with them, stay where \(inFolders == 1 ? String(localized: "it is", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "they are", table: "LibraryUI", bundle: RedlampLocalization.bundle))", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                String(
+                    localized: "\(RedlampLocalization.libraryCount(inFolders, "photo")) in folders, chosen with them, stay where \(inFolders == 1 ? String(localized: "it is", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "they are", table: "LibraryUI", bundle: RedlampLocalization.bundle))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
         }
         if report.withLocation > 0 {
-            left.append(String(localized: "Places set only in Photos stay there: the copies keep the GPS their files hold", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            left.append(String(
+                localized: "Places set only in Photos stay there: the copies keep the GPS their files hold",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
-        var sections = [ApplePhotosScreen.Section(id: "across", title: String(localized: "Copied", table: "LibraryUI", bundle: RedlampLocalization.bundle), lines: across)]
+        var sections = [ApplePhotosScreen.Section(
+            id: "across",
+            title: String(localized: "Copied", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            lines: across,
+        )]
         if !left.isEmpty {
-            sections.append(.init(id: "left", title: String(localized: "Not copied", table: "LibraryUI", bundle: RedlampLocalization.bundle), lines: left))
+            sections.append(.init(
+                id: "left",
+                title: String(localized: "Not copied", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                lines: left,
+            ))
         }
         return sections
     }
@@ -438,7 +538,11 @@ extension ApplePhotosCopyModel {
     private var progressScreen: ApplePhotosCopyScreen {
         let stage = progress?.stage ?? .census
         var page = ApplePhotosScreen(
-            page: .progress, heading: String(localized: "Copying to \(destination.settings.destination.lastPathComponent)", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            page: .progress, heading: String(
+                localized: "Copying to \(destination.settings.destination.lastPathComponent)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
             stages: stages(now: stage, stopped: false),
         )
         let total = census?.report.photos ?? request.assets.count
@@ -447,13 +551,25 @@ extension ApplePhotosCopyModel {
         var lines: [String] = []
         if let progress, progress.stage == .staging || progress.stage == .copying {
             if let bytes = progress.bytes, bytes > 0 {
-                lines.append(String(localized: "\(ImportFormat.size(progress.written)) of \(ImportFormat.size(bytes))", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                lines.append(String(
+                    localized: "\(ImportFormat.size(progress.written)) of \(ImportFormat.size(bytes))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
             if progress.downloading > 0 {
-                lines.append(String(localized: "Downloading \(RedlampLocalization.libraryCount(progress.downloading, "original")) from iCloud", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                lines.append(String(
+                    localized: "Downloading \(RedlampLocalization.libraryCount(progress.downloading, "original")) from iCloud",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
             if progress.failed > 0 {
-                lines.append(String(localized: "Couldn’t retrieve from Photos: \(RedlampLocalization.libraryCount(progress.failed, "photo"))", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                lines.append(String(
+                    localized: "Couldn’t retrieve from Photos: \(RedlampLocalization.libraryCount(progress.failed, "photo"))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
         }
         page.progress = ApplePhotosScreen.Progress(
@@ -464,12 +580,24 @@ extension ApplePhotosCopyModel {
             page: page, chosen: ApplePhotosScreen(page: .review),
             buttons: [.init(
                 kind: .stop,
-                title: phase == .stopping ? String(localized: "Stopping…", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Stop", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                title: phase == .stopping ? String(
+                    localized: "Stopping…",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(localized: "Stop", table: "LibraryUI", bundle: RedlampLocalization.bundle),
                 isEnabled: phase == .copying,
             )],
             barNote: phase == .stopping
-                ? String(localized: "Stopping: the photos being copied finish, and Resume takes up where it stopped.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Stop ends it once the photos being copied are done. Closing the window lets it carry on.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                ? String(
+                    localized: "Stopping: the photos being copied finish, and Resume takes up where it stopped.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Stop ends it once the photos being copied are done. Closing the window lets it carry on.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
         )
     }
 
@@ -489,7 +617,11 @@ extension ApplePhotosCopyModel {
             let state: ProgressStage.State = index < place ? .done : index > place ? .next : stopped ? .stopped : .now
             let detail: String = switch (each, state) {
             case (.staging, .now), (.copying, .now):
-                progress.map { String(localized: "\($0.done + $0.failed) of \($0.photos)", table: "LibraryUI", bundle: RedlampLocalization.bundle) } ?? ""
+                progress.map { String(
+                    localized: "\($0.done + $0.failed) of \($0.photos)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) } ?? ""
             case (_, .done): "done"
             default: ""
             }
@@ -500,10 +632,21 @@ extension ApplePhotosCopyModel {
     // MARK: - Result
 
     private var resultScreen: ApplePhotosCopyScreen {
-        let done = ApplePhotosCopyScreen.Button(kind: .done, title: String(localized: "Done", table: "LibraryUI", bundle: RedlampLocalization.bundle), isDefault: true)
+        let done = ApplePhotosCopyScreen.Button(
+            kind: .done,
+            title: String(localized: "Done", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            isDefault: true,
+        )
         if phase == .undoing {
             return ApplePhotosCopyScreen(
-                page: ApplePhotosScreen(page: .result, heading: String(localized: "Taking the copy back…", table: "LibraryUI", bundle: RedlampLocalization.bundle)),
+                page: ApplePhotosScreen(
+                    page: .result,
+                    heading: String(
+                        localized: "Taking the copy back…",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                ),
                 chosen: ApplePhotosScreen(page: .review),
             )
         }
@@ -511,80 +654,178 @@ extension ApplePhotosCopyModel {
             let taken = Set(undone.rollbacks.flatMap(\.rolledBack)).count
             return ApplePhotosCopyScreen(
                 page: ApplePhotosScreen(
-                    page: .result, heading: String(localized: "The copy is taken back", table: "LibraryUI", bundle: RedlampLocalization.bundle),
-                    sections: [.init(id: "undone", title: String(localized: "Taken back", table: "LibraryUI", bundle: RedlampLocalization.bundle), lines: [
-                        String(localized: "The copies of \(RedlampLocalization.libraryCount(taken, "photo")) are in the Trash and out of the library.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
-                        String(localized: "The photos kept in Apple Photos are back in the library, with what Redlamp keeps of them.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
-                    ])],
+                    page: .result, heading: String(
+                        localized: "The copy is taken back",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    sections: [.init(
+                        id: "undone",
+                        title: String(localized: "Taken back", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                        lines: [
+                            String(
+                                localized: "The copies of \(RedlampLocalization.libraryCount(taken, "photo")) are in the Trash and out of the library.",
+                                table: "LibraryUI",
+                                bundle: RedlampLocalization.bundle,
+                            ),
+                            String(
+                                localized: "The photos kept in Apple Photos are back in the library, with what Redlamp keeps of them.",
+                                table: "LibraryUI",
+                                bundle: RedlampLocalization.bundle,
+                            ),
+                        ],
+                    )],
                 ),
                 chosen: ApplePhotosScreen(page: .review), buttons: [done],
             )
         }
         guard let outcome else {
             return ApplePhotosCopyScreen(
-                page: ApplePhotosScreen(page: .result, heading: String(localized: "The copy didn’t finish", table: "LibraryUI", bundle: RedlampLocalization.bundle)),
+                page: ApplePhotosScreen(
+                    page: .result,
+                    heading: String(
+                        localized: "The copy didn’t finish",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                ),
                 chosen: ApplePhotosScreen(page: .review), buttons: [done],
             )
         }
         let stopped = outcome.state == .stopped
         let copied = outcome.imported
-        let time = elapsed.map { String(localized: " in ", table: "LibraryUI", bundle: RedlampLocalization.bundle) + ProgressText.duration($0 / .seconds(1)) } ?? ""
+        let time = elapsed
+            .map {
+                String(localized: " in ", table: "LibraryUI", bundle: RedlampLocalization.bundle) + ProgressText
+                    .duration($0 / .seconds(1))
+            } ?? ""
         var page = ApplePhotosScreen(
             page: .result,
             heading: stopped
-                ? String(localized: "Stopped with \(RedlampLocalization.libraryCount(copied, "photo")) copied", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Copied \(RedlampLocalization.libraryCount(copied, "photo"))\(time)", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                ? String(
+                    localized: "Stopped with \(RedlampLocalization.libraryCount(copied, "photo")) copied",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Copied \(RedlampLocalization.libraryCount(copied, "photo"))\(time)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
             stages: stopped ? stages(now: outcome.copy == nil ? .staging : .copying, stopped: true) : [],
         )
         var lines: [String] = []
         if let copy = outcome.copy {
             let edits = copy.verified - copied
             lines.append(
-                String(localized: "\(RedlampLocalization.libraryCount(copy.verified, "photo")) in the library", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                String(
+                    localized: "\(RedlampLocalization.libraryCount(copy.verified, "photo")) in the library",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
                     +
-                    (edits > 0 ? String(localized: ", \(RedlampLocalization.libraryCount(edits, "version")) edited in Photos stacked with the originals", table: "LibraryUI", bundle: RedlampLocalization.bundle) :
+                    (edits > 0 ? String(
+                        localized: ", \(RedlampLocalization.libraryCount(edits, "version")) edited in Photos stacked with the originals",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ) :
                         ""),
             )
         }
-        lines.append(String(localized: "Copied to \(destination.settings.destination.path)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        lines.append(String(
+            localized: "Copied to \(destination.settings.destination.path)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         if copied > 0 {
-            lines.append(String(localized: "Each copy stands in for its photo kept in Apple Photos, with its edits and metadata", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            lines.append(String(
+                localized: "Each copy stands in for its photo kept in Apple Photos, with its edits and metadata",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         var left: [String] = []
         for (_, message) in outcome.stagingFailures.sorted(by: { $0.key < $1.key }).prefix(5) {
-            left.append(String(localized: "Photos couldn’t give a photo: \(message)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            left.append(String(
+                localized: "Photos couldn’t give a photo: \(message)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if outcome.stagingFailures.count > 5 {
-            left.append(String(localized: "Photos couldn’t give \(RedlampLocalization.libraryCount(outcome.stagingFailures.count - 5, "more photo"))", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            left.append(String(
+                localized: "Photos couldn’t give \(RedlampLocalization.libraryCount(outcome.stagingFailures.count - 5, "more photo"))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         for failure in outcome.copy?.failures.prefix(5) ?? [] {
-            left.append(String(localized: "\((failure.photo as NSString).lastPathComponent) couldn’t be copied: \(failure.message)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            left.append(String(
+                localized: "\((failure.photo as NSString).lastPathComponent) couldn’t be copied: \(failure.message)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if outcome.placesOnlyInPhotos > 0 {
             left.append(
-                String(localized: "\(RedlampLocalization.libraryCount(outcome.placesOnlyInPhotos, "photo")) placed only in Photos: the place stays there", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                String(
+                    localized: "\(RedlampLocalization.libraryCount(outcome.placesOnlyInPhotos, "photo")) placed only in Photos: the place stays there",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
         }
         if stopped {
-            left.append(String(localized: "The rest are still only in Photos: Resume takes up where it stopped", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            left.append(String(
+                localized: "The rest are still only in Photos: Resume takes up where it stopped",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
-        page.sections = [.init(id: "copied", title: stopped ? String(localized: "Stopped", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Copied", table: "LibraryUI", bundle: RedlampLocalization.bundle), lines: lines)]
+        page.sections = [.init(
+            id: "copied",
+            title: stopped ? String(localized: "Stopped", table: "LibraryUI", bundle: RedlampLocalization.bundle) :
+                String(
+                    localized: "Copied",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            lines: lines,
+        )]
         if !left.isEmpty {
-            page.sections.append(.init(id: "left", title: String(localized: "Not copied", table: "LibraryUI", bundle: RedlampLocalization.bundle), lines: left))
+            page.sections.append(.init(
+                id: "left",
+                title: String(localized: "Not copied", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                lines: left,
+            ))
         }
         var buttons: [ApplePhotosCopyScreen.Button] = []
         if copied > 0 {
-            buttons.append(.init(kind: .undo, title: String(localized: "Undo Copy", table: "LibraryUI", bundle: RedlampLocalization.bundle), isEnabled: canUndo))
-            buttons.append(.init(kind: .showInLibrary, title: String(localized: "Show in Library", table: "LibraryUI", bundle: RedlampLocalization.bundle)))
+            buttons.append(.init(
+                kind: .undo,
+                title: String(localized: "Undo Copy", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                isEnabled: canUndo,
+            ))
+            buttons.append(.init(
+                kind: .showInLibrary,
+                title: String(localized: "Show in Library", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            ))
         }
         if stopped {
-            buttons.append(.init(kind: .resume, title: String(localized: "Resume", table: "LibraryUI", bundle: RedlampLocalization.bundle)))
+            buttons.append(.init(
+                kind: .resume,
+                title: String(localized: "Resume", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            ))
         }
         buttons.append(done)
         return ApplePhotosCopyScreen(
             page: page, chosen: ApplePhotosScreen(page: .review), buttons: buttons,
             barNote: copied > 0
-                ? String(localized: "Undo Copy moves the copies to the Trash, and the photos kept in Apple Photos come back.", table: "LibraryUI", bundle: RedlampLocalization.bundle) : "",
+                ? String(
+                    localized: "Undo Copy moves the copies to the Trash, and the photos kept in Apple Photos come back.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) : "",
         )
     }
 }

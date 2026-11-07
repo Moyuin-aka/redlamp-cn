@@ -13,23 +13,34 @@ struct ShortcutsSettings: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Picker(String(localized: "Keys from", table: "Settings", bundle: RedlampLocalization.bundle), selection: Binding(
-                    get: { editor.keymap.preset },
-                    set: { preset in
-                        if editor.changeCount > 0 {
-                            presetToConfirm = preset
-                        } else {
-                            editor.choose(preset)
-                        }
-                    },
-                )) {
+                Picker(
+                    String(localized: "Keys from", table: "Settings", bundle: RedlampLocalization.bundle),
+                    selection: Binding(
+                        get: { editor.keymap.preset },
+                        set: { preset in
+                            if editor.changeCount > 0 {
+                                presetToConfirm = preset
+                            } else {
+                                editor.choose(preset)
+                            }
+                        },
+                    ),
+                ) {
                     ForEach(KeymapPreset.allCases) { Text($0.title).tag($0) }
                 }
                 .fixedSize()
                 .accessibilityIdentifier("shortcuts.preset")
                 Spacer()
                 if editor.changeCount > 0 {
-                    Button(editor.changeCount == 1 ? String(localized: "Undo 1 Change", table: "Settings", bundle: RedlampLocalization.bundle) : String(localized: "Undo \(editor.changeCount.formatted()) Changes", table: "Settings", bundle: RedlampLocalization.bundle)) {
+                    Button(editor.changeCount == 1 ? String(
+                        localized: "Undo 1 Change",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ) : String(
+                        localized: "Undo \(editor.changeCount.formatted()) Changes",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    )) {
                         presetToConfirm = editor.keymap.preset
                     }
                     .accessibilityIdentifier("shortcuts.reset-all")
@@ -37,9 +48,12 @@ struct ShortcutsSettings: View {
             }
             Text(editor.keymap.preset.summary)
                 .formFooter()
-            TextField(String(localized: "Search actions or keys", table: "Settings", bundle: RedlampLocalization.bundle), text: $editor.search)
-                .textFieldStyle(.roundedBorder)
-                .accessibilityIdentifier("shortcuts.search")
+            TextField(
+                String(localized: "Search actions or keys", table: "Settings", bundle: RedlampLocalization.bundle),
+                text: $editor.search,
+            )
+            .textFieldStyle(.roundedBorder)
+            .accessibilityIdentifier("shortcuts.search")
             List {
                 ForEach(editor.sections, id: \.0) { category, actions in
                     Section(category.title) {
@@ -54,15 +68,26 @@ struct ShortcutsSettings: View {
             the rest work wherever you aren’t typing. A key another action has is shown with it before \
             anything changes.
             """, table: "Settings", bundle: RedlampLocalization.bundle))
-            .formFooter()
+                .formFooter()
             Divider()
-            Toggle(String(localized: "Ask before quitting with ⌘Q", table: "Settings", bundle: RedlampLocalization.bundle), isOn: $asksBeforeQuitting)
-                .help(String(localized: "Quit Redlamp in the Redlamp menu, the Dock’s Quit and logging out don’t ask", table: "Settings", bundle: RedlampLocalization.bundle))
-                .automationIdentifier("settings.shortcuts.ask-before-quitting")
+            Toggle(
+                String(localized: "Ask before quitting with ⌘Q", table: "Settings", bundle: RedlampLocalization.bundle),
+                isOn: $asksBeforeQuitting,
+            )
+            .help(String(
+                localized: "Quit Redlamp in the Redlamp menu, the Dock’s Quit and logging out don’t ask",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .automationIdentifier("settings.shortcuts.ask-before-quitting")
         }
         .padding(20)
         .confirmationDialog(
-            presetToConfirm.map { String(localized: "Use \($0.title)’s keys?", table: "Settings", bundle: RedlampLocalization.bundle) } ?? "",
+            presetToConfirm.map { String(
+                localized: "Use \($0.title)’s keys?",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            ) } ?? "",
             isPresented: Binding(get: { presetToConfirm != nil }, set: {
                 if !$0 {
                     presetToConfirm = nil
@@ -70,10 +95,18 @@ struct ShortcutsSettings: View {
             }),
             presenting: presetToConfirm,
         ) { preset in
-            Button(String(localized: "Use \(preset.title)’s Keys", table: "Settings", bundle: RedlampLocalization.bundle)) { editor.choose(preset) }
+            Button(String(
+                localized: "Use \(preset.title)’s Keys",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )) { editor.choose(preset) }
             Button(String(localized: "Cancel", table: "Settings", bundle: RedlampLocalization.bundle), role: .cancel) {}
         } message: { _ in
-            Text(String(localized: "The keys you changed go back to the preset’s.", table: "Settings", bundle: RedlampLocalization.bundle))
+            Text(String(
+                localized: "The keys you changed go back to the preset’s.",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         .onAppear { ShortcutEditor.shown = editor }
         .onDisappear {
@@ -104,7 +137,11 @@ private struct ShortcutRow: View {
                     Circle()
                         .fill(Color.accentColor)
                         .frame(width: 5, height: 5)
-                        .help(String(localized: "Changed from \(keymap.preset.title)’s keys", table: "Settings", bundle: RedlampLocalization.bundle))
+                        .help(String(
+                            localized: "Changed from \(keymap.preset.title)’s keys",
+                            table: "Settings",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                 }
                 if let phase = action.plannedPhase {
                     Text(phase).font(.caption).foregroundStyle(.tertiary)
@@ -115,7 +152,8 @@ private struct ShortcutRow: View {
                 } else {
                     Button { editor.record(action) } label: {
                         if keys.isEmpty {
-                            Text(String(localized: "Add Key", table: "Settings", bundle: RedlampLocalization.bundle)).foregroundStyle(.secondary)
+                            Text(String(localized: "Add Key", table: "Settings", bundle: RedlampLocalization.bundle))
+                                .foregroundStyle(.secondary)
                         } else {
                             HStack(spacing: 6) {
                                 ForEach(keys, id: \.self) { KeyCaps($0.keys) }
@@ -124,22 +162,45 @@ private struct ShortcutRow: View {
                     }
                     .buttonStyle(.borderless)
                     .disabled(!action.isAvailable)
-                    .help(keys.first.map { String(localized: "Record a key in place of \($0.display)", table: "Settings", bundle: RedlampLocalization.bundle) } ?? String(localized: "Record a key", table: "Settings", bundle: RedlampLocalization.bundle))
+                    .help(keys.first.map { String(
+                        localized: "Record a key in place of \($0.display)",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ) } ?? String(localized: "Record a key", table: "Settings", bundle: RedlampLocalization.bundle))
                     .accessibilityIdentifier("shortcuts.record.\(action.rawValue)")
                 }
                 Menu {
-                    Button(String(localized: "Record a Key", table: "Settings", bundle: RedlampLocalization.bundle)) { editor.record(action) }
-                    Button(String(localized: "Add Another Key", table: "Settings", bundle: RedlampLocalization.bundle)) { editor.record(action, adding: true) }
-                        .disabled(keys.isEmpty)
+                    Button(String(localized: "Record a Key", table: "Settings", bundle: RedlampLocalization.bundle)) {
+                        editor.record(action)
+                    }
+                    Button(String(
+                        localized: "Add Another Key",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    )) {
+                        editor.record(
+                            action,
+                            adding: true,
+                        )
+                    }
+                    .disabled(keys.isEmpty)
                     if !keys.isEmpty {
                         Divider()
                         ForEach(keys, id: \.self) { combo in
-                            Button(String(localized: "Remove \(combo.display)", table: "Settings", bundle: RedlampLocalization.bundle)) { editor.remove(combo, from: action) }
+                            Button(String(
+                                localized: "Remove \(combo.display)",
+                                table: "Settings",
+                                bundle: RedlampLocalization.bundle,
+                            )) { editor.remove(combo, from: action) }
                         }
                     }
                     if keymap.isChanged(action) {
                         Divider()
-                        Button(String(localized: "Use \(keymap.preset.title)’s Keys", table: "Settings", bundle: RedlampLocalization.bundle)) { editor.reset(action) }
+                        Button(String(
+                            localized: "Use \(keymap.preset.title)’s Keys",
+                            table: "Settings",
+                            bundle: RedlampLocalization.bundle,
+                        )) { editor.reset(action) }
                     }
                 } label: {
                     Image(systemName: "ellipsis.circle")
@@ -175,13 +236,16 @@ private struct RecordingField: View {
         HStack(spacing: 6) {
             let held = KeyCombo.symbols(of: editor.heldModifiers)
             if held.isEmpty {
-                Text(String(localized: "Type a key", table: "Settings", bundle: RedlampLocalization.bundle)).foregroundStyle(.secondary)
+                Text(String(localized: "Type a key", table: "Settings", bundle: RedlampLocalization.bundle))
+                    .foregroundStyle(.secondary)
             } else {
                 KeyCaps(held, active: true)
             }
-            Button(String(localized: "Cancel", table: "Settings", bundle: RedlampLocalization.bundle)) { editor.cancel() }
-                .buttonStyle(.borderless)
-                .accessibilityIdentifier("shortcuts.cancel-recording")
+            Button(String(localized: "Cancel", table: "Settings", bundle: RedlampLocalization.bundle)) {
+                editor.cancel()
+            }
+            .buttonStyle(.borderless)
+            .accessibilityIdentifier("shortcuts.cancel-recording")
         }
         .accessibilityIdentifier("shortcuts.recording")
     }
@@ -202,12 +266,20 @@ private struct ConflictView: View {
             HStack {
                 Spacer()
                 if pending.isReserved {
-                    Button(String(localized: "OK", table: "Settings", bundle: RedlampLocalization.bundle)) { editor.cancel() }
-                        .accessibilityIdentifier("shortcuts.cancel")
+                    Button(String(localized: "OK", table: "Settings", bundle: RedlampLocalization.bundle)) {
+                        editor.cancel()
+                    }
+                    .accessibilityIdentifier("shortcuts.cancel")
                 } else {
-                    Button(String(localized: "Cancel", table: "Settings", bundle: RedlampLocalization.bundle)) { editor.cancel() }
-                        .accessibilityIdentifier("shortcuts.cancel")
-                    Button(String(localized: "Take \(pending.combo.display)", table: "Settings", bundle: RedlampLocalization.bundle)) { editor.confirm() }
+                    Button(String(localized: "Cancel", table: "Settings", bundle: RedlampLocalization.bundle)) {
+                        editor.cancel()
+                    }
+                    .accessibilityIdentifier("shortcuts.cancel")
+                    Button(String(
+                        localized: "Take \(pending.combo.display)",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    )) { editor.confirm() }
                         .keyboardShortcut(.defaultAction)
                         .accessibilityIdentifier("shortcuts.take")
                 }

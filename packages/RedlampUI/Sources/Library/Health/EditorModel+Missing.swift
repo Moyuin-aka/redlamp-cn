@@ -34,7 +34,11 @@ public extension EditorModel {
         panel.canChooseFiles = true
         panel.allowsMultipleSelection = false
         panel.prompt = String(localized: "Locate", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        panel.message = String(localized: "Choose the file of “\(target.lastPathComponent)” in the library's folders.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = String(
+            localized: "Choose the file of “\(target.lastPathComponent)” in the library's folders.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         panel.directoryURL = Self.nearestFolder(to: target.deletingLastPathComponent())
         let delegate = LocatePanel(roots: library.roots.map(\.url))
         panel.delegate = delegate
@@ -73,7 +77,15 @@ public extension EditorModel {
             }
             switch result {
             case let .success(outcome):
-                let step = HealthStep(.remove(outcome.photoIDs), title: outcome.title, displayTitle: String(localized: "Remove \(RedlampLocalization.libraryCount(outcome.photos, "missing photo"))", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                let step = HealthStep(
+                    .remove(outcome.photoIDs),
+                    title: outcome.title,
+                    displayTitle: String(
+                        localized: "Remove \(RedlampLocalization.libraryCount(outcome.photos, "missing photo"))",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                )
                 step.batch = outcome.batch
                 pushHealthStep(step)
                 library.countFolders()
@@ -113,11 +125,21 @@ extension EditorModel {
         do {
             location = try await health.locate(id, at: url)
         } catch {
-            return locateFailed(name, LibraryService.describe(error) + ".", displayMessage: ((error as? FileOperationError)?.localizedMessage ?? LibraryService.describe(error)) + ".")
+            return locateFailed(
+                name,
+                LibraryService.describe(error) + ".",
+                displayMessage: ((error as? FileOperationError)?.localizedMessage ?? LibraryService.describe(
+                    error,
+                )) + ".",
+            )
         }
         guard let photo = location.photo else {
             let problem = location.problem ?? .differs
-            return locateFailed(name, HealthWords.notRelinked(because: problem, file: url.lastPathComponent), displayMessage: LocalizedHealthWords.notRelinked(because: problem, file: url.lastPathComponent))
+            return locateFailed(
+                name,
+                HealthWords.notRelinked(because: problem, file: url.lastPathComponent),
+                displayMessage: LocalizedHealthWords.notRelinked(because: problem, file: url.lastPathComponent),
+            )
         }
         var relinks = [photo]
         let from = shown.deletingLastPathComponent().lastPathComponent
@@ -142,7 +164,15 @@ extension EditorModel {
             }
             switch result {
             case let .success(outcome):
-                let step = HealthStep(.relink(relinks), title: outcome.title, displayTitle: String(localized: "Relink \(RedlampLocalization.libraryCount(relinks.count, "missing photo"))", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                let step = HealthStep(
+                    .relink(relinks),
+                    title: outcome.title,
+                    displayTitle: String(
+                        localized: "Relink \(RedlampLocalization.libraryCount(relinks.count, "missing photo"))",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                )
                 step.batch = outcome.batch
                 pushHealthStep(step)
                 library.countFolders()
@@ -166,8 +196,16 @@ extension EditorModel {
         alert.informativeText = LocalizedHealthWords.foundBeside(
             names, from: from, in: url.deletingLastPathComponent().lastPathComponent,
         )
-        alert.addButton(withTitle: String(localized: "Relink All", table: "LibraryUI", bundle: RedlampLocalization.bundle)).setAccessibilityIdentifier("missing.relinkAll")
-        alert.addButton(withTitle: String(localized: "Only This One", table: "LibraryUI", bundle: RedlampLocalization.bundle)).setAccessibilityIdentifier("missing.relinkOne")
+        alert.addButton(withTitle: String(
+            localized: "Relink All",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )).setAccessibilityIdentifier("missing.relinkAll")
+        alert.addButton(withTitle: String(
+            localized: "Only This One",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )).setAccessibilityIdentifier("missing.relinkOne")
         isModalDialogOpen = true
         defer { isModalDialogOpen = false }
         return await alert.beginSheetModal(for: window) == .alertFirstButtonReturn

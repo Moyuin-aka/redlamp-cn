@@ -159,7 +159,11 @@ final class HealthSheetModel {
     var status: String {
         switch phase {
         case .planning: LocalizedHealthWords.planning(check)
-        case .ready: plan?.batch.steps.isEmpty == true ? String(localized: "Nothing to do: every photo the check found stays.", table: "LibraryUI", bundle: RedlampLocalization.bundle) : ""
+        case .ready: plan?.batch.steps.isEmpty == true ? String(
+                localized: "Nothing to do: every photo the check found stays.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : ""
         case let .running(done, total): LocalizedHealthWords.progress(check, done: done, total: total)
         case let .failed(message): message
         }
@@ -204,7 +208,11 @@ final class HealthSheetController: NSViewController {
     private let choice = NSButton(checkboxWithTitle: "", target: nil, action: nil)
     private let status = NSTextField(wrappingLabelWithString: "")
     private let progress = NSProgressIndicator()
-    private let cancel = NSButton(title: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+    private let cancel = NSButton(
+        title: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        target: nil,
+        action: nil,
+    )
     private let accept = NSButton(title: "", target: nil, action: nil)
     /// When the sheet went up, for the regression suite.
     private(set) var shown: ContinuousClock.Instant?

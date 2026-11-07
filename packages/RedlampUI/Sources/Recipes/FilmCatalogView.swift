@@ -65,12 +65,21 @@ public struct FilmCatalogView: View {
                 if entries.isEmpty {
                     ContentUnavailableView(
                         "No film looks installed", systemImage: "film",
-                        description: Text(String(localized: "This build doesn't bundle the film stock tables.", table: "Auxiliary", bundle: RedlampLocalization.bundle)),
+                        description: Text(String(
+                            localized: "This build doesn't bundle the film stock tables.",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        )),
                     )
                 } else if shown.isEmpty, filter == .favourites {
                     ContentUnavailableView(
-                        String(localized: "No favourites yet", table: "Auxiliary", bundle: RedlampLocalization.bundle), systemImage: "star",
-                        description: Text(String(localized: "Click a card's star to keep it here.", table: "Auxiliary", bundle: RedlampLocalization.bundle)),
+                        String(localized: "No favourites yet", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        systemImage: "star",
+                        description: Text(String(
+                            localized: "Click a card's star to keep it here.",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        )),
                     )
                 }
             }
@@ -93,10 +102,19 @@ public struct FilmCatalogView: View {
     private var header: some View {
         HStack(alignment: .center, spacing: 16) {
             VStack(alignment: .leading, spacing: 2) {
-                Text(String(localized: "Film Looks", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.title2.weight(.semibold))
+                Text(String(localized: "Film Looks", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    .font(.title2.weight(.semibold))
                 Text(model.info == nil
-                    ? String(localized: "Open a photo to see it in each film.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-                    : String(localized: "Hover to preview in the editor, click to apply, hold ⌥ to compare with the photo before.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    ? String(
+                        localized: "Open a photo to see it in each film.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )
+                    : String(
+                        localized: "Hover to preview in the editor, click to apply, hold ⌥ to compare with the photo before.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                     .font(.callout).foregroundStyle(.secondary)
             }
             Spacer()
@@ -118,9 +136,16 @@ public struct FilmCatalogView: View {
                     .frame(width: 160)
                     Text("\(Int(amount.rounded()))").monospacedDigit().frame(width: 32, alignment: .trailing)
                 }
-                .help(String(localized: "The Base Look's Amount, as in Basic", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                .help(String(
+                    localized: "The Base Look's Amount, as in Basic",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
-            Picker(String(localized: "Show", table: "Auxiliary", bundle: RedlampLocalization.bundle), selection: $filter) {
+            Picker(
+                String(localized: "Show", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                selection: $filter,
+            ) {
                 ForEach(Filter.allCases) { Text(auxiliaryText($0.rawValue)).tag($0) }
             }
             .pickerStyle(.segmented)
@@ -160,7 +185,8 @@ public struct FilmCatalogView: View {
             )
             .overlay(alignment: .topLeading) {
                 if showsBefore {
-                    Text(String(localized: "Before", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.caption.weight(.semibold))
+                    Text(String(localized: "Before", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                        .font(.caption.weight(.semibold))
                         .padding(.horizontal, 6).padding(.vertical, 2)
                         .background(Capsule().fill(.black.opacity(0.55)))
                         .foregroundStyle(.white)
@@ -178,7 +204,11 @@ public struct FilmCatalogView: View {
                 }
                 .buttonStyle(.plain)
                 .opacity(favourite || hovered == look.id ? 1 : 0)
-                .help(favourite ? String(localized: "Remove from Favourites", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "Add to Favourites", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                .help(favourite ? String(
+                    localized: "Remove from Favourites",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(localized: "Add to Favourites", table: "Auxiliary", bundle: RedlampLocalization.bundle))
             }
             HStack(alignment: .center, spacing: 10) {
                 if let icon = LookIconImage.image(for: look, points: 36) {
@@ -191,7 +221,11 @@ public struct FilmCatalogView: View {
                 Spacer()
                 if applied {
                     Image(systemName: "checkmark.circle.fill").foregroundStyle(Color.accentColor)
-                        .help(String(localized: "Applied to this photo", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                        .help(String(
+                            localized: "Applied to this photo",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                 }
             }
             Text(look.localizedSummary).font(.callout).foregroundStyle(.secondary).lineLimit(2, reservesSpace: true)
@@ -213,7 +247,11 @@ public struct FilmCatalogView: View {
             guard model.info != nil, !applied, let choice = LookChoice(film: look) else { return }
             model.chooseLook(choice)
         }
-        .help(model.info == nil ? look.localizedSummary : applied ? look.localizedSummary : String(localized: "Click to apply \(look.localizedName)", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+        .help(model.info == nil ? look.localizedSummary : applied ? look.localizedSummary : String(
+            localized: "Click to apply \(look.localizedName)",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        ))
     }
 
     /// The applied look's film effects, adjustable here as in the Effects panel.
@@ -221,7 +259,15 @@ public struct FilmCatalogView: View {
         VStack(spacing: 2) {
             ForEach([ParameterID.grainAmount, .halationAmount, .bloomAmount], id: \.self) { parameter in
                 HStack(spacing: 8) {
-                    Text(parameter == .grainAmount ? String(localized: "Grain", table: "Auxiliary", bundle: RedlampLocalization.bundle) : parameter == .halationAmount ? String(localized: "Halation", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "Bloom", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    Text(parameter == .grainAmount ? String(
+                        localized: "Grain",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ) : parameter == .halationAmount ? String(
+                        localized: "Halation",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ) : String(localized: "Bloom", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                         .font(.caption).frame(width: 52, alignment: .leading)
                     Slider(
                         value: Binding(get: { model.recipe[parameter] }, set: { model.setValue(parameter, $0) }),

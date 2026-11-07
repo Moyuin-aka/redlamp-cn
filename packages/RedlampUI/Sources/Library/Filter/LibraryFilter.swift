@@ -173,7 +173,8 @@ public struct FilterPreset: Sendable, Hashable, Codable, Identifiable {
     ].map { FilterPreset(name: $0.0, filter: $0.1, isBuiltIn: true) }
 
     public var localizedName: String {
-        guard isBuiltIn, let builtIn = Self.builtIn.first(where: { $0.id == id }), builtIn.name == name else { return name }
+        guard isBuiltIn, let builtIn = Self.builtIn.first(where: { $0.id == id }),
+              builtIn.name == name else { return name }
         return RedlampLocalization.libraryTitle(builtIn.name)
     }
 

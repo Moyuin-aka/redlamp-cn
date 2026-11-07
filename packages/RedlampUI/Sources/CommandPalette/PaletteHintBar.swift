@@ -1,3 +1,4 @@
+import RedlampDesign
 import SwiftUI
 
 /// The hint capsule, like Raycast's action bar, with a tip or the location beside it.

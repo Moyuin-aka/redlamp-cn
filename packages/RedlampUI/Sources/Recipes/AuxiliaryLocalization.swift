@@ -7,7 +7,7 @@ func auxiliaryText(_ canonical: String) -> String {
 
 /// Only the app's closed set of save/sidecar reasons is translated; provider error descriptions pass through.
 func localizedDiagnosticReason(_ canonical: String) -> String {
-    let known: Set<String> = [
+    let known: Set = [
         "a newer version of Redlamp changed it since it opened",
         "its edit file changed and is damaged",
         "its edit file changed and can't be read",

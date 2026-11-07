@@ -22,7 +22,11 @@ extension LibraryService {
         func localizedError(operationTitle: String) -> String? {
             guard error != nil else { return nil }
             if stoppedPartway {
-                return String(localized: "\(operationTitle) stopped partway", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                return String(
+                    localized: "\(operationTitle) stopped partway",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
             return presentationError ?? error
         }
@@ -146,8 +150,16 @@ extension LibraryService {
                     run.error = Self.left(batch.gone)
                     let names = batch.gone.prefix(3).map { ($0 as NSString).lastPathComponent }.joined(separator: ", ")
                     run.presentationError = batch.gone.count == 1
-                        ? String(localized: "\(names) is no longer where it was left", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                        : String(localized: "\(batch.gone.count) files are no longer where they were left (\(names)\(batch.gone.count > 3 ? "…" : ""))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                        ? String(
+                            localized: "\(names) is no longer where it was left",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        )
+                        : String(
+                            localized: "\(batch.gone.count) files are no longer where they were left (\(names)\(batch.gone.count > 3 ? "…" : ""))",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        )
                     run.stoppedPartway = false
                 }
             } catch is CancellationError {

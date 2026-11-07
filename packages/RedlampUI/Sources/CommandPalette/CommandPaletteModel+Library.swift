@@ -28,7 +28,10 @@ extension CommandPaletteModel {
         if case let .list(nil, query, _) = level, scope == .all {
             let items = library.items + (searchAllItem(query).map { [$0] } ?? [])
             if !query.trimmingCharacters(in: .whitespaces).isEmpty, !items.isEmpty {
-                shown.append(PaletteSection(title: String(localized: "Library", table: "Palette", bundle: RedlampLocalization.bundle), items: items))
+                shown.append(PaletteSection(
+                    title: String(localized: "Library", table: "Palette", bundle: RedlampLocalization.bundle),
+                    items: items,
+                ))
             }
         }
         sections = shown
@@ -47,8 +50,17 @@ extension CommandPaletteModel {
         else { return nil }
         let count = editor.librarySources.count(of: .allPhotographs)
         return PaletteItem(
-            kind: .rowAction(.searchAll), title: String(localized: "Search All Photographs for “\(text)”", table: "Palette", bundle: RedlampLocalization.bundle),
-            context: count.map { String(localized: "\($0.formatted()) photos", table: "Palette", bundle: RedlampLocalization.bundle) } ?? String(localized: "All Photographs", table: "Palette", bundle: RedlampLocalization.bundle), symbol: "magnifyingglass",
+            kind: .rowAction(.searchAll), title: String(
+                localized: "Search All Photographs for “\(text)”",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            ),
+            context: count.map { String(
+                localized: "\($0.formatted()) photos",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            ) } ?? String(localized: "All Photographs", table: "Palette", bundle: RedlampLocalization.bundle),
+            symbol: "magnifyingglass",
         )
     }
 

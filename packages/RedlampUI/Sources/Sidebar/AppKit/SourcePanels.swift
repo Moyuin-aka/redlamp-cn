@@ -76,12 +76,16 @@ enum SourcePanels {
     /// before the Apple Photos section shows (LIB-62).
     static func folders(model: EditorModel) -> SourceListSectionView {
         let add = SourceListHeaderView.Add(
-            help: String(localized: "Add a Folder or Albums from Apple Photos", table: "Develop", bundle: RedlampLocalization.bundle), identifier: "sources.folders.add",
+            help: String(
+                localized: "Add a Folder or Albums from Apple Photos",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ), identifier: "sources.folders.add",
         ) { button in
             addMenu(model: model).popUp(positioning: nil, at: CGPoint(x: 0, y: button.bounds.height + 4), in: button)
         }
         return section(
-            .folders, title: SidebarSection.folders.title, add: add, model: model,
+            .folders, title: developText(SidebarSection.folders.title), add: add, model: model,
             list: FolderOutlineView(model: model, look: .sourceList), identifier: "sidebar.folders",
             isEmpty: { model.library.roots.isEmpty },
         ) { menu in
@@ -95,7 +99,11 @@ enum SourcePanels {
     /// Add Folder… and Add Albums from Apple Photos…, Folders' + menu.
     static func addMenu(model: EditorModel) -> NSMenu {
         let menu = NSMenu()
-        menu.addItem(NSMenuItem(title: String(localized: "Add Folder…", table: "Develop", bundle: RedlampLocalization.bundle)) { FolderActions.add(model: model) })
+        menu.addItem(NSMenuItem(title: String(
+            localized: "Add Folder…",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )) { FolderActions.add(model: model) })
         menu.addItem(NSMenuItem(title: addAlbumsTitle) { ApplePhotosActions.open(model: model) })
         return menu
     }
@@ -110,7 +118,9 @@ enum SourcePanels {
         }
         let sources = model.librarySources
         return section(
-            .applePhotos, title: String(localized: "Apple Photos", table: "Develop", bundle: RedlampLocalization.bundle), add: add, model: model, list: ApplePhotosOutlineView(model: model),
+            .applePhotos,
+            title: String(localized: "Apple Photos", table: "Develop", bundle: RedlampLocalization.bundle),
+            add: add, model: model, list: ApplePhotosOutlineView(model: model),
             identifier: "sidebar.apple-photos",
             commands: { menu in
                 menu.addItem(NSMenuItem(title: addAlbumsTitle) { ApplePhotosActions.open(model: model) })
@@ -122,7 +132,11 @@ enum SourcePanels {
     /// The collection list, with a + in its header that makes a collection, a smart collection or a set.
     static func collections(model: EditorModel) -> SourceListSectionView {
         let add = SourceListHeaderView.Add(
-            help: String(localized: "New Collection, Smart Collection or Collection Set", table: "Develop", bundle: RedlampLocalization.bundle), identifier: "sources.collections.add",
+            help: String(
+                localized: "New Collection, Smart Collection or Collection Set",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ), identifier: "sources.collections.add",
         ) { button in
             newMenu(model: model).popUp(positioning: nil, at: CGPoint(x: 0, y: button.bounds.height + 4), in: button)
         }
@@ -177,10 +191,18 @@ enum SourcePanels {
             if !menu.items.isEmpty {
                 menu.addItem(.separator())
             }
-            menu.addItem(NSMenuItem(title: String(localized: "Show All Sections", table: "Develop", bundle: RedlampLocalization.bundle)) {
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Show All Sections",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) {
                 Section.present(model).forEach { $0.setExpanded(true, model) }
             })
-            menu.addItem(NSMenuItem(title: String(localized: "Hide All Sections", table: "Develop", bundle: RedlampLocalization.bundle)) {
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Hide All Sections",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) {
                 Section.present(model).forEach { $0.setExpanded(false, model) }
             })
             return menu

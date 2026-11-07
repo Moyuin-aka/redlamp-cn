@@ -40,7 +40,7 @@ struct NamingDateFormat: Sendable, Hashable {
         let offset: Int
         let length: Int
         let message: String
-        var presentation: NamingTemplateError.Presentation? = nil
+        var presentation: NamingTemplateError.Presentation?
     }
 
     init(parsing format: String) throws(Failure) {

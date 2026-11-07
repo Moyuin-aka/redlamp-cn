@@ -274,7 +274,11 @@ final class SurveyCell: NSView, ThemeFollowing {
             let name = item?.accessibilityName ?? photo.url?.lastPathComponent ?? ""
             photo.setAccessibilityIdentifier("survey.\(name)")
             remove.setAccessibilityIdentifier("survey.remove.\(name)")
-            remove.toolTip = String(localized: "Remove \(item?.title ?? name) from the Survey", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            remove.toolTip = String(
+                localized: "Remove \(item?.title ?? name) from the Survey",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 

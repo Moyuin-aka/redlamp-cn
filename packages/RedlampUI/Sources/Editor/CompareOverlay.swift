@@ -88,6 +88,10 @@ private struct SplitHandle: View {
                 .onChanged { drag in model.splitPosition = model.canvas.splitPosition(through: drag.location) },
         )
         .simultaneousGesture(TapGesture(count: 2).onEnded { model.splitPosition = 0.5 })
-        .help(String(localized: "Drag to move the split; double-click to centre it", table: "Develop", bundle: RedlampLocalization.bundle))
+        .help(String(
+            localized: "Drag to move the split; double-click to centre it",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ))
     }
 }

@@ -10,7 +10,7 @@ struct CameraProfileLocalizationTests {
         let descriptor = CameraProfileLook(
             reference: BaseLookReference(id: "local/adobe/example", version: 1, name: "My Profile"),
             group: .own("My Group"), summary: summary,
-            presentation: .cameraProfile(isAdobe: false, cameraModel: camera, folder: folder, embedPolicy: 2)
+            presentation: .cameraProfile(isAdobe: false, cameraModel: camera, folder: folder, embedPolicy: 2),
         )
         #expect(descriptor.localizedSummary.contains(camera))
         #expect(descriptor.localizedSummary.contains(folder))
@@ -22,7 +22,7 @@ struct CameraProfileLocalizationTests {
         let descriptor = CameraProfileLook(
             reference: BaseLookReference(id: "local/adobe/example", version: 1, name: "My Profile"),
             group: .own(nil), summary: "User-authored description",
-            presentation: .cameraProfile(isAdobe: false, cameraModel: "Camera", folder: "/Profiles", embedPolicy: nil)
+            presentation: .cameraProfile(isAdobe: false, cameraModel: "Camera", folder: "/Profiles", embedPolicy: nil),
         )
         #expect(descriptor.localizedSummary == "User-authored description")
     }

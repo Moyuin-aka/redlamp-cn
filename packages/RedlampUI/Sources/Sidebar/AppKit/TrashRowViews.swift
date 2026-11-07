@@ -11,8 +11,16 @@ struct TrashRow: Equatable {
 
 /// What the Folders panel says of Recently Trashed: its help, and shown empty, the line under it.
 @_spi(Harness) public enum RecentlyTrashedText {
-    public static let help = String(localized: "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them where they were, with their edits; emptying the Trash removes them for good.", table: "Develop", bundle: RedlampLocalization.bundle)
-    public static let empty = String(localized: "Photos Redlamp moves to the Trash show here until it's emptied", table: "Develop", bundle: RedlampLocalization.bundle)
+    public static let help = String(
+        localized: "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them where they were, with their edits; emptying the Trash removes them for good.",
+        table: "Develop",
+        bundle: RedlampLocalization.bundle,
+    )
+    public static let empty = String(
+        localized: "Photos Redlamp moves to the Trash show here until it's emptied",
+        table: "Develop",
+        bundle: RedlampLocalization.bundle,
+    )
 }
 
 extension SidebarCellView {
@@ -24,7 +32,11 @@ extension SidebarCellView {
             name: title,
             nameTone: row.isOpen ? .emphasized : .primary,
             help: RecentlyTrashedText.help,
-            accessibilityLabel: row.isOpen ? String(localized: "\(description), open", table: "Develop", bundle: RedlampLocalization.bundle) : description,
+            accessibilityLabel: row.isOpen ? String(
+                localized: "\(description), open",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : description,
             symbol: row.isOpen ? "trash.fill" : "trash",
             iconTone: .primary,
             count: row.count?.formatted(),

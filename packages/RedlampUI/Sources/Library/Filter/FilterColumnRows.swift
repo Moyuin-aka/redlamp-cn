@@ -62,10 +62,23 @@ final class FilterColumnRow: NSObject {
         case .iso: "ISO \(name)"
         case .focal, .focal35: "\(name) mm"
         case .aperture, .widestAperture: "f/\(name)"
-        case .label: name == "none" ? String(localized: "No Label", table: "LibraryUI", bundle: RedlampLocalization.bundle) : ColorLabel(rawValue: name) == nil ? name : RedlampLocalization.libraryTitle(name.capitalized)
-        case .flag: ["pick": String(localized: "Picked", table: "LibraryUI", bundle: RedlampLocalization.bundle), "reject": String(localized: "Rejected", table: "LibraryUI", bundle: RedlampLocalization.bundle), "none": String(localized: "Unflagged", table: "LibraryUI", bundle: RedlampLocalization.bundle)][name] ?? name
-        case .rating: Int(name).map { $0 == 0 ? String(localized: "Unrated", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(repeating: "★", count: $0) } ?? name
-        case .kind: ["raw": "Raw", "jpeg": "JPEG", "heic": "HEIC", "tiff": "TIFF", "png": "PNG"][name].map { RedlampLocalization.libraryTitle($0) } ?? name
+        case .label: name == "none" ? String(
+                localized: "No Label",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : ColorLabel(rawValue: name) == nil ? name : RedlampLocalization.libraryTitle(name.capitalized)
+        case .flag: [
+                "pick": String(localized: "Picked", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                "reject": String(localized: "Rejected", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                "none": String(localized: "Unflagged", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            ][name] ?? name
+        case .rating: Int(name).map { $0 == 0 ? String(
+                localized: "Unrated",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(repeating: "★", count: $0) } ?? name
+        case .kind: ["raw": "Raw", "jpeg": "JPEG", "heic": "HEIC", "tiff": "TIFF", "png": "PNG"][name]
+            .map { RedlampLocalization.libraryTitle($0) } ?? name
         case .orientation: PhotoOrientation(rawValue: name)?.title ?? name
         case .source: LibraryQuery.Source(rawValue: name).map { RedlampLocalization.libraryTitle($0.title) } ?? name
         default: name
@@ -250,7 +263,11 @@ public extension FacetColumn {
         case .focal: String(localized: "Focal Length", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .focal35: String(localized: "35 mm Focal Length", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .aperture: String(localized: "Aperture", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case .widestAperture: String(localized: "Widest Aperture", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .widestAperture: String(
+                localized: "Widest Aperture",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case .keyword: String(localized: "Keyword", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .label: String(localized: "Label", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .folder: String(localized: "Folder", table: "LibraryUI", bundle: RedlampLocalization.bundle)

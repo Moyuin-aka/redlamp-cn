@@ -57,9 +57,16 @@ def enum_labels(paths):
 
 def literal_set(path, marker):
     source = read(path)
-    source = source[source.index(marker):]
+    pattern = re.escape(marker).replace('<String>', '(?:<String>)?')
+    match = re.search(pattern, source)
+    if match is None:
+        raise ValueError(f'{path}: missing literal set marker {marker!r}')
+    source = source[match.end():]
     source = source[source.index('[') + 1:source.index(']')]
-    return set(quoted(source))
+    values = set(quoted(source))
+    if not values:
+        raise ValueError(f'{path}: literal set {marker!r} is empty')
+    return values
 
 
 def sources():
@@ -151,7 +158,7 @@ def producers():
     enum_paths += ['packages/RedlampUI/Sources/Inspector/' + x + '.swift' for x in ['ToneCurvePanel', 'ColorPanels']]
     add('Develop', 'Known inspector enum name/title and choice raw-value DISPLAY aliases', enum_labels(enum_paths) | {'Erase'}, enum_paths, 'Enum raw values, symbols and identifiers are never changed; only display consumers lookup these labels.')
     find = 'packages/RedlampUI/Sources/Inspector/FoundThingText.swift'
-    find_keys = re.findall(r'String\(localized: "(findThing\.[^"]+)"',read(find))
+    find_keys = re.findall(r'String\(\s*localized:\s*"(findThing\.[^"]+)"',read(find))
     add('Develop','CameraProfileLook typed tooltip presentation',['A camera profile for the %@, read from %@.',"Adobe's camera profile for the %@, read from %@.","A look over the camera's %@, read from %@.","Adobe's look over the camera's %@, read from %@.",'allows copying',"may be embedded where it's used",'is never to be embedded','has no restrictions',' Its embed policy %@; Redlamp never copies or embeds it.',' Redlamp leaves out what it sets besides its tables: %@.'],['packages/RedlampEngineAPI/Sources/CameraProfileLook.swift','packages/RedlampEngine/Sources/AdobeProfileLook.swift','packages/RedlampUI/Sources/Inspector/CameraProfilePresentation.swift'],'Optional in-memory metadata only; canonical-summary equality guard, descriptor equality/hash unchanged, user names/paths/raw settings preserved. No profile parsing/calibration/table changes.')
     add('Develop','OWLv2 scene object labels (display only)',find_keys,[find,'research/prototypes/masking/convert_owlv2.py'],'Semantic keys preserve detector tags/prompts; trash is scene garbage and can is a container. Unknown future labels bypass.')
     menu = {'Spot','Person','Object','Rectangle','Brush','Erase','Parametric','Point','Color','Point Color','Hue','Saturation','Luminance','All','Remove','Heal','Clone','Content-Aware','Generative','B&W','treatment.color'}
@@ -200,7 +207,7 @@ def producers():
     part = read(recipe).split('public enum RecipeSettingGroup',1)[1].split('public struct RecipeSettings',1)[0]
     add('Auxiliary','RecipeSettingGroup.name',re.findall(r'case[^\n]*:\s*"([^"\\]+)"',part),[recipe],'Fixed settings-group enum, not recipe names.')
     bench_checks = 'packages/RedlampRecipes/Sources/Bench/CameraBenchChecks.swift'
-    bench_keys = re.findall(r'\("(cameraBench\.summary\.[^"]+)",',read(bench_checks).split('static let definitions:',1)[1])
+    bench_keys = re.findall(r'\(\s*"(cameraBench\.summary\.[^"]+)",',read(bench_checks).split('static let definitions:',1)[1])
     add('Auxiliary','BenchCheck nonpersistent display summary metadata',bench_keys,['packages/RedlampEngineAPI/Sources/CameraBenchReport.swift',bench_checks,'packages/RedlampUI/Sources/CameraBench/BenchCheckPresentation.swift'],'Canonical summary/ID/version/measurements/check decisions unchanged; metadata excluded from Codable/hash/equality. UI key/template/arity and canonical-summary guards; stored/unknown report data bypasses.')
     add('Auxiliary','Generated name localized prefixes',['generated.maskPrefix','generated.versionPrefix'],['packages/RedlampUI/Sources/Model/GeneratedNames.swift','packages/RedlampUI/Sources/Model/GeneratedNames+Localization.swift'],'Only new names; existing English/translated/user names are read to choose collision-safe numbering, never rewritten.')
     add('Settings','Last Rename generated cache preset',['Last Rename'],['packages/RedlampUI/Sources/Settings/NamingPresets.swift'],'Known last-rename id and canonical-name equality for display; new default localizes, custom/saved user names bypass.')
@@ -246,7 +253,7 @@ def producers():
 
 def english_overrides():
     rows=[]
-    pattern=re.compile(r'String\(localized:\s*("(?:\\.|[^"\\])*"),\s*defaultValue:\s*("(?:\\.|[^"\\])*"),\s*table:\s*"([^"\n]+)"')
+    pattern=re.compile(r'String\(\s*localized:\s*("(?:\\.|[^"\\])*"),\s*defaultValue:\s*("(?:\\.|[^"\\])*"),\s*table:\s*"([^"\n]+)"')
     for path in sources():
         source=path.read_text()
         for match in pattern.finditer(source):
@@ -259,10 +266,10 @@ def english_overrides():
 def structured_english():
     rows=[]
     source=read('packages/RedlampRecipes/Sources/RecipeValidator.swift')
-    for match in re.finditer(r'code: "([^"]+)", template: ("(?:\\.|[^"\\])*")',source):
+    for match in re.finditer(r'code:\s*"([^"]+)",\s*template: ("(?:\\.|[^"\\])*")',source):
         rows.append({'table':'Auxiliary','key':match[1],'english':json.loads(match[2]),'path':'packages/RedlampRecipes/Sources/RecipeValidator.swift'})
     source=read('packages/RedlampRecipes/Sources/Bench/CameraBenchChecks.swift').split('static let definitions:',1)[1]
-    for match in re.finditer(r'\("(cameraBench\.summary\.[^"]+)",\s*("(?:\\.|[^"\\])*")',source):
+    for match in re.finditer(r'\(\s*"(cameraBench\.summary\.[^"]+)",\s*("(?:\\.|[^"\\])*")',source):
         rows.append({'table':'Auxiliary','key':match[1],'english':json.loads(match[2]),'path':'packages/RedlampRecipes/Sources/Bench/CameraBenchChecks.swift'})
     return rows
 
@@ -325,8 +332,13 @@ def main():
             value=data[row['key']].get('localizations',{}).get('en',{}).get('stringUnit',{}).get('value')
             if value is not None and value!=row['english']: en_mismatches.append({'table':path.stem,'key':row['key'],'expected':row['english'],'actual':value})
     result['englishOverrideMismatches']=en_mismatches
+    def override_keys(rows):
+        return {(row['table'], row['key'], row['path']) for row in rows}
+    override_drift = sorted(override_keys(manifest.get('englishOverrides', []))
+                            ^ override_keys(english_overrides() + structured_english()))
+    result['englishOverrideDrift'] = override_drift
     out=ROOT/'build/i18n/dynamic-lookup-validation.json';out.parent.mkdir(parents=True,exist_ok=True);out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(result,ensure_ascii=False))
-    return bool(missing or domain_drift or changed or boundaries or review or conformer_drift or issue_code_drift or find_label_drift or en_mismatches or source_drift)
+    return bool(missing or domain_drift or changed or boundaries or review or conformer_drift or issue_code_drift or find_label_drift or en_mismatches or override_drift or source_drift)
 
 if __name__=='__main__': raise SystemExit(main())

@@ -327,8 +327,18 @@ extension LibraryFilterTests {
         let (model, _) = try await open()
         let bar = LibraryFilterBarView(model: model)
         let editor = NSTextView()
-        editor.setMarkedText("zhong", selectedRange: NSRange(location: 5, length: 0), replacementRange: NSRange(location: NSNotFound, length: 0))
-        for selector in [#selector(NSResponder.moveUp(_:)), #selector(NSResponder.moveDown(_:)), #selector(NSResponder.insertTab(_:)), #selector(NSResponder.insertNewline(_:)), #selector(NSResponder.cancelOperation(_:))] {
+        editor.setMarkedText(
+            "zhong",
+            selectedRange: NSRange(location: 5, length: 0),
+            replacementRange: NSRange(location: NSNotFound, length: 0),
+        )
+        for selector in [
+            #selector(NSResponder.moveUp(_:)),
+            #selector(NSResponder.moveDown(_:)),
+            #selector(NSResponder.insertTab(_:)),
+            #selector(NSResponder.insertNewline(_:)),
+            #selector(NSResponder.cancelOperation(_:)),
+        ] {
             #expect(!bar.control(bar.field, textView: editor, doCommandBy: selector))
         }
         editor.unmarkText()

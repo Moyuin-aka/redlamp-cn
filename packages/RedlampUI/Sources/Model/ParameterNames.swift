@@ -49,14 +49,25 @@ public extension ParameterID {
         }) {
             return Self.groupedDisplayName(developText(range.name), label)
         }
-        if let name = Self.names[self] { return developText(name) }
-        if let group = AdjustmentSearch.groups[self] { return Self.groupedDisplayName(developText(group), label) }
-        if PanelID.toneCurve.parameters.contains(self) { return Self.groupedDisplayName(developText("Curve"), label) }
+        if let name = Self.names[self] {
+            return developText(name)
+        }
+        if let group = AdjustmentSearch.groups[self] {
+            return Self.groupedDisplayName(developText(group), label)
+        }
+        if PanelID.toneCurve.parameters.contains(self) {
+            return Self.groupedDisplayName(developText("Curve"), label)
+        }
         return label
     }
 
     internal static func groupedDisplayName(_ group: String, _ label: String, format: String? = nil) -> String {
-        let pattern = format ?? String(localized: "parameter.groupedName", defaultValue: "%@ %@", table: "Develop", bundle: RedlampLocalization.bundle)
+        let pattern = format ?? String(
+            localized: "parameter.groupedName",
+            defaultValue: "%@ %@",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
         return String(format: pattern, group, label)
     }
 

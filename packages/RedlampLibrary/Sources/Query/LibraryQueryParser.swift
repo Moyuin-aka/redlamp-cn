@@ -294,7 +294,11 @@ struct LibraryQueryParser {
 
     private func failure(_ range: Range<Int>, _ message: Message) -> LibraryQueryError {
         let lower = min(range.lowerBound, characters.count)
-        return LibraryQueryError(range: lower ..< max(lower, min(range.upperBound, characters.count)), message: message.text, presentation: message.presentation)
+        return LibraryQueryError(
+            range: lower ..< max(lower, min(range.upperBound, characters.count)),
+            message: message.text,
+            presentation: message.presentation,
+        )
     }
 }
 

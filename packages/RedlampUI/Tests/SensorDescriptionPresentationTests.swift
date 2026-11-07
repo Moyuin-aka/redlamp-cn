@@ -3,9 +3,26 @@ import Testing
 
 struct SensorDescriptionPresentationTests {
     @Test func `the known focus stack grammar retains the sensor and failure count`() {
-        #expect(SensorDescriptionPresentation.focusStack("Focus stack of 12, RGGB Bayer") == SensorDescriptionPresentation.FocusStack(frames: 12, sensor: "RGGB Bayer", failedFrames: nil))
-        #expect(SensorDescriptionPresentation.focusStack("Focus stack of 1, Linear DNG, 1 frame couldn't be read") == SensorDescriptionPresentation.FocusStack(frames: 1, sensor: "Linear DNG", failedFrames: 1))
-        #expect(SensorDescriptionPresentation.focusStack("Focus stack of 12, X-Trans, 3 frames couldn't be read") == SensorDescriptionPresentation.FocusStack(frames: 12, sensor: "X-Trans", failedFrames: 3))
+        #expect(SensorDescriptionPresentation
+            .focusStack("Focus stack of 12, RGGB Bayer") == SensorDescriptionPresentation.FocusStack(
+                frames: 12,
+                sensor: "RGGB Bayer",
+                failedFrames: nil,
+            ))
+        #expect(SensorDescriptionPresentation
+            .focusStack("Focus stack of 1, Linear DNG, 1 frame couldn't be read") == SensorDescriptionPresentation
+            .FocusStack(
+                frames: 1,
+                sensor: "Linear DNG",
+                failedFrames: 1,
+            ))
+        #expect(SensorDescriptionPresentation
+            .focusStack("Focus stack of 12, X-Trans, 3 frames couldn't be read") == SensorDescriptionPresentation
+            .FocusStack(
+                frames: 12,
+                sensor: "X-Trans",
+                failedFrames: 3,
+            ))
     }
 
     @Test func `unknown and malformed descriptors are left uninterpreted`() {

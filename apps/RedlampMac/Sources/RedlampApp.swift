@@ -229,7 +229,11 @@ struct RedlampApp: App {
         panel.canChooseFiles = true
         panel.allowsMultipleSelection = true
         panel.prompt = String(localized: "Add", table: "Shell", bundle: RedlampLocalization.bundle)
-        panel.message = String(localized: "Choose folders of photos to add to Folders, or individual photos.", table: "Shell", bundle: RedlampLocalization.bundle)
+        panel.message = String(
+            localized: "Choose folders of photos to add to Folders, or individual photos.",
+            table: "Shell",
+            bundle: RedlampLocalization.bundle,
+        )
         if panel.runModal() == .OK {
             model.open(panel.urls)
         }
@@ -399,8 +403,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let names = photos.map { $0.deletingPathExtension().lastPathComponent }
         let alert = NSAlert()
         alert.messageText = photos.count == 1
-            ? String(localized: "Edits to \(names[0]) can't be saved", table: "Shell", bundle: RedlampLocalization.bundle)
-            : String(localized: "Edits to \(photos.count) photos can't be saved", table: "Shell", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "Edits to \(names[0]) can't be saved",
+                table: "Shell",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "Edits to \(photos.count) photos can't be saved",
+                table: "Shell",
+                bundle: RedlampLocalization.bundle,
+            )
         alert.informativeText = (photos.count == 1 ? "" : names.prefix(10).joined(separator: ", ") + "\n\n")
             + String(localized: "Quitting now loses them.", table: "Shell", bundle: RedlampLocalization.bundle)
         alert.addButton(withTitle: String(localized: "Don't Quit", table: "Shell", bundle: RedlampLocalization.bundle))

@@ -22,7 +22,11 @@ struct LightroomImportReviewView: View {
                 fields(review)
                 VStack(spacing: 10) {
                     if let edits = review.edits {
-                        LightroomSection(String(localized: "Edits", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
+                        LightroomSection(String(
+                            localized: "Edits",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        )) {
                             EditsBar(edits: edits)
                         }
                         .fixedSize(horizontal: false, vertical: true)
@@ -79,11 +83,19 @@ struct LightroomImportReviewView: View {
     }
 
     private func fields(_ review: LightroomImportScreen.Review) -> some View {
-        LightroomSection(String(localized: "What comes across", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
+        LightroomSection(String(
+            localized: "What comes across",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )) {
             if review.fields.isEmpty {
-                Text(String(localized: "No ratings, labels, keywords or collections for the photos the library has.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-                    .font(Typography.label.font)
-                    .foregroundStyle(Theme.secondaryLabel)
+                Text(String(
+                    localized: "No ratings, labels, keywords or collections for the photos the library has.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Typography.label.font)
+                .foregroundStyle(Theme.secondaryLabel)
             }
             VStack(alignment: .leading, spacing: 4) {
                 ForEach(review.fields, id: \.name) { field in
@@ -105,9 +117,13 @@ struct LightroomImportReviewView: View {
     private func left(_ review: LightroomImportScreen.Review) -> some View {
         LightroomSection(String(localized: "Stays behind", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
             if review.left.isEmpty {
-                Text(String(localized: "Nothing: everything the catalog holds comes across.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-                    .font(Typography.label.font)
-                    .foregroundStyle(Theme.secondaryLabel)
+                Text(String(
+                    localized: "Nothing: everything the catalog holds comes across.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Typography.label.font)
+                .foregroundStyle(Theme.secondaryLabel)
             } else {
                 VStack(alignment: .leading, spacing: 2) {
                     ForEach(review.left.prefix(4), id: \.self) { item in
@@ -117,8 +133,16 @@ struct LightroomImportReviewView: View {
                             .fixedSize(horizontal: false, vertical: true)
                             .help(item.why)
                     }
-                    Text(review.left.count > 4 ? String(localized: "And \(review.left.count - 4) more; why, for each, in Details", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                        : String(localized: "Why, for each, in Details", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                    Text(review.left.count > 4 ? String(
+                        localized: "And \(review.left.count - 4) more; why, for each, in Details",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
+                        : String(
+                            localized: "Why, for each, in Details",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                         .font(Typography.caption.font)
                         .foregroundStyle(Theme.secondaryLabel)
                 }

@@ -35,17 +35,36 @@ extension PanelSectionView {
         identify(as: "panel.\(panel.rawValue)")
         headerMenu = {
             let menu = NSMenu()
-            menu.addItem(NSMenuItem(title: String(localized: "Reset \(developText(panel.title))", table: "Develop", bundle: RedlampLocalization.bundle)) { model.resetPanel(panel) })
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Reset \(developText(panel.title))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { model.resetPanel(panel) })
             if switchable {
                 let on = model.isOn(panel)
-                menu.addItem(NSMenuItem(title: String(localized: "Turn \(developText(panel.title)) \(developText(on ? "Off" : "On"))", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                menu.addItem(NSMenuItem(title: String(
+                    localized: "Turn \(developText(panel.title)) \(developText(on ? "Off" : "On"))",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )) {
                     model.setPanel(panel, on: !on)
                 })
             }
             menu.addItem(.separator())
-            menu.addItem(NSMenuItem(title: String(localized: "Solo Mode", table: "Develop", bundle: RedlampLocalization.bundle), state: model.soloMode ? .on : .off) { model.soloMode.toggle() })
-            menu.addItem(NSMenuItem(title: String(localized: "Expand All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) { model.expandedPanels = Set(PanelID.allCases) })
-            menu.addItem(NSMenuItem(title: String(localized: "Collapse All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) { model.expandedPanels = [] })
+            menu.addItem(NSMenuItem(
+                title: String(localized: "Solo Mode", table: "Develop", bundle: RedlampLocalization.bundle),
+                state: model.soloMode ? .on : .off,
+            ) { model.soloMode.toggle() })
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Expand All Panels",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { model.expandedPanels = Set(PanelID.allCases) })
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Collapse All Panels",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { model.expandedPanels = [] })
             return menu
         }
     }

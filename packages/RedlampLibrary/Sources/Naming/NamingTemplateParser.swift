@@ -57,7 +57,8 @@ struct NamingTemplateParser {
         } catch {
             let lower = min(error.range.lowerBound, characters.count)
             throw NamingTemplateError(
-                range: lower ..< max(lower, min(error.range.upperBound, characters.count)), message: error.message, presentation: error.presentation,
+                range: lower ..< max(lower, min(error.range.upperBound, characters.count)), message: error.message,
+                presentation: error.presentation,
             )
         }
     }
@@ -116,7 +117,10 @@ struct NamingTemplateParser {
         let checkToken = { (name: String, range: Range<Int>) throws(NamingTemplateError) in
             guard let found = NamingField(name: name) else {
                 let names = NamingField.allCases.map(\.rawValue) + NamingField.aliases.keys.sorted()
-                throw Self.failure(range, Message("\(name) isn't a token", suggestion: Self.suggestedName(for: name, among: names)))
+                throw Self.failure(
+                    range,
+                    Message("\(name) isn't a token", suggestion: Self.suggestedName(for: name, among: names)),
+                )
             }
             field = found
         }
@@ -138,7 +142,10 @@ struct NamingTemplateParser {
             let checkModifier = { (name: String, range: Range<Int>) throws(NamingTemplateError) in
                 guard NamingModifier.names.contains(name.lowercased()) else {
                     throw Self.failure(
-                        range, Message("\(name) isn't a modifier", suggestion: Self.suggestedName(for: name, among: NamingModifier.names)),
+                        range, Message(
+                            "\(name) isn't a modifier",
+                            suggestion: Self.suggestedName(for: name, among: NamingModifier.names),
+                        ),
                     )
                 }
             }

@@ -549,7 +549,7 @@ public final class FolderLibrary {
                 .filter { $0.version == nil && $0.needsSummary }.map(\.url)
             guard !urls.isEmpty else { continue }
             probeStarts.insert(start)
-            scheduler.submit(.lookAhead, key: probeKeyPrefix(generation) + "\(start)") {
+            scheduler.submit(.lookAhead, key: probeKeyPrefix(generation) + "\(start)") { [self] in
                 let summaries = urls.map { ($0, sidecars.store(for: $0).summary(for: $0)) }
                 Task { @MainActor [weak self] in
                     guard let self, self.generation == generation else { return }

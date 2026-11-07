@@ -13,7 +13,16 @@ enum CollectionSheets {
     static func create(_ kind: CollectionKind, inside set: CollectionPath? = nil, model: EditorModel) -> Bool {
         let sources = model.librarySources
         guard model.library.service?.isReady == true else { return false }
-        let sheet = PanelSheet(title: kind == .set ? String(localized: "New Collection Set", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "New Collection", table: "LibraryUI", bundle: RedlampLocalization.bundle), model: model)
+        let sheet = PanelSheet(
+            title: kind == .set ?
+                String(localized: "New Collection Set", table: "LibraryUI", bundle: RedlampLocalization.bundle) :
+                String(
+                    localized: "New Collection",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            model: model,
+        )
         let name = nameField("")
         let inside = setPopUp(sources, selecting: set)
         sheet.add(String(localized: "Name:", table: "LibraryUI", bundle: RedlampLocalization.bundle), name)
@@ -23,13 +32,29 @@ enum CollectionSheets {
         if kind == .collection {
             let photos = model.selectedCount
             let includes = NSButton(
-                checkboxWithTitle: photos > 1 ? String(localized: "Include the \(photos) selected photos", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Include the selected photo", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                checkboxWithTitle: photos > 1 ? String(
+                    localized: "Include the \(photos) selected photos",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(
+                    localized: "Include the selected photo",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
                 target: nil, action: nil,
             )
             includes.state = sources.canAdd ? .on : .off
             includes.isEnabled = sources.canAdd
             includes.setAccessibilityIdentifier("collections.include")
-            let targets = NSButton(checkboxWithTitle: String(localized: "Set as target collection", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+            let targets = NSButton(
+                checkboxWithTitle: String(
+                    localized: "Set as target collection",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                target: nil,
+                action: nil,
+            )
             targets.setAccessibilityIdentifier("collections.target")
             sheet.add(nil, includes)
             sheet.add(nil, targets)
@@ -38,7 +63,10 @@ enum CollectionSheets {
         }
         let problem = problemLabel()
         sheet.add(nil, problem)
-        return sheet.begin(button: String(localized: "Create", table: "LibraryUI", bundle: RedlampLocalization.bundle), first: name) {
+        return sheet.begin(
+            button: String(localized: "Create", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            first: name,
+        ) {
             let set = inside.chosen()
             if let why = sources.problem(naming: name.stringValue, inside: set) {
                 problem.stringValue = why
@@ -54,12 +82,18 @@ enum CollectionSheets {
     @discardableResult
     static func rename(_ path: CollectionPath, model: EditorModel) -> Bool {
         let sources = model.librarySources
-        let sheet = PanelSheet(title: String(localized: "Rename “\(path.name)”", table: "LibraryUI", bundle: RedlampLocalization.bundle), model: model)
+        let sheet = PanelSheet(
+            title: String(localized: "Rename “\(path.name)”", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            model: model,
+        )
         let name = nameField(path.name)
         sheet.add(String(localized: "Name:", table: "LibraryUI", bundle: RedlampLocalization.bundle), name)
         let problem = problemLabel()
         sheet.add(nil, problem)
-        return sheet.begin(button: String(localized: "Rename", table: "LibraryUI", bundle: RedlampLocalization.bundle), first: name) {
+        return sheet.begin(
+            button: String(localized: "Rename", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            first: name,
+        ) {
             if let why = sources.problem(naming: name.stringValue, inside: path.parent, renaming: path) {
                 problem.stringValue = why
                 return false
@@ -80,13 +114,20 @@ enum CollectionSheets {
         }
         let photos = model.selectedCount
         let sheet = PanelSheet(
-            title: String(localized: "Add \(RedlampLocalization.libraryCount(photos, "Photo")) to a Collection", table: "LibraryUI", bundle: RedlampLocalization.bundle), model: model,
+            title: String(
+                localized: "Add \(RedlampLocalization.libraryCount(photos, "Photo")) to a Collection",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ), model: model,
         )
         let popUp = NSPopUpButton()
         popUp.addItems(withTitles: choices.map(\.displayName))
         popUp.setAccessibilityIdentifier("collections.choice")
         sheet.add(String(localized: "Collection:", table: "LibraryUI", bundle: RedlampLocalization.bundle), popUp)
-        return sheet.begin(button: String(localized: "Add", table: "LibraryUI", bundle: RedlampLocalization.bundle), first: popUp) {
+        return sheet.begin(
+            button: String(localized: "Add", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            first: popUp,
+        ) {
             let index = popUp.indexOfSelectedItem
             guard choices.indices.contains(index) else { return false }
             return sources.add(to: choices[index])
@@ -116,7 +157,11 @@ enum CollectionSheets {
     ) -> (button: NSPopUpButton, chosen: @MainActor () -> CollectionPath?) {
         let sets = sources.sets
         let button = NSPopUpButton()
-        button.addItems(withTitles: [String(localized: "Top Level", table: "LibraryUI", bundle: RedlampLocalization.bundle)] + sets.map(\.displayName))
+        button.addItems(withTitles: [String(
+            localized: "Top Level",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )] + sets.map(\.displayName))
         button.setAccessibilityIdentifier("collections.inside")
         if let set, let place = sets.firstIndex(of: set) {
             button.selectItem(at: place + 1)

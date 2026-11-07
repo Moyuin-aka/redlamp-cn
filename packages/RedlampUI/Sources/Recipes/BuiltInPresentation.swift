@@ -15,7 +15,9 @@ private enum BuiltInPresentation {
 
 public extension Recipe {
     var localizedName: String {
-        if BuiltInPresentation.recipes[id]?.name == name { return BuiltInPresentation.text(name) }
+        if BuiltInPresentation.recipes[id]?.name == name {
+            return BuiltInPresentation.text(name)
+        }
         #if !REDLAMP_APP_STORE
             if let simulation = FirmwarePresentation.simulation(forRecipeID: id), simulation.name == name {
                 return simulation.localizedName
@@ -25,9 +27,13 @@ public extension Recipe {
     }
 
     var localizedSummary: String? {
-        if let summary, BuiltInPresentation.recipes[id]?.summary == summary { return BuiltInPresentation.text(summary) }
+        if let summary, BuiltInPresentation.recipes[id]?.summary == summary {
+            return BuiltInPresentation.text(summary)
+        }
         #if !REDLAMP_APP_STORE
-            if let shown = FirmwarePresentation.summary(of: self) { return shown }
+            if let shown = FirmwarePresentation.summary(of: self) {
+                return shown
+            }
         #endif
         return summary
     }
@@ -41,23 +47,33 @@ public extension BaseLookReference {
         #if !REDLAMP_APP_STORE
             if FirmwareLook.settings(for: self) != nil,
                supplied == "Baked from the firmware model, an experiment; it stays on this Mac" {
-                return String(localized: "Baked from the firmware model, an experiment; it stays on this Mac", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+                return String(
+                    localized: "Baked from the firmware model, an experiment; it stays on this Mac",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
         #endif
         return supplied
     }
 
     var localizedName: String {
-        if BuiltInPresentation.looks["\(id)@\(version)"]?.name == name { return BuiltInPresentation.text(name) }
+        if BuiltInPresentation.looks["\(id)@\(version)"]?.name == name {
+            return BuiltInPresentation.text(name)
+        }
         #if !REDLAMP_APP_STORE
-            if let shown = FirmwarePresentation.name(of: self) { return shown }
+            if let shown = FirmwarePresentation.name(of: self) {
+                return shown
+            }
         #endif
         return name
     }
 }
 
 public extension BaseLookPackage {
-    var localizedName: String { reference.localizedName }
+    var localizedName: String {
+        reference.localizedName
+    }
 
     var localizedSummary: String? {
         reference.localizedSummary(summary)
@@ -96,7 +112,9 @@ extension FilmLookDefinition {
 }
 
 func localizedRecipeSectionName(_ canonical: String, recipes: [Recipe]) -> String {
-    if ["Favorites", "My Recipes", "Installed"].contains(canonical) { return auxiliaryText(canonical) }
+    if ["Favorites", "My Recipes", "Installed"].contains(canonical) {
+        return auxiliaryText(canonical)
+    }
     guard !recipes.isEmpty, recipes.allSatisfy({
         BuiltInPresentation.recipes[$0.id]?.group == canonical && $0.group == canonical
     }) else { return canonical }

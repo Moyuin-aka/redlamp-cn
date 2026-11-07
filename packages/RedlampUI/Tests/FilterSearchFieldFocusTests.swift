@@ -103,7 +103,11 @@ extension FilterSearchFieldFocusTests {
         defer { window.close() }
         #expect(window.makeFirstResponder(field))
         let editor = try #require(field.currentEditor() as? NSTextView)
-        editor.setMarkedText("camera:\"zhong ", selectedRange: NSRange(location: 14, length: 0), replacementRange: NSRange(location: NSNotFound, length: 0))
+        editor.setMarkedText(
+            "camera:\"zhong ",
+            selectedRange: NSRange(location: 14, length: 0),
+            replacementRange: NSRange(location: NSNotFound, length: 0),
+        )
         let text = editor.string
         let selection = editor.selectedRange()
         let tokenizing = field.tokenizingCharacterSet

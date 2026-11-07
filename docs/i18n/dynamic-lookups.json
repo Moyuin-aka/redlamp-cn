@@ -1,10 +1,10 @@
 {
   "gatewaySourceDigests": {
     "packages/RedlampUI/Sources/Inspector/DevelopLocalization.swift": "0f8d822f5092d720f07859656d88dace70cdc6484148f815480914ddeca862bd",
-    "packages/RedlampUI/Sources/Recipes/AuxiliaryLocalization.swift": "68b546e208de24dadcb53c4a60f415da2649ea03b6ea7de3c59feb1b10a1e7cf",
+    "packages/RedlampUI/Sources/Recipes/AuxiliaryLocalization.swift": "f138c55535ff6df0f6b1dbc6a4c2cfed7141694698419be4cd52ec994c2dc3bf",
     "packages/RedlampDesign/Sources/DesignLocalization.swift": "8c00f92d74ac1804ba1299c8a26edfd8949e34d0ea4cb2c74747e98782846e0a",
-    "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift": "a1e267d0c7c96b00f350f2cbcb6545728d51126de9e646c3435c133a60ff7a78",
-    "packages/RedlampUI/Sources/Model/EditingErrorPresentation.swift": "0b830f8e6790069a57387d7f795ef364b153160075034e338228baf3b3352bf8"
+    "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift": "008ac4afb868417467889c76be47cfee5543d9e6a0b2ba5edf846f69c0a753a3",
+    "packages/RedlampUI/Sources/Model/EditingErrorPresentation.swift": "a19650624d4f2ec149e222f2fd148af39582be8b8adc76e4ff4de3babf8e262a"
   },
   "scope": "Reviewed current app helper lookup domains and sites; annotations are manual review notes, not automated dataflow proof. Native literal calls are checked separately. Unknown/user/provider text is not a translation key.",
   "producerGroups": [
@@ -379,12 +379,12 @@
         "packages/RedlampEngineAPI/Sources/WhiteBalance.swift": "37990c1936956f8f998baf2bcaa411694ac4a43c60a297cc79c396a1a26e8df4",
         "packages/RedlampEngineAPI/Sources/LensProfileChoice.swift": "4276f36bf82ac6bb671d6f85446f1fa0fbb40172e55040465a8a53bd8f0fa390",
         "packages/RedlampEngineAPI/Sources/EditRecipe.swift": "dce89461e33115e4ca13be99f9e5fe2e03f7c6c41642a94d6fdfafd097e20340",
-        "packages/RedlampUI/Sources/Model/EditorTypes.swift": "cda297ea24cb8ee05a94524865f7228f19ac8236b3734541b3faa73087118188",
+        "packages/RedlampUI/Sources/Model/EditorTypes.swift": "7c051d797bc2f2628643575e44b59bc9d2f1703e0cc7b2103112340f76f1667e",
         "packages/RedlampUI/Sources/Model/EditorModel+CropOverlays.swift": "d0daa9c80425ce5c0ba264e957e604e1541b3de0a343c42a5f038b74c97c7c27",
         "packages/RedlampUI/Sources/Model/EditorModel+Objects.swift": "f000c7174e3d6bfbdc21ff0ed9cabf2835dce067356af6afda07a98640ec6885",
-        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift": "94ddd14247a32b71c510393325dadb5c0693f1444156a31bdbaae33120c53a3f",
-        "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift": "b579e27c323fa460b70bd958d7df54a678617358dee8d0db36855bb39e5660a6",
-        "packages/RedlampUI/Sources/Inspector/ColorPanels.swift": "a57422eb5228a38e970909d4e2b37688d0871db3d33638a49729a723461a8e62"
+        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift": "046149728a79d97712ff013473e444a1ca3aac4ce768f8221233d22f7c5b6357",
+        "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift": "673e8e20b56c8d887b2a5bf7ad2d391d65ce52167b6450aa65b024745d482d37",
+        "packages/RedlampUI/Sources/Inspector/ColorPanels.swift": "567ace25ab1fa9a645a4f437cf9e1cb9fc16fa0ec788ba22e12caebc16d5226c"
       },
       "boundary": "Enum raw values, symbols and identifiers are never changed; only display consumers lookup these labels."
     },
@@ -410,8 +410,8 @@
       ],
       "sourceDigests": {
         "packages/RedlampEngineAPI/Sources/CameraProfileLook.swift": "5017e8fb90d7eed36175a9768a027eed3aafbe7f8c7568e79edba567a0508a3b",
-        "packages/RedlampEngine/Sources/AdobeProfileLook.swift": "ccda3d53919f9952908b0470a836cf2f32d003d7dbfb5aa27189020273b0bb51",
-        "packages/RedlampUI/Sources/Inspector/CameraProfilePresentation.swift": "af68bfe5f8ae43851f7945396fbd533a2f2141907f3d299b277c1516509dc396"
+        "packages/RedlampEngine/Sources/AdobeProfileLook.swift": "77c3628472b4d04d04040230e2ea9290846dff416de1081596165080a5477540",
+        "packages/RedlampUI/Sources/Inspector/CameraProfilePresentation.swift": "16f70a5d6bbcb73dc58548d3c565758a3cf02e4bc82e52d96499702e5cc73db2"
       },
       "boundary": "Optional in-memory metadata only; canonical-summary equality guard, descriptor equality/hash unchanged, user names/paths/raw settings preserved. No profile parsing/calibration/table changes."
     },
@@ -438,7 +438,7 @@
         "research/prototypes/masking/convert_owlv2.py"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Inspector/FoundThingText.swift": "a0bf16089c28552e9a3d2c9f3e93ad78936021031b253fce5b75bafa87cef527",
+        "packages/RedlampUI/Sources/Inspector/FoundThingText.swift": "c629589d179ba748d330c63c10b03239b72ecc6bc7fb82c5e2d8d21ec436e8b7",
         "research/prototypes/masking/convert_owlv2.py": "ac9ce3234f43b3e68a312e83d104d3309b540e10749f9a1528c80db99819a57a"
       },
       "boundary": "Semantic keys preserve detector tags/prompts; trash is scene garbage and can is a container. Unknown future labels bypass."
@@ -474,8 +474,8 @@
         "packages/RedlampUI/Sources/DesignSystem/ChoiceMenu.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Inspector/MenuChoices.swift": "6185d06a4c21d8433c0a1fa4e8957d343b4850e8e2ffe45a59844bbe94d550ba",
-        "packages/RedlampUI/Sources/DesignSystem/ChoiceMenu.swift": "80c3b8ea3656cbff4f94245bb17e0de6d24095faff923e77289cf20b3a578245"
+        "packages/RedlampUI/Sources/Inspector/MenuChoices.swift": "9a5292d90cd76f92054bfe0448a15a09991bdd16ebffcaf7b99cccfafdc270d8",
+        "packages/RedlampUI/Sources/DesignSystem/ChoiceMenu.swift": "2ef2f6eec91e7814c467c22b2615a6829a02da04cb8b18cc46e017a96eea7e27"
       },
       "boundary": "All conformers are built-in enums. Treatment.color uses semantic key treatment.color; generic Color remains a color-control label.",
       "conformers": [
@@ -539,7 +539,7 @@
         "packages/RedlampUI/Sources/Model/EditorModel+Masking.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Model/EditorModel+Masking.swift": "8172be009b0b80ae0ef4b4430915dc0ef059e7b46da98d08bf024cd28c5787ff"
+        "packages/RedlampUI/Sources/Model/EditorModel+Masking.swift": "e569e5db873ab425724e62e03d449e0c74d1edb5946c4dfcca7429895f7d4f22"
       },
       "boundary": "New copies only; the original user name is one unmodified format argument, with English/default %@ Copy."
     },
@@ -560,9 +560,9 @@
         "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift": "8c6886fcdc3063d32e6b2f71ea9fa4a2fa96eeb510f2995c11743465b0e6bbe5",
-        "packages/RedlampUI/Sources/Model/EditorModel+Masking.swift": "8172be009b0b80ae0ef4b4430915dc0ef059e7b46da98d08bf024cd28c5787ff",
-        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift": "94ddd14247a32b71c510393325dadb5c0693f1444156a31bdbaae33120c53a3f"
+        "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift": "81077aff985f0c8534542212c43ddc2ccbfd1204cd110bf30c8a72cb493e2537",
+        "packages/RedlampUI/Sources/Model/EditorModel+Masking.swift": "e569e5db873ab425724e62e03d449e0c74d1edb5946c4dfcca7429895f7d4f22",
+        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift": "046149728a79d97712ff013473e444a1ca3aac4ce768f8221233d22f7c5b6357"
       },
       "boundary": "Typed retouch enum/spot labels or exact snapshot mask-name matches. Prefix ambiguity and deleted/unknown payloads stay raw. Canonical history producers are unchanged."
     },
@@ -577,7 +577,7 @@
         "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Model/ParameterNames.swift": "4871ac830bef9002693a85de92e7d7e50de6cf7cd4747c3790880358926ab562",
+        "packages/RedlampUI/Sources/Model/ParameterNames.swift": "bef006a9b1cab6f398edecbdfa1096bac2f73c48dd1939cb12c46e25f6b5ed98",
         "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift": "f8a362daf6796b4b9bb8c17a6e214f6002d1df037567c67a19ed03e7f68f73d1"
       },
       "boundary": "Scoped en format %@ %@ / zh %@%@ only for canonical parameter components. Stored displayName and exact original English search context/terms are unchanged."
@@ -602,7 +602,7 @@
         "packages/RedlampUI/Sources/Model/ParameterNames.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Model/ParameterNames.swift": "4871ac830bef9002693a85de92e7d7e50de6cf7cd4747c3790880358926ab562"
+        "packages/RedlampUI/Sources/Model/ParameterNames.swift": "bef006a9b1cab6f398edecbdfa1096bac2f73c48dd1939cb12c46e25f6b5ed98"
       },
       "boundary": "Canonical displayName stays English for persisted history; localizedDisplayName is presentation-only."
     },
@@ -825,7 +825,7 @@
         "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift": "8c6886fcdc3063d32e6b2f71ea9fa4a2fa96eeb510f2995c11743465b0e6bbe5"
+        "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift": "81077aff985f0c8534542212c43ddc2ccbfd1204cd110bf30c8a72cb493e2537"
       },
       "boundary": "Known exact titles/actions only; unknown legacy titles remain unchanged. Before/after only known typed enum choices are projected."
     },
@@ -871,14 +871,14 @@
         "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Inspector/AppKit/PanelRows.swift": "0655c597f11b09cbe4c57836529c765cf393370b8705dc71e3fd04616e5a2c9f",
-        "packages/RedlampUI/Sources/DesignSystem/ParameterSlider.swift": "a889d0e349eb0f66b7422cd8eb7866405774dc2843417059a6c27b3a3d8e4723",
-        "packages/RedlampUI/Sources/Inspector/PointColorControls.swift": "ea4ec95d63312f3fcf4dabdebb5ed654f021f5ab00f47b04968503d07b0878de",
-        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift": "f1c8ad03aaa70b71b501fc6a73214371cf56e3aafb15b81704e647392f774240",
-        "packages/RedlampUI/Sources/Inspector/AppKit/MasksPanelView.swift": "733c0e0421e36521f12e2752cc5138054a83e2bdee513553c3775f2782190f0d",
-        "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift": "a92d2ddd8b5eb522ab9f150a50062e50d7be9503d9b18dbf32600ae7d07d62c2",
-        "packages/RedlampDesign/Sources/Controls/SliderRowView.swift": "2fa114d417e559e83282944a2c21ab661a623a1a94fe0617eff38e1c1a4fea11",
-        "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift": "cd4a5e5077250a88bfe1681d38b2a7f6187cd718beebe953719da47ba283f502"
+        "packages/RedlampUI/Sources/Inspector/AppKit/PanelRows.swift": "4bdbfc9c8e0fc51c45aeecfbc9532ca533a939d66827bbfbb4c6eee0c663f232",
+        "packages/RedlampUI/Sources/DesignSystem/ParameterSlider.swift": "d878565c0cef81df008b7b4ef248926807874804a94fd047fdd93c643508ce8c",
+        "packages/RedlampUI/Sources/Inspector/PointColorControls.swift": "f3850f5fc031166460839cc0e65ea5265d86afaf64ef00864c331ce816b1f2eb",
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift": "95cc5f00ad2c9da6c907555b1d2a05f8d6da6b4949561310253a547924998789",
+        "packages/RedlampUI/Sources/Inspector/AppKit/MasksPanelView.swift": "2a9b7d3b247fe8823be6045215fe2ee61b0e286e97bd770df95b7d79190c9786",
+        "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift": "b3adc52da1628ea9f72fc5e7f7f5f6d723aabfd6dcc8dc04e490b0541055f9c7",
+        "packages/RedlampDesign/Sources/Controls/SliderRowView.swift": "884a1aa2650962943ec2f3024d16b86d4fc2f05c6f837d20fdd5d254c01c9068",
+        "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift": "406ab0e309d41b5a042ff6e1df276fc5e2874d422436bb162babebc117ee45a0"
       },
       "boundary": "Canonical titles stay unchanged for id/reset/history; user mask-name headers opt out of localization."
     },
@@ -924,14 +924,14 @@
         "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Inspector/AppKit/PanelRows.swift": "0655c597f11b09cbe4c57836529c765cf393370b8705dc71e3fd04616e5a2c9f",
-        "packages/RedlampUI/Sources/DesignSystem/ParameterSlider.swift": "a889d0e349eb0f66b7422cd8eb7866405774dc2843417059a6c27b3a3d8e4723",
-        "packages/RedlampUI/Sources/Inspector/PointColorControls.swift": "ea4ec95d63312f3fcf4dabdebb5ed654f021f5ab00f47b04968503d07b0878de",
-        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift": "f1c8ad03aaa70b71b501fc6a73214371cf56e3aafb15b81704e647392f774240",
-        "packages/RedlampUI/Sources/Inspector/AppKit/MasksPanelView.swift": "733c0e0421e36521f12e2752cc5138054a83e2bdee513553c3775f2782190f0d",
-        "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift": "a92d2ddd8b5eb522ab9f150a50062e50d7be9503d9b18dbf32600ae7d07d62c2",
-        "packages/RedlampDesign/Sources/Controls/SliderRowView.swift": "2fa114d417e559e83282944a2c21ab661a623a1a94fe0617eff38e1c1a4fea11",
-        "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift": "cd4a5e5077250a88bfe1681d38b2a7f6187cd718beebe953719da47ba283f502"
+        "packages/RedlampUI/Sources/Inspector/AppKit/PanelRows.swift": "4bdbfc9c8e0fc51c45aeecfbc9532ca533a939d66827bbfbb4c6eee0c663f232",
+        "packages/RedlampUI/Sources/DesignSystem/ParameterSlider.swift": "d878565c0cef81df008b7b4ef248926807874804a94fd047fdd93c643508ce8c",
+        "packages/RedlampUI/Sources/Inspector/PointColorControls.swift": "f3850f5fc031166460839cc0e65ea5265d86afaf64ef00864c331ce816b1f2eb",
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift": "95cc5f00ad2c9da6c907555b1d2a05f8d6da6b4949561310253a547924998789",
+        "packages/RedlampUI/Sources/Inspector/AppKit/MasksPanelView.swift": "2a9b7d3b247fe8823be6045215fe2ee61b0e286e97bd770df95b7d79190c9786",
+        "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift": "b3adc52da1628ea9f72fc5e7f7f5f6d723aabfd6dcc8dc04e490b0541055f9c7",
+        "packages/RedlampDesign/Sources/Controls/SliderRowView.swift": "884a1aa2650962943ec2f3024d16b86d4fc2f05c6f837d20fdd5d254c01c9068",
+        "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift": "406ab0e309d41b5a042ff6e1df276fc5e2874d422436bb162babebc117ee45a0"
       },
       "boundary": "Canonical titles stay unchanged for id/reset/history; user mask-name headers opt out of localization."
     },
@@ -948,7 +948,7 @@
         "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift": "3310f185d2da6d9bf8961e0520ab5eca8eb9eb9fae4b8bf01ea7021fdd2085bc"
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift": "dfb2de5dbd0e9578dc335620db5ede318c52467d381a1b4d18632edba2ff502e"
       },
       "boundary": "Unknown placeholder/provider text is not a lookup key."
     },
@@ -982,7 +982,7 @@
         "packages/RedlampDesign/Sources/Themes/ThemeCatalog.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampDesign/Sources/Themes/ThemeCatalog.swift": "b3ee6f01c0cd2eef43225ff0345ed0a7e642abb751b65fab2470b302c943d1cd"
+        "packages/RedlampDesign/Sources/Themes/ThemeCatalog.swift": "727ef14de296a64f33a03bddab2d58434b158af38261b59e03e51cf00e8644fb"
       },
       "boundary": "Family id and canonical-name equality guard; custom families/names bypass."
     },
@@ -1166,7 +1166,7 @@
       ],
       "sourceDigests": {
         "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift": "c57428274ed282f04cbdcedd93817e0a40969916da2ad4bd45de829850405df8",
-        "packages/RedlampUI/Sources/Feedback/FeedbackArea.swift": "3c5379c5a290fc4e17332c2cb107343ad944cd9085d8c604499a3d7ece58bbe1"
+        "packages/RedlampUI/Sources/Feedback/FeedbackArea.swift": "b859ba59b4fb44d3b7ae5b2de12b2c068f8bd3e4120c9ba16132c3ce9d1a67dc"
       },
       "boundary": "Encoded titles, summaries, issue label IDs and canonical path remain unchanged; localized aliases append to search."
     },
@@ -1201,7 +1201,7 @@
       ],
       "sourceDigests": {
         "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift": "1f57d24f79c4bbf9dca9a2bbdc15f4ebd29ca3f04d03a46365a737f087c9ff2a",
-        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift": "cba401b1488a5cd0cee89be1a24509aa3c1468c53df207d31045e5df077d3a14"
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift": "e04d59ceb74c9dab92b4cc24fdf04a18d2c0a8fa062bd9e85876014b02af98b0"
       },
       "boundary": "Fixed enum labels only; report payload fields and raw choice ids are unchanged."
     },
@@ -1227,7 +1227,7 @@
         "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift": "9c8e54224a8f7ff888f10deb6ebb5d4da0f03fcf4a90bb7fafaabbe0b3c4d495"
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift": "a570cda10c9d55fd40ac0e74302575c621733d4c426a4cf03dce4ebbc06ab980"
       },
       "boundary": "Unknown check ids bypass; canonical title function still serves diagnostic reports."
     },
@@ -1329,8 +1329,8 @@
         "packages/RedlampRecipes/Sources/BorderRecipes.swift": "504e4382add0686e4da1e01cea5c48afbbce88af3dd6dcba46ec8f81db3d75f5",
         "packages/RedlampRecipes/Sources/Film/MoodLooks.swift": "bbc5b800ce991c23f7b401989fabfe2df783f1a6d2383b913754488077608002",
         "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift": "2ea5dadab4b24dcd40ea9e1a9d8f22132df4ff61bb01dba69110fe3e12c6e8dd",
-        "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift": "077ff0aa23302c69fdf26108839ca52204636e9a9f071c4a87f83e55172e9c6e",
-        "packages/RedlampUI/Sources/Recipes/BaseLookFolders.swift": "cb71903a5bb7c7b963e5319c18e9cd3388ae272cf46b771cf19ad14245b228d7"
+        "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift": "ce74cb7d0ccfd8e526e710b6c0c719625ce34044202cc99e802e4663693b63de",
+        "packages/RedlampUI/Sources/Recipes/BaseLookFolders.swift": "734bf8f7b33a50e57d7adff0ad6251c03ca56a575f7956d5ff440b7ef5aa3221"
       },
       "boundary": "Reserved marker or stable built-in recipe/group identity; user/imported group names bypass. Expansion/group ids stay canonical."
     },
@@ -1428,9 +1428,9 @@
         "packages/RedlampUI/Sources/CameraBench/BenchCheckPresentation.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift": "cba401b1488a5cd0cee89be1a24509aa3c1468c53df207d31045e5df077d3a14",
-        "packages/RedlampRecipes/Sources/Bench/CameraBenchChecks.swift": "480d12d6b34de13de571151d0dabf2158f7e393d24f81fa92ed562dcfdea1fea",
-        "packages/RedlampUI/Sources/CameraBench/BenchCheckPresentation.swift": "aec8a51440facf3c3a2c2ff02a07f00527f8c06ac998c8c84d7fb063766f5d17"
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift": "e04d59ceb74c9dab92b4cc24fdf04a18d2c0a8fa062bd9e85876014b02af98b0",
+        "packages/RedlampRecipes/Sources/Bench/CameraBenchChecks.swift": "a0e1328f24006f171f211050ad1095b80e50cf945fbda6e8c46fdfd8949902e7",
+        "packages/RedlampUI/Sources/CameraBench/BenchCheckPresentation.swift": "691212725068a6a934ca58cb75655ff547250319ac437d4dbe79a1b468d1d53b"
       },
       "boundary": "Canonical summary/ID/version/measurements/check decisions unchanged; metadata excluded from Codable/hash/equality. UI key/template/arity and canonical-summary guards; stored/unknown report data bypasses."
     },
@@ -1446,8 +1446,8 @@
         "packages/RedlampUI/Sources/Model/GeneratedNames+Localization.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Model/GeneratedNames.swift": "a83fe3bca6921fea213d12d87f9e2d466f7f08fe8c378c6ab8f5857aa2fcf173",
-        "packages/RedlampUI/Sources/Model/GeneratedNames+Localization.swift": "a8632504e614673008271197c184391e4f1e6d3ca47928b72c0cb9ca0b9b51be"
+        "packages/RedlampUI/Sources/Model/GeneratedNames.swift": "cc27195183b74c39c3c27b49a6c4a975383f8ec25ac75aea1882c4aa26264a44",
+        "packages/RedlampUI/Sources/Model/GeneratedNames+Localization.swift": "286da2b216591b512595496044b47caa274bf2f5f341f0e22099de02045f085f"
       },
       "boundary": "Only new names; existing English/translated/user names are read to choose collision-safe numbering, never rewritten."
     },
@@ -1461,7 +1461,7 @@
         "packages/RedlampUI/Sources/Settings/NamingPresets.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Settings/NamingPresets.swift": "a0b626545052353b700c5dd1170616d5b8ab4c9f043386b5d744340685026111"
+        "packages/RedlampUI/Sources/Settings/NamingPresets.swift": "3069d1951b372117423f273ce4e69e9fb9e5ed426c0bb4107d35bb9fe8e1350d"
       },
       "boundary": "Known last-rename id and canonical-name equality for display; new default localizes, custom/saved user names bypass."
     },
@@ -1477,7 +1477,7 @@
         "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift": "443f3d5034c200cd159788c8ad9ead720456b82d37f1d33370c1ba9bcb0a8aae"
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift": "f2bfd2127b02457a9d37da650fedf7b7aa4e09cdc9e7c6c906901e8da925cbe3"
       },
       "boundary": "Fixed strategy enum; merge algorithms and raw values unchanged."
     },
@@ -1497,8 +1497,8 @@
         "packages/RedlampUI/Sources/DesignSystem/Progress/ProgressPace.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/DesignSystem/Progress/StageRail.swift": "0399230cd879f5916dfdfa298ddf632749ceaf014fa39bebbe15b9031c06bd4a",
-        "packages/RedlampUI/Sources/DesignSystem/Progress/ProgressPace.swift": "0b04936692059764d514cd38edd36b15924c006d39e31a2304511d6d969235fa"
+        "packages/RedlampUI/Sources/DesignSystem/Progress/StageRail.swift": "38b86c5d62e7ec2d729e143b231411b55c0a33ba7788a5eb910ffff07453f557",
+        "packages/RedlampUI/Sources/DesignSystem/Progress/ProgressPace.swift": "f860b4e26fa8d0e3381b29e9f92d9a14483ddf552d338f6ca69318254dbaa875"
       },
       "boundary": "Only UI uses localized words; canonical log formatters remain unchanged."
     },
@@ -1526,7 +1526,7 @@
         "packages/RedlampUI/Sources/Recipes/AuxiliaryLocalization.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Recipes/AuxiliaryLocalization.swift": "68b546e208de24dadcb53c4a60f415da2649ea03b6ea7de3c59feb1b10a1e7cf"
+        "packages/RedlampUI/Sources/Recipes/AuxiliaryLocalization.swift": "f138c55535ff6df0f6b1dbc6a4c2cfed7141694698419be4cd52ec994c2dc3bf"
       },
       "boundary": "Unknown provider errors and diagnostic values remain verbatim."
     },
@@ -1567,8 +1567,8 @@
         "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampRecipes/Sources/RecipeValidator.swift": "dae95ab232d778aef26e08a93bba5c22e255b06870631e2f1ae3928e028e22a0",
-        "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift": "286e61ac48ca88cf628d587873bfeaa206632b16da52075531267157bca375b4"
+        "packages/RedlampRecipes/Sources/RecipeValidator.swift": "842e37cb8b4609bedc435fef6320dca858d72e32664d7ee84bf726ee33aef2f3",
+        "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift": "cbb7f5e5942b1f65122e7ce44c4a75f6b73173a87c75a4a3f951cf8c91c08f39"
       },
       "boundary": "Whitelisted nonpersistent code/template/args; canonical message equality guard; raw parameter id retained beside display label; message/equality/hash unchanged."
     },
@@ -1590,7 +1590,7 @@
         "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift": "286e61ac48ca88cf628d587873bfeaa206632b16da52075531267157bca375b4"
+        "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift": "cbb7f5e5942b1f65122e7ce44c4a75f6b73173a87c75a4a3f951cf8c91c08f39"
       },
       "boundary": "Closed literal set plus explicit anchored numeric templates; unknown strings remain unchanged."
     },
@@ -1610,7 +1610,7 @@
         "packages/RedlampUI/Sources/Model/CameraProfileIssueText.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Model/CameraProfileIssueText.swift": "47ba7d88d51e90c6ab9ab069ab31add913ffe08165537d028dc242ca65f947f1"
+        "packages/RedlampUI/Sources/Model/CameraProfileIssueText.swift": "8e663348b8b640524f0b9215026e7ce597ac3437c646256db09bdcfa47311945"
       },
       "boundary": "Only known explanatory wrappers; filenames/profile names/raw technical details remain unchanged."
     },
@@ -1660,7 +1660,7 @@
         "packages/RedlampRecipes/Sources/LightroomPresetMapping.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Recipes/LightroomNotePresentation.swift": "9231bc10be6567eff3314ad5d0e12707d05285ca1c126b0aef40cdf528c2ce5d",
+        "packages/RedlampUI/Sources/Recipes/LightroomNotePresentation.swift": "a5de5f7429f165671ff211995a6f07a2c7094164fbf705e0db7ff919ffd89c48",
         "packages/RedlampRecipes/Sources/LightroomPresetMapping.swift": "6f5c844de36ba5ca1729ec47510861d0f5d7fe7b00a43c88fa1247d01875ca47"
       },
       "boundary": "Known complete sentences and anchored generated wrappers; raw setting keys and embedded user names/numeric values are preserved."
@@ -1701,7 +1701,7 @@
         "packages/RedlampMasking/Resources/Models/sam2.1-tiny.json": "aa9f37334ef17b39eebdfa50d5af6f52ef620bb87be9fbdf95b6ccdee2ae6517",
         "packages/RedlampMasking/Resources/Models/sam3.json": "310f5008edd90b72127bc9d643de9aa49c7272ce8b5488e9dbbfffa81c612879",
         "packages/RedlampMasking/Resources/Models/vitmatte-base.json": "6ca7dc08ac5aff0ad2a6f6981b4be45b9768cb9dcb8712b604c10b0e01a06f3d",
-        "packages/RedlampUI/Sources/Acknowledgements/ModelInfo+Presentation.swift": "4c3524b0861716c256b0caf6f4af01e3b43baf34ef80fc370cf7896ff8d5e8ba"
+        "packages/RedlampUI/Sources/Acknowledgements/ModelInfo+Presentation.swift": "e263986332f02b825b5815ed1fe142d5bd011c80659cd29aee7aadca7f5fae01"
       },
       "boundary": "Only known app model purposes; names, license identifiers, dataset labels and unknown model metadata remain verbatim."
     },
@@ -1727,7 +1727,7 @@
         "packages/RedlampUI/Sources/Acknowledgements/Acknowledgements.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Acknowledgements/Acknowledgements.swift": "0f9fa0b5a562acf393b0a821bd7204fa87a0baefb1197e9fdfaccde9691f9eb6"
+        "packages/RedlampUI/Sources/Acknowledgements/Acknowledgements.swift": "70e841a40898d417acff9919133990e3422ab4f4a9b1af164c232ae2c89188f3"
       },
       "boundary": "App-written introductions/use/notes only, not license or copyright bodies."
     },
@@ -1746,7 +1746,7 @@
         "packages/RedlampUI/Sources/Acknowledgements/TrademarkNotices.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Acknowledgements/Acknowledgements.swift": "0f9fa0b5a562acf393b0a821bd7204fa87a0baefb1197e9fdfaccde9691f9eb6",
+        "packages/RedlampUI/Sources/Acknowledgements/Acknowledgements.swift": "70e841a40898d417acff9919133990e3422ab4f4a9b1af164c232ae2c89188f3",
         "packages/RedlampUI/Sources/Acknowledgements/TrademarkNotices.swift": "e0f2944cf671020de26f315656789507b510334422166ab46a944082075b1a5c"
       },
       "boundary": "Official license/product titles and trademark/copyright notice bodies stay verbatim."
@@ -1871,7 +1871,7 @@
       ],
       "sourceDigests": {
         "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json": "abba579954ab1d668a1e24e75ae01ba55ac3f9d6a3f468b290e842612644cbcc",
-        "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift": "077ff0aa23302c69fdf26108839ca52204636e9a9f071c4a87f83e55172e9c6e"
+        "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift": "ce74cb7d0ccfd8e526e710b6c0c719625ce34044202cc99e802e4663693b63de"
       },
       "boundary": "Stable reference id+version and canonical-field equality; imported/renamed names bypass."
     },
@@ -2253,7 +2253,7 @@
         "packages/RedlampRecipes/Sources/BorderRecipes.swift": "504e4382add0686e4da1e01cea5c48afbbce88af3dd6dcba46ec8f81db3d75f5",
         "packages/RedlampRecipes/Sources/Film/MoodLooks.swift": "bbc5b800ce991c23f7b401989fabfe2df783f1a6d2383b913754488077608002",
         "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift": "2ea5dadab4b24dcd40ea9e1a9d8f22132df4ff61bb01dba69110fe3e12c6e8dd",
-        "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift": "077ff0aa23302c69fdf26108839ca52204636e9a9f071c4a87f83e55172e9c6e",
+        "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift": "ce74cb7d0ccfd8e526e710b6c0c719625ce34044202cc99e802e4663693b63de",
         "packages/RedlampEngineAPI/Sources/BaseLook.swift": "d51940e9161be5d905d4bc7fcc9ebe226ea7c2f2a7b06c73f6cab3b48865d854",
         "packages/RedlampEngineAPI/Sources/MaskEffects.swift": "ef12081966208bd1072929bb118b0cfdfa0e0af27b028968cfb4e9c80c0086b2",
         "packages/RedlampEngineAPI/Sources/MaskPresets.swift": "a8a06efbc0bf0a27bc7ff5d7155c2a13fd3ea5df679d66f569fa43d3b06345c3"
@@ -2278,8 +2278,8 @@
         "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Library/Panels/PhotoPanelView.swift": "01043f7c86dd4b1f9b1e2a0fe4bdf620d48a9f290322ee77a7a3a01dc6db9b85",
-        "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift": "8a46e94a1646286759c691e014582b67764f21d1b477f3865aab4417b9456b3c"
+        "packages/RedlampUI/Sources/Library/Panels/PhotoPanelView.swift": "8015c19f0c4bb82e2cc361aa391e8756ae052a4afd594a70179c0f9061b41397",
+        "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift": "fb48b5850da85beda6dc65d4fb78a599f7e71e88276ccc91945ccd58434ae88b"
       },
       "boundary": "Known system enums/units only; custom labels, EXIF and user metadata bypass."
     },
@@ -2961,7 +2961,7 @@
     {
       "id": "6b2892740272ec68",
       "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
-      "line": 325,
+      "line": 326,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "title",
@@ -2970,7 +2970,7 @@
     {
       "id": "f1b7a21a40ccc32b",
       "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
-      "line": 326,
+      "line": 332,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "title",
@@ -2979,16 +2979,7 @@
     {
       "id": "44934a8760e3206b",
       "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
-      "line": 326,
-      "helper": "DesignLocalization.text",
-      "table": "Design",
-      "argument": "<function reference>",
-      "policy": "ParameterCatalog labels, SettingsItem labels or fixed panel/header titles from app constructors."
-    },
-    {
-      "id": "a557f4775b5e3e38",
-      "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
-      "line": 356,
+      "line": 332,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "<function reference>",
@@ -2997,16 +2988,34 @@
     {
       "id": "96977878511c2739",
       "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
-      "line": 463,
+      "line": 337,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "title",
       "policy": "ParameterCatalog labels, SettingsItem labels or fixed panel/header titles from app constructors."
     },
     {
+      "id": "a557f4775b5e3e38",
+      "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
+      "line": 337,
+      "helper": "DesignLocalization.text",
+      "table": "Design",
+      "argument": "<function reference>",
+      "policy": "ParameterCatalog labels, SettingsItem labels or fixed panel/header titles from app constructors."
+    },
+    {
+      "id": "763618b6fdafd562",
+      "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
+      "line": 374,
+      "helper": "DesignLocalization.text",
+      "table": "Design",
+      "argument": "<function reference>",
+      "policy": "ParameterCatalog labels, SettingsItem labels or fixed panel/header titles from app constructors."
+    },
+    {
       "id": "c3fed1c52bf4a957",
       "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
-      "line": 467,
+      "line": 481,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "title",
@@ -3015,7 +3024,7 @@
     {
       "id": "e78af909d4056320",
       "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
-      "line": 569,
+      "line": 485,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "title",
@@ -3024,7 +3033,16 @@
     {
       "id": "5d06c15386f74b84",
       "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
-      "line": 569,
+      "line": 588,
+      "helper": "DesignLocalization.text",
+      "table": "Design",
+      "argument": "title",
+      "policy": "ParameterCatalog labels, SettingsItem labels or fixed panel/header titles from app constructors."
+    },
+    {
+      "id": "8d394a607d4f8fe0",
+      "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
+      "line": 592,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "title",
@@ -3042,7 +3060,7 @@
     {
       "id": "849c79018bdbb144",
       "path": "packages/RedlampDesign/Sources/Controls/SliderRowView.swift",
-      "line": 100,
+      "line": 105,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "spec.label",
@@ -3051,7 +3069,7 @@
     {
       "id": "507c82161546bb28",
       "path": "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift",
-      "line": 44,
+      "line": 45,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "title",
@@ -3060,7 +3078,7 @@
     {
       "id": "dca0b7fd4748b848",
       "path": "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift",
-      "line": 97,
+      "line": 102,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "title",
@@ -3069,7 +3087,7 @@
     {
       "id": "f7e55932e7ad8d22",
       "path": "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift",
-      "line": 97,
+      "line": 105,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "title",
@@ -3078,7 +3096,7 @@
     {
       "id": "20812e35874bf9f4",
       "path": "packages/RedlampDesign/Sources/Themes/ThemeCatalog.swift",
-      "line": 62,
+      "line": 63,
       "helper": "DesignLocalization.text",
       "table": "Design",
       "argument": "displayName",
@@ -3087,7 +3105,7 @@
     {
       "id": "220044754844d09a",
       "path": "packages/RedlampUI/Sources/Acknowledgements/Acknowledgements.swift",
-      "line": 205,
+      "line": 213,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "title",
@@ -3096,7 +3114,7 @@
     {
       "id": "4d8bad8e0b07a30f",
       "path": "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift",
-      "line": 78,
+      "line": 92,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "Acknowledgements.redlampNotice",
@@ -3105,7 +3123,7 @@
     {
       "id": "29a035360ca47044",
       "path": "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift",
-      "line": 88,
+      "line": 109,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "kind.rawValue",
@@ -3114,7 +3132,7 @@
     {
       "id": "7ca635d9e3607a50",
       "path": "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift",
-      "line": 103,
+      "line": 124,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "component.use",
@@ -3123,7 +3141,7 @@
     {
       "id": "47968b11888d7ef2",
       "path": "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift",
-      "line": 105,
+      "line": 126,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "note",
@@ -3141,7 +3159,7 @@
     {
       "id": "f728aa795cdd9be1",
       "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift",
-      "line": 40,
+      "line": 67,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "$0.title",
@@ -3150,7 +3168,7 @@
     {
       "id": "6bdab2b7666e1515",
       "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift",
-      "line": 169,
+      "line": 246,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "choice.title",
@@ -3159,7 +3177,7 @@
     {
       "id": "f340ef2b329aaa64",
       "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift",
-      "line": 194,
+      "line": 288,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "$0.title",
@@ -3168,7 +3186,7 @@
     {
       "id": "9bf8eeea121cf12d",
       "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift",
-      "line": 256,
+      "line": 391,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "known",
@@ -3177,7 +3195,7 @@
     {
       "id": "055852dea697c412",
       "path": "packages/RedlampUI/Sources/DesignSystem/ChoiceMenu.swift",
-      "line": 11,
+      "line": 12,
       "helper": "developText",
       "table": "Develop",
       "argument": "name",
@@ -3195,7 +3213,7 @@
     {
       "id": "44abcc7d3acc19c9",
       "path": "packages/RedlampUI/Sources/DesignSystem/ParameterSlider.swift",
-      "line": 85,
+      "line": 86,
       "helper": "developText",
       "table": "Develop",
       "argument": "spec.label",
@@ -3204,7 +3222,7 @@
     {
       "id": "704f7a614210a309",
       "path": "packages/RedlampUI/Sources/DesignSystem/ParameterSlider.swift",
-      "line": 273,
+      "line": 286,
       "helper": "developText",
       "table": "Develop",
       "argument": "title",
@@ -3213,7 +3231,7 @@
     {
       "id": "49a5914891ad193b",
       "path": "packages/RedlampUI/Sources/DesignSystem/Progress/ProgressPace.swift",
-      "line": 33,
+      "line": 46,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "reason.short",
@@ -3222,7 +3240,7 @@
     {
       "id": "23ad4f11fe8ff0ae",
       "path": "packages/RedlampUI/Sources/DesignSystem/Progress/StageRail.swift",
-      "line": 64,
+      "line": 65,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "stage.state.word",
@@ -3231,7 +3249,7 @@
     {
       "id": "6ccfdb88186c2a72",
       "path": "packages/RedlampUI/Sources/DesignSystem/Progress/StageRail.swift",
-      "line": 64,
+      "line": 65,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "stage.state.word",
@@ -3247,18 +3265,9 @@
       "policy": "Known inspector enum/spec/group label; profile/user names bypass. ChoiceMenu conformers are all declared built-in enums."
     },
     {
-      "id": "cf23592fd274d7b7",
-      "path": "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift",
-      "line": 62,
-      "helper": "developText",
-      "table": "Develop",
-      "argument": "developText(group.name)",
-      "policy": "Known inspector enum/spec/group label; profile/user names bypass. ChoiceMenu conformers are all declared built-in enums."
-    },
-    {
       "id": "1117958035c7b791",
       "path": "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift",
-      "line": 62,
+      "line": 87,
       "helper": "developText",
       "table": "Develop",
       "argument": "group.name",
@@ -3267,7 +3276,7 @@
     {
       "id": "f770eeeec3429c73",
       "path": "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift",
-      "line": 64,
+      "line": 89,
       "helper": "developText",
       "table": "Develop",
       "argument": "group.name",
@@ -3276,7 +3285,7 @@
     {
       "id": "818727920fcff90f",
       "path": "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift",
-      "line": 66,
+      "line": 91,
       "helper": "developText",
       "table": "Develop",
       "argument": "item.name",
@@ -3285,7 +3294,7 @@
     {
       "id": "cba89c8cc5b11b2c",
       "path": "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
-      "line": 154,
+      "line": 159,
       "helper": "FoundThingText.display",
       "table": "Develop",
       "argument": "found.thing",
@@ -3294,7 +3303,7 @@
     {
       "id": "5711246ea1792a79",
       "path": "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
-      "line": 158,
+      "line": 167,
       "helper": "FoundThingText.display",
       "table": "Develop",
       "argument": "found.thing",
@@ -3303,7 +3312,7 @@
     {
       "id": "19621a8d5f8f4308",
       "path": "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
-      "line": 254,
+      "line": 272,
       "helper": "developText",
       "table": "Develop",
       "argument": "spot.mode.name",
@@ -3312,7 +3321,7 @@
     {
       "id": "cd0a0917ce60e5bc",
       "path": "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
-      "line": 254,
+      "line": 272,
       "helper": "developText",
       "table": "Develop",
       "argument": "region.kind == .people ? \"person\" : \"object\"",
@@ -3321,7 +3330,7 @@
     {
       "id": "54717f8551e7c904",
       "path": "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
-      "line": 278,
+      "line": 299,
       "helper": "developText",
       "table": "Develop",
       "argument": "spot.mode.name",
@@ -3330,7 +3339,7 @@
     {
       "id": "96c08d7bbd817099",
       "path": "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
-      "line": 287,
+      "line": 309,
       "helper": "developText",
       "table": "Develop",
       "argument": "spot.mode.name",
@@ -3339,7 +3348,7 @@
     {
       "id": "ae5c1e29d5a55ce2",
       "path": "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
-      "line": 330,
+      "line": 356,
       "helper": "developText",
       "table": "Develop",
       "argument": "spot.mode.name",
@@ -3348,7 +3357,7 @@
     {
       "id": "d2f9e91b88e8fd84",
       "path": "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
-      "line": 342,
+      "line": 372,
       "helper": "developText",
       "table": "Develop",
       "argument": "spot.mode.name",
@@ -3357,7 +3366,7 @@
     {
       "id": "99033a82d626e9a4",
       "path": "packages/RedlampUI/Sources/Export/ExportActions.swift",
-      "line": 209,
+      "line": 217,
       "helper": "localizedEditingError",
       "table": "Auxiliary",
       "argument": "error, preserving: alert.messageText",
@@ -3366,7 +3375,7 @@
     {
       "id": "ae8188b879dec535",
       "path": "packages/RedlampUI/Sources/Feedback/FeedbackArea.swift",
-      "line": 231,
+      "line": 238,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "title",
@@ -3375,7 +3384,7 @@
     {
       "id": "9094ef57fe437860",
       "path": "packages/RedlampUI/Sources/Feedback/FeedbackArea.swift",
-      "line": 232,
+      "line": 242,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "summary",
@@ -3384,7 +3393,7 @@
     {
       "id": "b6653868accf5ab6",
       "path": "packages/RedlampUI/Sources/Feedback/FeedbackArea.swift",
-      "line": 241,
+      "line": 256,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "title",
@@ -3393,7 +3402,7 @@
     {
       "id": "b73d1bd324417fca",
       "path": "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
-      "line": 131,
+      "line": 164,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "$0.title",
@@ -3402,7 +3411,7 @@
     {
       "id": "6118522205ba82fa",
       "path": "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
-      "line": 177,
+      "line": 245,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "$0.title",
@@ -3411,7 +3420,7 @@
     {
       "id": "f417f9ce45713bf4",
       "path": "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
-      "line": 182,
+      "line": 254,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "$0.title",
@@ -3420,7 +3429,7 @@
     {
       "id": "3c97daaf5e1b5d24",
       "path": "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
-      "line": 331,
+      "line": 530,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "incident.incident.headline",
@@ -3429,7 +3438,7 @@
     {
       "id": "b5bfafa3988bb47b",
       "path": "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
-      "line": 336,
+      "line": 538,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "$0.title",
@@ -3447,7 +3456,7 @@
     {
       "id": "ff507664488518a1",
       "path": "packages/RedlampUI/Sources/Feedback/YourReportsView.swift",
-      "line": 130,
+      "line": 190,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "pending.incident.headline",
@@ -3456,7 +3465,7 @@
     {
       "id": "d94284dd2d835d79",
       "path": "packages/RedlampUI/Sources/Feedback/YourReportsView.swift",
-      "line": 183,
+      "line": 264,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "status.badge",
@@ -3465,7 +3474,7 @@
     {
       "id": "86f5692995a6c834",
       "path": "packages/RedlampUI/Sources/Feedback/YourReportsView.swift",
-      "line": 187,
+      "line": 268,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "status.summary",
@@ -3483,7 +3492,7 @@
     {
       "id": "1863c9dcaeefaee6",
       "path": "packages/RedlampUI/Sources/FocusStack/StackWorkspaceModel.swift",
-      "line": 153,
+      "line": 154,
       "helper": "localizedEditingError",
       "table": "Auxiliary",
       "argument": "error",
@@ -3492,7 +3501,7 @@
     {
       "id": "352d3a9ca4238db1",
       "path": "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift",
-      "line": 160,
+      "line": 203,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "method.rawValue.capitalized",
@@ -3501,7 +3510,7 @@
     {
       "id": "bd472409fa2f3cd6",
       "path": "packages/RedlampUI/Sources/Inspector/AppKit/ColorGradingPanelView.swift",
-      "line": 104,
+      "line": 105,
       "helper": "developText",
       "table": "Develop",
       "argument": "range.name",
@@ -3537,7 +3546,7 @@
     {
       "id": "f4b16ecf116292a8",
       "path": "packages/RedlampUI/Sources/Inspector/AppKit/PanelSections.swift",
-      "line": 38,
+      "line": 39,
       "helper": "developText",
       "table": "Develop",
       "argument": "panel.title",
@@ -3546,7 +3555,7 @@
     {
       "id": "579c785265457872",
       "path": "packages/RedlampUI/Sources/Inspector/AppKit/PanelSections.swift",
-      "line": 41,
+      "line": 46,
       "helper": "developText",
       "table": "Develop",
       "argument": "panel.title",
@@ -3555,7 +3564,7 @@
     {
       "id": "09fd6eac2825718b",
       "path": "packages/RedlampUI/Sources/Inspector/AppKit/PanelSections.swift",
-      "line": 41,
+      "line": 46,
       "helper": "developText",
       "table": "Develop",
       "argument": "on ? \"Off\" : \"On\"",
@@ -3591,7 +3600,7 @@
     {
       "id": "288d522dc9dc13fa",
       "path": "packages/RedlampUI/Sources/Inspector/BasicPanel.swift",
-      "line": 94,
+      "line": 111,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "section.name",
@@ -3600,7 +3609,7 @@
     {
       "id": "4e6d037c11a9fdd4",
       "path": "packages/RedlampUI/Sources/Inspector/BasicPanel.swift",
-      "line": 158,
+      "line": 193,
       "helper": "localizedCameraProfileSectionName",
       "table": "Auxiliary",
       "argument": "section.name, looks: section.looks",
@@ -3609,7 +3618,7 @@
     {
       "id": "542bf546c9be9852",
       "path": "packages/RedlampUI/Sources/Inspector/BasicPanel.swift",
-      "line": 305,
+      "line": 373,
       "helper": "developText",
       "table": "Develop",
       "argument": "$0.name",
@@ -3627,7 +3636,7 @@
     {
       "id": "217fa521437909c1",
       "path": "packages/RedlampUI/Sources/Inspector/BorderPanel.swift",
-      "line": 95,
+      "line": 122,
       "helper": "developText",
       "table": "Develop",
       "argument": "shape.name",
@@ -3636,7 +3645,7 @@
     {
       "id": "e50db2390d109570",
       "path": "packages/RedlampUI/Sources/Inspector/ColorPanels.swift",
-      "line": 163,
+      "line": 182,
       "helper": "developText",
       "table": "Develop",
       "argument": "candidate.name",
@@ -3645,7 +3654,7 @@
     {
       "id": "a97952cb74431df2",
       "path": "packages/RedlampUI/Sources/Inspector/ColorPanels.swift",
-      "line": 235,
+      "line": 254,
       "helper": "developText",
       "table": "Develop",
       "argument": "range.name",
@@ -3654,7 +3663,7 @@
     {
       "id": "2b22bc6ef44bef80",
       "path": "packages/RedlampUI/Sources/Inspector/ColorPanels.swift",
-      "line": 266,
+      "line": 288,
       "helper": "developText",
       "table": "Develop",
       "argument": "option.rawValue",
@@ -3663,7 +3672,7 @@
     {
       "id": "e873f8590b89e597",
       "path": "packages/RedlampUI/Sources/Inspector/ColorPanels.swift",
-      "line": 290,
+      "line": 312,
       "helper": "developText",
       "table": "Develop",
       "argument": "range.name",
@@ -3681,7 +3690,7 @@
     {
       "id": "0be3265c5d4dc468",
       "path": "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift",
-      "line": 41,
+      "line": 46,
       "helper": "developText",
       "table": "Develop",
       "argument": "aspect.title",
@@ -3690,7 +3699,7 @@
     {
       "id": "ba65870733313bd6",
       "path": "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift",
-      "line": 46,
+      "line": 51,
       "helper": "developText",
       "table": "Develop",
       "argument": "aspect.title",
@@ -3699,7 +3708,7 @@
     {
       "id": "29201b497754da81",
       "path": "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift",
-      "line": 87,
+      "line": 108,
       "helper": "developText",
       "table": "Develop",
       "argument": "overlay.title",
@@ -3708,7 +3717,7 @@
     {
       "id": "d2901b8900d305bb",
       "path": "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift",
-      "line": 236,
+      "line": 313,
       "helper": "developText",
       "table": "Develop",
       "argument": "overlay.title",
@@ -3717,7 +3726,7 @@
     {
       "id": "60d136ad5bb46961",
       "path": "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift",
-      "line": 243,
+      "line": 327,
       "helper": "developText",
       "table": "Develop",
       "argument": "ratio.title",
@@ -3735,7 +3744,7 @@
     {
       "id": "9c8c59254e8f51e3",
       "path": "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
-      "line": 266,
+      "line": 428,
       "helper": "FoundThingText.display",
       "table": "Develop",
       "argument": "thing",
@@ -3744,7 +3753,7 @@
     {
       "id": "ab34e058178ec056",
       "path": "packages/RedlampUI/Sources/Inspector/HistogramView.swift",
-      "line": 72,
+      "line": 73,
       "helper": "developText",
       "table": "Develop",
       "argument": "region.parameter.spec.label",
@@ -3753,7 +3762,7 @@
     {
       "id": "94f8905f95edf26d",
       "path": "packages/RedlampUI/Sources/Inspector/HistogramView.swift",
-      "line": 194,
+      "line": 202,
       "helper": "developText",
       "table": "Develop",
       "argument": "tool.title",
@@ -3762,7 +3771,7 @@
     {
       "id": "815cd7be1386ab71",
       "path": "packages/RedlampUI/Sources/Inspector/HistogramView.swift",
-      "line": 194,
+      "line": 203,
       "helper": "developText",
       "table": "Develop",
       "argument": "tool.title",
@@ -3771,7 +3780,7 @@
     {
       "id": "72dbaf23a84e8475",
       "path": "packages/RedlampUI/Sources/Inspector/HistogramView.swift",
-      "line": 209,
+      "line": 221,
       "helper": "developText",
       "table": "Develop",
       "argument": "tool.title",
@@ -3780,7 +3789,7 @@
     {
       "id": "e1ac328c03e3cbf2",
       "path": "packages/RedlampUI/Sources/Inspector/HistogramView.swift",
-      "line": 212,
+      "line": 224,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "tool.summary",
@@ -3789,7 +3798,7 @@
     {
       "id": "70d3d0a6ef15610b",
       "path": "packages/RedlampUI/Sources/Inspector/HistogramView.swift",
-      "line": 217,
+      "line": 230,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "phase",
@@ -3798,7 +3807,7 @@
     {
       "id": "1a4aaf85af501d1d",
       "path": "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift",
-      "line": 80,
+      "line": 102,
       "helper": "developText",
       "table": "Develop",
       "argument": "region.landscape.name",
@@ -3807,7 +3816,7 @@
     {
       "id": "0eba69105a29ea71",
       "path": "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift",
-      "line": 91,
+      "line": 114,
       "helper": "developText",
       "table": "Develop",
       "argument": "region.landscape.name",
@@ -3825,7 +3834,7 @@
     {
       "id": "20575d1c9b2dbddb",
       "path": "packages/RedlampUI/Sources/Inspector/LensProfileMenus.swift",
-      "line": 51,
+      "line": 55,
       "helper": "developText",
       "table": "Develop",
       "argument": "\"None\"",
@@ -3834,7 +3843,7 @@
     {
       "id": "0bd933b086e6489c",
       "path": "packages/RedlampUI/Sources/Inspector/LensProfileMenus.swift",
-      "line": 91,
+      "line": 95,
       "helper": "developText",
       "table": "Develop",
       "argument": "\"Make\"",
@@ -3843,7 +3852,7 @@
     {
       "id": "f31d191391a84a9e",
       "path": "packages/RedlampUI/Sources/Inspector/LensProfileMenus.swift",
-      "line": 92,
+      "line": 96,
       "helper": "developText",
       "table": "Develop",
       "argument": "\"Model\"",
@@ -3852,7 +3861,7 @@
     {
       "id": "82125249ada9e340",
       "path": "packages/RedlampUI/Sources/Inspector/LensProfileMenus.swift",
-      "line": 93,
+      "line": 97,
       "helper": "developText",
       "table": "Develop",
       "argument": "\"Profile\"",
@@ -3861,7 +3870,7 @@
     {
       "id": "4bb6819db5b32c9d",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 24,
+      "line": 27,
       "helper": "developText",
       "table": "Develop",
       "argument": "style.name",
@@ -3870,7 +3879,7 @@
     {
       "id": "cc5d08748979c791",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 34,
+      "line": 40,
       "helper": "developText",
       "table": "Develop",
       "argument": "color.name",
@@ -3879,7 +3888,7 @@
     {
       "id": "dd1f1d519c918c55",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 273,
+      "line": 324,
       "helper": "developText",
       "table": "Develop",
       "argument": "pending.kind.name",
@@ -3888,7 +3897,7 @@
     {
       "id": "b215252e324e30ca",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1022,
+      "line": 1268,
       "helper": "developText",
       "table": "Develop",
       "argument": "landscape.name",
@@ -3897,7 +3906,7 @@
     {
       "id": "c4328e74e4f940c0",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1025,
+      "line": 1272,
       "helper": "developText",
       "table": "Develop",
       "argument": "component.kind?.name ?? \"Newer Component\"",
@@ -3906,7 +3915,7 @@
     {
       "id": "26f75c02daa8a896",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1028,
+      "line": 1279,
       "helper": "developText",
       "table": "Develop",
       "argument": "part.name",
@@ -3915,7 +3924,7 @@
     {
       "id": "56623df99e2f278c",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1029,
+      "line": 1281,
       "helper": "developText",
       "table": "Develop",
       "argument": "part.name",
@@ -3924,7 +3933,7 @@
     {
       "id": "a32aa914d6c31bf3",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1048,
+      "line": 1304,
       "helper": "developText",
       "table": "Develop",
       "argument": "component.operation.name",
@@ -3933,7 +3942,7 @@
     {
       "id": "fb8eb6a01b2e52a8",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1049,
+      "line": 1308,
       "helper": "developText",
       "table": "Develop",
       "argument": "component.operation.name",
@@ -3942,7 +3951,7 @@
     {
       "id": "aaa4b4c38d69877e",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1132,
+      "line": 1407,
       "helper": "developText",
       "table": "Develop",
       "argument": "operation.name",
@@ -3951,7 +3960,7 @@
     {
       "id": "e76c2432fd1274e7",
       "path": "packages/RedlampUI/Sources/Inspector/MasksPanel.swift",
-      "line": 268,
+      "line": 289,
       "helper": "developText",
       "table": "Develop",
       "argument": "kind.name",
@@ -3960,7 +3969,7 @@
     {
       "id": "5d42b90fd2f44083",
       "path": "packages/RedlampUI/Sources/Inspector/MasksPanel.swift",
-      "line": 268,
+      "line": 290,
       "helper": "developText",
       "table": "Develop",
       "argument": "kind.name",
@@ -3969,7 +3978,7 @@
     {
       "id": "42ce48812905ba2d",
       "path": "packages/RedlampUI/Sources/Inspector/MasksPanel.swift",
-      "line": 279,
+      "line": 304,
       "helper": "developText",
       "table": "Develop",
       "argument": "kind.name",
@@ -3978,7 +3987,7 @@
     {
       "id": "2dd2e8b83fd6860d",
       "path": "packages/RedlampUI/Sources/Inspector/MasksPanel.swift",
-      "line": 336,
+      "line": 371,
       "helper": "developText",
       "table": "Develop",
       "argument": "kind.name",
@@ -3987,7 +3996,7 @@
     {
       "id": "dc7a72b049c9c9fe",
       "path": "packages/RedlampUI/Sources/Inspector/MasksPanel.swift",
-      "line": 382,
+      "line": 424,
       "helper": "developText",
       "table": "Develop",
       "argument": "operation.name",
@@ -3996,7 +4005,7 @@
     {
       "id": "a139f8be238a541f",
       "path": "packages/RedlampUI/Sources/Inspector/MenuChoices.swift",
-      "line": 89,
+      "line": 94,
       "helper": "developText",
       "table": "Develop",
       "argument": "name",
@@ -4012,36 +4021,18 @@
       "policy": "Known inspector enum/spec/group label; profile/user names bypass. ChoiceMenu conformers are all declared built-in enums."
     },
     {
-      "id": "80fac1c9b1d5eabf",
-      "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 66,
-      "helper": "developText",
-      "table": "Develop",
-      "argument": "developText(panel.title)",
-      "policy": "Known inspector enum/spec/group label; profile/user names bypass. ChoiceMenu conformers are all declared built-in enums."
-    },
-    {
       "id": "80fdd7ccfc1883b6",
       "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 66,
+      "line": 67,
       "helper": "developText",
       "table": "Develop",
       "argument": "panel.title",
       "policy": "Known inspector enum/spec/group label; profile/user names bypass. ChoiceMenu conformers are all declared built-in enums."
     },
     {
-      "id": "e9a3996af0b2c993",
-      "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 68,
-      "helper": "developText",
-      "table": "Develop",
-      "argument": "developText(panel.title)",
-      "policy": "Known inspector enum/spec/group label; profile/user names bypass. ChoiceMenu conformers are all declared built-in enums."
-    },
-    {
       "id": "0b8b441a7fd551c1",
       "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 68,
+      "line": 73,
       "helper": "developText",
       "table": "Develop",
       "argument": "panel.title",
@@ -4050,25 +4041,16 @@
     {
       "id": "680bcd7d8100e7b8",
       "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 68,
+      "line": 73,
       "helper": "developText",
       "table": "Develop",
       "argument": "on ? \"Off\" : \"On\"",
       "policy": "Known inspector enum/spec/group label; profile/user names bypass. ChoiceMenu conformers are all declared built-in enums."
     },
     {
-      "id": "f4d17c119637928f",
-      "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 118,
-      "helper": "developText",
-      "table": "Develop",
-      "argument": "developText(panel.title)",
-      "policy": "Known inspector enum/spec/group label; profile/user names bypass. ChoiceMenu conformers are all declared built-in enums."
-    },
-    {
       "id": "5fb03ec6d66bd044",
       "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 118,
+      "line": 134,
       "helper": "developText",
       "table": "Develop",
       "argument": "panel.title",
@@ -4077,7 +4059,7 @@
     {
       "id": "335d35d2803623bf",
       "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 118,
+      "line": 134,
       "helper": "developText",
       "table": "Develop",
       "argument": "on ? \"off\" : \"on\"",
@@ -4086,7 +4068,7 @@
     {
       "id": "5e1df0ce51966578",
       "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 120,
+      "line": 139,
       "helper": "developText",
       "table": "Develop",
       "argument": "panel.title",
@@ -4095,25 +4077,25 @@
     {
       "id": "82e088cfb092cdab",
       "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 139,
+      "line": 158,
       "helper": "developText",
       "table": "Develop",
       "argument": "$0.name",
       "policy": "Known inspector enum/spec/group label; profile/user names bypass. ChoiceMenu conformers are all declared built-in enums."
     },
     {
-      "id": "24db420891c4b121",
+      "id": "72c2a7b9c527fd66",
       "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 150,
+      "line": 174,
       "helper": "developText",
       "table": "Develop",
-      "argument": "developText(panel.title)",
+      "argument": "panel.title",
       "policy": "Known inspector enum/spec/group label; profile/user names bypass. ChoiceMenu conformers are all declared built-in enums."
     },
     {
-      "id": "72c2a7b9c527fd66",
+      "id": "7214641fea832675",
       "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
-      "line": 150,
+      "line": 177,
       "helper": "developText",
       "table": "Develop",
       "argument": "panel.title",
@@ -4122,7 +4104,7 @@
     {
       "id": "6235d893802f9971",
       "path": "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift",
-      "line": 129,
+      "line": 158,
       "helper": "developText",
       "table": "Develop",
       "argument": "chosen ? \"Leave out\" : \"Include\"",
@@ -4131,7 +4113,7 @@
     {
       "id": "9ce092aaa55d5b65",
       "path": "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift",
-      "line": 148,
+      "line": 180,
       "helper": "developText",
       "table": "Develop",
       "argument": "part.name",
@@ -4140,7 +4122,7 @@
     {
       "id": "3cbf689e9e62a586",
       "path": "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
-      "line": 81,
+      "line": 93,
       "helper": "developText",
       "table": "Develop",
       "argument": "parameter.spec.label",
@@ -4149,7 +4131,7 @@
     {
       "id": "30c431cb72da3a80",
       "path": "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
-      "line": 287,
+      "line": 436,
       "helper": "developText",
       "table": "Develop",
       "argument": "$0.name",
@@ -4158,7 +4140,7 @@
     {
       "id": "c244ae195581b5bf",
       "path": "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift",
-      "line": 451,
+      "line": 458,
       "helper": "developText",
       "table": "Develop",
       "argument": "parameter.spec.label",
@@ -4167,7 +4149,7 @@
     {
       "id": "3d80bd75afc6602c",
       "path": "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift",
-      "line": 305,
+      "line": 377,
       "helper": "libraryPanelText",
       "table": "LibraryUI",
       "argument": "unit",
@@ -4176,7 +4158,7 @@
     {
       "id": "246776c838980264",
       "path": "packages/RedlampUI/Sources/Library/Panels/PhotoPanelView.swift",
-      "line": 83,
+      "line": 95,
       "helper": "libraryPanelText",
       "table": "LibraryUI",
       "argument": "$0.rawValue.capitalized",
@@ -4257,7 +4239,7 @@
     {
       "id": "fbc8c0aa38ee32a6",
       "path": "packages/RedlampUI/Sources/Model/CameraProfileIssueText.swift",
-      "line": 19,
+      "line": 36,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "canonical",
@@ -4266,7 +4248,7 @@
     {
       "id": "ba0663bea064eb49",
       "path": "packages/RedlampUI/Sources/Model/CullingChange.swift",
-      "line": 264,
+      "line": 276,
       "helper": "localizedDiagnosticReason",
       "table": "Auxiliary",
       "argument": "<function reference>",
@@ -4275,7 +4257,7 @@
     {
       "id": "8e5f7ff455517c46",
       "path": "packages/RedlampUI/Sources/Model/CullingChange.swift",
-      "line": 281,
+      "line": 323,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "canonical",
@@ -4311,7 +4293,7 @@
     {
       "id": "96f9cbe404aad0a0",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+GenerativeFill.swift",
-      "line": 52,
+      "line": 57,
       "helper": "localizedEditingError",
       "table": "Auxiliary",
       "argument": "error",
@@ -4320,7 +4302,7 @@
     {
       "id": "0364737f1ad01b30",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+GenerativeFill.swift",
-      "line": 101,
+      "line": 110,
       "helper": "localizedEditingError",
       "table": "Auxiliary",
       "argument": "error",
@@ -4338,7 +4320,7 @@
     {
       "id": "c7ced2260dc78ce5",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+LandscapePicker.swift",
-      "line": 88,
+      "line": 89,
       "helper": "developText",
       "table": "Develop",
       "argument": "$0.name",
@@ -4347,7 +4329,7 @@
     {
       "id": "856271d81a9b7624",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+LandscapePicker.swift",
-      "line": 101,
+      "line": 105,
       "helper": "developText",
       "table": "Develop",
       "argument": "region.name",
@@ -4356,7 +4338,7 @@
     {
       "id": "dfe1af354765545e",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+LandscapePicker.swift",
-      "line": 107,
+      "line": 111,
       "helper": "developText",
       "table": "Develop",
       "argument": "title",
@@ -4365,7 +4347,7 @@
     {
       "id": "e5ec8b82a6e9056c",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+PeoplePicker.swift",
-      "line": 194,
+      "line": 199,
       "helper": "developText",
       "table": "Develop",
       "argument": "$0.name",
@@ -4374,7 +4356,7 @@
     {
       "id": "fbf5330e415ccaf0",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+PeoplePicker.swift",
-      "line": 202,
+      "line": 210,
       "helper": "developText",
       "table": "Develop",
       "argument": "$0",
@@ -4383,7 +4365,7 @@
     {
       "id": "c7fe1221e310e0e7",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+PeoplePicker.swift",
-      "line": 225,
+      "line": 233,
       "helper": "developText",
       "table": "Develop",
       "argument": "title",
@@ -4392,7 +4374,7 @@
     {
       "id": "bbf4b534e6d27e0d",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+Reproduction.swift",
-      "line": 71,
+      "line": 95,
       "helper": "developText",
       "table": "Develop",
       "argument": "<function reference>",
@@ -4401,7 +4383,7 @@
     {
       "id": "32d49f49a8ff1e4b",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
-      "line": 188,
+      "line": 209,
       "helper": "localizedDiagnosticReason",
       "table": "Auxiliary",
       "argument": "reason",
@@ -4410,7 +4392,7 @@
     {
       "id": "9848fc4cd86379c5",
       "path": "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
-      "line": 267,
+      "line": 294,
       "helper": "localizedDiagnosticReason",
       "table": "Auxiliary",
       "argument": "Self.reason(error)",
@@ -4428,7 +4410,7 @@
     {
       "id": "97b1c9030e775c22",
       "path": "packages/RedlampUI/Sources/Model/MaskComputationError+Presentation.swift",
-      "line": 9,
+      "line": 10,
       "helper": "developText",
       "table": "Develop",
       "argument": "kind.name",
@@ -4437,7 +4419,7 @@
     {
       "id": "6d4519987cf28e95",
       "path": "packages/RedlampUI/Sources/Model/MaskComputationError+Presentation.swift",
-      "line": 15,
+      "line": 28,
       "helper": "developText",
       "table": "Develop",
       "argument": "kind.name",
@@ -4446,7 +4428,7 @@
     {
       "id": "5de380b5d36ac187",
       "path": "packages/RedlampUI/Sources/Model/MaskComputationError+Presentation.swift",
-      "line": 21,
+      "line": 50,
       "helper": "developText",
       "table": "Develop",
       "argument": "part.name",
@@ -4455,7 +4437,7 @@
     {
       "id": "08b917eec955efee",
       "path": "packages/RedlampUI/Sources/Model/MaskComputationError+Presentation.swift",
-      "line": 28,
+      "line": 60,
       "helper": "developText",
       "table": "Develop",
       "argument": "name",
@@ -4536,7 +4518,7 @@
     {
       "id": "44510380d1e7d6d8",
       "path": "packages/RedlampUI/Sources/Model/ParameterNames.swift",
-      "line": 52,
+      "line": 53,
       "helper": "developText",
       "table": "Develop",
       "argument": "name",
@@ -4545,7 +4527,7 @@
     {
       "id": "23d1d5ed5438faeb",
       "path": "packages/RedlampUI/Sources/Model/ParameterNames.swift",
-      "line": 53,
+      "line": 56,
       "helper": "developText",
       "table": "Develop",
       "argument": "group",
@@ -4554,7 +4536,7 @@
     {
       "id": "230dd9a751e99194",
       "path": "packages/RedlampUI/Sources/Model/ParameterNames.swift",
-      "line": 54,
+      "line": 59,
       "helper": "developText",
       "table": "Develop",
       "argument": "\"Curve\"",
@@ -4581,7 +4563,7 @@
     {
       "id": "992fc5c45cdafff4",
       "path": "packages/RedlampUI/Sources/Recipes/BaseLookBrowser.swift",
-      "line": 139,
+      "line": 155,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "slot.name",
@@ -4590,7 +4572,7 @@
     {
       "id": "37cf64d16ac3a6b9",
       "path": "packages/RedlampUI/Sources/Recipes/BaseLookFolders.swift",
-      "line": 118,
+      "line": 130,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "inThisPhoto",
@@ -4599,7 +4581,7 @@
     {
       "id": "6e69a5694ff40bfb",
       "path": "packages/RedlampUI/Sources/Recipes/BaseLookFolders.swift",
-      "line": 126,
+      "line": 138,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "name",
@@ -4608,7 +4590,7 @@
     {
       "id": "b1913d589a5d6b81",
       "path": "packages/RedlampUI/Sources/Recipes/BaseLookFolders.swift",
-      "line": 129,
+      "line": 144,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "name",
@@ -4617,7 +4599,7 @@
     {
       "id": "d0fbea445113124b",
       "path": "packages/RedlampUI/Sources/Recipes/BaseLookFolders.swift",
-      "line": 162,
+      "line": 178,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "favorites",
@@ -4626,7 +4608,7 @@
     {
       "id": "1433daad3de55b51",
       "path": "packages/RedlampUI/Sources/Recipes/BaseLookFolders.swift",
-      "line": 222,
+      "line": 238,
       "helper": "localizedCameraProfileSectionName",
       "table": "Auxiliary",
       "argument": "section.name, looks: section.looks",
@@ -4635,7 +4617,7 @@
     {
       "id": "f5a9c975348fe451",
       "path": "packages/RedlampUI/Sources/Recipes/BaseLookFolders.swift",
-      "line": 237,
+      "line": 257,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "Self.creative",
@@ -4644,7 +4626,7 @@
     {
       "id": "6b5d82b70091bd87",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 18,
+      "line": 19,
       "helper": "BuiltInPresentation.text",
       "table": "BuiltIns",
       "argument": "name",
@@ -4653,7 +4635,7 @@
     {
       "id": "52a390f2ae172c54",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 28,
+      "line": 31,
       "helper": "BuiltInPresentation.text",
       "table": "BuiltIns",
       "argument": "summary",
@@ -4662,7 +4644,7 @@
     {
       "id": "e3cdc0104dea3bbb",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 39,
+      "line": 45,
       "helper": "BuiltInPresentation.text",
       "table": "BuiltIns",
       "argument": "supplied",
@@ -4671,7 +4653,7 @@
     {
       "id": "1fdc11af85d202e0",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 51,
+      "line": 62,
       "helper": "BuiltInPresentation.text",
       "table": "BuiltIns",
       "argument": "name",
@@ -4680,7 +4662,7 @@
     {
       "id": "0dbfbe865fdee71a",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 70,
+      "line": 86,
       "helper": "BuiltInPresentation.text",
       "table": "BuiltIns",
       "argument": "name",
@@ -4689,7 +4671,7 @@
     {
       "id": "d6313afaf6cc4dc1",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 77,
+      "line": 93,
       "helper": "BuiltInPresentation.text",
       "table": "BuiltIns",
       "argument": "name",
@@ -4698,7 +4680,7 @@
     {
       "id": "0d72ea75d35de5ca",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 84,
+      "line": 100,
       "helper": "BuiltInPresentation.text",
       "table": "BuiltIns",
       "argument": "name",
@@ -4707,7 +4689,7 @@
     {
       "id": "6c3acada9dbcd718",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 89,
+      "line": 105,
       "helper": "BuiltInPresentation.text",
       "table": "BuiltIns",
       "argument": "summary",
@@ -4716,7 +4698,7 @@
     {
       "id": "f0154dd03599bb91",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 94,
+      "line": 110,
       "helper": "BuiltInPresentation.text",
       "table": "BuiltIns",
       "argument": "format",
@@ -4725,7 +4707,7 @@
     {
       "id": "82c14f4f867787c0",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 99,
+      "line": 116,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "canonical",
@@ -4734,7 +4716,7 @@
     {
       "id": "d074479b3e353fe0",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 103,
+      "line": 121,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "canonical",
@@ -4743,7 +4725,7 @@
     {
       "id": "b701cb9d7b59a34c",
       "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
-      "line": 114,
+      "line": 132,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "canonical",
@@ -4752,7 +4734,7 @@
     {
       "id": "74fcc0246fcac432",
       "path": "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift",
-      "line": 124,
+      "line": 149,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "$0.rawValue",
@@ -4761,7 +4743,7 @@
     {
       "id": "fa71c746e0c1952c",
       "path": "packages/RedlampUI/Sources/Recipes/FirmwareFailurePresentation.swift",
-      "line": 31,
+      "line": 59,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "name",
@@ -4770,7 +4752,7 @@
     {
       "id": "c36461ee648c93df",
       "path": "packages/RedlampUI/Sources/Recipes/LightroomNotePresentation.swift",
-      "line": 54,
+      "line": 55,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "note",
@@ -4779,7 +4761,7 @@
     {
       "id": "c936c8b5dba8c788",
       "path": "packages/RedlampUI/Sources/Recipes/LightroomNotePresentation.swift",
-      "line": 56,
+      "line": 59,
       "helper": "developText",
       "table": "Develop",
       "argument": "mode.name",
@@ -4788,7 +4770,7 @@
     {
       "id": "1c021a3671b0dbab",
       "path": "packages/RedlampUI/Sources/Recipes/LightroomNotePresentation.swift",
-      "line": 74,
+      "line": 89,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "\"Redlamp doesn't convert Lightroom's profiles, so the photo keeps its Base Look.\"",
@@ -4797,7 +4779,7 @@
     {
       "id": "6691e4b5357b991c",
       "path": "packages/RedlampUI/Sources/Recipes/LightroomNotePresentation.swift",
-      "line": 78,
+      "line": 96,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "first",
@@ -4806,7 +4788,7 @@
     {
       "id": "5464ae13af64c343",
       "path": "packages/RedlampUI/Sources/Recipes/RecipeActions.swift",
-      "line": 245,
+      "line": 262,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "settingGroup.name",
@@ -4824,7 +4806,7 @@
     {
       "id": "3ef68902dc0d6dae",
       "path": "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift",
-      "line": 21,
+      "line": 26,
       "helper": "developText",
       "table": "Develop",
       "argument": "first.capitalized",
@@ -4833,7 +4815,7 @@
     {
       "id": "74440e33641948b3",
       "path": "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift",
-      "line": 68,
+      "line": 73,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "canonical",
@@ -4842,7 +4824,7 @@
     {
       "id": "3184a41ac06bd850",
       "path": "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift",
-      "line": 80,
+      "line": 92,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "reason",
@@ -4851,7 +4833,7 @@
     {
       "id": "ac372dc134dd6548",
       "path": "packages/RedlampUI/Sources/Recipes/RecipeImportSheet.swift",
-      "line": 89,
+      "line": 97,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "title",
@@ -4860,7 +4842,7 @@
     {
       "id": "0e83d9e82af8b9da",
       "path": "packages/RedlampUI/Sources/Settings/ShortcutEditor.swift",
-      "line": 174,
+      "line": 184,
       "helper": "RedlampLocalization.shellTitle",
       "table": "Shell",
       "argument": "use",
@@ -4869,7 +4851,7 @@
     {
       "id": "98ea0a5aaf4474de",
       "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift",
-      "line": 55,
+      "line": 60,
       "helper": "developText",
       "table": "Develop",
       "argument": "canonical",
@@ -4878,7 +4860,7 @@
     {
       "id": "18e8f0f72df82db9",
       "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarColumnView.swift",
-      "line": 84,
+      "line": 93,
       "helper": "auxiliaryText",
       "table": "Auxiliary",
       "argument": "folder",
@@ -4887,16 +4869,25 @@
     {
       "id": "82adee44afd2ac77",
       "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift",
-      "line": 219,
+      "line": 244,
       "helper": "localizedRecipeSectionName",
       "table": "Auxiliary",
       "argument": "section.name, recipes: section.recipes",
       "policy": "Reserved section marker or stable recipe identity / typed profile-group guard; imported/user group names bypass."
     },
     {
+      "id": "25945fd0d29813dd",
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SourcePanels.swift",
+      "line": 88,
+      "helper": "developText",
+      "table": "Develop",
+      "argument": "SidebarSection.folders.title",
+      "policy": "Closed placeholder whitelist or known panel/menu label; group labels use display metadata and raw ids remain unchanged."
+    },
+    {
       "id": "d313430a8bb94040",
       "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift",
-      "line": 150,
+      "line": 205,
       "helper": "developText",
       "table": "Develop",
       "argument": "title",
@@ -4905,7 +4896,7 @@
     {
       "id": "d124329c38c87766",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 55,
+      "line": 58,
       "helper": "developText",
       "table": "Develop",
       "argument": "title",
@@ -4914,7 +4905,7 @@
     {
       "id": "b0c345485a971b05",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 122,
+      "line": 126,
       "helper": "developText",
       "table": "Develop",
       "argument": "style.name",
@@ -4923,7 +4914,7 @@
     {
       "id": "5da15caf2134c0a2",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 126,
+      "line": 134,
       "helper": "developText",
       "table": "Develop",
       "argument": "shape.name",
@@ -4932,7 +4923,7 @@
     {
       "id": "a6d153a404668d63",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 130,
+      "line": 141,
       "helper": "developText",
       "table": "Develop",
       "argument": "\"Point Curve\"",
@@ -4941,7 +4932,7 @@
     {
       "id": "c8617c8ced6fa434",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 131,
+      "line": 143,
       "helper": "developText",
       "table": "Develop",
       "argument": "channel.name",
@@ -4950,7 +4941,7 @@
     {
       "id": "336b119c2ea658cb",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 146,
+      "line": 185,
       "helper": "developText",
       "table": "Develop",
       "argument": "name",
@@ -4959,7 +4950,7 @@
     {
       "id": "5770e297bad19d5c",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 149,
+      "line": 192,
       "helper": "developText",
       "table": "Develop",
       "argument": "panel.title",
@@ -4968,7 +4959,7 @@
     {
       "id": "fbee1fba1b06f1df",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 177,
+      "line": 237,
       "helper": "developText",
       "table": "Develop",
       "argument": "name",
@@ -4977,7 +4968,7 @@
     {
       "id": "9a403a8e66e471db",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 178,
+      "line": 244,
       "helper": "developText",
       "table": "Develop",
       "argument": "name",
@@ -4986,7 +4977,7 @@
     {
       "id": "eeb99102be84d404",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 179,
+      "line": 251,
       "helper": "developText",
       "table": "Develop",
       "argument": "name",
@@ -4995,7 +4986,7 @@
     {
       "id": "627e8e1b45b0a4e9",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 180,
+      "line": 258,
       "helper": "developText",
       "table": "Develop",
       "argument": "name",
@@ -5004,7 +4995,7 @@
     {
       "id": "4487619ad5d2f455",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 181,
+      "line": 265,
       "helper": "developText",
       "table": "Develop",
       "argument": "name",
@@ -5013,7 +5004,7 @@
     {
       "id": "e6359869dc79cb35",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 195,
+      "line": 325,
       "helper": "developText",
       "table": "Develop",
       "argument": "mode.name",
@@ -5022,7 +5013,7 @@
     {
       "id": "6adce6acfb0d033a",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 198,
+      "line": 329,
       "helper": "developText",
       "table": "Develop",
       "argument": "parameter.spec.label",
@@ -5031,7 +5022,7 @@
     {
       "id": "fcc29140437ae5bf",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 201,
+      "line": 336,
       "helper": "FoundThingText.display",
       "table": "Develop",
       "argument": "label",
@@ -5040,7 +5031,7 @@
     {
       "id": "f7db653799e6fe44",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 204,
+      "line": 343,
       "helper": "developText",
       "table": "Develop",
       "argument": "pick.name",
@@ -5049,7 +5040,7 @@
     {
       "id": "2a358fd4dd6ff1ca",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 207,
+      "line": 350,
       "helper": "developText",
       "table": "Develop",
       "argument": "mode.name",
@@ -5058,7 +5049,7 @@
     {
       "id": "c41df4c0da10951b",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 232,
+      "line": 387,
       "helper": "developText",
       "table": "Develop",
       "argument": "orientation.name",
@@ -5067,7 +5058,7 @@
     {
       "id": "03117e5ed3b67930",
       "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
-      "line": 245,
+      "line": 400,
       "helper": "developText",
       "table": "Develop",
       "argument": "value",

@@ -41,7 +41,6 @@ import RedlampLibrary
         }
     }
 
-
     var symbol: String {
         switch self {
         case .whiteBalance: "thermometer.medium"
@@ -122,8 +121,16 @@ import RedlampLibrary
         case .page: String(localized: "Open", table: "Palette", bundle: RedlampLocalization.bundle)
         case .setValue: String(localized: "Set", table: "Palette", bundle: RedlampLocalization.bundle)
         case .historyStep, .snapshot: String(localized: "Go", table: "Palette", bundle: RedlampLocalization.bundle)
-        case .libraryName(.folder, _), .photo: String(localized: "Show", table: "Palette", bundle: RedlampLocalization.bundle)
-        case .libraryName, .photosNamed, .queryTerm: String(localized: "Filter", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .libraryName(.folder, _), .photo: String(
+                localized: "Show",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .libraryName, .photosNamed, .queryTerm: String(
+                localized: "Filter",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
         case .queryField: String(localized: "Type", table: "Palette", bundle: RedlampLocalization.bundle)
         default: String(localized: "Apply", table: "Palette", bundle: RedlampLocalization.bundle)
         }

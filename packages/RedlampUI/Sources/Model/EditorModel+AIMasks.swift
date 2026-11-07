@@ -123,7 +123,7 @@ public extension EditorModel {
         maskMessage = nil
         defer { modelDownloadProgress = nil }
         do {
-            try await engine.downloadModel(model.id) { fraction in
+            try await engine.downloadModel(model.id) { [self] fraction in
                 Task { @MainActor [weak self] in self?.modelDownloadProgress = fraction }
             }
             await refreshAvailableMasks()
@@ -131,7 +131,11 @@ public extension EditorModel {
             guard currentVisit == visit, peoplePicker == nil else { return }
             await startAIMask(kind, part: part, landscape: landscape, operation: operation, addingTo: target)
         } catch {
-            maskMessage = String(localized: "\(model.name) couldn't be downloaded: \(String(describing: error))", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            maskMessage = String(
+                localized: "\(model.name) couldn't be downloaded: \(String(describing: error))",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
@@ -166,11 +170,15 @@ public extension EditorModel {
         for offered in models {
             let (before, bytes) = (Double(done), Double(offered.downloadBytes))
             do {
-                try await engine.downloadModel(offered.id) { fraction in
+                try await engine.downloadModel(offered.id) { [self] fraction in
                     Task { @MainActor [weak self] in self?.modelDownloadProgress = (before + fraction * bytes) / total }
                 }
             } catch {
-                maskMessage = String(localized: "\(offered.name) couldn't be downloaded: \(String(describing: error))", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+                maskMessage = String(
+                    localized: "\(offered.name) couldn't be downloaded: \(String(describing: error))",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
                 return
             }
             done += offered.downloadBytes
@@ -219,7 +227,15 @@ public extension EditorModel {
         let (next, failed) = await Self.recomputingAIMasks(recipe, in: masks, engine: engine)
         guard currentVisit == visit else { return }
         if failed > 0 {
-            maskMessage = failed == 1 ? String(localized: "1 AI mask couldn't be updated and kept its previous result.", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "\(String(failed)) AI masks couldn't be updated and kept their previous result.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            maskMessage = failed == 1 ? String(
+                localized: "1 AI mask couldn't be updated and kept its previous result.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "\(String(failed)) AI masks couldn't be updated and kept their previous result.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         commit(next, .mask(nil), "Update AI Masks")
     }

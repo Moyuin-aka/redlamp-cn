@@ -48,11 +48,27 @@ extension EditorModel {
             : String(localized: "Move", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         panel.message = copying
             ? (count == 1
-                ? String(localized: "Choose a folder in the library to copy the photo to.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Choose a folder in the library to copy \(count) photos to.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                ? String(
+                    localized: "Choose a folder in the library to copy the photo to.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Choose a folder in the library to copy \(count) photos to.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
             : (count == 1
-                ? String(localized: "Choose a folder in the library to move the photo to.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Choose a folder in the library to move \(count) photos to.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                ? String(
+                    localized: "Choose a folder in the library to move the photo to.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Choose a folder in the library to move \(count) photos to.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
         panel.directoryURL = folder
         let delegate = MoveFolderPanel(roots: library.roots.map(\.url))
         panel.delegate = delegate

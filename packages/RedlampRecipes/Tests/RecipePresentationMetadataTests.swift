@@ -8,7 +8,7 @@ struct RecipePresentationMetadataTests {
         let canonical = RecipeIssue(.warning, "basic.contrast was clamped to +100")
         let presented = RecipeIssue(.warning, canonical.message, presentation: .init(
             code: "recipe.issue.clamped-value", template: "%@ was clamped to %@",
-            arguments: ["basic.contrast", "+100"]
+            arguments: ["basic.contrast", "+100"],
         ))
         #expect(presented == canonical)
         #expect(Set([canonical, presented]).count == 1)
@@ -18,7 +18,7 @@ struct RecipePresentationMetadataTests {
     @Test func `validation keeps clamping and canonical messages alongside presentation arguments`() {
         let recipe = Recipe(
             id: "local/presentation", name: "My Custom Name", group: "User Group", includes: [.tone],
-            settings: RecipeSettings(values: [.contrast: 200])
+            settings: RecipeSettings(values: [.contrast: 200]),
         )
         let (validated, issues) = RecipeValidator.validate(recipe)
         #expect(validated.name == recipe.name)
@@ -32,7 +32,9 @@ struct RecipePresentationMetadataTests {
         let error = LightroomPresetError.unsupportedProcessVersion("5.7")
         let file = URL(fileURLWithPath: "/tmp/User Preset.xmp")
         let summary = RecipeImportSummary(items: [.init(file: file, outcome: .failed(error.description), error: error)])
-        #expect(summary.failures == ["User Preset.xmp: Lightroom process version 5.7 predates Process 2012, whose sliders Redlamp maps"])
+        #expect(summary
+            .failures ==
+            ["User Preset.xmp: Lightroom process version 5.7 predates Process 2012, whose sliders Redlamp maps"])
         #expect(summary.items.first?.error as? LightroomPresetError == error)
     }
 }

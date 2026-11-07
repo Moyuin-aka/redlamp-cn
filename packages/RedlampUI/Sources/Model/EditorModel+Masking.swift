@@ -133,9 +133,9 @@ public extension EditorModel {
     }
 
     internal var nextMaskNumber: Int {
-        return GeneratedNames.nextNumber(
+        GeneratedNames.nextNumber(
             among: recipe.masks.map(\.name), englishPrefix: "Mask ", translatedPrefix: GeneratedNames.maskPrefix,
-            replacingOccurrences: true
+            replacingOccurrences: true,
         )
     }
 
@@ -228,7 +228,11 @@ public extension EditorModel {
     /// Whether `masks` has room for another (`MaskLayer.maximumLayers`); when not, says so.
     func hasRoomForMask(_ masks: [MaskLayer]) -> Bool {
         guard masks.count >= MaskLayer.maximumLayers else { return true }
-        maskMessage = String(localized: "A photo can have up to \(String(MaskLayer.maximumLayers)) masks: delete one to make another.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        maskMessage = String(
+            localized: "A photo can have up to \(String(MaskLayer.maximumLayers)) masks: delete one to make another.",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
         return false
     }
 
@@ -238,7 +242,12 @@ public extension EditorModel {
         guard let original = recipe.mask(id), hasRoomForMask(recipe.masks) else { return }
         var copy = original
         copy.id = UUID()
-        let nameFormat = String(localized: "mask.duplicateName", defaultValue: "%@ Copy", table: "Develop", bundle: RedlampLocalization.bundle)
+        let nameFormat = String(
+            localized: "mask.duplicateName",
+            defaultValue: "%@ Copy",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
         copy.name = String(format: nameFormat, original.name)
         if inverted {
             copy.inverted.toggle()

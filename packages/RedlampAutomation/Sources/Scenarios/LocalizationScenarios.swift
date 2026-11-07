@@ -19,16 +19,24 @@
             let resources = try app.main { _ -> Bool in
                 let bundle = RedlampLocalization.bundle
                 let title = ShortcutAction.commandPalette.title
-                return bundle.path(forResource: "Palette", ofType: "strings", forLocalization: "zh-Hans") != nil
+                return bundle.path(
+                    forResource: "Palette",
+                    ofType: "strings",
+                    inDirectory: nil,
+                    forLocalization: "zh-Hans",
+                ) != nil
                     && title != ShortcutAction.commandPalette.englishTitle
                     && title.unicodeScalars.contains { (0x4E00 ... 0x9FFF).contains($0.value) }
             }
             try app.expect(resources, "Simplified Chinese resources were not selected from the UI bundle")
-            try app.open("Tram.jpg")
+            try app.open("Bitmap.jpg")
             try app.main { $0.showModule(.develop) }
+            try LeftSideShotsScenarios.shoot(app, "zh-hans-develop")
             defer {
                 try? app.main { model in
-                    for _ in 0 ..< 3 { _ = model.commandPalette?.handle(.escape) }
+                    for _ in 0 ..< 3 {
+                        _ = model.commandPalette?.handle(.escape)
+                    }
                 }
             }
 
@@ -42,15 +50,21 @@
             try app.wait("Chinese exposure search") { model in
                 model.commandPalette?.text == "曝光" && model.commandPalette?.rows.first?.kind == .slider(.exposure)
             }
+            try LeftSideShotsScenarios.shoot(app, "zh-hans-palette")
             let title = try app.main { $0.commandPalette?.rows.first?.title }
-            try app.expect(title == ParameterID.exposure.localizedDisplayName && title != ParameterID.exposure.displayName,
-                           "The exposure result didn't display its Chinese parameter label")
+            try app.expect(
+                title == ParameterID.exposure.localizedDisplayName && title != ParameterID.exposure.displayName,
+                "The exposure result didn't display its Chinese parameter label",
+            )
             try app.pressInWindow(KeyCombo(.character("\r")))
             try app.wait("the exposure slider opened by Return") { model in
                 guard let palette = model.commandPalette else { return false }
-                if case let .slider(parameter, _) = palette.level { return parameter == .exposure }
+                if case let .slider(parameter, _) = palette.level {
+                    return parameter == .exposure
+                }
                 return false
             }
+            try LeftSideShotsScenarios.shoot(app, "zh-hans-exposure")
             try app.pressInWindow(KeyCombo(.escape))
             try app.pressInWindow(KeyCombo(.escape))
             try app.wait("the palette to close") { $0.commandPalette == nil }

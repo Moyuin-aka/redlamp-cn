@@ -190,7 +190,11 @@ private struct BrushCanvas: View {
                 watched: refining ? [model.edgeBrushSize] : [settings.size, settings.feather],
                 label: refining
                     ? "Size \(Int(model.edgeBrushSize.rounded()))"
-                    : String(localized: "Size \(String(describing: Int(settings.size.rounded())))  ·  Feather \(String(describing: Int(settings.feather.rounded())))", table: "Develop", bundle: RedlampLocalization.bundle),
+                    : String(
+                        localized: "Size \(String(describing: Int(settings.size.rounded())))  ·  Feather \(String(describing: Int(settings.feather.rounded())))",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 radius: radius,
             ) {
                 ZStack {

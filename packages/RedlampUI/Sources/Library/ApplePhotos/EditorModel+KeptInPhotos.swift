@@ -74,18 +74,50 @@ extension EditorModel {
         switch (done, verb) {
         case ("renamed", "rename"):
             displayTitle = kept.count == 1
-                ? String(localized: "“\(first.lastPathComponent)” can't be renamed", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "\(kept.count) photos can't be renamed", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "“\(first.lastPathComponent)” can't be renamed",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "\(kept.count) photos can't be renamed",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             displayRest = others == 0 ? nil : others == 1
-                ? String(localized: "The other photo wasn't renamed either: select it alone to rename it.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "The other \(String(others)) photos weren't renamed either: select them alone to rename them.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "The other photo wasn't renamed either: select it alone to rename it.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "The other \(String(others)) photos weren't renamed either: select them alone to rename them.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         case ("moved", "move"):
             displayTitle = kept.count == 1
-                ? String(localized: "“\(first.lastPathComponent)” can't be moved", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "\(kept.count) photos can't be moved", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "“\(first.lastPathComponent)” can't be moved",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "\(kept.count) photos can't be moved",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             displayRest = others == 0 ? nil : others == 1
-                ? String(localized: "The other photo wasn't moved either: select it alone to move it.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "The other \(String(others)) photos weren't moved either: select them alone to move them.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "The other photo wasn't moved either: select it alone to move it.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "The other \(String(others)) photos weren't moved either: select them alone to move them.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         default:
             displayTitle = title
             displayRest = rest
@@ -111,14 +143,34 @@ extension EditorModel {
             guard let window = EditorWindowController.frontWindow, window.attachedSheet == nil else { return }
             let alert = NSAlert()
             alert.messageText = name.map {
-                String(localized: "“\($0)” can't be moved to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            } ?? String(localized: "\(ids.count) photos can't be moved to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                String(
+                    localized: "“\($0)” can't be moved to the Trash",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+            } ?? String(
+                localized: "\(ids.count) photos can't be moved to the Trash",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             let displayOffer = ids.count == 1
-                ? String(localized: "Remove from Library takes it out of Redlamp's lists and leaves Photos as it is.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Remove from Library takes them out of Redlamp's lists and leaves Photos as it is.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "Remove from Library takes it out of Redlamp's lists and leaves Photos as it is.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Remove from Library takes them out of Redlamp's lists and leaves Photos as it is.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             alert.informativeText = Self.localizedInPhotos(ids.count) + " " + displayOffer
             alert.addButton(withTitle: String(localized: "OK", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-            alert.addButton(withTitle: String(localized: "Remove from Library", table: "LibraryUI", bundle: RedlampLocalization.bundle)).setAccessibilityIdentifier("apple-photos.removePhotos")
+            alert.addButton(withTitle: String(
+                localized: "Remove from Library",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )).setAccessibilityIdentifier("apple-photos.removePhotos")
             isModalDialogOpen = true
             removes = await alert.beginSheetModal(for: window) == .alertSecondButtonReturn
             isModalDialogOpen = false
@@ -143,7 +195,15 @@ extension EditorModel {
             }
             switch result {
             case let .success(outcome):
-                let step = HealthStep(.removeKeptInPhotos(ids), title: outcome.title, displayTitle: String(localized: "Remove \(RedlampLocalization.libraryCount(outcome.photos, "photo")) from the library", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+                let step = HealthStep(
+                    .removeKeptInPhotos(ids),
+                    title: outcome.title,
+                    displayTitle: String(
+                        localized: "Remove \(RedlampLocalization.libraryCount(outcome.photos, "photo")) from the library",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                )
                 step.batch = outcome.batch
                 pushHealthStep(step)
                 activity.record(.action, outcome.title)
@@ -160,12 +220,26 @@ extension EditorModel {
 
     private static func localizedInPhotos(_ count: Int) -> String {
         count == 1
-            ? String(localized: "This photo is in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "They're in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "This photo is in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "They're in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     /// `title` and `text`, with `rest` after it, in the activity log and an alert on the editor window.
-    private func refuse(_ title: String, _ text: String, _ rest: String?, displayTitle: String? = nil, displayText: String? = nil) {
+    private func refuse(
+        _ title: String,
+        _ text: String,
+        _ rest: String?,
+        displayTitle: String? = nil,
+        displayText: String? = nil,
+    ) {
         let text = [text, rest].compactMap(\.self).joined(separator: " ")
         activity.record(.error, "\(title): \(text)")
         guard ApplePhotosRemoval.answer == nil, let window = EditorWindowController.frontWindow,
@@ -186,12 +260,32 @@ extension EditorModel {
         let name = ids.count == 1 ? await library.service?.addresses(of: ids)[ids[0]]?.url.lastPathComponent : nil
         let alert = NSAlert()
         alert.messageText = name.map {
-            String(localized: "Remove “\($0)” from the library?", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        } ?? String(localized: "Remove \(ids.count) photos from the library?", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "Remove “\($0)” from the library?",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        } ?? String(
+            localized: "Remove \(ids.count) photos from the library?",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         alert.informativeText = ids.count == 1
-            ? String(localized: "It leaves Redlamp's lists, with its edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding it again. Apple Photos isn't changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "They leave Redlamp's lists, with their edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding them again. Apple Photos isn't changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        alert.addButton(withTitle: String(localized: "Remove from Library", table: "LibraryUI", bundle: RedlampLocalization.bundle)).setAccessibilityIdentifier("apple-photos.remove")
+            ? String(
+                localized: "It leaves Redlamp's lists, with its edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding it again. Apple Photos isn't changed.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "They leave Redlamp's lists, with their edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding them again. Apple Photos isn't changed.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        alert.addButton(withTitle: String(
+            localized: "Remove from Library",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )).setAccessibilityIdentifier("apple-photos.remove")
         alert.addButton(withTitle: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         isModalDialogOpen = true
         defer { isModalDialogOpen = false }

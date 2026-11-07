@@ -82,9 +82,17 @@ import SwiftUI
 
     private func helpText(_ spec: ParameterSpec) -> String {
         if case let .planned(phase) = spec.availability {
-            return String(localized: "\(developText(spec.label)) is laid out for reference and renders in \(phase).", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\(developText(spec.label)) is laid out for reference and renders in \(phase).",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        return String(localized: "Double-click to reset. Shift-drag for fine control.", table: "Develop", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "Double-click to reset. Shift-drag for fine control.",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 }
 
@@ -258,7 +266,12 @@ struct ValueField: View {
     let localizesTitle: Bool
     @ViewBuilder var accessory: Accessory
 
-    public init(title: String, parameters: [ParameterID], localizesTitle: Bool = true, @ViewBuilder accessory: () -> Accessory) {
+    public init(
+        title: String,
+        parameters: [ParameterID],
+        localizesTitle: Bool = true,
+        @ViewBuilder accessory: () -> Accessory,
+    ) {
         self.title = title
         self.parameters = parameters
         self.localizesTitle = localizesTitle
@@ -272,7 +285,11 @@ struct ValueField: View {
         let resetMode = model.optionKeyHeld && !parameters.isEmpty
         let shownTitle = localizesTitle ? developText(title) : title
         HStack {
-            Text(resetMode ? String(localized: "RESET \(shownTitle.uppercased())", table: "Develop", bundle: RedlampLocalization.bundle) : shownTitle.uppercased())
+            Text(resetMode ? String(
+                localized: "RESET \(shownTitle.uppercased())",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : shownTitle.uppercased())
                 .font(Theme.sectionFont)
                 .tracking(0.6)
                 .foregroundStyle(resetMode ? Theme.accent : Theme.secondaryLabel)
@@ -283,7 +300,11 @@ struct ValueField: View {
                         model.resetParameters(parameters, name: "Reset \(title)")
                     }
                 }
-                .help(String(localized: "Double-click, or Option-click, to reset \(shownTitle)", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(String(
+                    localized: "Double-click, or Option-click, to reset \(shownTitle)",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
             Spacer()
             accessory
         }

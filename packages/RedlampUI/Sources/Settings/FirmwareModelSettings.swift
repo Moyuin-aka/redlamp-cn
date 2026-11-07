@@ -24,10 +24,17 @@ import SwiftUI
         var body: some View {
             Form {
                 Section {
-                    Toggle(String(localized: "Firmware film model", table: "Settings", bundle: RedlampLocalization.bundle), isOn: $enabled)
-                        .accessibilityIdentifier("settings.firmware-model")
+                    Toggle(
+                        String(localized: "Firmware film model", table: "Settings", bundle: RedlampLocalization.bundle),
+                        isOn: $enabled,
+                    )
+                    .accessibilityIdentifier("settings.firmware-model")
                     if !hosted {
-                        TextField(String(localized: "Folder", table: "Settings", bundle: RedlampLocalization.bundle), text: $folder, prompt: Text(FirmwareFilmModel.defaultFolder.path))
+                        TextField(
+                            String(localized: "Folder", table: "Settings", bundle: RedlampLocalization.bundle),
+                            text: $folder,
+                            prompt: Text(FirmwareFilmModel.defaultFolder.path),
+                        )
                     }
                     if enabled, let status = recipes?.firmwareStatus {
                         Text(status)

@@ -36,33 +36,63 @@ struct StackWorkspaceView: View {
                 systemImage: "square.stack.3d.down.right",
             )
             .font(.headline)
-            Text(String(localized: "\(String(workspace.included.count)) of \(String(workspace.frames.count)) frames", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                .foregroundStyle(Theme.tertiaryLabel)
+            Text(String(
+                localized: "\(String(workspace.included.count)) of \(String(workspace.frames.count)) frames",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .foregroundStyle(Theme.tertiaryLabel)
             Spacer()
-            Picker(String(localized: "Method", table: "Auxiliary", bundle: RedlampLocalization.bundle), selection: $workspace.strategy) {
-                Text(String(localized: "Auto", table: "Auxiliary", bundle: RedlampLocalization.bundle)).tag(FocusStackStrategy.auto)
-                Text(String(localized: "Smooth", table: "Auxiliary", bundle: RedlampLocalization.bundle)).tag(FocusStackStrategy.smooth)
-                Text(String(localized: "Detail", table: "Auxiliary", bundle: RedlampLocalization.bundle)).tag(FocusStackStrategy.detail)
+            Picker(
+                String(localized: "Method", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                selection: $workspace.strategy,
+            ) {
+                Text(String(localized: "Auto", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    .tag(FocusStackStrategy.auto)
+                Text(String(localized: "Smooth", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    .tag(FocusStackStrategy.smooth)
+                Text(String(localized: "Detail", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    .tag(FocusStackStrategy.detail)
             }
             .pickerStyle(.segmented)
             .labelsHidden()
             .frame(width: 220)
             .help(
-                String(localized: "Auto: detail from the sharpest frames near the depth map · Smooth: clean surfaces · Detail: hair and bristles, more halos", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                String(
+                    localized: "Auto: detail from the sharpest frames near the depth map · Smooth: clean surfaces · Detail: hair and bristles, more halos",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
             Toggle(isOn: $workspace.isRetouching) {
-                Label(String(localized: "Retouch", table: "Auxiliary", bundle: RedlampLocalization.bundle), systemImage: "paintbrush.pointed")
+                Label(
+                    String(localized: "Retouch", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    systemImage: "paintbrush.pointed",
+                )
             }
             .toggleStyle(.button)
             .disabled(workspace.preview == nil)
-            .help(String(localized: "Paint a frame, or another method's result, over the merge", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-            Toggle(String(localized: "Depth", table: "Auxiliary", bundle: RedlampLocalization.bundle), isOn: $workspace.showsDepth)
-                .toggleStyle(.button)
-                .disabled(workspace.preview == nil)
-                .help(String(localized: "Show which frame is sharpest where (dark: first frame, light: last)", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-            Button(String(localized: "Merge", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { Task { await workspace.merge() } }
-                .disabled(workspace.isMerging || !workspace.hasChanges)
-                .keyboardShortcut(.return, modifiers: .command)
+            .help(String(
+                localized: "Paint a frame, or another method's result, over the merge",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
+            Toggle(
+                String(localized: "Depth", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                isOn: $workspace.showsDepth,
+            )
+            .toggleStyle(.button)
+            .disabled(workspace.preview == nil)
+            .help(String(
+                localized: "Show which frame is sharpest where (dark: first frame, light: last)",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
+            Button(String(localized: "Merge", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                Task { await workspace.merge() }
+            }
+            .disabled(workspace.isMerging || !workspace.hasChanges)
+            .keyboardShortcut(.return, modifiers: .command)
             Button(String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: onDone)
                 .keyboardShortcut(.defaultAction)
                 .disabled(workspace.isMerging || workspace.preview == nil)
@@ -90,7 +120,15 @@ struct StackWorkspaceView: View {
                 VStack(spacing: 8) {
                     ProgressView(value: progress)
                         .frame(width: 280)
-                    Text(progress < 0.5 ? String(localized: "Aligning frames…", table: "Auxiliary", bundle: RedlampLocalization.bundle) : progress < 0.95 ? String(localized: "Merging…", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "Developing…", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    Text(progress < 0.5 ? String(
+                        localized: "Aligning frames…",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ) : progress < 0.95 ? String(
+                        localized: "Merging…",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ) : String(localized: "Developing…", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                         .font(Theme.captionFont)
                         .foregroundStyle(Theme.secondaryLabel)
                 }
@@ -153,11 +191,19 @@ struct StackWorkspaceView: View {
             Text(String(localized: "Paint from", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                 .foregroundStyle(Theme.tertiaryLabel)
                 .fixedSize()
-            Picker(String(localized: "Source", table: "Auxiliary", bundle: RedlampLocalization.bundle), selection: $workspace.brushSource) {
-                Text(String(localized: "Frame under cursor", table: "Auxiliary", bundle: RedlampLocalization.bundle)).tag(StackWorkspaceModel.BrushSource.underCursor)
+            Picker(
+                String(localized: "Source", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                selection: $workspace.brushSource,
+            ) {
+                Text(String(localized: "Frame under cursor", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    .tag(StackWorkspaceModel.BrushSource.underCursor)
                 Divider()
                 ForEach(FocusStackStrategy.allCases.filter { $0 != workspace.strategy }, id: \.self) { method in
-                    Text(String(localized: "\(auxiliaryText(method.rawValue.capitalized)) merge", table: "Auxiliary", bundle: RedlampLocalization.bundle)).tag(StackWorkspaceModel.BrushSource.strategy(method))
+                    Text(String(
+                        localized: "\(auxiliaryText(method.rawValue.capitalized)) merge",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )).tag(StackWorkspaceModel.BrushSource.strategy(method))
                 }
                 if case let .frame(frame) = workspace.brushSource {
                     Divider()
@@ -166,7 +212,11 @@ struct StackWorkspaceView: View {
             }
             .labelsHidden()
             .frame(width: 180)
-            .help(String(localized: "Or click a frame below to paint from it", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+            .help(String(
+                localized: "Or click a frame below to paint from it",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
             Text(String(localized: "Size", table: "Auxiliary", bundle: RedlampLocalization.bundle))
                 .foregroundStyle(Theme.tertiaryLabel)
                 .fixedSize()
@@ -183,14 +233,26 @@ struct StackWorkspaceView: View {
             Slider(value: $workspace.brushOpacity, in: 0.1 ... 1)
                 .frame(width: 80)
             Spacer()
-            Text(workspace.strokes.count == 1 ? String(localized: "1 stroke", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "\(String(workspace.strokes.count)) strokes", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                .foregroundStyle(Theme.tertiaryLabel)
-                .fixedSize()
-            Button(String(localized: "Undo", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { Task { await workspace.undoStroke() } }
-                .keyboardShortcut("z")
-                .disabled(workspace.strokes.isEmpty || workspace.isMerging)
-            Button(String(localized: "Clear", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { Task { await workspace.clearStrokes() } }
-                .disabled(workspace.strokes.isEmpty || workspace.isMerging)
+            Text(workspace.strokes.count == 1 ? String(
+                localized: "1 stroke",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "\(String(workspace.strokes.count)) strokes",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .foregroundStyle(Theme.tertiaryLabel)
+            .fixedSize()
+            Button(String(localized: "Undo", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                Task { await workspace.undoStroke() }
+            }
+            .keyboardShortcut("z")
+            .disabled(workspace.strokes.isEmpty || workspace.isMerging)
+            Button(String(localized: "Clear", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                Task { await workspace.clearStrokes() }
+            }
+            .disabled(workspace.strokes.isEmpty || workspace.isMerging)
         }
         .font(Theme.captionFont)
         .padding(.horizontal, 16)
@@ -198,13 +260,38 @@ struct StackWorkspaceView: View {
     }
 
     private func summary(_ report: FocusStackReport) -> String {
-        let seconds = report.timings["total"].map { String(format: String(localized: " · merged in %.0f s", table: "Auxiliary", bundle: RedlampLocalization.bundle), $0) } ?? ""
+        let seconds = report.timings["total"].map { String(
+            format: String(localized: " · merged in %.0f s", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+            $0,
+        ) } ?? ""
         let failed = report.failedFrames.map { frames in
-            frames.count == 1 ? String(localized: " · 1 frame couldn't be read, left out", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: " · \(String(frames.count)) frames couldn't be read, left out", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            frames.count == 1 ? String(
+                localized: " · 1 frame couldn't be read, left out",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: " · \(String(frames.count)) frames couldn't be read, left out",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         } ?? ""
         return "\(report.width) × \(report.height)" + failed
-            + String(format: String(localized: " · focus breathing %.1f%%", table: "Auxiliary", bundle: RedlampLocalization.bundle), report.maximumScaleChange * 100)
-            + String(format: String(localized: " · depth confident over %.0f%%", table: "Auxiliary", bundle: RedlampLocalization.bundle), report.confidentDepthFraction * 100)
+            + String(
+                format: String(
+                    localized: " · focus breathing %.1f%%",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                report.maximumScaleChange * 100,
+            )
+            + String(
+                format: String(
+                    localized: " · depth confident over %.0f%%",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                report.confidentDepthFraction * 100,
+            )
             + seconds
     }
 }
@@ -247,13 +334,29 @@ private struct StackFrameCell: View {
                     .background(Capsule().fill(Color.black.opacity(0.6)))
                     .foregroundStyle(Color.white)
                     .padding(4)
-                    .help(String(localized: "Reference frame: the narrowest view, which sets the framing", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    .help(String(
+                        localized: "Reference frame: the narrowest view, which sets the framing",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ))
             }
         }
         .help(
             isUnreadable && isIncluded
-                ? String(localized: "\(frame.lastPathComponent) couldn't be read, so the merge left it out — click to leave it out of the stack", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-                : (isIncluded ? String(localized: "\(frame.lastPathComponent) — click to leave out", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "\(frame.lastPathComponent) — click to include", table: "Auxiliary", bundle: RedlampLocalization.bundle)),
+                ? String(
+                    localized: "\(frame.lastPathComponent) couldn't be read, so the merge left it out — click to leave it out of the stack",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : (isIncluded ? String(
+                    localized: "\(frame.lastPathComponent) — click to leave out",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(
+                    localized: "\(frame.lastPathComponent) — click to include",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )),
         )
     }
 }
@@ -283,7 +386,11 @@ private struct RetouchCanvas: View {
                     pointer: hover.map { CGPoint(x: $0.x * size.width, y: $0.y * size.height) },
                     fallback: CGPoint(x: size.width / 2, y: size.height / 2),
                     watched: [workspace.brushRadius, workspace.brushHardness],
-                    label: String(localized: "Hardness \(String(Int((workspace.brushHardness * 100).rounded())))%", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    label: String(
+                        localized: "Hardness \(String(Int((workspace.brushHardness * 100).rounded())))%",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                     radius: width / 2,
                 ) {
                     Circle()

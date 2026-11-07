@@ -19,14 +19,26 @@ struct CopySettingsSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            Text(chooser.purpose == .sync ? String(localized: "Synchronize Settings", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Copy Settings", table: "Develop", bundle: RedlampLocalization.bundle))
+            Text(chooser.purpose == .sync ? String(
+                localized: "Synchronize Settings",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "Copy Settings", table: "Develop", bundle: RedlampLocalization.bundle))
                 .font(.headline)
             if chooser.purpose == .sync {
-                Text(String(localized: "From this photo onto the \(String(describing: model.selectedCount - 1)) other selected photos.", table: "Develop", bundle: RedlampLocalization.bundle))
-                    .foregroundStyle(.secondary)
+                Text(String(
+                    localized: "From this photo onto the \(String(describing: model.selectedCount - 1)) other selected photos.",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .foregroundStyle(.secondary)
             } else if let source = chooser.sourceURL, source != model.selection {
-                Text(String(localized: "From \(String(describing: source.lastPathComponent)).", table: "Develop", bundle: RedlampLocalization.bundle))
-                    .foregroundStyle(.secondary)
+                Text(String(
+                    localized: "From \(String(describing: source.lastPathComponent)).",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .foregroundStyle(.secondary)
             }
             ScrollView {
                 LazyVGrid(columns: columns, alignment: .leading, spacing: 16) {
@@ -43,13 +55,26 @@ struct CopySettingsSheet: View {
             .overlayScrollers()
             .frame(minHeight: 380)
             HStack {
-                Button(String(localized: "Check All", table: "Develop", bundle: RedlampLocalization.bundle)) { selection = .everything }
-                Button(String(localized: "Check None", table: "Develop", bundle: RedlampLocalization.bundle)) { selection = .nothing }
+                Button(String(localized: "Check All", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    selection = .everything
+                }
+                Button(String(localized: "Check None", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    selection = .nothing
+                }
                 Spacer()
-                Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle), role: .cancel) { model.settingsChooser = nil }
+                Button(
+                    String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle),
+                    role: .cancel,
+                ) { model.settingsChooser = nil }
                     .keyboardShortcut(.cancelAction)
-                Button(chooser.purpose == .sync ? String(localized: "Synchronize", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Copy", table: "Develop", bundle: RedlampLocalization.bundle)) { model.confirmSettingsChoice(selection) }
-                    .keyboardShortcut(.defaultAction)
+                Button(chooser.purpose == .sync ? String(
+                    localized: "Synchronize",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(localized: "Copy", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    model.confirmSettingsChoice(selection)
+                }
+                .keyboardShortcut(.defaultAction)
             }
         }
         .padding(20)
@@ -59,7 +84,7 @@ struct CopySettingsSheet: View {
     private func groupChecklist(_ group: SettingsGroup) -> some View {
         VStack(alignment: .leading, spacing: 4) {
             if group.items.count == 1 {
-                Toggle(developText(developText(group.name)), isOn: ticked(group.items[0]))
+                Toggle(developText(group.name), isOn: ticked(group.items[0]))
             } else {
                 Toggle(sources: group.items.map(ticked), isOn: \.self) { Text(developText(group.name)) }
                 ForEach(group.items) { item in
@@ -73,7 +98,11 @@ struct CopySettingsSheet: View {
     private var masksChecklist: some View {
         let masks = chooser.source.masks
         return VStack(alignment: .leading, spacing: 4) {
-            Toggle(sources: masks.map { ticked($0, of: masks) }, isOn: \.self) { Text(String(localized: "Masks", table: "Develop", bundle: RedlampLocalization.bundle)) }
+            Toggle(sources: masks.map { ticked($0, of: masks) }, isOn: \.self) { Text(String(
+                localized: "Masks",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) }
             ForEach(masks) { mask in
                 Toggle(mask.name, isOn: ticked(mask, of: masks))
                     .padding(.leading, 18)

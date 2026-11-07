@@ -85,7 +85,11 @@ extension EditorModel {
             return
         }
         if !missing.isEmpty {
-            maskMessage = String(localized: "Not found: \(missing.map { developText($0.name) }.joined(separator: ", ")).", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            maskMessage = String(
+                localized: "Not found: \(missing.map { developText($0.name) }.joined(separator: ", ")).",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
 
         let title = made.count == 1 ? made[0].region.name : "Landscape"

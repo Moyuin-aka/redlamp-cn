@@ -330,7 +330,11 @@ public extension GroupKey {
         case .camera: String(localized: "Camera", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .lens: String(localized: "Lens", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .orientation: String(localized: "Orientation", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case .momentCamera: String(localized: "Moment, then Camera", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .momentCamera: String(
+                localized: "Moment, then Camera",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 

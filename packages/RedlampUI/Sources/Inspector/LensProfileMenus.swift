@@ -17,7 +17,11 @@ struct LensProfileSetupPicker: View {
         .labelsHidden()
         .controlSize(.small)
         .disabled(model.info?.isRaw != true)
-        .help(String(localized: "Default and Auto use the lens profile matched to the photo's lens; Custom, the one chosen below", table: "Develop", bundle: RedlampLocalization.bundle))
+        .help(String(
+            localized: "Default and Auto use the lens profile matched to the photo's lens; Custom, the one chosen below",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ))
     }
 }
 
@@ -96,12 +100,20 @@ struct LensProfilePicker: View {
 
     static func help(_ level: Level, in model: EditorModel) -> String {
         guard !(model.lensProfileOptions ?? []).isEmpty else {
-            return String(localized: "No lens profile on this Mac fits this photo. Put LCP files in your Lens Profiles folder, or install Lightroom Classic or Camera Raw", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "No lens profile on this Mac fits this photo. Put LCP files in your Lens Profiles folder, or install Lightroom Classic or Camera Raw",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         return switch level {
         case .make: String(localized: "The lens's maker", table: "Develop", bundle: RedlampLocalization.bundle)
         case .model: String(localized: "The lens", table: "Develop", bundle: RedlampLocalization.bundle)
-        case .profile: model.shownLensProfile.map { String(localized: "\($0.fileName), in \($0.folder.localizedName)", table: "Develop", bundle: RedlampLocalization.bundle) } ?? String(localized: "The lens profile", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .profile: model.shownLensProfile.map { String(
+                localized: "\($0.fileName), in \($0.folder.localizedName)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) } ?? String(localized: "The lens profile", table: "Develop", bundle: RedlampLocalization.bundle)
         }
     }
 }
@@ -109,9 +121,21 @@ struct LensProfilePicker: View {
 extension LensProfileFolder {
     var localizedName: String {
         switch self {
-        case .redlamp: String(localized: "your Lens Profiles folder", table: "Develop", bundle: RedlampLocalization.bundle)
-        case .cameraRawUser: String(localized: "your Camera Raw lens profiles", table: "Develop", bundle: RedlampLocalization.bundle)
-        case .cameraRaw: String(localized: "Camera Raw's lens profiles", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .redlamp: String(
+                localized: "your Lens Profiles folder",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .cameraRawUser: String(
+                localized: "your Camera Raw lens profiles",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .cameraRaw: String(
+                localized: "Camera Raw's lens profiles",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 

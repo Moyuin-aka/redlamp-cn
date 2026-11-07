@@ -105,6 +105,10 @@ final class ExportPlan {
     /// "IMG_0001-redlamp.jpg", or "IMG_0001-redlamp.jpg and 11 more".
     static func describe(_ targets: [ExportNames.Target]) -> String {
         guard let first = targets.first?.url.lastPathComponent else { return "" }
-        return targets.count == 1 ? first : String(localized: "\(first) and \(targets.count - 1) more", table: "Export", bundle: RedlampLocalization.bundle)
+        return targets.count == 1 ? first : String(
+            localized: "\(first) and \(targets.count - 1) more",
+            table: "Export",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 }

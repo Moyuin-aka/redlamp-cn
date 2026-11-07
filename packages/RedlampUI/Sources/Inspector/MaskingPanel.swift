@@ -19,7 +19,10 @@ struct MaskOverlayOptions: View {
         Grid(alignment: .leading, verticalSpacing: 8) {
             GridRow {
                 Text(String(localized: "Mode", table: "Develop", bundle: RedlampLocalization.bundle))
-                Picker(String(localized: "Mode", table: "Develop", bundle: RedlampLocalization.bundle), selection: $model.maskOverlayStyle) {
+                Picker(
+                    String(localized: "Mode", table: "Develop", bundle: RedlampLocalization.bundle),
+                    selection: $model.maskOverlayStyle,
+                ) {
                     ForEach(MaskOverlayStyle.menu, id: \.self) { style in
                         Text(developText(style.name)).tag(style)
                     }
@@ -29,7 +32,10 @@ struct MaskOverlayOptions: View {
             }
             GridRow {
                 Text(String(localized: "Color", table: "Develop", bundle: RedlampLocalization.bundle))
-                Picker(String(localized: "Color", table: "Develop", bundle: RedlampLocalization.bundle), selection: $model.maskOverlayColor) {
+                Picker(
+                    String(localized: "Color", table: "Develop", bundle: RedlampLocalization.bundle),
+                    selection: $model.maskOverlayColor,
+                ) {
                     ForEach(MaskOverlayColor.allCases, id: \.self) { color in
                         Text(developText(color.name)).tag(color)
                     }
@@ -122,12 +128,24 @@ struct MaskColorSwatch: View {
                 .frame(width: 34, height: 16)
             }
             .buttonStyle(.plain)
-            .help(saturation > 0 ? String(localized: "Color: hue \(String(describing: Int(hue)))°, saturation \(String(describing: Int(saturation)))", table: "Develop", bundle: RedlampLocalization.bundle) :
-                String(localized: "Color: none. Click to tint the mask", table: "Develop", bundle: RedlampLocalization.bundle))
+            .help(saturation > 0 ? String(
+                localized: "Color: hue \(String(describing: Int(hue)))°, saturation \(String(describing: Int(saturation)))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) :
+                String(
+                    localized: "Color: none. Click to tint the mask",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
             .popover(isPresented: $picking, arrowEdge: .leading) {
                 VStack(spacing: 10) {
                     ColorWheel(
-                        hue: .localColorHue, saturation: .localColorSaturation, label: String(localized: "Color", table: "Develop", bundle: RedlampLocalization.bundle),
+                        hue: .localColorHue, saturation: .localColorSaturation, label: String(
+                            localized: "Color",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ),
                         stepName: "\(model.selectedMask?.name ?? "Mask") Color", diameter: 150,
                     )
                     ParameterSlider(parameter: .localColorHue)
@@ -155,9 +173,12 @@ struct MaskCurvesEditor: View {
                     .font(Theme.labelFont)
                     .foregroundStyle(Theme.label)
                 Spacer()
-                ChoiceMenu(String(localized: "Channel", table: "Develop", bundle: RedlampLocalization.bundle), selection: $channel)
-                    .controlSize(.mini)
-                    .fixedSize()
+                ChoiceMenu(
+                    String(localized: "Channel", table: "Develop", bundle: RedlampLocalization.bundle),
+                    selection: $channel,
+                )
+                .controlSize(.mini)
+                .fixedSize()
                 Button {
                     model.resetMaskCurves()
                 } label: {
@@ -165,7 +186,11 @@ struct MaskCurvesEditor: View {
                 }
                 .buttonStyle(.borderless)
                 .disabled(model.selectedMask?.curves == nil)
-                .help(String(localized: "Reset the mask's Curves", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(String(
+                    localized: "Reset the mask's Curves",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
             PointCurveGraph(
                 points: model.maskCurve(channel), tint: channel.tint.color,
@@ -184,33 +209,50 @@ struct MaskActionsMenu: View {
 
     var body: some View {
         Menu {
-            Button(String(localized: "Update AI Masks", table: "Develop", bundle: RedlampLocalization.bundle)) { Task { await model.updateAIMasks() } }
-                .disabled(model.aiMaskCount == 0 || model.aiMaskProgress != nil)
+            Button(String(localized: "Update AI Masks", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                Task { await model.updateAIMasks() }
+            }
+            .disabled(model.aiMaskCount == 0 || model.aiMaskProgress != nil)
             if model.isMultiSelecting {
-                Button(String(localized: "Update AI Masks on \(String(describing: model.selectedCount)) Photos", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                Button(String(
+                    localized: "Update AI Masks on \(String(describing: model.selectedCount)) Photos",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )) {
                     Task { await model.updateAIMasksInSelection() }
                 }
                 .disabled(model.aiMaskProgress != nil || model.settingsSync.progress != nil)
             }
             Divider()
-            Button(String(localized: "Delete All Masks", table: "Develop", bundle: RedlampLocalization.bundle), role: .destructive) { model.deleteAllMasks() }
+            Button(
+                String(localized: "Delete All Masks", table: "Develop", bundle: RedlampLocalization.bundle),
+                role: .destructive,
+            ) { model.deleteAllMasks() }
         } label: {
             Image(systemName: "ellipsis.circle")
         }
         .menuStyle(.button)
         .buttonStyle(.plain)
         .fixedSize()
-        .help(String(localized: "Update AI Masks, Delete All Masks", table: "Develop", bundle: RedlampLocalization.bundle))
+        .help(String(
+            localized: "Update AI Masks, Delete All Masks",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ))
         .automationIdentifier("masks.actions")
     }
 }
 
 struct NoMaskSelected: View {
     var body: some View {
-        Text(String(localized: "Select a mask to edit its adjustments.", table: "Develop", bundle: RedlampLocalization.bundle))
-            .font(Theme.labelFont)
-            .foregroundStyle(Theme.secondaryLabel)
-            .padding(Theme.panelPadding)
+        Text(String(
+            localized: "Select a mask to edit its adjustments.",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ))
+        .font(Theme.labelFont)
+        .foregroundStyle(Theme.secondaryLabel)
+        .padding(Theme.panelPadding)
     }
 }
 
@@ -225,7 +267,11 @@ struct MaskPresetsMenu: View {
         let photos = model.isMultiSelecting ? model.selectedCount : nil
         Menu {
             if let photos {
-                Section(String(localized: "Apply to \(String(describing: photos)) Selected Photos", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                Section(String(
+                    localized: "Apply to \(String(describing: photos)) Selected Photos",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )) {
                     choices(presets)
                 }
             } else {
@@ -247,7 +293,11 @@ struct MaskPresetsMenu: View {
         .menuStyle(.button)
         .controlSize(.small)
         .fixedSize()
-        .help(photos.map { String(localized: "Mask Presets, applied to the \(String(describing: $0)) selected photos", table: "Develop", bundle: RedlampLocalization.bundle) } ?? String(localized: "Mask Presets", table: "Develop", bundle: RedlampLocalization.bundle))
+        .help(photos.map { String(
+            localized: "Mask Presets, applied to the \(String(describing: $0)) selected photos",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) } ?? String(localized: "Mask Presets", table: "Develop", bundle: RedlampLocalization.bundle))
         .accessibilityLabel(String(localized: "Mask Presets", table: "Develop", bundle: RedlampLocalization.bundle))
         .automationIdentifier("masks.presets")
     }
@@ -270,17 +320,30 @@ struct ModelDownloadNotice: View {
     var body: some View {
         if let pending = model.pendingModel {
             NoticeCard(
-                String(localized: "\(developText(pending.kind.name)) masks use \(String(describing: pending.model.name)), a \(String(describing: pending.model.formattedSize)) download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.", table: "Develop", bundle: RedlampLocalization.bundle)
-                    + (pending.model.licence.map { String(localized: " Its licence: \($0).", table: "Develop", bundle: RedlampLocalization.bundle) } ?? ""),
+                String(
+                    localized: "\(developText(pending.kind.name)) masks use \(String(describing: pending.model.name)), a \(String(describing: pending.model.formattedSize)) download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )
+                    + (pending.model.licence.map { String(
+                        localized: " Its licence: \($0).",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ) } ?? ""),
                 tone: .info, symbol: "arrow.down.circle.fill",
             ) {
                 HStack(spacing: 6) {
                     if let url = pending.model.licenceURL {
-                        Link(String(localized: "Read the licence", table: "Develop", bundle: RedlampLocalization.bundle), destination: url).font(Theme.labelFont)
+                        Link(
+                            String(localized: "Read the licence", table: "Develop", bundle: RedlampLocalization.bundle),
+                            destination: url,
+                        ).font(Theme.labelFont)
                     }
                     Spacer()
-                    Button(String(localized: "Not Now", table: "Develop", bundle: RedlampLocalization.bundle)) { model.declinePendingModel() }
-                        .automationIdentifier("masks.download.notNow")
+                    Button(String(localized: "Not Now", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                        model.declinePendingModel()
+                    }
+                    .automationIdentifier("masks.download.notNow")
                     Button(String(localized: "Download", table: "Develop", bundle: RedlampLocalization.bundle)) {
                         onProceed()
                         Task { await model.downloadPendingModel() }
@@ -294,7 +357,10 @@ struct ModelDownloadNotice: View {
             NoticeCard(Self.skyOffer(offer.models), tone: .info, symbol: "arrow.down.circle.fill") {
                 HStack(spacing: 6) {
                     if let url = offer.models.lazy.compactMap(\.licenceURL).first {
-                        Link(String(localized: "Read the licence", table: "Develop", bundle: RedlampLocalization.bundle), destination: url).font(Theme.labelFont)
+                        Link(
+                            String(localized: "Read the licence", table: "Develop", bundle: RedlampLocalization.bundle),
+                            destination: url,
+                        ).font(Theme.labelFont)
                     }
                     Spacer()
                     Button(String(localized: "Not Now", table: "Develop", bundle: RedlampLocalization.bundle)) {
@@ -322,10 +388,22 @@ struct ModelDownloadNotice: View {
         )
         let licences = Set(models.compactMap(\.licence)).sorted()
         let message = one
-            ? String(localized: "Sky masks are better with \(ListFormatter.localizedString(byJoining: models.map(\.name))), a \(size) download: it finds the sky that branches, wires and buildings cut off. Without it, Sky is estimated from the photo's colours. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.", table: "Develop", bundle: RedlampLocalization.bundle)
-            : String(localized: "Sky masks are better with \(ListFormatter.localizedString(byJoining: models.map(\.name))), together a \(size) download: they find the sky that branches, wires and buildings cut off. Without them, Sky is estimated from the photo's colours. They run on this Mac; your photos are never uploaded. You can remove them in Settings › Models.", table: "Develop", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "Sky masks are better with \(ListFormatter.localizedString(byJoining: models.map(\.name))), a \(size) download: it finds the sky that branches, wires and buildings cut off. Without it, Sky is estimated from the photo's colours. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "Sky masks are better with \(ListFormatter.localizedString(byJoining: models.map(\.name))), together a \(size) download: they find the sky that branches, wires and buildings cut off. Without them, Sky is estimated from the photo's colours. They run on this Mac; your photos are never uploaded. You can remove them in Settings › Models.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         guard !licences.isEmpty else { return message }
-        return message + String(localized: " Licences: \(ListFormatter.localizedString(byJoining: licences)).", table: "Develop", bundle: RedlampLocalization.bundle)
+        return message + String(
+            localized: " Licences: \(ListFormatter.localizedString(byJoining: licences)).",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 }
 
@@ -334,7 +412,11 @@ struct DrawingHint: View {
 
     private var hint: String {
         if model.isRefiningEdges {
-            return String(localized: "Paint over an edge to solve it again from the photo, hair by hair. [ and ] or ⌘-scroll change the size.", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Paint over an edge to solve it again from the photo, hair by hair. [ and ] or ⌘-scroll change the size.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         return switch model.drawingKind {
         case .radial: "Drag on the photo to draw the radial gradient. Shift keeps it circular."
@@ -342,9 +424,21 @@ struct DrawingHint: View {
         case .colorRange: "Click or drag on the photo to sample a color. Shift-click adds a sample (up to 5)."
         case .luminanceRange: "Click on the photo to select tones like the one there."
         case .objects: model.objectSelection == .rectangle
-            ? String(localized: "Click an object, or drag a box around it, to select it. Click again to add to it, Option-click to take away.", table: "Develop", bundle: RedlampLocalization.bundle)
-            : String(localized: "Click an object, or brush over it, to select it. Click or brush again to add to it, with Option to take away.", table: "Develop", bundle: RedlampLocalization.bundle)
-        default: String(localized: "Drag on the photo from full effect to no effect.", table: "Develop", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "Click an object, or drag a box around it, to select it. Click again to add to it, Option-click to take away.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "Click an object, or brush over it, to select it. Click or brush again to add to it, with Option to take away.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        default: String(
+                localized: "Drag on the photo from full effect to no effect.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
@@ -360,7 +454,11 @@ struct DrawingHint: View {
                 Text(hint)
                     .fixedSize(horizontal: false, vertical: true)
                 Spacer()
-                Button(model.isRefiningEdges || staysArmed && model.drawingComponentID != nil ? String(localized: "Done", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                Button(model.isRefiningEdges || staysArmed && model.drawingComponentID != nil ? String(
+                    localized: "Done",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle)) {
                     model.cancelDrawing()
                 }
                 .controlSize(.mini)
@@ -372,9 +470,16 @@ struct DrawingHint: View {
             if model.drawingKind == .objects {
                 @Bindable var model = model
                 ControlRow(label: String(localized: "Drag", table: "Develop", bundle: RedlampLocalization.bundle)) {
-                    ChoiceMenu(String(localized: "Drag", table: "Develop", bundle: RedlampLocalization.bundle), selection: $model.objectSelection)
-                        .controlSize(.small)
-                        .help(String(localized: "What a drag on the photo selects with: a box around the object, or a stroke over it", table: "Develop", bundle: RedlampLocalization.bundle))
+                    ChoiceMenu(
+                        String(localized: "Drag", table: "Develop", bundle: RedlampLocalization.bundle),
+                        selection: $model.objectSelection,
+                    )
+                    .controlSize(.small)
+                    .help(String(
+                        localized: "What a drag on the photo selects with: a box around the object, or a stroke over it",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                 }
             }
         }
@@ -429,14 +534,17 @@ struct MaskList: View {
                 HStack(spacing: 8) {
                     MaskThumbnail(image: model.maskThumbnails[mask.id], symbol: mask.components.first?.kind?.symbol)
                     if renaming == mask.id {
-                        TextField(String(localized: "Name", table: "Develop", bundle: RedlampLocalization.bundle), text: $draftName)
-                            .textFieldStyle(.plain)
-                            .font(Theme.labelFont)
-                            .onSubmit {
-                                model.renameMask(mask.id, to: draftName)
-                                renaming = nil
-                            }
-                            .automationIdentifier("masks.row.\(mask.id.uuidString).name")
+                        TextField(
+                            String(localized: "Name", table: "Develop", bundle: RedlampLocalization.bundle),
+                            text: $draftName,
+                        )
+                        .textFieldStyle(.plain)
+                        .font(Theme.labelFont)
+                        .onSubmit {
+                            model.renameMask(mask.id, to: draftName)
+                            renaming = nil
+                        }
+                        .automationIdentifier("masks.row.\(mask.id.uuidString).name")
                     } else {
                         Text(mask.name)
                             .font(Theme.labelFont)
@@ -458,11 +566,27 @@ struct MaskList: View {
                             .foregroundStyle(Theme.secondaryLabel)
                     }
                     .buttonStyle(.plain)
-                    .accessibilityLabel(mask.isVisible ? String(localized: "Hide \(String(describing: mask.name))", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Show \(String(describing: mask.name))", table: "Develop", bundle: RedlampLocalization.bundle))
+                    .accessibilityLabel(mask.isVisible ? String(
+                        localized: "Hide \(String(describing: mask.name))",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ) : String(
+                        localized: "Show \(String(describing: mask.name))",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                     .automationIdentifier("masks.row.\(mask.id.uuidString).eye")
                     .help(mask
-                        .isVisible ? String(localized: "Hide mask. Option-click to show it alone", table: "Develop", bundle: RedlampLocalization.bundle) :
-                        String(localized: "Show mask. Option-click to show it alone", table: "Develop", bundle: RedlampLocalization.bundle))
+                        .isVisible ? String(
+                            localized: "Hide mask. Option-click to show it alone",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ) :
+                        String(
+                            localized: "Show mask. Option-click to show it alone",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                     if selected || hovered == mask.id {
                         Menu {
                             actions(for: mask)
@@ -474,8 +598,16 @@ struct MaskList: View {
                         .menuIndicator(.hidden)
                         .fixedSize()
                         .foregroundStyle(Theme.secondaryLabel)
-                        .help(String(localized: "Rename, Duplicate, Save as Mask Preset, Delete", table: "Develop", bundle: RedlampLocalization.bundle))
-                        .accessibilityLabel(String(localized: "\(String(describing: mask.name))'s actions", table: "Develop", bundle: RedlampLocalization.bundle))
+                        .help(String(
+                            localized: "Rename, Duplicate, Save as Mask Preset, Delete",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ))
+                        .accessibilityLabel(String(
+                            localized: "\(String(describing: mask.name))'s actions",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                         .automationIdentifier("masks.row.\(mask.id.uuidString).menu")
                     }
                 }
@@ -524,23 +656,35 @@ struct MaskList: View {
         // The list outlives photos and selections, so an unfinished rename mustn't.
         .onChange(of: model.selectedMaskID) { cancelRename() }
         .onChange(of: model.selection) { cancelRename() }
-        .alert(String(localized: "Save Mask Preset", table: "Develop", bundle: RedlampLocalization.bundle), isPresented: Binding(
-            get: { presetSource != nil }, set: {
-                if !$0 {
-                    presetSource = nil
-                }
-            },
-        )) {
-            TextField(String(localized: "Name", table: "Develop", bundle: RedlampLocalization.bundle), text: $presetName)
+        .alert(
+            String(localized: "Save Mask Preset", table: "Develop", bundle: RedlampLocalization.bundle),
+            isPresented: Binding(
+                get: { presetSource != nil }, set: {
+                    if !$0 {
+                        presetSource = nil
+                    }
+                },
+            ),
+        ) {
+            TextField(
+                String(localized: "Name", table: "Develop", bundle: RedlampLocalization.bundle),
+                text: $presetName,
+            )
             Button(String(localized: "Save", table: "Develop", bundle: RedlampLocalization.bundle)) {
                 if let source = presetSource {
                     model.saveMaskPreset(from: source, name: presetName)
                 }
                 presetSource = nil
             }
-            Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle), role: .cancel) { presetSource = nil }
+            Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle), role: .cancel) {
+                presetSource = nil
+            }
         } message: {
-            Text(String(localized: "A preset with the same name is replaced.", table: "Develop", bundle: RedlampLocalization.bundle))
+            Text(String(
+                localized: "A preset with the same name is replaced.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
     }
 
@@ -555,16 +699,35 @@ struct MaskList: View {
             draftName = mask.name
             renaming = mask.id
         }
-        Toggle(String(localized: "Invert", table: "Develop", bundle: RedlampLocalization.bundle), isOn: Binding(get: { mask.inverted }, set: { model.setMaskInverted(mask.id, $0) }))
-        Button(String(localized: "Duplicate", table: "Develop", bundle: RedlampLocalization.bundle)) { model.duplicateMask(mask.id) }
-        Button(String(localized: "Duplicate and Invert", table: "Develop", bundle: RedlampLocalization.bundle)) { model.duplicateMask(mask.id, inverted: true) }
-        Button(String(localized: "Reset Adjustments", table: "Develop", bundle: RedlampLocalization.bundle)) { model.resetMaskAdjustments(mask.id) }
+        Toggle(
+            String(localized: "Invert", table: "Develop", bundle: RedlampLocalization.bundle),
+            isOn: Binding(get: { mask.inverted }, set: { model.setMaskInverted(mask.id, $0) }),
+        )
+        Button(String(localized: "Duplicate", table: "Develop", bundle: RedlampLocalization.bundle)) {
+            model.duplicateMask(mask.id)
+        }
+        Button(String(localized: "Duplicate and Invert", table: "Develop", bundle: RedlampLocalization.bundle)) {
+            model.duplicateMask(
+                mask.id,
+                inverted: true,
+            )
+        }
+        Button(String(localized: "Reset Adjustments", table: "Develop", bundle: RedlampLocalization.bundle)) {
+            model.resetMaskAdjustments(mask.id)
+        }
         Button(String(localized: "Save as Mask Preset…", table: "Develop", bundle: RedlampLocalization.bundle)) {
             presetName = mask.name
             presetSource = mask.id
         }
         Divider()
-        Button(String(localized: "Delete \(String(describing: mask.name))", table: "Develop", bundle: RedlampLocalization.bundle), role: .destructive) { model.deleteMask(mask.id) }
+        Button(
+            String(
+                localized: "Delete \(String(describing: mask.name))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ),
+            role: .destructive,
+        ) { model.deleteMask(mask.id) }
     }
 }
 
@@ -581,7 +744,14 @@ struct SelectedMaskEditor: View {
             }
             ParameterSlider(parameter: .maskAmount)
             Spacer().frame(height: 6)
-            SubsectionHeader(title: String(localized: "Components, applied top to bottom", table: "Develop", bundle: RedlampLocalization.bundle), parameters: [])
+            SubsectionHeader(
+                title: String(
+                    localized: "Components, applied top to bottom",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                parameters: [],
+            )
             ForEach(mask.components) { component in
                 ComponentRow(mask: mask, component: component)
             }
@@ -664,9 +834,16 @@ struct BrushChoicePicker: View {
     var body: some View {
         @Bindable var model = model
         ControlRow(label: String(localized: "Brush", table: "Develop", bundle: RedlampLocalization.bundle)) {
-            ChoiceMenu(String(localized: "Brush", table: "Develop", bundle: RedlampLocalization.bundle), selection: $model.activeBrush)
-                .controlSize(.small)
-                .help(String(localized: "A, B and Erase each keep their own size, feather, flow and density; Erase takes paint away", table: "Develop", bundle: RedlampLocalization.bundle))
+            ChoiceMenu(
+                String(localized: "Brush", table: "Develop", bundle: RedlampLocalization.bundle),
+                selection: $model.activeBrush,
+            )
+            .controlSize(.small)
+            .help(String(
+                localized: "A, B and Erase each keep their own size, feather, flow and density; Erase takes paint away",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
     }
 }
@@ -685,7 +862,11 @@ struct AutoMaskToggle: View {
         // A small checkbox is 14.12 pt tall; a whole height puts it, and the rows under it, on
         // the same pixels in the AppKit panel, which hosts it on its own.
         .frame(height: 14)
-        .help(String(localized: "Keeps the brush to colors like the one under its center", table: "Develop", bundle: RedlampLocalization.bundle))
+        .help(String(
+            localized: "Keeps the brush to colors like the one under its center",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ))
         .automationIdentifier("masks.brush.autoMask")
     }
 }
@@ -697,14 +878,20 @@ struct ColorSampleList: View {
     var body: some View {
         let samples = model.selectedColorRange?.samples ?? []
         HStack(spacing: 6) {
-            Text(String(localized: "\(String(describing: samples.count)) of \(String(describing: ColorRangeMask.maximumSamples)) samples", table: "Develop", bundle: RedlampLocalization.bundle))
-                .font(Theme.captionFont)
-                .foregroundStyle(Theme.secondaryLabel)
+            Text(String(
+                localized: "\(String(describing: samples.count)) of \(String(describing: ColorRangeMask.maximumSamples)) samples",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .font(Theme.captionFont)
+            .foregroundStyle(Theme.secondaryLabel)
             Spacer()
             if samples.count > 1 {
-                Button(String(localized: "Remove Last", table: "Develop", bundle: RedlampLocalization.bundle)) { model.removeColorSample(at: samples.count - 1) }
-                    .controlSize(.mini)
-                    .automationIdentifier("masks.colorRange.removeLast")
+                Button(String(localized: "Remove Last", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    model.removeColorSample(at: samples.count - 1)
+                }
+                .controlSize(.mini)
+                .automationIdentifier("masks.colorRange.removeLast")
             }
         }
     }
@@ -725,7 +912,10 @@ struct LuminanceRangeBar: View {
 
     var body: some View {
         RangeBar(
-            title: String(localized: "Luminance Range", table: "Develop", bundle: RedlampLocalization.bundle), colors: [.black, .white],
+            title: String(localized: "Luminance Range", table: "Develop", bundle: RedlampLocalization.bundle), colors: [
+                .black,
+                .white,
+            ],
             range: model.selectedLuminanceRange ?? LuminanceRangeMask(),
             onChange: { model.setLuminanceRange($0) }, historyName: "Luminance Range", kind: .luminanceRange,
         )
@@ -739,12 +929,15 @@ struct LuminanceMapToggle: View {
 
     var body: some View {
         @Bindable var model = model
-        Toggle(String(localized: "Show Luminance Map", table: "Develop", bundle: RedlampLocalization.bundle), isOn: $model.showLuminanceMap)
-            .toggleStyle(.checkbox)
-            .controlSize(.small)
-            .font(Theme.labelFont)
-            .frame(height: 14)
-            .automationIdentifier("masks.luminanceMap")
+        Toggle(
+            String(localized: "Show Luminance Map", table: "Develop", bundle: RedlampLocalization.bundle),
+            isOn: $model.showLuminanceMap,
+        )
+        .toggleStyle(.checkbox)
+        .controlSize(.small)
+        .font(Theme.labelFont)
+        .frame(height: 14)
+        .automationIdentifier("masks.luminanceMap")
     }
 }
 
@@ -754,10 +947,16 @@ struct DepthRangeEditor: View {
 
     var body: some View {
         RangeBar(
-            title: String(localized: "Depth Range", table: "Develop", bundle: RedlampLocalization.bundle), colors: [Color(white: 0.15), Color(white: 0.95)],
+            title: String(localized: "Depth Range", table: "Develop", bundle: RedlampLocalization.bundle), colors: [
+                Color(white: 0.15),
+                Color(white: 0.95),
+            ],
             range: model.selectedDepthRange ?? LuminanceRangeMask(),
             onChange: { model.setDepthRange($0) }, historyName: "Depth Range", kind: .depthRange,
-            ends: (String(localized: "Far", table: "Develop", bundle: RedlampLocalization.bundle), String(localized: "Near", table: "Develop", bundle: RedlampLocalization.bundle)),
+            ends: (
+                String(localized: "Far", table: "Develop", bundle: RedlampLocalization.bundle),
+                String(localized: "Near", table: "Develop", bundle: RedlampLocalization.bundle),
+            ),
         )
     }
 }
@@ -776,7 +975,11 @@ struct RangeBar: View {
 
     private static let stopSpec = FieldSpec(range: 0 ... 100)
     private static let stopNames = [
-        "Where the range starts", "Where it's full from", String(localized: "Where it stops being full", table: "Develop", bundle: RedlampLocalization.bundle), "Where it ends",
+        "Where the range starts", "Where it's full from", String(
+            localized: "Where it stops being full",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ), "Where it ends",
     ]
 
     var body: some View {
@@ -910,7 +1113,11 @@ struct MaskEffectMenu: View {
                     choices(own, current: current)
                 }
                 Divider()
-                Button(String(localized: "Save Current Settings as Effect…", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                Button(String(
+                    localized: "Save Current Settings as Effect…",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )) {
                     name = model.recipe.mask(mask.id)?.name ?? mask.name
                     naming = true
                 }
@@ -927,16 +1134,32 @@ struct MaskEffectMenu: View {
             }
             .menuStyle(.button)
             .controlSize(.small)
-            .help(String(localized: "Set the mask's sliders and Curves from an effect, or keep them as one", table: "Develop", bundle: RedlampLocalization.bundle))
+            .help(String(
+                localized: "Set the mask's sliders and Curves from an effect, or keep them as one",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
             .automationIdentifier("masks.mask.effect")
         }
-        .alert(String(localized: "Save Effect", table: "Develop", bundle: RedlampLocalization.bundle), isPresented: $naming) {
+        .alert(
+            String(localized: "Save Effect", table: "Develop", bundle: RedlampLocalization.bundle),
+            isPresented: $naming,
+        ) {
             TextField(String(localized: "Name", table: "Develop", bundle: RedlampLocalization.bundle), text: $name)
-            Button(String(localized: "Save", table: "Develop", bundle: RedlampLocalization.bundle)) { model.saveMaskEffect(from: mask.id, name: name) }
-                .keyboardShortcut(.defaultAction)
+            Button(String(localized: "Save", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                model.saveMaskEffect(
+                    from: mask.id,
+                    name: name,
+                )
+            }
+            .keyboardShortcut(.defaultAction)
             Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle), role: .cancel) {}
         } message: {
-            Text(String(localized: "An effect with the same name is replaced.", table: "Develop", bundle: RedlampLocalization.bundle))
+            Text(String(
+                localized: "An effect with the same name is replaced.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
     }
 
@@ -960,9 +1183,11 @@ struct ResetMaskButton: View {
     @Environment(EditorModel.self) private var model
 
     var body: some View {
-        Button(String(localized: "Reset", table: "Develop", bundle: RedlampLocalization.bundle)) { model.resetMaskAdjustments(mask.id) }
-            .controlSize(.mini)
-            .automationIdentifier("masks.mask.reset")
+        Button(String(localized: "Reset", table: "Develop", bundle: RedlampLocalization.bundle)) {
+            model.resetMaskAdjustments(mask.id)
+        }
+        .controlSize(.mini)
+        .automationIdentifier("masks.mask.reset")
     }
 }
 
@@ -974,12 +1199,15 @@ struct MaskHeaderControls: View {
 
     var body: some View {
         let inverted = model.maskOutlines.first { $0.id == mask.id }?.inverted ?? mask.inverted
-        Toggle(String(localized: "Invert", table: "Develop", bundle: RedlampLocalization.bundle), isOn: Binding(get: { inverted }, set: { model.setMaskInverted(mask.id, $0) }))
-            .toggleStyle(.checkbox)
-            .controlSize(.mini)
-            .font(Theme.captionFont)
-            .help(String(localized: "Invert the whole mask", table: "Develop", bundle: RedlampLocalization.bundle))
-            .automationIdentifier("masks.mask.invert")
+        Toggle(
+            String(localized: "Invert", table: "Develop", bundle: RedlampLocalization.bundle),
+            isOn: Binding(get: { inverted }, set: { model.setMaskInverted(mask.id, $0) }),
+        )
+        .toggleStyle(.checkbox)
+        .controlSize(.mini)
+        .font(Theme.captionFont)
+        .help(String(localized: "Invert the whole mask", table: "Develop", bundle: RedlampLocalization.bundle))
+        .automationIdentifier("masks.mask.invert")
         ResetMaskButton(mask: mask)
     }
 }
@@ -993,12 +1221,30 @@ struct AIComponentTools: View {
     var body: some View {
         if let component = model.selectedComponentOutline {
             HStack(spacing: 6) {
-                Button(String(localized: "Refine Edges", table: "Develop", bundle: RedlampLocalization.bundle)) { Task { await model.refineEdges(component.id, in: mask.id) } }
-                    .help(String(localized: "Solve the mask's edge again from the photo", table: "Develop", bundle: RedlampLocalization.bundle))
-                    .automationIdentifier("masks.refineEdges")
-                Button(String(localized: "Refine Edge Brush", table: "Develop", bundle: RedlampLocalization.bundle)) { model.startRefiningEdges(component.id, in: mask.id) }
-                    .help(String(localized: "Paint over an edge to solve it again, hair by hair", table: "Develop", bundle: RedlampLocalization.bundle))
-                    .automationIdentifier("masks.refineEdgeBrush")
+                Button(String(localized: "Refine Edges", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    Task { await model.refineEdges(
+                        component.id,
+                        in: mask.id,
+                    ) }
+                }
+                .help(String(
+                    localized: "Solve the mask's edge again from the photo",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .automationIdentifier("masks.refineEdges")
+                Button(String(localized: "Refine Edge Brush", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    model.startRefiningEdges(
+                        component.id,
+                        in: mask.id,
+                    )
+                }
+                .help(String(
+                    localized: "Paint over an edge to solve it again, hair by hair",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .automationIdentifier("masks.refineEdgeBrush")
             }
             .controlSize(.small)
             .font(Theme.labelFont)
@@ -1022,11 +1268,20 @@ struct ComponentRow: View {
             return developText(landscape.name)
         }
         guard component.kind == .people else {
-            return String(localized: "\(developText(component.kind?.name ?? "Newer Component")) \(String(describing: index))", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\(developText(component.kind?.name ?? "Newer Component")) \(String(describing: index))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let part = component.part.flatMap(PersonPart.init(rawValue:)) ?? .entirePerson
-        guard let person = model.personNumber(part: part, instance: component.instance) else { return developText(part.name) }
-        return String(localized: "\(developText(part.name)) · Person \(String(person))", table: "Develop", bundle: RedlampLocalization.bundle)
+        guard let person = model.personNumber(part: part, instance: component.instance)
+        else { return developText(part.name) }
+        return String(
+            localized: "\(developText(part.name)) · Person \(String(person))",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     var body: some View {
@@ -1045,7 +1300,11 @@ struct ComponentRow: View {
             .fixedSize()
             .frame(width: 14)
             .foregroundStyle(Theme.secondaryLabel)
-            .help(String(localized: "\(developText(component.operation.name)): choose how it combines", table: "Develop", bundle: RedlampLocalization.bundle))
+            .help(String(
+                localized: "\(developText(component.operation.name)): choose how it combines",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
             .accessibilityLabel(developText(component.operation.name))
             .automationIdentifier("masks.component.\(component.id.uuidString).operation")
             Image(systemName: component.kind?.symbol ?? "questionmark.square.dashed")
@@ -1066,7 +1325,11 @@ struct ComponentRow: View {
                 }
                 .buttonStyle(.plain)
                 .foregroundStyle(Theme.secondaryLabel)
-                .help(component.kind == .brush ? String(localized: "Paint into this brush", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Sample again", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(component.kind == .brush ? String(
+                    localized: "Paint into this brush",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(localized: "Sample again", table: "Develop", bundle: RedlampLocalization.bundle))
                 .automationIdentifier("masks.component.\(component.id.uuidString).edit")
             }
             Toggle(String(localized: "Invert", table: "Develop", bundle: RedlampLocalization.bundle), isOn: Binding(
@@ -1079,7 +1342,10 @@ struct ComponentRow: View {
             .automationIdentifier("masks.component.\(component.id.uuidString).invert")
             Menu {
                 refinements
-                Button(String(localized: "Delete", table: "Develop", bundle: RedlampLocalization.bundle), role: .destructive) { model.deleteComponent(component.id, in: mask.id) }
+                Button(
+                    String(localized: "Delete", table: "Develop", bundle: RedlampLocalization.bundle),
+                    role: .destructive,
+                ) { model.deleteComponent(component.id, in: mask.id) }
             } label: {
                 Image(systemName: "ellipsis.circle").font(.system(size: 10))
             }
@@ -1088,8 +1354,16 @@ struct ComponentRow: View {
             .menuIndicator(.hidden)
             .fixedSize()
             .foregroundStyle(Theme.secondaryLabel)
-            .help(component.kind?.isAI == true ? String(localized: "Refine Edges, Refine Edge Brush, Delete", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Delete", table: "Develop", bundle: RedlampLocalization.bundle))
-            .accessibilityLabel(String(localized: "\(String(describing: title(index)))'s actions", table: "Develop", bundle: RedlampLocalization.bundle))
+            .help(component.kind?.isAI == true ? String(
+                localized: "Refine Edges, Refine Edge Brush, Delete",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "Delete", table: "Develop", bundle: RedlampLocalization.bundle))
+            .accessibilityLabel(String(
+                localized: "\(String(describing: title(index)))'s actions",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
             .automationIdentifier("masks.component.\(component.id.uuidString).menu")
         }
         .foregroundStyle(selected ? Theme.value : Theme.label)
@@ -1129,7 +1403,11 @@ struct ComponentRow: View {
 
     private var operations: some View {
         ForEach(MaskOperation.allCases, id: \.self) { operation in
-            Button(String(localized: "Set to \(developText(operation.name))", table: "Develop", bundle: RedlampLocalization.bundle)) { model.setComponentOperation(component.id, in: mask.id, operation) }
+            Button(String(
+                localized: "Set to \(developText(operation.name))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { model.setComponentOperation(component.id, in: mask.id, operation) }
         }
     }
 
@@ -1137,8 +1415,18 @@ struct ComponentRow: View {
     private var refinements: some View {
         if let kind = component.kind, kind.isAI, kind != .depthRange {
             Divider()
-            Button(String(localized: "Refine Edges", table: "Develop", bundle: RedlampLocalization.bundle)) { Task { await model.refineEdges(component.id, in: mask.id) } }
-            Button(String(localized: "Refine Edge Brush", table: "Develop", bundle: RedlampLocalization.bundle)) { model.startRefiningEdges(component.id, in: mask.id) }
+            Button(String(localized: "Refine Edges", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                Task { await model.refineEdges(
+                    component.id,
+                    in: mask.id,
+                ) }
+            }
+            Button(String(localized: "Refine Edge Brush", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                model.startRefiningEdges(
+                    component.id,
+                    in: mask.id,
+                )
+            }
         }
     }
 }

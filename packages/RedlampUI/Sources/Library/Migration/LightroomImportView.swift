@@ -79,28 +79,48 @@ struct LightroomImportReadingView: View {
     var body: some View {
         StageRail(stages: screen.stages)
         if let problem = screen.problem {
-            LightroomSection(String(localized: "Couldn't read it", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
-                Text(String(localized: "“\(screen.catalog)” couldn't be read: \(problem)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-                    .font(Typography.label.font)
-                    .foregroundStyle(Theme.value)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityIdentifier("lightroom.problem")
-                Text(String(localized: "Choose… reads another catalog, or a copy of this one.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-                    .font(Typography.caption.font)
-                    .foregroundStyle(Theme.secondaryLabel)
+            LightroomSection(String(
+                localized: "Couldn't read it",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )) {
+                Text(String(
+                    localized: "“\(screen.catalog)” couldn't be read: \(problem)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Typography.label.font)
+                .foregroundStyle(Theme.value)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("lightroom.problem")
+                Text(String(
+                    localized: "Choose… reads another catalog, or a copy of this one.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Typography.caption.font)
+                .foregroundStyle(Theme.secondaryLabel)
             }
         } else {
             LightroomSection(String(localized: "Reading", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
                 HStack(spacing: 8) {
                     ProgressView()
                         .controlSize(.small)
-                    Text(String(localized: "Reading “\(screen.catalog)”: its photos, folders, keywords and collections.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-                        .font(Typography.label.font)
-                        .foregroundStyle(Theme.value)
+                    Text(String(
+                        localized: "Reading “\(screen.catalog)”: its photos, folders, keywords and collections.",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .font(Typography.label.font)
+                    .foregroundStyle(Theme.value)
                 }
-                Text(String(localized: "It's read from a copy and never changed. Nothing is written until you import.", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-                    .font(Typography.caption.font)
-                    .foregroundStyle(Theme.secondaryLabel)
+                Text(String(
+                    localized: "It's read from a copy and never changed. Nothing is written until you import.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Typography.caption.font)
+                .foregroundStyle(Theme.secondaryLabel)
             }
         }
     }
@@ -267,7 +287,13 @@ struct LightroomImportDetailsView: View {
                             ? screen.reportText.joined(separator: "\n") : screen.logText)
                     }
                     if !screen.log.isEmpty, !screen.reportText.isEmpty {
-                        Button(showsReport ? String(localized: "Log", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Report Text", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { showsReport.toggle() }
+                        Button(showsReport ? String(
+                            localized: "Log",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        ) : String(localized: "Report Text", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
+                            showsReport.toggle()
+                        }
                     }
                 }
                 .controlSize(.small)

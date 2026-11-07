@@ -65,7 +65,10 @@ import SwiftUI
                     }
                     .buttonStyle(.plain)
                     .contextMenu {
-                        Button(String(localized: "Delete Snapshot", table: "Develop", bundle: RedlampLocalization.bundle), role: .destructive) { model.deleteSnapshot(snapshot) }
+                        Button(
+                            String(localized: "Delete Snapshot", table: "Develop", bundle: RedlampLocalization.bundle),
+                            role: .destructive,
+                        ) { model.deleteSnapshot(snapshot) }
                     }
                 }
             } header: {
@@ -79,7 +82,11 @@ import SwiftUI
                     }
                     .buttonStyle(.plain)
                     .disabled(model.info == nil)
-                    .help(String(localized: "Create Snapshot (⌘N)", table: "Develop", bundle: RedlampLocalization.bundle))
+                    .help(String(
+                        localized: "Create Snapshot (⌘N)",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                 }
             }
 
@@ -145,7 +152,11 @@ private struct RecipeRow: View {
                 guard model.info != nil else { return }
                 model.applyRecipe(recipe)
             }
-            .help(String(localized: "Hover to preview, click to apply", table: "Develop", bundle: RedlampLocalization.bundle))
+            .help(String(
+                localized: "Hover to preview, click to apply",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
     }
 }
 

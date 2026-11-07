@@ -24,15 +24,36 @@ struct OriginalDownloadStatus: View {
             Text(download.text)
                 .monospacedDigit()
             if download.isDownloading {
-                Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle), action: cancel)
-                    .buttonStyle(.borderless)
-                    .automationIdentifier("develop.download.cancel")
-                    .help(String(localized: "Stop downloading this photo's original: it stays on its preview", table: "Develop", bundle: RedlampLocalization.bundle))
+                Button(
+                    String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle),
+                    action: cancel,
+                )
+                .buttonStyle(.borderless)
+                .automationIdentifier("develop.download.cancel")
+                .help(String(
+                    localized: "Stop downloading this photo's original: it stays on its preview",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
             } else {
-                Button(download.state == .cancelled ? String(localized: "Download Again", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Try Again", table: "Develop", bundle: RedlampLocalization.bundle), action: again)
-                    .buttonStyle(.borderless)
-                    .automationIdentifier("develop.download.again")
-                    .help(String(localized: "Download this photo's original from iCloud to edit it", table: "Develop", bundle: RedlampLocalization.bundle))
+                Button(
+                    download
+                        .state == .cancelled ?
+                        String(localized: "Download Again", table: "Develop", bundle: RedlampLocalization.bundle) :
+                        String(
+                            localized: "Try Again",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                    action: again,
+                )
+                .buttonStyle(.borderless)
+                .automationIdentifier("develop.download.again")
+                .help(String(
+                    localized: "Download this photo's original from iCloud to edit it",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
         }
         .font(.callout)

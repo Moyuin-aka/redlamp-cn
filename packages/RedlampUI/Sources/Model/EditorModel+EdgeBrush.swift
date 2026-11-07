@@ -92,7 +92,11 @@ public extension EditorModel {
                     visit = now
                     continue
                 }
-                maskMessage = String(localized: "The edge couldn't be refined: \(String(describing: error))", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+                maskMessage = String(
+                    localized: "The edge couldn't be refined: \(String(describing: error))",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
                 edgeBrushStrokes.removeAll { $0.finished }
                 return
             }

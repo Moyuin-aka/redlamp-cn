@@ -96,7 +96,11 @@ final class LightroomSetupScreen: NSObject {
             target: nil, action: nil,
         )
         super.init()
-        backButton.toolTip = String(localized: "Back to what Redlamp found of Lightroom Classic", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        backButton.toolTip = String(
+            localized: "Back to what Redlamp found of Lightroom Classic",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         backButton.target = self
         backButton.action = #selector(goBack)
         backButton.setAccessibilityIdentifier("lightroom.back")
@@ -270,9 +274,17 @@ final class LightroomSetupScreen: NSObject {
         let presetsButton = sections[.presets]?.buttons["import"]
         presetsButton?.isEnabled = editor != nil && !isImportingPresets && found?.presets.isEmpty == false
         if case .imported = presetsImport {
-            presetsButton?.title = String(localized: "Import Again", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            presetsButton?.title = String(
+                localized: "Import Again",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         } else {
-            presetsButton?.title = String(localized: "Import Presets", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            presetsButton?.title = String(
+                localized: "Import Presets",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         sections[.profiles]?.buttons["choose"]?.isEnabled = editor != nil
         let done = Self.doneLines(lastImport: model.lastImport, presets: presetsImport, on: presetsImported)
@@ -293,7 +305,11 @@ final class LightroomSetupScreen: NSObject {
         panel.allowsMultipleSelection = false
         panel.allowedContentTypes = [UTType(filenameExtension: "lrcat") ?? .data]
         panel.prompt = String(localized: "Choose", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        panel.message = String(localized: "Choose a Lightroom Classic catalog, or a copy of one. It's read, never changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = String(
+            localized: "Choose a Lightroom Classic catalog, or a copy of one. It's read, never changed.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         panel.beginSheetModal(for: window) { [weak self] response in
             guard response == .OK, let url = panel.url else { return }
             self?.chooseCatalog(url)
@@ -351,27 +367,63 @@ final class LightroomSetupScreen: NSObject {
         status: (text: String, isProblem: Bool)?,
     ) -> Lines {
         guard let catalog else {
-            return Lines(found: looking ? String(localized: "Looking…", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "No catalog found in Lightroom Classic's preferences or in Pictures › Lightroom", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            return Lines(found: looking ? String(
+                localized: "Looking…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "No catalog found in Lightroom Classic's preferences or in Pictures › Lightroom",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         let folder = catalog.url.deletingLastPathComponent().path
         let place = [catalog.url.lastPathComponent, (folder as NSString).abbreviatingWithTildeInPath]
-            + [catalog.modified.map { String(localized: "changed \(day($0))", table: "LibraryUI", bundle: RedlampLocalization.bundle) }].compactMap(\.self)
+            + [catalog.modified.map { String(
+                localized: "changed \(day($0))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) }].compactMap(\.self)
         let source = switch catalog.source {
-        case .lastUsed: String(localized: "The catalog Lightroom Classic last used", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case .pictures: String(localized: "The newest catalog in Pictures › Lightroom", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .lastUsed: String(
+                localized: "The catalog Lightroom Classic last used",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .pictures: String(
+                localized: "The newest catalog in Pictures › Lightroom",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case .chosen: String(localized: "The catalog chosen", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         let size = catalog.size.map { ", \(ByteCountFormatter.string(fromByteCount: Int64($0), countStyle: .file))" }
         var lines = Lines(
             found: "", place: place.joined(separator: " · "),
-            detail: String(localized: "\(source): \(catalog.url.path)\(size ?? ""). It's read, never changed.", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            detail: String(
+                localized: "\(source): \(catalog.url.path)\(size ?? ""). It's read, never changed.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
         )
         switch contents {
         case let .read(photos, roots):
             lines.count = LightroomImportModel.number(photos)
-            lines.found = (photos == 1 ? String(localized: "photo in \(RedlampLocalization.libraryCount(roots, "root folder"))", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "photos in \(RedlampLocalization.libraryCount(roots, "root folder"))", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            lines.found = (photos == 1 ? String(
+                localized: "photo in \(RedlampLocalization.libraryCount(roots, "root folder"))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "photos in \(RedlampLocalization.libraryCount(roots, "root folder"))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         case .reading:
-            lines.found = String(localized: "Reading the catalog…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            lines.found = String(
+                localized: "Reading the catalog…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .unreadable(why):
             lines.state = sentence(why)
             lines.isProblem = true
@@ -389,22 +441,53 @@ final class LightroomSetupScreen: NSObject {
     }
 
     static func presetsLines(_ found: LightroomSetup?, _ presetsImport: PresetsImport?) -> Lines {
-        guard let found else { return Lines(found: String(localized: "Looking…", table: "LibraryUI", bundle: RedlampLocalization.bundle)) }
+        guard let found else { return Lines(found: String(
+            localized: "Looking…",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )) }
         let folder = found.presetsFolder.path
         var lines = if !found.presetsReadable {
-            Lines(found: String(localized: "Redlamp can't read Camera Raw's Settings folder", table: "LibraryUI", bundle: RedlampLocalization.bundle), place: folder)
+            Lines(
+                found: String(
+                    localized: "Redlamp can't read Camera Raw's Settings folder",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                place: folder,
+            )
         } else if found.presets.isEmpty {
-            Lines(found: String(localized: "No presets in Camera Raw's Settings folder", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            Lines(found: String(
+                localized: "No presets in Camera Raw's Settings folder",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         } else {
             Lines(
                 count: LightroomImportModel.number(found.presets.count),
-                found: (found.presets.count == 1 ? String(localized: "preset in \(RedlampLocalization.libraryCount(found.presetGroups, "group"))", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "presets in \(RedlampLocalization.libraryCount(found.presetGroups, "group"))", table: "LibraryUI", bundle: RedlampLocalization.bundle)),
-                place: String(localized: "Camera Raw's Settings folder", table: "LibraryUI", bundle: RedlampLocalization.bundle), detail: folder,
+                found: found.presets.count == 1 ? String(
+                    localized: "preset in \(RedlampLocalization.libraryCount(found.presetGroups, "group"))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(
+                    localized: "presets in \(RedlampLocalization.libraryCount(found.presetGroups, "group"))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                place: String(
+                    localized: "Camera Raw's Settings folder",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ), detail: folder,
             )
         }
         switch presetsImport {
         case .importing:
-            lines.state = String(localized: "Importing the presets…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            lines.state = String(
+                localized: "Importing the presets…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .imported(summary):
             let failed = summary.failures.count
             let headline = summary.localizedHeadline
@@ -413,7 +496,11 @@ final class LightroomSetupScreen: NSObject {
             } ?? headline
             lines.state = failed == 0
                 ? String(localized: "\(placed).", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "\(placed); \(RedlampLocalization.libraryCount(failed, "file")) couldn't be imported.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                : String(
+                    localized: "\(placed); \(RedlampLocalization.libraryCount(failed, "file")) couldn't be imported.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             lines.isProblem = summary.imported.isEmpty
         case nil:
             break
@@ -423,7 +510,11 @@ final class LightroomSetupScreen: NSObject {
 
     /// The camera and lens profiles together, as many as there are of each, where each was found in the help.
     static func profilesLines(_ found: LightroomSetup?) -> Lines {
-        guard let found else { return Lines(found: String(localized: "Looking…", table: "LibraryUI", bundle: RedlampLocalization.bundle)) }
+        guard let found else { return Lines(found: String(
+            localized: "Looking…",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )) }
         let kinds = [
             (found.cameraProfiles, "camera profile", cameraProfileLines(found)),
             (found.lensProfiles, "lens profile", lensProfileLines(found)),
@@ -432,18 +523,34 @@ final class LightroomSetupScreen: NSObject {
         }
         let counted = kinds.filter { $0.count > 0 }
         var lines = if counted.isEmpty {
-            Lines(found: String(localized: "No camera or lens profiles on this Mac", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            Lines(found: String(
+                localized: "No camera or lens profiles on this Mac",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         } else {
             Lines(
                 count: LightroomImportModel.number(counted.reduce(0) { $0 + $1.count }),
                 found: counted.map { RedlampLocalization.libraryCount($0.count, $0.noun) }.joined(separator: ", "),
-                place: String(localized: "Used on this Mac only", table: "LibraryUI", bundle: RedlampLocalization.bundle),
-                detail: counted.map { String(localized: "\($0.lines.found). \($0.lines.state)", table: "LibraryUI", bundle: RedlampLocalization.bundle) }.joined(separator: "\n"),
+                place: String(
+                    localized: "Used on this Mac only",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                detail: counted.map { String(
+                    localized: "\($0.lines.found). \($0.lines.state)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) }.joined(separator: "\n"),
             )
         }
         let unreadable = (found.cameraProfiles + found.lensProfiles).filter { !$0.isReadable }.compactMap(\.folder)
         if !unreadable.isEmpty {
-            lines.state = String(localized: "Redlamp can't read \(joined(unreadable.map(\.path)))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            lines.state = String(
+                localized: "Redlamp can't read \(joined(unreadable.map(\.path)))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             lines.isProblem = true
         }
         return lines
@@ -453,29 +560,77 @@ final class LightroomSetupScreen: NSObject {
         profileLines(
             found.cameraProfiles,
             noun: "camera profile",
-            none: String(localized: "No Adobe camera profiles on this Mac", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            none: String(
+                localized: "No Adobe camera profiles on this Mac",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
         ) {
             switch $0 {
-            case .cameraRaw: String(localized: "where Lightroom Classic and Camera Raw install them", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            case .userCameraRaw: String(localized: "in your Camera Raw folder", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            case .chosen, .redlamp: String(localized: "in the files and folders you chose", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            case .cameraRaw: String(
+                    localized: "where Lightroom Classic and Camera Raw install them",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+            case .userCameraRaw: String(
+                    localized: "in your Camera Raw folder",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+            case .chosen, .redlamp: String(
+                    localized: "in the files and folders you chose",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
         } inUse: { _ in
-            String(localized: "Redlamp reads them where they are, on this Mac only, and lists each camera's in its photos' Base Look menu.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "Redlamp reads them where they are, on this Mac only, and lists each camera's in its photos' Base Look menu.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
     static func lensProfileLines(_ found: LightroomSetup) -> Lines {
-        profileLines(found.lensProfiles, noun: "lens profile", none: String(localized: "No lens profiles on this Mac", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
+        profileLines(
+            found.lensProfiles,
+            noun: "lens profile",
+            none: String(
+                localized: "No lens profiles on this Mac",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+        ) {
             switch $0 {
-            case .cameraRaw: String(localized: "in Camera Raw's lens profiles", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            case .userCameraRaw: String(localized: "in your Camera Raw lens profiles", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            case .redlamp, .chosen: String(localized: "in your Lens Profiles folder", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            case .cameraRaw: String(
+                    localized: "in Camera Raw's lens profiles",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+            case .userCameraRaw: String(
+                    localized: "in your Camera Raw lens profiles",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+            case .redlamp, .chosen: String(
+                    localized: "in your Lens Profiles folder",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
         } inUse: { places in
             places.contains { $0.kind != .redlamp && $0.count > 0 }
-                ? String(localized: "Redlamp reads them where they are, on this Mac only. Edits from process 17 on use those in Camera Raw's folders too.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Redlamp reads them where they are, on this Mac only.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "Redlamp reads them where they are, on this Mac only. Edits from process 17 on use those in Camera Raw's folders too.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Redlamp reads them where they are, on this Mac only.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         }
     }
 
@@ -492,16 +647,32 @@ final class LightroomSetupScreen: NSObject {
         switch readable.count {
         case 0: lines = Lines(found: none)
         case 1:
-            lines = Lines(found: String(localized: "\(count) \(phrase(readable[0].kind))", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            lines = Lines(found: String(
+                localized: "\(count) \(phrase(readable[0].kind))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         default:
             let locations = joined(readable.map {
-                String(localized: "\(LightroomImportModel.number($0.count)) \(phrase($0.kind))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                String(
+                    localized: "\(LightroomImportModel.number($0.count)) \(phrase($0.kind))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             })
-            lines = Lines(found: String(localized: "\(count): \(locations)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            lines = Lines(found: String(
+                localized: "\(count): \(locations)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         lines.place = readable.compactMap(\.folder?.path).joined(separator: " · ")
         if !unreadable.isEmpty {
-            lines.state = String(localized: "Redlamp can't read \(joined(unreadable.map(\.path)))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            lines.state = String(
+                localized: "Redlamp can't read \(joined(unreadable.map(\.path)))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             lines.isProblem = true
         } else if total > 0 {
             lines.state = inUse(readable)
@@ -524,13 +695,29 @@ final class LightroomSetupScreen: NSObject {
             let imported: String
             if record.photos > 0 {
                 let photos = RedlampLocalization.libraryCount(record.photos, "photo")
-                imported = String(localized: "\(photos) imported from “\(name)”", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                imported = String(
+                    localized: "\(photos) imported from “\(name)”",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             } else {
-                imported = String(localized: "the keywords and collections of “\(name)” imported", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                imported = String(
+                    localized: "the keywords and collections of “\(name)” imported",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
             lines[.catalog] = record.stopped
-                ? String(localized: "Catalog: \(imported), stopped before the end, \(date)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Catalog: \(imported), \(date)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "Catalog: \(imported), stopped before the end, \(date)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Catalog: \(imported), \(date)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         }
         if case let .imported(summary) = presets, !summary.imported.isEmpty {
             let places = summary.lists.map { list in
@@ -543,12 +730,28 @@ final class LightroomSetupScreen: NSObject {
             if let date {
                 let dateText = day(date)
                 lines[.presets] = places.isEmpty
-                    ? String(localized: "Presets: \(imported) imported, \(dateText)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                    : String(localized: "Presets: \(imported) imported into \(destination), \(dateText)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                    ? String(
+                        localized: "Presets: \(imported) imported, \(dateText)",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
+                    : String(
+                        localized: "Presets: \(imported) imported into \(destination), \(dateText)",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
             } else {
                 lines[.presets] = places.isEmpty
-                    ? String(localized: "Presets: \(imported) imported", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                    : String(localized: "Presets: \(imported) imported into \(destination)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                    ? String(
+                        localized: "Presets: \(imported) imported",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
+                    : String(
+                        localized: "Presets: \(imported) imported into \(destination)",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
             }
         }
         return lines
@@ -569,7 +772,11 @@ final class LightroomSetupScreen: NSObject {
     /// "A", "A and B", "A, B and C".
     static func joined(_ words: [String]) -> String {
         guard let last = words.last, words.count > 1 else { return words.first ?? "" }
-        return String(localized: "\(words.dropLast().joined(separator: ", ")) and \(last)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "\(words.dropLast().joined(separator: ", ")) and \(last)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     // MARK: - Views
@@ -605,7 +812,11 @@ final class LightroomSetupScreen: NSObject {
 
     /// The row under the cards, dashed as what's done rather than what's to do, with a line for each part done.
     private func makeDoneRow() -> NSView {
-        let title = NSTextField(labelWithString: String(localized: "Done", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        let title = NSTextField(labelWithString: String(
+            localized: "Done",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         title.font = .systemFont(ofSize: NSFont.smallSystemFontSize, weight: .semibold)
         title.textColor = .secondaryLabelColor
         let stack = NSStackView(views: [title])

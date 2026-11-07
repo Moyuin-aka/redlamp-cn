@@ -14606,6 +14606,227 @@
         }
       },
       "comment": "Presentation-only history label. User mask names remain exact payloads; retouch/Spot labels require typed known producers. Stored titles stay canonical."
+    },
+    "%@ has 1 edited setting: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ has 1 edited setting: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@有 1 项已编辑设置：%@"
+          }
+        }
+      }
+    },
+    "Distortion and vignetting corrections from the lens profile for %@ in %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Distortion and vignetting corrections from the lens profile for %@ in %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自%2$@中适用于%1$@的镜头配置文件的畸变和暗角校正"
+          }
+        }
+      }
+    },
+    "Distortion and vignetting corrections from a lens profile in %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Distortion and vignetting corrections from a lens profile in %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自%@中的镜头配置文件的畸变和暗角校正"
+          }
+        }
+      }
+    },
+    "Distortion and vignetting corrections from the %@ file itself": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Distortion and vignetting corrections from the %@ file itself"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "来自%@文件自身的畸变和暗角校正"
+          }
+        }
+      }
+    },
+    ", with its colour fringe correction": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", with its colour fringe correction"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "，包含其色边校正"
+          }
+        }
+      }
+    },
+    "The lens profile in %@ for %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The lens profile in %@ for %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@中适用于%@的镜头配置文件"
+          }
+        }
+      }
+    },
+    "no lens correction": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no lens correction"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不进行镜头校正"
+          }
+        }
+      }
+    },
+    "The lens profile “%@” can't be used on this photo; using %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The lens profile “%@” can't be used on this photo; using %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头配置文件“%@”无法用于此照片；改用%@"
+          }
+        }
+      }
+    },
+    "The lens profile “%@” isn't on this Mac; using %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The lens profile “%@” isn't on this Mac; using %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 Mac 上没有镜头配置文件“%@”；改用%@"
+          }
+        }
+      }
+    },
+    ", made on an %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", made on an %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "，使用%@制作"
+          }
+        }
+      }
+    },
+    ", made on a %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", made on a %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "，使用%@制作"
+          }
+        }
+      }
+    },
+    "the lens profile for %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the lens profile for %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "适用于%@的镜头配置文件"
+          }
+        }
+      }
+    },
+    "the lens correction the %@ file carries": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the lens correction the %@ file carries"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@文件自带的镜头校正"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

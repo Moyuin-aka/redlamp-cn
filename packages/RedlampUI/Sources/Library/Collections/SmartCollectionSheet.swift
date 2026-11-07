@@ -53,7 +53,16 @@ final class SmartCollectionSheet: NSObject, NSTextFieldDelegate {
         self.model = model
         self.editing = editing
         self.rules = rules
-        sheet = PanelSheet(title: editing == nil ? String(localized: "New Smart Collection", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Edit Smart Collection", table: "LibraryUI", bundle: RedlampLocalization.bundle), model: model)
+        sheet = PanelSheet(
+            title: editing == nil ?
+                String(localized: "New Smart Collection", table: "LibraryUI", bundle: RedlampLocalization.bundle) :
+                String(
+                    localized: "Edit Smart Collection",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            model: model,
+        )
         self.name = CollectionSheets.nameField(name)
         inside = CollectionSheets.setPopUp(model.librarySources, selecting: set)
         super.init()
@@ -70,16 +79,32 @@ final class SmartCollectionSheet: NSObject, NSTextFieldDelegate {
             rulesChanged()
         }
         let matching = NSStackView(views: [
-            NSTextField(labelWithString: String(localized: "Photos matching", table: "LibraryUI", bundle: RedlampLocalization.bundle)), match, NSTextField(labelWithString: String(localized: "of these rules:", table: "LibraryUI", bundle: RedlampLocalization.bundle)),
+            NSTextField(labelWithString: String(
+                localized: "Photos matching",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )), match, NSTextField(labelWithString: String(
+                localized: "of these rules:",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )),
         ])
         rows.orientation = .vertical
         rows.alignment = .width
         rows.spacing = 6
         rows.widthAnchor.constraint(equalToConstant: Self.rulesWidth).isActive = true
-        let addRule = NSButton(title: String(localized: "Add Rule", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+        let addRule = NSButton(
+            title: String(localized: "Add Rule", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            target: nil,
+            action: nil,
+        )
         addRule.setAccessibilityIdentifier("smart.addRule")
         addRule.onAction { [weak self] _ in self?.insert(.rule(SmartRules.Rule()), after: []) }
-        let addGroup = NSButton(title: String(localized: "Add Group", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+        let addGroup = NSButton(
+            title: String(localized: "Add Group", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            target: nil,
+            action: nil,
+        )
         addGroup.setAccessibilityIdentifier("smart.addGroup")
         addGroup.onAction { [weak self] _ in
             self?.insert(.group(SmartRules(match: .any, rows: [.rule(SmartRules.Rule())])), after: [])
@@ -101,7 +126,15 @@ final class SmartCollectionSheet: NSObject, NSTextFieldDelegate {
         sheet.add(nil, problem)
         showRules()
         rulesChanged()
-        return sheet.begin(button: editing == nil ? String(localized: "Create", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Save", table: "LibraryUI", bundle: RedlampLocalization.bundle), first: name) { [self] in save() }
+        return sheet.begin(
+            button: editing == nil ?
+                String(localized: "Create", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(
+                    localized: "Save",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            first: name,
+        ) { [self] in save() }
     }
 
     // MARK: - The rules
@@ -176,7 +209,11 @@ final class SmartCollectionSheet: NSObject, NSTextFieldDelegate {
             rules[path] = .group(group)
             rulesChanged()
         }
-        let inside = NSButton(title: String(localized: "Add Rule Inside", table: "LibraryUI", bundle: RedlampLocalization.bundle), target: nil, action: nil)
+        let inside = NSButton(
+            title: String(localized: "Add Rule Inside", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            target: nil,
+            action: nil,
+        )
         inside.setAccessibilityIdentifier(identifier + ".addInside")
         inside.onAction { [weak self] _ in
             guard let self, case let .group(group)? = rules[path] else { return }
@@ -186,7 +223,16 @@ final class SmartCollectionSheet: NSObject, NSTextFieldDelegate {
         room.setContentHuggingPriority(.init(1), for: .horizontal)
         return line(
             path,
-            [match, NSTextField(labelWithString: String(localized: "of these:", table: "LibraryUI", bundle: RedlampLocalization.bundle)), inside, room] + buttons(
+            [
+                match,
+                NSTextField(labelWithString: String(
+                    localized: "of these:",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )),
+                inside,
+                room,
+            ] + buttons(
                 at: path,
                 identifier: identifier,
             ),
@@ -195,14 +241,22 @@ final class SmartCollectionSheet: NSObject, NSTextFieldDelegate {
 
     /// A row's − and +, round as the Mac's rule editors have them: the row taken away, and a rule put after it.
     private func buttons(at path: [Int], identifier: String) -> [NSView] {
-        let remove = Self.roundButton(NSImage.removeTemplateName, String(localized: "Remove This Rule", table: "LibraryUI", bundle: RedlampLocalization.bundle), identifier + ".remove")
+        let remove = Self.roundButton(
+            NSImage.removeTemplateName,
+            String(localized: "Remove This Rule", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            identifier + ".remove",
+        )
         remove.onAction { [weak self] _ in
             guard let self else { return }
             rules[path] = nil
             showRules()
             rulesChanged()
         }
-        let add = Self.roundButton(NSImage.addTemplateName, String(localized: "Add a Rule After This One", table: "LibraryUI", bundle: RedlampLocalization.bundle), identifier + ".add")
+        let add = Self.roundButton(
+            NSImage.addTemplateName,
+            String(localized: "Add a Rule After This One", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            identifier + ".add",
+        )
         add.onAction { [weak self] _ in self?.insert(.rule(SmartRules.Rule()), after: path) }
         return [remove, add]
     }
@@ -262,7 +316,11 @@ final class SmartCollectionSheet: NSObject, NSTextFieldDelegate {
             if text.currentEditor() == nil {
                 text.stringValue = written
             }
-            problem.stringValue = rules.rows.isEmpty ? String(localized: "Add a rule.", table: "LibraryUI", bundle: RedlampLocalization.bundle) : ""
+            problem.stringValue = rules.rows.isEmpty ? String(
+                localized: "Add a rule.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : ""
             let query = try LibraryQuery(rules.queryRules())
             countPhotos(query)
         } catch {
@@ -318,7 +376,11 @@ final class SmartCollectionSheet: NSObject, NSTextFieldDelegate {
         switch count {
         case 0: String(localized: "No photos match these rules", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case 1: String(localized: "1 photo matches these rules", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        default: String(localized: "\(count.formatted()) photos match these rules", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        default: String(
+                localized: "\(count.formatted()) photos match these rules",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
@@ -341,7 +403,11 @@ final class SmartCollectionSheet: NSObject, NSTextFieldDelegate {
             return false
         }
         guard !rules.rows.isEmpty else {
-            problem.stringValue = String(localized: "Add a rule.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            problem.stringValue = String(
+                localized: "Add a rule.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             return false
         }
         let query: String

@@ -69,7 +69,11 @@ import SwiftUI
                         Spacer()
                         if let region = hoverRegion ?? dragRegion, model.info != nil {
                             Text(
-                                String(localized: "\(developText(region.parameter.spec.label))  \(String(describing: region.parameter.spec.formatted(model.value(region.parameter))))", table: "Develop", bundle: RedlampLocalization.bundle),
+                                String(
+                                    localized: "\(developText(region.parameter.spec.label))  \(String(describing: region.parameter.spec.formatted(model.value(region.parameter))))",
+                                    table: "Develop",
+                                    bundle: RedlampLocalization.bundle,
+                                ),
                             )
                             .font(Theme.captionFont.monospacedDigit())
                             .foregroundStyle(Theme.value)
@@ -140,7 +144,11 @@ import SwiftUI
                 .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .help(model.showClipping ? String(localized: "Hide clipping (J)", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Show clipping (J)", table: "Develop", bundle: RedlampLocalization.bundle))
+        .help(model.showClipping ? String(
+            localized: "Hide clipping (J)",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) : String(localized: "Show clipping (J)", table: "Develop", bundle: RedlampLocalization.bundle))
     }
 
     private func draw(_ histogram: Histogram, in context: GraphicsContext, size: CGSize) {
@@ -191,7 +199,11 @@ struct ToolStrip: View {
                         .contentShape(Rectangle())
                 }
                 .buttonStyle(.plain)
-                .help(tool.shortcut.isEmpty ? developText(tool.title) : String(localized: "\(developText(tool.title)) (\(String(describing: tool.shortcut)))", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(tool.shortcut.isEmpty ? developText(tool.title) : String(
+                    localized: "\(developText(tool.title)) (\(String(describing: tool.shortcut)))",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
         }
         .padding(3)
@@ -214,12 +226,18 @@ struct PlannedToolCard: View {
                 .foregroundStyle(Theme.label)
                 .fixedSize(horizontal: false, vertical: true)
             if let phase = tool.plannedPhase {
-                Text(String(localized: "Arrives in \(auxiliaryText(phase)).", table: "Develop", bundle: RedlampLocalization.bundle))
-                    .font(Theme.captionFont)
-                    .foregroundStyle(Theme.secondaryLabel)
+                Text(String(
+                    localized: "Arrives in \(auxiliaryText(phase)).",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Theme.captionFont)
+                .foregroundStyle(Theme.secondaryLabel)
             }
-            Button(String(localized: "Back to Edit", table: "Develop", bundle: RedlampLocalization.bundle)) { model.activeTool = .edit }
-                .controlSize(.small)
+            Button(String(localized: "Back to Edit", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                model.activeTool = .edit
+            }
+            .controlSize(.small)
         }
         .padding(Theme.panelPadding)
         .frame(maxWidth: .infinity, alignment: .leading)

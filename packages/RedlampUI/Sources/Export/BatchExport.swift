@@ -30,14 +30,16 @@ public final class BatchExport {
     public struct Failure: Equatable, Sendable {
         public var photo: URL
         public var reason: String
-        var presentationReason: String? = nil
+        var presentationReason: String?
 
         public static func == (lhs: Self, rhs: Self) -> Bool {
             lhs.photo == rhs.photo && lhs.reason == rhs.reason
         }
 
         public var localizedReason: String {
-            if let presentationReason { return presentationReason }
+            if let presentationReason {
+                return presentationReason
+            }
             guard Self.presentationReasons.contains(reason) else { return reason }
             return RedlampLocalization.exportTitle(reason)
         }
@@ -235,8 +237,16 @@ public final class BatchExport {
         let written = report.written.count
         if report.cancelled > 0 {
             return report.total == 1
-                ? String(localized: "Export cancelled: \(written) of \(report.total) photo exported", table: "Export", bundle: RedlampLocalization.bundle)
-                : String(localized: "Export cancelled: \(written) of \(report.total) photos exported", table: "Export", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "Export cancelled: \(written) of \(report.total) photo exported",
+                    table: "Export",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Export cancelled: \(written) of \(report.total) photos exported",
+                    table: "Export",
+                    bundle: RedlampLocalization.bundle,
+                )
         }
         if written == report.total {
             return report.total == 1
@@ -244,8 +254,16 @@ public final class BatchExport {
                 : String(localized: "Exported \(written) photos", table: "Export", bundle: RedlampLocalization.bundle)
         }
         return report.total == 1
-            ? String(localized: "Exported \(written) of \(report.total) photo", table: "Export", bundle: RedlampLocalization.bundle)
-            : String(localized: "Exported \(written) of \(report.total) photos", table: "Export", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "Exported \(written) of \(report.total) photo",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "Exported \(written) of \(report.total) photos",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     private func show(_ line: String) {
@@ -347,7 +365,11 @@ public final class BatchExport {
         guard engine.canRender(recipe.baseLook) else {
             throw Problem(
                 "Its Base Look, “\(recipe.baseLook.name)”, isn't installed.",
-                presentation: String(localized: "Its Base Look, “\(recipe.baseLook.name)”, isn't installed.", table: "Export", bundle: RedlampLocalization.bundle),
+                presentation: String(
+                    localized: "Its Base Look, “\(recipe.baseLook.name)”, isn't installed.",
+                    table: "Export",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
         }
         let request = settings.stillRequest(recipe: EditorModel.asShot(recipe, info), source: url, size: info.pixelSize)

@@ -17,13 +17,25 @@ final class FilterSearchField: NSTokenField {
     private static let lineHeight: CGFloat = 18
 
     let clearButton = FilterSearchField.button(
-        "xmark.circle.fill", identifier: "library.filter.clear", tip: String(localized: "Clear the Filter", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        "xmark.circle.fill", identifier: "library.filter.clear", tip: String(
+            localized: "Clear the Filter",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ),
     )
     let attributeButton = FilterSearchField.button(
-        "line.3.horizontal.decrease.circle", identifier: "library.filter.attribute", tip: String(localized: "Attribute Row", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        "line.3.horizontal.decrease.circle", identifier: "library.filter.attribute", tip: String(
+            localized: "Attribute Row",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ),
     )
     let metadataButton = FilterSearchField.button(
-        "tablecells", identifier: "library.filter.metadata", tip: String(localized: "Metadata Columns", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        "tablecells", identifier: "library.filter.metadata", tip: String(
+            localized: "Metadata Columns",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ),
     )
     private let glass = NSImageView()
 

@@ -10,28 +10,46 @@ struct LandscapePickerView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             Text(picker.mode.target == nil
-                ? String(localized: "New Landscape Mask", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Landscape · \(picker.mode.title(targetName: targetName))", table: "Develop", bundle: RedlampLocalization.bundle))
+                ? String(localized: "New Landscape Mask", table: "Develop", bundle: RedlampLocalization.bundle) :
+                String(
+                    localized: "Landscape · \(picker.mode.title(targetName: targetName))",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 .font(Theme.sectionFont)
                 .foregroundStyle(Theme.secondaryLabel)
             regions
             if picker.mode.target == nil, picker.chosen.count > 1 {
-                Toggle(String(localized: "Separate masks, one for each region", table: "Develop", bundle: RedlampLocalization.bundle), isOn: Binding(
-                    get: { picker.separate },
-                    set: { model.setLandscapeSeparate($0) },
-                ))
+                Toggle(
+                    String(
+                        localized: "Separate masks, one for each region",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: Binding(
+                        get: { picker.separate },
+                        set: { model.setLandscapeSeparate($0) },
+                    ),
+                )
                 .toggleStyle(.checkbox)
                 .font(Theme.labelFont)
                 .automationIdentifier("masks.landscape.separate")
             }
             if picker.mode.operation == .intersect, picker.chosen.count > 1 {
-                Text(String(localized: "Intersect takes one region at a time.", table: "Develop", bundle: RedlampLocalization.bundle))
-                    .font(Theme.labelFont)
-                    .foregroundStyle(Theme.secondaryLabel)
+                Text(String(
+                    localized: "Intersect takes one region at a time.",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Theme.labelFont)
+                .foregroundStyle(Theme.secondaryLabel)
             }
             HStack {
-                Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle)) { model.closeLandscapePicker() }
-                    .keyboardShortcut(.cancelAction)
-                    .automationIdentifier("masks.landscape.cancel")
+                Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    model.closeLandscapePicker()
+                }
+                .keyboardShortcut(.cancelAction)
+                .automationIdentifier("masks.landscape.cancel")
                 Spacer()
                 Button(createTitle) {
                     Task { await model.createLandscapeMasks() }
@@ -47,9 +65,13 @@ struct LandscapePickerView: View {
     @ViewBuilder private var regions: some View {
         if let regions = picker.regions {
             if regions.isEmpty {
-                Text(String(localized: "No landscape regions were found in this photo.", table: "Develop", bundle: RedlampLocalization.bundle))
-                    .font(Theme.labelFont)
-                    .foregroundStyle(Theme.secondaryLabel)
+                Text(String(
+                    localized: "No landscape regions were found in this photo.",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Theme.labelFont)
+                .foregroundStyle(Theme.secondaryLabel)
             } else {
                 VStack(alignment: .leading, spacing: 5) {
                     Text(String(localized: "REGIONS", table: "Develop", bundle: RedlampLocalization.bundle))
@@ -88,7 +110,11 @@ struct LandscapePickerView: View {
         }
         .toggleStyle(.checkbox)
         .font(Theme.labelFont)
-        .help(String(localized: "\(developText(region.landscape.name)) covers \(String(describing: Self.share(region.share))) of the photo", table: "Develop", bundle: RedlampLocalization.bundle))
+        .help(String(
+            localized: "\(developText(region.landscape.name)) covers \(String(describing: Self.share(region.share))) of the photo",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ))
         .automationIdentifier("masks.landscape.region.\(region.landscape.rawValue)")
     }
 
@@ -101,7 +127,11 @@ struct LandscapePickerView: View {
         if picker.mode.target != nil {
             return picker.mode.operation.name
         }
-        return picker.separate && picker.chosen.count > 1 ? String(localized: "Create \(String(picker.chosen.count)) Masks", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Create Mask", table: "Develop", bundle: RedlampLocalization.bundle)
+        return picker.separate && picker.chosen.count > 1 ? String(
+            localized: "Create \(String(picker.chosen.count)) Masks",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) : String(localized: "Create Mask", table: "Develop", bundle: RedlampLocalization.bundle)
     }
 
     private var targetName: String? {

@@ -66,10 +66,18 @@ extension PanelSectionView {
         identify(as: "sidebar.\(section.rawValue)")
         headerMenu = {
             let menu = NSMenu()
-            menu.addItem(NSMenuItem(title: String(localized: "Expand All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) {
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Expand All Panels",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) {
                 model.expandedSidebarSections = Set(SidebarSection.allCases)
             })
-            menu.addItem(NSMenuItem(title: String(localized: "Collapse All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) { model.expandedSidebarSections = [] })
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Collapse All Panels",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { model.expandedSidebarSections = [] })
             let panel: RecipePanel? = switch section {
             case .baseLooks: .baseLooks
             case .recipes: .recipes
@@ -81,8 +89,13 @@ extension PanelSectionView {
                     menu.addItem(.separator())
                 }
                 for folder in hidden {
-                    let title = model.recipes.builtInFolders(in: panel).contains(folder) ? auxiliaryText(folder) : folder
-                    menu.addItem(NSMenuItem(title: String(localized: "Show “\(title)”", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    let title = model.recipes.builtInFolders(in: panel)
+                        .contains(folder) ? auxiliaryText(folder) : folder
+                    menu.addItem(NSMenuItem(title: String(
+                        localized: "Show “\(title)”",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    )) {
                         model.recipes.setHidden(folder, in: panel, false)
                     })
                 }

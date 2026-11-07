@@ -158,7 +158,8 @@ public final class ShortcutEditor {
                 if keymap.combos(for: action).contains(where: { $0.display.uppercased() == typed }) {
                     return true
                 }
-                let terms = [action.title, category.title, category.rawValue] + (ShortcutAction.paletteKeywords[action] ?? [])
+                let terms = [action.title, category.title, category.rawValue] +
+                    (ShortcutAction.paletteKeywords[action] ?? [])
                 return SearchMatcher.score(words, terms: terms) != nil
             }
             return actions.isEmpty ? nil : (category, actions)
@@ -168,10 +169,22 @@ public final class ShortcutEditor {
     /// What a conflict says, for the row it's under.
     public static func describe(_ conflict: KeyConflict, combo: KeyCombo) -> String {
         switch conflict {
-        case let .taken(other): String(localized: "\(combo.display) is \(other.title)’s key.", table: "Settings", bundle: RedlampLocalization.bundle)
+        case let .taken(other): String(
+                localized: "\(combo.display) is \(other.title)’s key.",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .shiftVariant(other):
-            String(localized: "\(combo.display) also runs \(other.title), as its key with ⇧ held; taking it ends that.", table: "Settings", bundle: RedlampLocalization.bundle)
-        case let .reserved(use): String(localized: "\(combo.display) is the Mac’s or Redlamp’s own key for \(RedlampLocalization.shellTitle(use)).", table: "Settings", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "\(combo.display) also runs \(other.title), as its key with ⇧ held; taking it ends that.",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
+        case let .reserved(use): String(
+                localized: "\(combo.display) is the Mac’s or Redlamp’s own key for \(RedlampLocalization.shellTitle(use)).",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 }

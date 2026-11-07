@@ -61,7 +61,8 @@ struct StageRail: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel(stage.title)
-                .accessibilityValue(stage.detail.isEmpty ? auxiliaryText(stage.state.word) : "\(auxiliaryText(stage.state.word)): \(stage.detail)")
+                .accessibilityValue(stage.detail
+                    .isEmpty ? auxiliaryText(stage.state.word) : "\(auxiliaryText(stage.state.word)): \(stage.detail)")
             }
         }
         .accessibilityElement(children: .contain)

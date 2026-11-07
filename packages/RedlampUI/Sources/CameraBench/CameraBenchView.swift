@@ -14,8 +14,24 @@ struct CameraBenchView: View {
         Group {
             switch model.phase {
             case .start: start
-            case let .reading(done, total): working(String(localized: "Reading \(String(done)) of \(String(total)) files…", table: "Auxiliary", bundle: RedlampLocalization.bundle), done, total)
-            case let .testing(done, total): working(String(localized: "Testing \(String(done)) of \(String(total)) photos…", table: "Auxiliary", bundle: RedlampLocalization.bundle), done, total)
+            case let .reading(done, total): working(
+                    String(
+                        localized: "Reading \(String(done)) of \(String(total)) files…",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    done,
+                    total,
+                )
+            case let .testing(done, total): working(
+                    String(
+                        localized: "Testing \(String(done)) of \(String(total)) photos…",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    done,
+                    total,
+                )
             case .results: results
             }
         }
@@ -27,25 +43,52 @@ struct CameraBenchView: View {
 
     private var start: some View {
         VStack(alignment: .leading, spacing: 16) {
-            Text(String(localized: "Test Your Camera", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.title.weight(.semibold))
-            Text(String(localized: "The bench checks how Redlamp opens your camera's raw files, and compares Redlamp's rendering of each with the JPEG your camera saved inside it. It picks up to eight photos for each camera and raw mode it finds.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+            Text(String(localized: "Test Your Camera", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                .font(.title.weight(.semibold))
+            Text(String(
+                localized: "The bench checks how Redlamp opens your camera's raw files, and compares Redlamp's rendering of each with the JPEG your camera saved inside it. It picks up to eight photos for each camera and raw mode it finds.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
             .fixedSize(horizontal: false, vertical: true)
             Text(
-                String(localized: "Your photos stay on this Mac. Only measurements are sent, and only when you choose to, after you've seen exactly what they are.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                String(
+                    localized: "Your photos stay on this Mac. Only measurements are sent, and only when you choose to, after you've seen exactly what they are.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
             .foregroundStyle(.secondary)
             .fixedSize(horizontal: false, vertical: true)
             VStack(alignment: .leading, spacing: 6) {
-                Text(String(localized: "Photos that help most", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.headline)
-                ForEach(BenchCondition.allCases, id: \.self) { Text(verbatim: "• \(auxiliaryText($0.title))").foregroundStyle(.secondary) }
-                Text(String(localized: "• Each raw mode your camera offers, such as compressed, uncompressed or a crop mode", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                    .foregroundStyle(.secondary)
+                Text(String(localized: "Photos that help most", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    .font(.headline)
+                ForEach(BenchCondition.allCases, id: \.self) {
+                    Text(verbatim: "• \(auxiliaryText($0.title))").foregroundStyle(.secondary)
+                }
+                Text(String(
+                    localized: "• Each raw mode your camera offers, such as compressed, uncompressed or a crop mode",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .foregroundStyle(.secondary)
             }
             HStack(spacing: 12) {
-                Button(String(localized: "Choose Photos or a Folder…", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: choose)
-                    .keyboardShortcut(.defaultAction)
+                Button(
+                    String(
+                        localized: "Choose Photos or a Folder…",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    action: choose,
+                )
+                .keyboardShortcut(.defaultAction)
                 if let folder = model.currentFolder() {
-                    Button(String(localized: "Use \(folder.lastPathComponent)", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { model.test([folder]) }
+                    Button(String(
+                        localized: "Use \(folder.lastPathComponent)",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )) { model.test([folder]) }
                 }
             }
             if case let .failed(message) = model.sending {
@@ -63,7 +106,9 @@ struct CameraBenchView: View {
             Text(title)
             ProgressView(value: Double(done), total: Double(max(total, 1)))
                 .frame(width: 320)
-            Button(String(localized: "Cancel", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { model.cancel() }
+            Button(String(localized: "Cancel", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                model.cancel()
+            }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
@@ -79,7 +124,11 @@ struct CameraBenchView: View {
                         VStack(alignment: .leading, spacing: 2) {
                             Text(mode.mode.camera)
                             Text(mode.mode.label).font(.caption).foregroundStyle(.secondary)
-                            Text(String(localized: "\(String(mode.photos.count)) of \(String(mode.candidates)) tested", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.caption)
+                            Text(String(
+                                localized: "\(String(mode.photos.count)) of \(String(mode.candidates)) tested",
+                                table: "Auxiliary",
+                                bundle: RedlampLocalization.bundle,
+                            )).font(.caption)
                                 .foregroundStyle(.tertiary)
                         }
                     }
@@ -92,7 +141,11 @@ struct CameraBenchView: View {
                     ScrollView { detail(mode).padding(20) }
                         .overlayScrollers()
                 } else {
-                    Text(String(localized: "No raw files found.", table: "Auxiliary", bundle: RedlampLocalization.bundle)).frame(maxWidth: .infinity, maxHeight: .infinity)
+                    Text(String(
+                        localized: "No raw files found.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )).frame(maxWidth: .infinity, maxHeight: .infinity)
                 }
             }
             Divider()
@@ -111,7 +164,8 @@ struct CameraBenchView: View {
                     HStack(alignment: .firstTextBaseline, spacing: 8) {
                         VerdictIcon(verdict: check.verdict)
                         Text(Self.localizedTitle(check.id)).frame(width: 150, alignment: .leading)
-                        Text(check.localizedSummary + (check.tracker.map { " (\($0))" } ?? "")).foregroundStyle(.secondary)
+                        Text(check.localizedSummary + (check.tracker.map { " (\($0))" } ?? ""))
+                            .foregroundStyle(.secondary)
                             .fixedSize(horizontal: false, vertical: true)
                     }
                 }
@@ -125,14 +179,32 @@ struct CameraBenchView: View {
 
     private func pairs(_ mode: CameraBenchModel.Mode) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text(String(localized: "Redlamp's rendering, left, and your camera's JPEG", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.headline)
+            Text(String(
+                localized: "Redlamp's rendering, left, and your camera's JPEG",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )).font(.headline)
             ScrollView(.horizontal) {
                 HStack(spacing: 16) {
                     ForEach(mode.photos) { photo in
                         VStack(alignment: .leading, spacing: 4) {
                             HStack(spacing: 4) {
-                                pairImage(photo.ours, missing: String(localized: "Not rendered", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                                pairImage(photo.theirs, missing: String(localized: "No JPEG in the file", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                                pairImage(
+                                    photo.ours,
+                                    missing: String(
+                                        localized: "Not rendered",
+                                        table: "Auxiliary",
+                                        bundle: RedlampLocalization.bundle,
+                                    ),
+                                )
+                                pairImage(
+                                    photo.theirs,
+                                    missing: String(
+                                        localized: "No JPEG in the file",
+                                        table: "Auxiliary",
+                                        bundle: RedlampLocalization.bundle,
+                                    ),
+                                )
                             }
                             HStack(spacing: 6) {
                                 VerdictIcon(verdict: photo.result.verdict)
@@ -159,28 +231,45 @@ struct CameraBenchView: View {
 
     private func question(_ mode: CameraBenchModel.Mode) -> some View {
         VStack(alignment: .leading, spacing: 8) {
-            Text(String(localized: "Apart from your camera's picture style, do these look like the same photos?", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.headline)
+            Text(String(
+                localized: "Apart from your camera's picture style, do these look like the same photos?",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )).font(.headline)
             Picker("", selection: Binding(
                 get: { model.answers[mode.id] },
                 set: { model.answers[mode.id] = $0 },
             )) {
-                Text(String(localized: "Choose an answer", table: "Auxiliary", bundle: RedlampLocalization.bundle)).tag(CameraBenchAnswer.Choice?.none)
+                Text(String(localized: "Choose an answer", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    .tag(CameraBenchAnswer.Choice?.none)
                 ForEach(CameraBenchAnswer.Choice.allCases, id: \.self) { choice in
                     Text(auxiliaryText(choice.title)).tag(CameraBenchAnswer.Choice?.some(choice))
                 }
             }
             .labelsHidden()
             .fixedSize()
-            TextField(String(localized: "Anything to add (optional)", table: "Auxiliary", bundle: RedlampLocalization.bundle), text: Binding(
-                get: { model.notes[mode.id] ?? "" },
-                set: { model.notes[mode.id] = $0 },
-            ), axis: .vertical)
-                .lineLimit(2 ... 4)
-                .frame(maxWidth: 480)
+            TextField(
+                String(localized: "Anything to add (optional)", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                text: Binding(
+                    get: { model.notes[mode.id] ?? "" },
+                    set: { model.notes[mode.id] = $0 },
+                ),
+                axis: .vertical,
+            )
+            .lineLimit(2 ... 4)
+            .frame(maxWidth: 480)
             if let report = model.problemReport(mode), let onReportProblem = model.onReportProblem {
-                Button(String(localized: "Report This Problem…", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { onReportProblem(report) }
+                Button(String(
+                    localized: "Report This Problem…",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )) { onReportProblem(report) }
             } else if let url = model.problemURL(mode) {
-                Button(String(localized: "Report This Problem…", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { openURL(url) }
+                Button(String(
+                    localized: "Report This Problem…",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )) { openURL(url) }
             }
         }
     }
@@ -190,24 +279,47 @@ struct CameraBenchView: View {
         let needed = model.stillNeeded(mode)
         VStack(alignment: .leading, spacing: 6) {
             if !needed.isEmpty {
-                Text(String(localized: "This camera still needs", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.headline)
-                ForEach(needed, id: \.self) { Text(verbatim: "• \(auxiliaryText($0.title))").foregroundStyle(.secondary) }
+                Text(String(
+                    localized: "This camera still needs",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )).font(.headline)
+                ForEach(needed, id: \.self) {
+                    Text(verbatim: "• \(auxiliaryText($0.title))").foregroundStyle(.secondary)
+                }
             }
             if !model.isVerified(mode) {
                 Text(
-                    String(localized: "Redlamp's tests have no sample of this camera yet. If you're willing to give one photo to the public domain, raw.pixls.us collects them, and it can join the tests.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    String(
+                        localized: "Redlamp's tests have no sample of this camera yet. If you're willing to give one photo to the public domain, raw.pixls.us collects them, and it can join the tests.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 )
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
-                Link(String(localized: "Give a sample on raw.pixls.us", table: "Auxiliary", bundle: RedlampLocalization.bundle), destination: URL(string: "https://raw.pixls.us")!)
+                Link(
+                    String(
+                        localized: "Give a sample on raw.pixls.us",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    destination: URL(string: "https://raw.pixls.us")!,
+                )
             }
         }
     }
 
     private var footer: some View {
         HStack(spacing: 12) {
-            TextField(String(localized: "Name to credit (optional)", table: "Auxiliary", bundle: RedlampLocalization.bundle), text: $model.credit).frame(width: 220)
-            Button(String(localized: "Test Other Photos…", table: "Auxiliary", bundle: RedlampLocalization.bundle), action: choose)
+            TextField(
+                String(localized: "Name to credit (optional)", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                text: $model.credit,
+            ).frame(width: 220)
+            Button(
+                String(localized: "Test Other Photos…", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                action: choose,
+            )
             Spacer()
             switch model.sending {
             case .idle: EmptyView()
@@ -215,24 +327,41 @@ struct CameraBenchView: View {
             case let .sent(
                 id,
                 dryRun,
-            ): Text(dryRun ? String(localized: "Checked by redlamp.app (a dry run; nothing kept).", table: "Auxiliary", bundle: RedlampLocalization.bundle) :
-                    String(localized: "Sent. Thank you (\(String(id.prefix(8)))).", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+            ): Text(dryRun ? String(
+                    localized: "Checked by redlamp.app (a dry run; nothing kept).",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ) :
+                    String(
+                        localized: "Sent. Thank you (\(String(id.prefix(8)))).",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                     .foregroundStyle(.secondary)
             case let .failed(message): Text(message).foregroundStyle(.red).lineLimit(2)
             }
-            Button(String(localized: "What's Sent…", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { model.showsReport = true }
-            Button(String(localized: "Send Results", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { model.send() }
-                .keyboardShortcut(.defaultAction)
-                .disabled(!model.canSend)
+            Button(String(localized: "What's Sent…", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                model.showsReport = true
+            }
+            Button(String(localized: "Send Results", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                model.send()
+            }
+            .keyboardShortcut(.defaultAction)
+            .disabled(!model.canSend)
         }
         .padding(12)
     }
 
     private var report: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text(String(localized: "What's sent", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.headline)
+            Text(String(localized: "What's sent", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                .font(.headline)
             Text(
-                String(localized: "Measurements only: no pixels, file names, paths, GPS, serial numbers, owner fields or capture times. The contributor ID is random, kept on this Mac, and only counts contributors.", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                String(
+                    localized: "Measurements only: no pixels, file names, paths, GPS, serial numbers, owner fields or capture times. The contributor ID is random, kept on this Mac, and only counts contributors.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
             .foregroundStyle(.secondary)
             .fixedSize(horizontal: false, vertical: true)
@@ -242,9 +371,15 @@ struct CameraBenchView: View {
             }
             .overlayScrollers()
             HStack {
-                Button(String(localized: "Reset Contributor ID", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { model.resetContributor() }
+                Button(String(
+                    localized: "Reset Contributor ID",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )) { model.resetContributor() }
                 Spacer()
-                Button(String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle)) { model.showsReport = false }.keyboardShortcut(.defaultAction)
+                Button(String(localized: "Done", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                    model.showsReport = false
+                }.keyboardShortcut(.defaultAction)
             }
         }
         .padding(20)
@@ -281,11 +416,23 @@ private struct VerdictIcon: View {
 
     var body: some View {
         switch verdict {
-        case .pass: Image(systemName: "checkmark.circle.fill").foregroundStyle(.green).accessibilityLabel(String(localized: "Passed", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+        case .pass: Image(systemName: "checkmark.circle.fill").foregroundStyle(.green).accessibilityLabel(String(
+                localized: "Passed",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
         case .warn: Image(systemName: "exclamationmark.triangle.fill").foregroundStyle(.yellow)
             .accessibilityLabel(String(localized: "Warning", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-        case .fail: Image(systemName: "xmark.octagon.fill").foregroundStyle(.red).accessibilityLabel(String(localized: "Failed", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-        case .skipped: Image(systemName: "minus.circle").foregroundStyle(.secondary).accessibilityLabel(String(localized: "Skipped", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+        case .fail: Image(systemName: "xmark.octagon.fill").foregroundStyle(.red).accessibilityLabel(String(
+                localized: "Failed",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
+        case .skipped: Image(systemName: "minus.circle").foregroundStyle(.secondary).accessibilityLabel(String(
+                localized: "Skipped",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
     }
 }

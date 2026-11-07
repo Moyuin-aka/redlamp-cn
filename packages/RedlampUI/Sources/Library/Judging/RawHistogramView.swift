@@ -49,7 +49,11 @@ final class RawHistogramView: NSView {
         layer?.backgroundColor = NSColor(white: 0.08, alpha: 0.82).cgColor
         setAccessibilityElement(true)
         setAccessibilityRole(.staticText)
-        setAccessibilityLabel(String(localized: "Raw Histogram", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        setAccessibilityLabel(String(
+            localized: "Raw Histogram",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         setAccessibilityValue(summary)
     }
 
@@ -71,8 +75,16 @@ final class RawHistogramView: NSView {
     var summary: String {
         switch state {
         case .reading: String(localized: "Reading the raw", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case .notRaw: String(localized: "No sensor data: not a raw file", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case .unreadable: String(localized: "The raw couldn't be read", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .notRaw: String(
+                localized: "No sensor data: not a raw file",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .unreadable: String(
+                localized: "The raw couldn't be read",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .read(reading): Self.summary(of: reading)
         }
     }
@@ -83,9 +95,17 @@ final class RawHistogramView: NSView {
         let blue = percent(reading.clipped.z)
         let all = percent(reading.clippedInAll)
         if let photosites = reading.photosites {
-            return String(localized: "Clipped on the sensor: \(percent(photosites)) of photosites; red \(red), green \(green), blue \(blue), all three \(all) of the photo", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Clipped on the sensor: \(percent(photosites)) of photosites; red \(red), green \(green), blue \(blue), all three \(all) of the photo",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        return String(localized: "Clipped on the sensor: red \(red), green \(green), blue \(blue), all three \(all) of the photo", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "Clipped on the sensor: red \(red), green \(green), blue \(blue), all three \(all) of the photo",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     static func percent(_ share: Double) -> String {
@@ -117,13 +137,21 @@ final class RawHistogramView: NSView {
             .font: Typography.caption.nsFont, .foregroundColor: Palette.secondaryLabel.nsColor,
         ]
         let worst = reading.photosites ?? max(reading.clipped.max(), reading.clippedInAll)
-        (String(localized: "Clipped on the sensor", table: "LibraryUI", bundle: RedlampLocalization.bundle) as NSString).draw(at: CGPoint(x: 8, y: curve.maxY + 5), withAttributes: title)
+        (String(localized: "Clipped on the sensor", table: "LibraryUI", bundle: RedlampLocalization.bundle) as NSString)
+            .draw(
+                at: CGPoint(x: 8, y: curve.maxY + 5),
+                withAttributes: title,
+            )
         let total = (Self.percent(worst) as NSString)
         let width = total.size(withAttributes: value).width
         total.draw(at: CGPoint(x: bounds.width - 8 - width, y: curve.maxY + 5), withAttributes: value)
         let rows: [(String, NSColor, Double)] = [
             ("R", .systemRed, reading.clipped.x), ("G", .systemGreen, reading.clipped.y),
-            ("B", .systemBlue, reading.clipped.z), (String(localized: "All", table: "LibraryUI", bundle: RedlampLocalization.bundle), .white, reading.clippedInAll),
+            ("B", .systemBlue, reading.clipped.z), (
+                String(localized: "All", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                .white,
+                reading.clippedInAll,
+            ),
         ]
         var x: CGFloat = 8
         let y = curve.maxY + 24

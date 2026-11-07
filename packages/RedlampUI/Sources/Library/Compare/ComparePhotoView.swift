@@ -423,7 +423,11 @@ final class ComparePhotoView: NSView {
             )
         }
         CATransaction.commit()
-        let states = [isActive ? "active" : nil, marked ? String(localized: "Unedited preview", table: "LibraryUI", bundle: RedlampLocalization.bundle) : nil].compactMap(\.self)
+        let states = [
+            isActive ? "active" : nil,
+            marked ? String(localized: "Unedited preview", table: "LibraryUI", bundle: RedlampLocalization.bundle) :
+                nil,
+        ].compactMap(\.self)
         setAccessibilityValue((states + judging.spoken).joined(separator: ", "))
     }
 

@@ -8,11 +8,27 @@ extension SidebarCellView {
     static func applePhotosHelp(_ album: ApplePhotosCollection) -> String {
         switch album.kind {
         case .album:
-            String(localized: "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, and Redlamp keeps its changes to them on this Mac", table: "Develop", bundle: RedlampLocalization.bundle)
-        case .smartAlbum: String(localized: "A smart album of Apple Photos kept in place: its photos are those Photos puts in it", table: "Develop", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, and Redlamp keeps its changes to them on this Mac",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .smartAlbum: String(
+                localized: "A smart album of Apple Photos kept in place: its photos are those Photos puts in it",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         case .sharedAlbum:
-            String(localized: "A shared album of Apple Photos kept in place: Photos keeps its photos as reduced copies, not the originals", table: "Develop", bundle: RedlampLocalization.bundle)
-        case .folder: String(localized: "A folder of Apple Photos: a click shows the photos of every album kept in it", table: "Develop", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "A shared album of Apple Photos kept in place: Photos keeps its photos as reduced copies, not the originals",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .folder: String(
+                localized: "A folder of Apple Photos: a click shows the photos of every album kept in it",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
@@ -21,7 +37,11 @@ extension SidebarCellView {
         let sources = model.librarySources
         var items: [NSMenuItem] = [
             .separator(),
-            NSMenuItem(title: String(localized: "Show in Photos", table: "Develop", bundle: RedlampLocalization.bundle)) { ApplePhotosActions.showInPhotos() },
+            NSMenuItem(title: String(
+                localized: "Show in Photos",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { ApplePhotosActions.showInPhotos() },
         ]
         items.append(NSMenuItem(title: ShortcutAction.downloadOriginals.title) {
             sources.downloadOriginals(ofApplePhotos: id)
@@ -39,11 +59,28 @@ extension SidebarCellView {
 /// with their count and Import. A click on the row opens Add Albums from Apple Photos… with Copy into a Folder chosen.
 extension SidebarCellView {
     static func applePhotosDecoration(_ count: Int) -> FolderDecoration {
-        let photos = count == 1 ? String(localized: "1 new photo", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "\(ProgressText.count(count)) new photos", table: "Develop", bundle: RedlampLocalization.bundle)
+        let photos = count == 1 ? String(
+            localized: "1 new photo",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) : String(
+            localized: "\(ProgressText.count(count)) new photos",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
         return FolderDecoration(
-            name: String(localized: "From Apple Photos", table: "Develop", bundle: RedlampLocalization.bundle), nameTone: .primary,
-            help: String(localized: "\(photos) in the Apple Photos albums your imports follow, not those kept in Photos. Import brings them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with Copy into a Folder chosen.", table: "Develop", bundle: RedlampLocalization.bundle),
-            accessibilityLabel: String(localized: "From Apple Photos, \(photos)", table: "Develop", bundle: RedlampLocalization.bundle), symbol: "photo.on.rectangle.angled", iconTone: .primary,
+            name: String(localized: "From Apple Photos", table: "Develop", bundle: RedlampLocalization.bundle),
+            nameTone: .primary,
+            help: String(
+                localized: "\(photos) in the Apple Photos albums your imports follow, not those kept in Photos. Import brings them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with Copy into a Folder chosen.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ),
+            accessibilityLabel: String(
+                localized: "From Apple Photos, \(photos)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ), symbol: "photo.on.rectangle.angled", iconTone: .primary,
         )
     }
 
@@ -54,7 +91,15 @@ extension SidebarCellView {
 
     static func applePhotosMenu(_ count: Int, model: EditorModel) -> NSMenu {
         let menu = NSMenu()
-        menu.addItem(NSMenuItem(title: count == 1 ? String(localized: "Import 1 New Photo", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Import \(ProgressText.count(count)) New Photos", table: "Develop", bundle: RedlampLocalization.bundle)) {
+        menu.addItem(NSMenuItem(title: count == 1 ? String(
+            localized: "Import 1 New Photo",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) : String(
+            localized: "Import \(ProgressText.count(count)) New Photos",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )) {
             ApplePhotosActions.importNew(model: model)
         })
         menu.addItem(NSMenuItem(title: ShortcutAction.importFromApplePhotos.title) {
@@ -74,11 +119,18 @@ final class ApplePhotosOfferAccessory: NSView {
         let label = NSTextField(labelWithString: ProgressText.count(count))
         label.font = .monospacedDigitSystemFont(ofSize: size, weight: .regular)
         label.textColor = Palette.secondaryLabel.nsColor
-        let button = ImportButton(title: String(localized: "Import", table: "Develop", bundle: RedlampLocalization.bundle), action: action)
+        let button = ImportButton(
+            title: String(localized: "Import", table: "Develop", bundle: RedlampLocalization.bundle),
+            action: action,
+        )
         button.controlSize = .mini
         button.bezelStyle = .push
         button.font = .systemFont(ofSize: NSFont.smallSystemFontSize - 1)
-        button.toolTip = String(localized: "Imports the new photos with the last import’s settings", table: "Develop", bundle: RedlampLocalization.bundle)
+        button.toolTip = String(
+            localized: "Imports the new photos with the last import’s settings",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
         button.setAccessibilityIdentifier("sources.apple-photos.import")
         self.button = button
         stack = NSStackView(views: [label, button])

@@ -41,7 +41,11 @@ public final class SubsectionHeaderView: NSView {
         if let accessory {
             addSubview(accessory)
         }
-        toolTip = String(localized: "Double-click, or Option-click, to reset \((localizesTitle ? DesignLocalization.text(title) : title))", table: "Design", bundle: DesignLocalization.bundle)
+        toolTip = String(
+            localized: "Double-click, or Option-click, to reset \(localizesTitle ? DesignLocalization.text(title) : title)",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        )
     }
 
     @available(*, unavailable)
@@ -94,7 +98,11 @@ public final class SubsectionHeaderView: NSView {
     }
 
     override public func draw(_: NSRect) {
-        let text = resetMode ? String(localized: "RESET \((localizesTitle ? DesignLocalization.text(title) : title).uppercased())", table: "Design", bundle: DesignLocalization.bundle) : (localizesTitle ? DesignLocalization.text(title) : title).uppercased()
+        let text = resetMode ? String(
+            localized: "RESET \((localizesTitle ? DesignLocalization.text(title) : title).uppercased())",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        ) : (localizesTitle ? DesignLocalization.text(title) : title).uppercased()
         let color = resetMode ? Palette.accent : Palette.secondaryLabel.nsColor
         TextLine.draw(text, font: Typography.section, color: color, in: contentRect, scale: backingScale)
     }

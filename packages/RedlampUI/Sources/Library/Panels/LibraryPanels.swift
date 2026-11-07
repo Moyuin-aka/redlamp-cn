@@ -102,7 +102,10 @@ public final class LibraryPanels {
     }
 
     var presentationProblem: String?
-    public var localizedProblem: String? { problem == nil ? nil : (presentationProblem ?? problem) }
+    public var localizedProblem: String? {
+        problem == nil ? nil : (presentationProblem ?? problem)
+    }
+
     /// The panels' changes, newest last, for Undo; and those Undo took back, for Redo.
     var undoSteps: [PanelStep] = []
     var redoSteps: [PanelStep] = []

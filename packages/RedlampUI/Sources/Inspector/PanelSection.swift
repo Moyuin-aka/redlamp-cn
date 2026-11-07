@@ -63,14 +63,29 @@ struct PanelSection<Content: View>: View {
                 }
             }
             .contextMenu {
-                Button(String(localized: "Reset \(developText(developText(panel.title)))", table: "Develop", bundle: RedlampLocalization.bundle)) { model.resetPanel(panel) }
+                Button(String(
+                    localized: "Reset \(developText(panel.title))",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )) { model.resetPanel(panel) }
                 if panel.switchable != nil {
-                    Button(String(localized: "Turn \(developText(developText(panel.title))) \(developText(on ? "Off" : "On"))", table: "Develop", bundle: RedlampLocalization.bundle)) { model.setPanel(panel, on: !on) }
+                    Button(String(
+                        localized: "Turn \(developText(panel.title)) \(developText(on ? "Off" : "On"))",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    )) { model.setPanel(panel, on: !on) }
                 }
                 Divider()
-                Toggle(String(localized: "Solo Mode", table: "Develop", bundle: RedlampLocalization.bundle), isOn: Bindable(model).soloMode)
-                Button(String(localized: "Expand All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) { model.expandedPanels = Set(PanelID.allCases) }
-                Button(String(localized: "Collapse All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) { model.expandedPanels = [] }
+                Toggle(
+                    String(localized: "Solo Mode", table: "Develop", bundle: RedlampLocalization.bundle),
+                    isOn: Bindable(model).soloMode,
+                )
+                Button(String(localized: "Expand All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    model.expandedPanels = Set(PanelID.allCases)
+                }
+                Button(String(localized: "Collapse All Panels", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    model.expandedPanels = []
+                }
             }
 
             if expanded {
@@ -115,7 +130,11 @@ private struct PanelEye: View {
                 .contentShape(Rectangle())
                 .onHover { hovering = $0 }
                 .onTapGesture { model.setPanel(panel, on: !on) }
-                .help(String(localized: "Turn \(developText(developText(panel.title))) \(developText(on ? "off" : "on"))", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(String(
+                    localized: "Turn \(developText(panel.title)) \(developText(on ? "off" : "on"))",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 .accessibilityElement()
                 .accessibilityLabel(developText(panel.title))
                 .accessibilityValue(on ? "1" : "0")
@@ -138,17 +157,27 @@ private struct EditedChip: View {
     var body: some View {
         let items = model.editedItems(panel).map { developText($0.name) }
         if !items.isEmpty {
-            Text(String(localized: "Edited\u{2009}·\u{2009}\(String(describing: items.count))", table: "Develop", bundle: RedlampLocalization.bundle))
-                .font(Typography.badge.font)
-                .foregroundStyle(Theme.editedChipText)
-                .padding(.horizontal, Theme.editedChipPadding)
-                .frame(height: TextLine.lineHeight(Typography.badge) + 3)
-                .background(Capsule().fill(Theme.editedChipFill))
-                .opacity(on ? 1 : Theme.switchedOffOpacity)
-                .help(items.joined(separator: ", "))
-                .accessibilityLabel(
-                    String(localized: "\(developText(developText(panel.title))) has \(String(items.count)) edited settings: \(items.joined(separator: ", "))", table: "Develop", bundle: RedlampLocalization.bundle),
-                )
+            Text(String(
+                localized: "Edited\u{2009}·\u{2009}\(String(describing: items.count))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .font(Typography.badge.font)
+            .foregroundStyle(Theme.editedChipText)
+            .padding(.horizontal, Theme.editedChipPadding)
+            .frame(height: TextLine.lineHeight(Typography.badge) + 3)
+            .background(Capsule().fill(Theme.editedChipFill))
+            .opacity(on ? 1 : Theme.switchedOffOpacity)
+            .help(items.joined(separator: ", "))
+            .accessibilityLabel(
+                items.count == 1 ? String(
+                    localized: "\(developText(panel.title)) has 1 edited setting: \(items.joined(separator: ", "))",
+                    table: "Develop", bundle: RedlampLocalization.bundle,
+                ) : String(
+                    localized: "\(developText(panel.title)) has \(String(items.count)) edited settings: \(items.joined(separator: ", "))",
+                    table: "Develop", bundle: RedlampLocalization.bundle,
+                ),
+            )
         }
     }
 }

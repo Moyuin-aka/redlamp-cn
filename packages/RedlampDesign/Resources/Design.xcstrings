@@ -3729,6 +3729,23 @@
         }
       },
       "comment": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    "%@ has 1 edited setting: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ has 1 edited setting: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@有 1 项已编辑设置：%@"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

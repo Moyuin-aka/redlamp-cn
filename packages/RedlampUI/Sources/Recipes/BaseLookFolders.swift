@@ -22,19 +22,29 @@ struct LookEntry {
     /// What search matches, lowercased: the name, summary and folder, and a film stock's maker, format
     /// and kind.
     var text: String
-    var displaySummary: String? = nil
-    var displayFolderName: String? = nil
-    var localizedFolder: String { displayFolderName ?? folder }
+    var displaySummary: String?
+    var displayFolderName: String?
+    var localizedFolder: String {
+        displayFolderName ?? folder
+    }
 
     var localizedName: String {
-        if let recipe, recipe.name == name { return recipe.localizedName }
+        if let recipe, recipe.name == name {
+            return recipe.localizedName
+        }
         return look.name == name ? look.localizedName : name
     }
 
     var localizedSummary: String? {
-        if let displaySummary { return displaySummary }
+        if let displaySummary {
+            return displaySummary
+        }
         if look.isEmbedded, summary == "The look of the camera profile embedded in this file" {
-            return String(localized: "The look of the camera profile embedded in this file", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "The look of the camera profile embedded in this file",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         guard let recipe, recipe.summary == summary else { return look.localizedSummary(summary) }
         return recipe.localizedSummary
@@ -76,8 +86,10 @@ struct LookFolder {
     var name: String
     var entries: [LookEntry]
     var subfolders: [LookFolder] = []
-    var displayName: String? = nil
-    var localizedName: String { displayName ?? name }
+    var displayName: String?
+    var localizedName: String {
+        displayName ?? name
+    }
 
     var count: Int {
         entries.count + subfolders.reduce(0) { $0 + $1.count }
@@ -126,7 +138,11 @@ enum BaseLookFolders {
             }, displayName: auxiliaryText(name))
         }
         func packageFolder(_ name: String, from group: String, kinds: Set<LookEntry.Kind>) -> LookFolder {
-            LookFolder(name: name, entries: groups.looks(in: group).map { entry($0, folder: name, kinds: kinds) }, displayName: auxiliaryText(name))
+            LookFolder(
+                name: name,
+                entries: groups.looks(in: group).map { entry($0, folder: name, kinds: kinds) },
+                displayName: auxiliaryText(name),
+            )
         }
         folders.append(packageFolder(BaseLookGroups.redlamp, from: BaseLookGroups.redlamp, kinds: [.profile]))
         folders.append(packageFolder(
@@ -234,7 +250,12 @@ enum BaseLookFolders {
             }
         }
         if !creative.isEmpty {
-            folders.append(LookFolder(name: Self.creative, entries: [], subfolders: creative, displayName: auxiliaryText(Self.creative)))
+            folders.append(LookFolder(
+                name: Self.creative,
+                entries: [],
+                subfolders: creative,
+                displayName: auxiliaryText(Self.creative),
+            ))
         }
         return folders
     }

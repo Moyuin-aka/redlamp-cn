@@ -83,7 +83,11 @@ final class ImportGridViewController: NSViewController, NSCollectionViewDataSour
         groupBy.target = self
         groupBy.action = #selector(groupingChosen)
         groupBy.setAccessibilityIdentifier("import.group-by")
-        let groupByLabel = NSTextField(labelWithString: String(localized: "Group By:", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        let groupByLabel = NSTextField(labelWithString: String(
+            localized: "Group By:",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         let spacer = NSView()
         spacer.setContentHuggingPriority(.init(1), for: .horizontal)
         let bar = NSStackView(views: [sourceName, sourceDetail, spacer, groupByLabel, groupBy])
@@ -151,11 +155,19 @@ final class ImportGridViewController: NSViewController, NSCollectionViewDataSour
     /// The bar over the photos: the source shown, its count, and Group By as it groups them.
     private func showSource() {
         let source = model.shown.flatMap(model.source)
-        let name = source?.source.name ?? String(localized: "No Source", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        let name = source?.source.name ?? String(
+            localized: "No Source",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         if sourceName.stringValue != name {
             sourceName.stringValue = name
         }
-        let detail = source.map { model.detail(of: $0) } ?? String(localized: "Add a folder, or insert a card.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        let detail = source.map { model.detail(of: $0) } ?? String(
+            localized: "Add a folder, or insert a card.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         if sourceDetail.stringValue != detail {
             sourceDetail.stringValue = detail
         }
@@ -453,7 +465,11 @@ final class ImportGridCell: NSView {
         badges.font = .systemFont(ofSize: 11)
         badges.textColor = .secondaryLabelColor
         badges.lineBreakMode = .byTruncatingTail
-        box.setAccessibilityLabel(String(localized: "Import this photo", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        box.setAccessibilityLabel(String(
+            localized: "Import this photo",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         for view in [imageView, box, name, badges] {
             addSubview(view)
         }
@@ -519,7 +535,11 @@ final class ImportGridCell: NSView {
         }
         switch photo.choices.flag {
         case .pick: parts.append(String(localized: "Pick", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-        case .reject: parts.append(String(localized: "Rejected", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        case .reject: parts.append(String(
+                localized: "Rejected",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         case nil: break
         }
         if let label = photo.choices.label {

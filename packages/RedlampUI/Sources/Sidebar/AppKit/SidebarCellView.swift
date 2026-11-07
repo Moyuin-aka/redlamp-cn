@@ -51,7 +51,12 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
 
     /// A label set up as those lines' labels are, to measure them.
     private static func placeholderText(_ canonical: String) -> String {
-        let known = ["No snapshots", "No matching Base Looks", "No matching recipes", "Looks and film stocks are in Base Looks"]
+        let known = [
+            "No snapshots",
+            "No matching Base Looks",
+            "No matching recipes",
+            "Looks and film stocks are in Base Looks",
+        ]
         return known.contains(canonical) ? developText(canonical) : canonical
     }
 
@@ -144,7 +149,15 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
             // A recipe that sets a Base Look shows it, its look's icon or the Base Looks symbol (DEC-104).
             let look = Self.lookSet(by: recipe, model: model)
             toolTip = [
-                look.map { String(localized: "Also sets the Base Look: \(String(describing: $0.localizedName))", table: "Develop", bundle: RedlampLocalization.bundle) }, recipe.localizedSummary, String(localized: "Hover to preview, click to apply", table: "Develop", bundle: RedlampLocalization.bundle),
+                look.map { String(
+                    localized: "Also sets the Base Look: \(String(describing: $0.localizedName))",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ) }, recipe.localizedSummary, String(
+                    localized: "Hover to preview, click to apply",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ),
             ].compactMap(\.self).joined(separator: "\n")
             if let look {
                 if let image = LookIconImage.image(for: look.id, points: Layout.lookIconSize) {
@@ -167,8 +180,16 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
             label.textColor = Palette.label.nsColor
             setAccessibilityIdentifier("baseLooks.look.\(entry.look.id)")
             let action = entry.film == nil
-                ? String(localized: "Hover to preview, click to apply", table: "Develop", bundle: RedlampLocalization.bundle)
-                : String(localized: "Hover to preview, click to apply with its grain, halation and bloom", table: "Develop", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "Hover to preview, click to apply",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Hover to preview, click to apply with its grain, halation and bloom",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )
             toolTip = [entry.localizedSummary, action].compactMap(\.self).joined(separator: "\n")
             if let image = entry.recipe.flatMap({ LookIconImage.image(for: $0, points: Layout.lookIconSize) })
                 ?? LookIconImage.image(for: entry.look.id, points: Layout.lookIconSize) {
@@ -187,8 +208,16 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
         case let .recipeAmount(title, amount):
             label.isHidden = true
             let row = SliderRowView(Self.recipeAmount(model, amount: amount), identifier: "recipes.amount")
-            row.toolTip = String(localized: "Strength of “\(title)”. 0 leaves the photo as it was; 200 goes twice as far. Double-click to reset.", table: "Develop", bundle: RedlampLocalization.bundle)
-            row.setAccessibilityLabel(String(localized: "Recipe Amount", table: "Develop", bundle: RedlampLocalization.bundle))
+            row.toolTip = String(
+                localized: "Strength of “\(title)”. 0 leaves the photo as it was; 200 goes twice as far. Double-click to reset.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+            row.setAccessibilityLabel(String(
+                localized: "Recipe Amount",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
             amountRow = row
             addSubview(row)
         case let .placeholder(text):
@@ -477,7 +506,8 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
     private static func recipeAmount(_ model: EditorModel, amount: Double) -> SliderValue {
         let end = { model.endEdit(.recipe, "Recipe Amount", value: EditorModel.recipeAmountText) }
         return SliderValue(
-            label: String(localized: "Amount", table: "Develop", bundle: RedlampLocalization.bundle), spec: FieldSpec(range: 0 ... 200), defaultValue: 100,
+            label: String(localized: "Amount", table: "Develop", bundle: RedlampLocalization.bundle),
+            spec: FieldSpec(range: 0 ... 200), defaultValue: 100,
             current: { model.recipeAmount ?? amount },
             begin: { model.beginEdit() }, change: { model.setRecipeAmount($0) }, end: end,
             set: { model.setRecipeAmount($0) },
@@ -488,10 +518,22 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
         let menu = NSMenu()
         switch node.kind {
         case let .snapshot(snapshot):
-            menu.addItem(NSMenuItem(title: String(localized: "Delete Snapshot", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in model.deleteSnapshot(snapshot) })
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Delete Snapshot",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { [model] in model.deleteSnapshot(snapshot) })
         case let .recipe(recipe):
             let favorite = model.recipes.isFavorite(recipe)
-            menu.addItem(NSMenuItem(title: favorite ? String(localized: "Remove from Favorites", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Add to Favorites", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in
+            menu.addItem(NSMenuItem(title: favorite ? String(
+                localized: "Remove from Favorites",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "Add to Favorites",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { [model] in
                 model.recipes.setFavorite(recipe, !favorite)
             })
             if let item = Self.baseLookOnlyItem(recipe, model: model) {
@@ -499,8 +541,16 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
                 menu.addItem(item)
                 menu.delegate = self
             }
-            menu.addItem(NSMenuItem(title: String(localized: "Export…", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in RecipeActions.export(recipe, model: model) })
-            menu.addItem(NSMenuItem(title: String(localized: "Duplicate to My Recipes", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Export…",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { [model] in RecipeActions.export(recipe, model: model) })
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Duplicate to My Recipes",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { [model] in
                 var copy = recipe
                 copy.id = RecipeNamespace.newLocalID()
                 copy.version = 1
@@ -515,7 +565,15 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
             }
         case let .look(entry, _, _):
             let favorite = model.recipes.isFavorite(id: entry.favoriteID)
-            menu.addItem(NSMenuItem(title: favorite ? String(localized: "Remove from Favorites", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Add to Favorites", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in
+            menu.addItem(NSMenuItem(title: favorite ? String(
+                localized: "Remove from Favorites",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "Add to Favorites",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { [model] in
                 model.recipes.setFavorite(id: entry.favoriteID, !favorite)
             })
             if let item = Self.withoutFilmEffectsItem(entry, model: model) {
@@ -529,7 +587,11 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
             } else if entry.recipe == nil, entry.folder == RecipeLibrary.importedLooksFolder {
                 // Its file in Looks/ is named by its content, so there's nothing to show in Finder.
                 menu.addItem(.separator())
-                menu.addItem(NSMenuItem(title: String(localized: "Remove from Base Looks", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in
+                menu.addItem(NSMenuItem(title: String(
+                    localized: "Remove from Base Looks",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                )) { [model] in
                     model.recipes.unlist(entry.look)
                 })
             }
@@ -551,14 +613,23 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
 
     /// A folder's menu in Base Looks or Recipes: Film Stocks' Open Film Looks, then Hide for a built-in
     /// folder (UX-55). Nil for a folder with neither, such as Favorites or one of your lists.
-    static func groupMenu(_ name: String, in panel: RecipePanel, model: EditorModel, displayName: String? = nil) -> NSMenu? {
+    static func groupMenu(
+        _ name: String,
+        in panel: RecipePanel,
+        model: EditorModel,
+        displayName: String? = nil,
+    ) -> NSMenu? {
         let menu = panel == .baseLooks && name == FilmLookCatalog.group ? filmStocksMenu(model: model) : NSMenu()
         if model.recipes.builtInFolders(in: panel).contains(name),
            !model.recipes.hiddenFolders(in: panel).contains(name) {
             if !menu.items.isEmpty {
                 menu.addItem(.separator())
             }
-            menu.addItem(NSMenuItem(title: String(localized: "Hide “\(displayName ?? name)”", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in
+            menu.addItem(NSMenuItem(title: String(
+                localized: "Hide “\(displayName ?? name)”",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { [model] in
                 model.recipes.setHidden(name, in: panel, true)
             })
         }
@@ -568,7 +639,11 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
     /// The Film Stocks folder's menu: Open Film Looks.
     static func filmStocksMenu(model: EditorModel) -> NSMenu {
         let menu = NSMenu()
-        let item = NSMenuItem(title: String(localized: "Open Film Looks", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in model.onShowFilmLooks?() }
+        let item = NSMenuItem(title: String(
+            localized: "Open Film Looks",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )) { [model] in model.onShowFilmLooks?() }
         item.isEnabled = model.onShowFilmLooks != nil
         menu.autoenablesItems = false
         menu.addItem(item)
@@ -579,8 +654,16 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
     /// Redlamp keeps it in, and Move to Trash moves every version of it there (UX-55).
     static func fileItems(_ recipe: Recipe, model: EditorModel) -> [NSMenuItem] {
         [
-            NSMenuItem(title: String(localized: "Show in Finder", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in RecipeActions.showInFinder(recipe, model: model) },
-            NSMenuItem(title: String(localized: "Move to Trash", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in model.recipes.moveToTrash(recipe) },
+            NSMenuItem(title: String(
+                localized: "Show in Finder",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { [model] in RecipeActions.showInFinder(recipe, model: model) },
+            NSMenuItem(title: String(
+                localized: "Move to Trash",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { [model] in model.recipes.moveToTrash(recipe) },
         ]
     }
 
@@ -590,7 +673,11 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
     static func baseLookOnlyItem(_ recipe: Recipe, model: EditorModel) -> NSMenuItem? {
         guard let look = recipe.baseLook, recipe.includes.contains(.baseLook),
               let package = model.recipes.package(for: look) else { return nil }
-        let item = NSMenuItem(title: String(localized: "Apply Base Look Only", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in
+        let item = NSMenuItem(title: String(
+            localized: "Apply Base Look Only",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )) { [model] in
             model.recipes.prepare(recipe)
             model.chooseLook(model.lookChoice(for: look, withFilmEffects: false))
         }
@@ -605,7 +692,11 @@ final class SidebarCellView: NSTableCellView, NSMenuDelegate {
     static func withoutFilmEffectsItem(_ entry: LookEntry, model: EditorModel) -> NSMenuItem? {
         guard entry.film != nil else { return nil }
         let choice = entry.choice(in: model, withFilmEffects: false)
-        let item = NSMenuItem(title: String(localized: "Apply Without Grain, Halation and Bloom", table: "Develop", bundle: RedlampLocalization.bundle)) { [model] in
+        let item = NSMenuItem(title: String(
+            localized: "Apply Without Grain, Halation and Bloom",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )) { [model] in
             model.chooseLook(choice, inBaseLooks: true)
         }
         item.isEnabled = model.info != nil
@@ -677,23 +768,47 @@ extension SidebarCellView {
         switch kind {
         case let .history(step, _, current, future):
             showStep(step, current: current, undone: future)
-            toolTip = future ? String(localized: "\(String(describing: step.localizedName))\nUndone: click to go back to it", table: "Develop", bundle: RedlampLocalization.bundle) : step.localizedName
-            setAccessibilityLabel(step.localizedName + (current ? String(localized: ", current step", table: "Develop", bundle: RedlampLocalization.bundle) : future ? String(localized: ", undone", table: "Develop", bundle: RedlampLocalization.bundle) : ""))
+            toolTip = future ? String(
+                localized: "\(String(describing: step.localizedName))\nUndone: click to go back to it",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : step.localizedName
+            setAccessibilityLabel(step.localizedName + (current ? String(
+                localized: ", current step",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : future ? String(localized: ", undone", table: "Develop", bundle: RedlampLocalization.bundle) : ""))
         case let .session(session):
             label.stringValue = session.title
             label.textColor = Palette.secondaryLabel.nsColor
             showChevron()
             showIcon("clock")
             let count = session.steps.count
-            let steps = NSTextField(labelWithString: count == 1 ? String(localized: "1 step", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "\(String(count)) steps", table: "Develop", bundle: RedlampLocalization.bundle))
+            let steps = NSTextField(labelWithString: count == 1 ? String(
+                localized: "1 step",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "\(String(count)) steps", table: "Develop", bundle: RedlampLocalization.bundle))
             steps.font = Typography.caption.nsFont
             steps.textColor = Palette.tertiaryLabel.nsColor
             trailing = steps
-            toolTip = String(localized: "An earlier session with this photo, started \(String(describing: session.title))", table: "Develop", bundle: RedlampLocalization.bundle)
+            toolTip = String(
+                localized: "An earlier session with this photo, started \(String(describing: session.title))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .earlierStep(step, session):
             showStep(step, current: false, undone: false)
-            toolTip = String(localized: "\(String(describing: step.localizedName))\nFrom \(String(describing: session.title)): click to bring it back as a new step", table: "Develop", bundle: RedlampLocalization.bundle)
-            setAccessibilityLabel(String(localized: "\(String(describing: step.localizedName)), from \(String(describing: session.title))", table: "Develop", bundle: RedlampLocalization.bundle))
+            toolTip = String(
+                localized: "\(String(describing: step.localizedName))\nFrom \(String(describing: session.title)): click to bring it back as a new step",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+            setAccessibilityLabel(String(
+                localized: "\(String(describing: step.localizedName)), from \(String(describing: session.title))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
         default:
             break
         }

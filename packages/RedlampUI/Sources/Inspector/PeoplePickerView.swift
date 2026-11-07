@@ -14,31 +14,52 @@ struct PeoplePickerView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             Text(picker.mode
-                .target == nil ? String(localized: "New People Mask", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "People · \(picker.mode.title(targetName: targetName))", table: "Develop", bundle: RedlampLocalization.bundle))
+                .target == nil ? String(
+                    localized: "New People Mask",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(
+                    localized: "People · \(picker.mode.title(targetName: targetName))",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 .font(Theme.sectionFont)
                 .foregroundStyle(Theme.secondaryLabel)
             people
             if picker.people?.isEmpty == false {
                 partsList
                 if picker.mode.target == nil, picker.chosen.count > 1 {
-                    Toggle(String(localized: "Separate masks, one for each person", table: "Develop", bundle: RedlampLocalization.bundle), isOn: Binding(
-                        get: { picker.separate },
-                        set: { model.setPeopleSeparate($0) },
-                    ))
+                    Toggle(
+                        String(
+                            localized: "Separate masks, one for each person",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                        isOn: Binding(
+                            get: { picker.separate },
+                            set: { model.setPeopleSeparate($0) },
+                        ),
+                    )
                     .toggleStyle(.checkbox)
                     .font(Theme.labelFont)
                     .automationIdentifier("masks.people.separate")
                 }
                 if picker.mode.operation == .intersect, picker.parts.count > 1 {
-                    Text(String(localized: "Intersect takes one part at a time.", table: "Develop", bundle: RedlampLocalization.bundle))
-                        .font(Theme.labelFont)
-                        .foregroundStyle(Theme.secondaryLabel)
+                    Text(String(
+                        localized: "Intersect takes one part at a time.",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .font(Theme.labelFont)
+                    .foregroundStyle(Theme.secondaryLabel)
                 }
             }
             HStack {
-                Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle)) { model.closePeoplePicker() }
-                    .keyboardShortcut(.cancelAction)
-                    .automationIdentifier("masks.people.cancel")
+                Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    model.closePeoplePicker()
+                }
+                .keyboardShortcut(.cancelAction)
+                .automationIdentifier("masks.people.cancel")
                 Spacer()
                 Button(createTitle) {
                     Task { await model.createPeopleMasks() }
@@ -55,20 +76,27 @@ struct PeoplePickerView: View {
     @ViewBuilder private var people: some View {
         if let people = picker.people {
             if people.isEmpty {
-                Text(String(localized: "No people were found in this photo.", table: "Develop", bundle: RedlampLocalization.bundle))
-                    .font(Theme.labelFont)
-                    .foregroundStyle(Theme.secondaryLabel)
+                Text(String(
+                    localized: "No people were found in this photo.",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Theme.labelFont)
+                .foregroundStyle(Theme.secondaryLabel)
             } else {
                 VStack(alignment: .leading, spacing: 6) {
                     if people.count > 1 {
-                        Toggle(String(localized: "All", table: "Develop", bundle: RedlampLocalization.bundle), isOn: Binding(
-                            get: { picker.chosen.count == people.count },
-                            set: { all in
-                                for person in people where picker.chosen.contains(person.id) != all {
-                                    model.togglePerson(person)
-                                }
-                            },
-                        ))
+                        Toggle(
+                            String(localized: "All", table: "Develop", bundle: RedlampLocalization.bundle),
+                            isOn: Binding(
+                                get: { picker.chosen.count == people.count },
+                                set: { all in
+                                    for person in people where picker.chosen.contains(person.id) != all {
+                                        model.togglePerson(person)
+                                    }
+                                },
+                            ),
+                        )
                         .toggleStyle(.checkbox)
                         .font(Theme.labelFont)
                         .automationIdentifier("masks.people.all")
@@ -126,7 +154,11 @@ struct PeoplePickerView: View {
         .onHover { inside in
             model.hoveredPersonBox = inside ? person.box : nil
         }
-        .help(String(localized: "\(developText(chosen ? "Leave out" : "Include")) \(String(describing: picker.localizedName(of: person)))", table: "Develop", bundle: RedlampLocalization.bundle))
+        .help(String(
+            localized: "\(developText(chosen ? "Leave out" : "Include")) \(String(describing: picker.localizedName(of: person)))",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ))
         .accessibilityLabel(picker.localizedName(of: person))
         .accessibilityAddTraits(chosen ? .isSelected : [])
         .automationIdentifier("masks.people.person.\(person.id)")
@@ -152,7 +184,11 @@ struct PeoplePickerView: View {
                                     .padding(.horizontal, 3)
                                     .background(RoundedRectangle(cornerRadius: 3).fill(Theme.well))
                                     .foregroundStyle(Theme.secondaryLabel)
-                                    .help(String(localized: "Needs \(String(describing: needed.name)), a \(String(describing: needed.formattedSize)) download", table: "Develop", bundle: RedlampLocalization.bundle))
+                                    .help(String(
+                                        localized: "Needs \(String(describing: needed.name)), a \(String(describing: needed.formattedSize)) download",
+                                        table: "Develop",
+                                        bundle: RedlampLocalization.bundle,
+                                    ))
                             }
                         }
                     }
@@ -169,7 +205,11 @@ struct PeoplePickerView: View {
         if let operation = picker.mode.target.map({ _ in picker.mode.operation }) {
             return operation.name
         }
-        return picker.separate && picker.chosen.count > 1 ? String(localized: "Create \(String(picker.chosen.count)) Masks", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Create Mask", table: "Develop", bundle: RedlampLocalization.bundle)
+        return picker.separate && picker.chosen.count > 1 ? String(
+            localized: "Create \(String(picker.chosen.count)) Masks",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) : String(localized: "Create Mask", table: "Develop", bundle: RedlampLocalization.bundle)
     }
 
     private var targetName: String? {

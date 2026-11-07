@@ -75,7 +75,11 @@ public extension EditorModel {
                 let groups = Set(chosen.compactMap(\.group)).count
                 step.kind = .keptAnyway(entries)
                 step.title = HealthWords.keptAnyway(findings.check.kind, photos: chosen.count, groups: groups)
-                step.displayTitle = LocalizedHealthWords.keptAnyway(findings.check.kind, photos: chosen.count, groups: groups)
+                step.displayTitle = LocalizedHealthWords.keptAnyway(
+                    findings.check.kind,
+                    photos: chosen.count,
+                    groups: groups,
+                )
                 activity.record(.action, step.title)
             case .success:
                 dropHealthStep(step)
@@ -207,30 +211,62 @@ extension EditorModel {
             await saves.wait(for: photo)
         }
     }
+
     private func localizedHealthTitle(_ plan: HealthPlan) -> String {
         let count = plan.batch.steps.count
         switch plan.check {
         case .duplicates:
             let copies = Set(plan.photos).count
             return copies == 1
-                ? String(localized: "Move 1 duplicate to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Move \(copies) duplicates to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "Move 1 duplicate to the Trash",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Move \(copies) duplicates to the Trash",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         case .pairs:
             return count == 1
-                ? String(localized: "Move 1 half of raw and JPEG pairs to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Move \(count) halves of raw and JPEG pairs to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "Move 1 half of raw and JPEG pairs to the Trash",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Move \(count) halves of raw and JPEG pairs to the Trash",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         case .damaged:
             return count == 1
-                ? String(localized: "Move 1 damaged file to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Move \(count) damaged files to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "Move 1 damaged file to the Trash",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Move \(count) damaged files to the Trash",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         case .extensions:
             let photos = plan.findings.filter { $0.proposal?.renamed != nil }.count
             return photos == 1
-                ? String(localized: "Rename 1 photo to its format's extension", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "Rename \(photos) photos to their formats' extensions", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "Rename 1 photo to its format's extension",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Rename \(photos) photos to their formats' extensions",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         case .missing:
             return plan.batch.title
         }
     }
-
 }

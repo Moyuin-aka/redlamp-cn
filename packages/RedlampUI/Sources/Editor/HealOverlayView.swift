@@ -40,7 +40,11 @@ struct HealOverlayView: View {
                     pointer: hover.flatMap { frame.rect.contains($0) && model.spotPick == .spot ? $0 : nil },
                     fallback: CGPoint(x: frame.rect.midX, y: frame.rect.midY),
                     watched: [model.spotSettings.size, model.spotSettings.feather],
-                    label: String(localized: "Size \(String(describing: Int(model.spotSettings.size.rounded())))  ·  Feather \(String(describing: Int(model.spotSettings.feather.rounded())))", table: "Develop", bundle: RedlampLocalization.bundle),
+                    label: String(
+                        localized: "Size \(String(describing: Int(model.spotSettings.size.rounded())))  ·  Feather \(String(describing: Int(model.spotSettings.feather.rounded())))",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                     radius: diameter / 2,
                 ) {
                     Circle()
@@ -151,17 +155,25 @@ private struct FoundOutline: View {
             .contentShape(outline)
             .onHover { isHovered = $0 }
             .onTapGesture { Task { await model.removeFound(found) } }
-            .help(String(localized: "Remove this \(FoundThingText.display(found.thing))", table: "Develop", bundle: RedlampLocalization.bundle))
+            .help(String(
+                localized: "Remove this \(FoundThingText.display(found.thing))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
         Color.clear
             .frame(width: 1, height: 1)
             .overlay(alignment: .bottomLeading) {
-                Text(String(localized: "\(FoundThingText.display(found.thing)) \(String(describing: Int((found.score * 100).rounded())))%", table: "Develop", bundle: RedlampLocalization.bundle))
-                    .font(.system(size: 10, weight: .medium))
-                    .foregroundStyle(Color.yellow)
-                    .padding(.horizontal, 4)
-                    .padding(.vertical, 1)
-                    .background(Color.black.opacity(0.65), in: RoundedRectangle(cornerRadius: 3))
-                    .fixedSize()
+                Text(String(
+                    localized: "\(FoundThingText.display(found.thing)) \(String(describing: Int((found.score * 100).rounded())))%",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(.system(size: 10, weight: .medium))
+                .foregroundStyle(Color.yellow)
+                .padding(.horizontal, 4)
+                .padding(.vertical, 1)
+                .background(Color.black.opacity(0.65), in: RoundedRectangle(cornerRadius: 3))
+                .fixedSize()
             }
             .position(corners[0])
             .allowsHitTesting(false)
@@ -190,7 +202,12 @@ private struct GeneratedLabel: View {
             } else {
                 Image(systemName: "sparkles")
             }
-            Text(isGenerating ? String(localized: "Generating", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Generated", table: "Develop", bundle: RedlampLocalization.bundle))
+            Text(isGenerating ? String(localized: "Generating", table: "Develop", bundle: RedlampLocalization.bundle) :
+                String(
+                    localized: "Generated",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
         }
         .font(.system(size: 10, weight: .medium))
         .foregroundStyle(.white)
@@ -251,7 +268,11 @@ private struct SpotHandles: View {
             .contentShape(Circle().inset(by: -6))
             .position(center)
             .onTapGesture { model.selectedSpotID = spot.id }
-            .help(String(localized: "\(developText(spot.mode.name)) \(developText(region.kind == .people ? "person" : "object"))", table: "Develop", bundle: RedlampLocalization.bundle))
+            .help(String(
+                localized: "\(developText(spot.mode.name)) \(developText(region.kind == .people ? "person" : "object"))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
             .task(id: isSelected ? region.bitmap : nil) {
                 if isSelected {
                     await model.traceOutline(of: region)
@@ -284,7 +305,11 @@ private struct SpotHandles: View {
                 .contentShape(outline)
                 .onTapGesture { model.selectedSpotID = spot.id }
                 .gesture(drag("Move Spot") { spot, delta in spot.center = offset(spot.center, by: delta) })
-                .help(String(localized: "\(developText(spot.mode.name)) brush", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(String(
+                    localized: "\(developText(spot.mode.name)) brush",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
         }
 
         if isSelected {
@@ -327,7 +352,11 @@ private struct SpotHandles: View {
                 .position(source)
                 .onTapGesture { model.selectedSpotID = spot.id }
                 .gesture(drag("Move Source") { spot, delta in spot.source = offset(spot.source, by: delta) })
-                .help(String(localized: "\(developText(spot.mode.name)) source", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(String(
+                    localized: "\(developText(spot.mode.name)) source",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
         } else {
             let sourceOutline = SpotShape.outline(spot.points(at: spot.source).map(frame.view), width: radius * 2)
             sourceOutline
@@ -339,7 +368,11 @@ private struct SpotHandles: View {
                 .contentShape(sourceOutline)
                 .onTapGesture { model.selectedSpotID = spot.id }
                 .gesture(drag("Move Source") { spot, delta in spot.source = offset(spot.source, by: delta) })
-                .help(String(localized: "\(developText(spot.mode.name)) source", table: "Develop", bundle: RedlampLocalization.bundle))
+                .help(String(
+                    localized: "\(developText(spot.mode.name)) source",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
         }
     }
 

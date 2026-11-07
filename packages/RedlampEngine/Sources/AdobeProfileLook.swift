@@ -355,7 +355,7 @@ final class CameraProfileLooks: @unchecked Sendable {
                     summary: Self.summary(profile),
                     presentation: .cameraProfile(
                         isAdobe: profile.source != .own, cameraModel: profile.dcp.cameraModel,
-                        folder: profile.url.deletingLastPathComponent().path, embedPolicy: profile.dcp.embedPolicy
+                        folder: profile.url.deletingLastPathComponent().path, embedPolicy: profile.dcp.embedPolicy,
                     ),
                 ),
             ))
@@ -381,7 +381,7 @@ final class CameraProfileLooks: @unchecked Sendable {
                     leftOut: look.leftOut,
                     presentation: .look(
                         isAdobe: look.cluster == "Adobe", baseName: base.dcp.name,
-                        folder: item.url.deletingLastPathComponent().path, leftOut: look.leftOut
+                        folder: item.url.deletingLastPathComponent().path, leftOut: look.leftOut,
                     ),
                 ),
             ))

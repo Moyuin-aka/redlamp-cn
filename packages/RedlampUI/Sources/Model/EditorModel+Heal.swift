@@ -568,7 +568,11 @@ public extension EditorModel {
         }
         let specks = Set(found.values.flatMap { $0.map { "\($0.center.x),\($0.center.y)" } }).count
         guard !found.isEmpty else {
-            dustMessage = String(localized: "No dust found in the same place in two or more photos.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            dustMessage = String(
+                localized: "No dust found in the same place in two or more photos.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
             return
         }
         // Whichever photo is open when the batch reaches it is healed in the editor, not behind it.
@@ -581,11 +585,35 @@ public extension EditorModel {
         // Still finding dust until the batch is done: it heals the open photo in the editor too.
         await settingsSync.idle()
         dustMessage = healed.isEmpty
-            ? String(localized: "The dust found couldn't be healed.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "The dust found couldn't be healed.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
             : { () -> String in
-                let dust = specks == 1 ? String(localized: "1 speck", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "\(String(specks)) specks", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-                let photos = healed.count == 1 ? String(localized: "1 photo", table: "Auxiliary", bundle: RedlampLocalization.bundle) : String(localized: "\(String(healed.count)) photos", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-                return String(localized: "Healed \(dust) of dust in \(photos).", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+                let dust = specks == 1 ? String(
+                    localized: "1 speck",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(
+                    localized: "\(String(specks)) specks",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
+                let photos = healed.count == 1 ? String(
+                    localized: "1 photo",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(
+                    localized: "\(String(healed.count)) photos",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
+                return String(
+                    localized: "Healed \(dust) of dust in \(photos).",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
             }()
     }
 

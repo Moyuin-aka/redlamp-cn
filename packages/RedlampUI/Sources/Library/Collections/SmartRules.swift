@@ -21,7 +21,11 @@ public struct SmartRules: Sendable, Hashable {
         public var title: String {
             switch self {
             case .contains: String(localized: "contains", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            case .doesNotContain: String(localized: "doesn't contain", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            case .doesNotContain: String(
+                    localized: "doesn't contain",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             case .is: String(localized: "is", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             case .isNot: String(localized: "isn't", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             case .notEqual: "≠"
@@ -115,13 +119,21 @@ public struct SmartRules: Sendable, Hashable {
                 do {
                     try rules.append(rule.queryRule())
                 } catch {
-                    throw SmartRulesError(path: [place], message: error.message, presentationMessage: error.presentationMessage)
+                    throw SmartRulesError(
+                        path: [place],
+                        message: error.message,
+                        presentationMessage: error.presentationMessage,
+                    )
                 }
             case let .group(group):
                 do {
                     try rules.append(.group(group.queryRules()))
                 } catch {
-                    throw SmartRulesError(path: [place] + error.path, message: error.message, presentationMessage: error.presentationMessage)
+                    throw SmartRulesError(
+                        path: [place] + error.path,
+                        message: error.message,
+                        presentationMessage: error.presentationMessage,
+                    )
                 }
             }
         }
@@ -190,8 +202,10 @@ public struct SmartRules: Sendable, Hashable {
 public struct SmartRulesError: Error, Sendable, Hashable {
     public var path: [Int]
     public var message: String
-    var presentationMessage: String? = nil
-    public var localizedMessage: String { presentationMessage ?? message }
+    var presentationMessage: String?
+    public var localizedMessage: String {
+        presentationMessage ?? message
+    }
 
     public static func == (lhs: Self, rhs: Self) -> Bool {
         lhs.path == rhs.path && lhs.message == rhs.message
@@ -230,11 +244,27 @@ extension SmartRules.Rule {
         let value = value.trimmingCharacters(in: .whitespaces)
         switch field {
         case .text:
-            guard !value.isEmpty else { throw SmartRulesError(path: [], message: "Type the text to look for.", presentationMessage: String(localized: "Type the text to look for.", table: "LibraryUI", bundle: RedlampLocalization.bundle)) }
+            guard !value.isEmpty else { throw SmartRulesError(
+                path: [],
+                message: "Type the text to look for.",
+                presentationMessage: String(
+                    localized: "Type the text to look for.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            ) }
             return .text(value, contains: comparison != .doesNotContain)
         case let .filter(field):
             let title = SmartRules.title(of: field)
-            guard !value.isEmpty else { throw SmartRulesError(path: [], message: "Give \(title) a value.", presentationMessage: String(localized: "Give \(RedlampLocalization.libraryTitle(title)) a value.", table: "LibraryUI", bundle: RedlampLocalization.bundle)) }
+            guard !value.isEmpty else { throw SmartRulesError(
+                path: [],
+                message: "Give \(title) a value.",
+                presentationMessage: String(
+                    localized: "Give \(RedlampLocalization.libraryTitle(title)) a value.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            ) }
             let written = field.rawValue + comparison.language.rawValue
             let quoted = "\"" + value.replacingOccurrences(of: "\\", with: "\\\\")
                 .replacingOccurrences(of: "\"", with: "\\\"") + "\""
@@ -254,8 +284,16 @@ extension SmartRules.Rule {
                 path: [],
                 message: problem.map { "\(title): \($0)" } ?? "\(value) isn't a value of \(title).",
                 presentationMessage: presentationProblem.map {
-                    String(localized: "\(RedlampLocalization.libraryTitle(title)): \($0)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                } ?? String(localized: "\(value) isn't a value of \(RedlampLocalization.libraryTitle(title)).", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                    String(
+                        localized: "\(RedlampLocalization.libraryTitle(title)): \($0)",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
+                } ?? String(
+                    localized: "\(value) isn't a value of \(RedlampLocalization.libraryTitle(title)).",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
         }
     }

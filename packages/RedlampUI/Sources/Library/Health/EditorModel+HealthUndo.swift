@@ -268,13 +268,16 @@ final class HealthStep {
     var title: String
     var displayTitle: String?
     var localizedTitle: String {
-        if let displayTitle { return displayTitle }
+        if let displayTitle {
+            return displayTitle
+        }
         switch kind {
         case .keptAnyway: return ShortcutAction.keepAnyway.title
         case .listedAgain: return ShortcutAction.listAgain.title
         default: return title
         }
     }
+
     /// The batch that made it last, for its Undo.
     var batch: UUID?
     /// Its turn in Library's Undo and Redo (`EditorModel+LibraryUndo`).

@@ -100,7 +100,11 @@ extension EditorModel {
         var run = LibraryService.FileRun()
         if !photos.isEmpty {
             run = await fileSteps.make { [self] in
-                await showingProgress(String(localized: "Moving to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { relay, stop in
+                await showingProgress(String(
+                    localized: "Moving to the Trash",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )) { relay, stop in
                     await perform(step, undoing: false) {
                         await service.trash(all, progress: { relay.send($0) }, stop: stop)
                     }
@@ -136,9 +140,17 @@ extension EditorModel {
         let moved: String? = if step.batch == nil || error != nil {
             nil
         } else if step.photos.count == 1, let photo = step.photos.first {
-            String(localized: "Moved \((photo.from as NSString).lastPathComponent) to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "Moved \((photo.from as NSString).lastPathComponent) to the Trash",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         } else {
-            String(localized: "Moved \(step.photos.count) Photos to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "Moved \(step.photos.count) Photos to the Trash",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let removed = step.versions.isEmpty ? nil : localizedRemoving(step.versions, capitalised: moved == nil)
         if let moved, let removed {
@@ -160,20 +172,44 @@ extension EditorModel {
     private static func localizedRemoving(_ versions: [RemovedVersion], capitalised: Bool) -> String {
         guard versions.count == 1, let version = versions.first else {
             return capitalised
-                ? String(localized: "Removed \(versions.count) Versions", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "removed \(versions.count) Versions", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "Removed \(versions.count) Versions",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "removed \(versions.count) Versions",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         }
         return capitalised
-            ? String(localized: "Removed version “\(version.version.name)” of \(version.url.lastPathComponent)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "removed version “\(version.version.name)” of \(version.url.lastPathComponent)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "Removed version “\(version.version.name)” of \(version.url.lastPathComponent)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "removed version “\(version.version.name)” of \(version.url.lastPathComponent)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     /// Why Move to Trash moved nothing, said in an alert.
     private func trashFailed(_ error: String) {
         guard let window = EditorWindowController.frontWindow else { return }
         let alert = NSAlert()
-        alert.messageText = String(localized: "The photos weren't moved to the Trash", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        let builtIn = ["The library isn't open", "The library hasn't read these photos yet", "The versions' sidecars can't be written now"]
+        alert.messageText = String(
+            localized: "The photos weren't moved to the Trash",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        let builtIn = [
+            "The library isn't open",
+            "The library hasn't read these photos yet",
+            "The versions' sidecars can't be written now",
+        ]
         alert.informativeText = builtIn.contains(error) ? RedlampLocalization.libraryTitle(error) : error
         alert.beginSheetModal(for: window, completionHandler: nil)
     }

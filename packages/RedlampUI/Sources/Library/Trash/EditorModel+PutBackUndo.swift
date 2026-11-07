@@ -56,7 +56,11 @@ extension EditorModel {
                     return
                 }
                 step.title = outcome.title
-                step.displayTitle = String(localized: "Put back \(RedlampLocalization.libraryCount(outcome.photos, "photo"))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                step.displayTitle = String(
+                    localized: "Put back \(RedlampLocalization.libraryCount(outcome.photos, "photo"))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
                 step.batch = outcome.batch
             } catch {
                 self?.putBackSteps.undo.removeAll { $0 === step }
@@ -191,7 +195,10 @@ final class PutBackStep {
     /// As the journal and the activity log name it, "Put back 2 photos", once its batch has run.
     var title = "Put Back"
     var displayTitle: String?
-    var localizedTitle: String { displayTitle ?? ShortcutAction.putBack.title }
+    var localizedTitle: String {
+        displayTitle ?? ShortcutAction.putBack.title
+    }
+
     /// Where its photos were put back, whose saves Undo waits for.
     let photos: [URL]
     /// The batch that put them back last, which Undo takes back; nil until it has run.

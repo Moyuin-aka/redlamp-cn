@@ -144,17 +144,41 @@ enum GroupHeaderText {
     static func detail(count: Int, picks: Int) -> String {
         if picks == 0 {
             return count == 1
-                ? String(localized: "\(count.formatted()) photo · no pick yet", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "\(count.formatted()) photos · no pick yet", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "\(count.formatted()) photo · no pick yet",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "\(count.formatted()) photos · no pick yet",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         }
         if count == 1 {
             return picks == 1
-                ? String(localized: "\(count.formatted()) photo · \(picks.formatted()) pick", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-                : String(localized: "\(count.formatted()) photo · \(picks.formatted()) picks", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: "\(count.formatted()) photo · \(picks.formatted()) pick",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "\(count.formatted()) photo · \(picks.formatted()) picks",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         }
         return picks == 1
-            ? String(localized: "\(count.formatted()) photos · \(picks.formatted()) pick", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "\(count.formatted()) photos · \(picks.formatted()) picks", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "\(count.formatted()) photos · \(picks.formatted()) pick",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "\(count.formatted()) photos · \(picks.formatted()) picks",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     /// Drawn in `space`, the window's, so Core Animation shows it as it is.

@@ -10,7 +10,11 @@ enum CameraProfileChooser {
     ) {
         let panel = NSOpenPanel()
         panel.title = String(localized: "Choose Camera Profiles", table: "Develop", bundle: RedlampLocalization.bundle)
-        panel.message = String(localized: "Choose Adobe camera profiles (.dcp) and profiles (.xmp), or folders of them. Redlamp reads them where they are, on this Mac only.", table: "Develop", bundle: RedlampLocalization.bundle)
+        panel.message = String(
+            localized: "Choose Adobe camera profiles (.dcp) and profiles (.xmp), or folders of them. Redlamp reads them where they are, on this Mac only.",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
         panel.prompt = String(localized: "Choose", table: "Develop", bundle: RedlampLocalization.bundle)
         panel.allowsMultipleSelection = true
         panel.canChooseDirectories = true

@@ -101,7 +101,11 @@ final class ColorWheelView: LayerDrawnView, HeightProviding {
             guard let self else { return }
             hue = model.value(range.hueParameter)
             saturation = model.value(range.saturationParameter)
-            toolTip = String(localized: "\(developText(range.name)): hue \(String(describing: Int(hue)))°, saturation \(String(describing: Int(saturation))). Double-click to reset.", table: "Develop", bundle: RedlampLocalization.bundle)
+            toolTip = String(
+                localized: "\(developText(range.name)): hue \(String(describing: Int(hue)))°, saturation \(String(describing: Int(saturation))). Double-click to reset.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
             setNeedsContentDisplay()
         }
     }
@@ -297,7 +301,11 @@ final class WheelGroupView: NSView {
             let value = model.value(parameter)
             luminance.value = value
             luminanceValue.value = value
-            luminance.toolTip = String(localized: "Luminance \(String(describing: parameter.spec.formatted(value)))", table: "Develop", bundle: RedlampLocalization.bundle)
+            luminance.toolTip = String(
+                localized: "Luminance \(String(describing: parameter.spec.formatted(value)))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
             hueAndSaturation.fields[0].value = model.value(hue)
             hueAndSaturation.fields[1].value = model.value(saturation)
         }

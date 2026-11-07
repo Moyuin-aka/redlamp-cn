@@ -59,17 +59,29 @@ public extension RecipeCatalog {
             case nil:
                 firmwareStatus = nil
             case .unavailable?:
-                firmwareStatus = String(localized: "This build has no hosted model, and the folder doesn't hold the model's files.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+                firmwareStatus = String(
+                    localized: "This build has no hosted model, and the folder doesn't hold the model's files.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
             case let .folder(folder)?:
                 do {
                     let model = try FirmwareFilmModel.shared(at: folder)
                     library.firmwareModel = model
-                    firmwareStatus = String(localized: "\(String(model.simulationNames.count)) simulations read from \(folder.path)", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+                    firmwareStatus = String(
+                        localized: "\(String(model.simulationNames.count)) simulations read from \(folder.path)",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )
                 } catch {
                     firmwareStatus = (error as? FirmwareFilmModel.LoadError)?.localizedMessage ?? "\(error)"
                 }
             case let .hosted(addresses)?:
-                firmwareStatus = String(localized: "Downloading the model…", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+                firmwareStatus = String(
+                    localized: "Downloading the model…",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
                 let host = FirmwareModelHost(addresses: addresses)
                 firmwareTask = Task { [weak self] in
                     let result = await host.open()
@@ -77,7 +89,11 @@ public extension RecipeCatalog {
                     switch result {
                     case let .success(model):
                         library.firmwareModel = model
-                        firmwareStatus = String(localized: "Ready: \(String(model.simulationNames.count)) simulations.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+                        firmwareStatus = String(
+                            localized: "Ready: \(String(model.simulationNames.count)) simulations.",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        )
                     case let .failure(failure):
                         firmwareStatus = failure.localizedMessage
                     }

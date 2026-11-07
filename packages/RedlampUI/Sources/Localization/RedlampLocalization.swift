@@ -42,7 +42,7 @@ public extension NamingTemplateError {
     var localizedMessage: String {
         guard let presentation else { return message }
         let template = RedlampLocalization.bundle.localizedString(
-            forKey: presentation.key, value: presentation.key, table: "LibraryUI"
+            forKey: presentation.key, value: presentation.key, table: "LibraryUI",
         )
         var arguments = presentation.arguments
         if ["%@ is missing before this %@", "%@ is a word, such as %@"].contains(presentation.key),
@@ -51,11 +51,11 @@ public extension NamingTemplateError {
             arguments[0] = RedlampLocalization.libraryTitle(first)
         }
         let text = arguments.isEmpty ? template : String(
-            format: template, locale: Locale.current, arguments: arguments.map { $0 as CVarArg }
+            format: template, locale: Locale.current, arguments: arguments.map { $0 as CVarArg },
         )
         guard let suggestion = presentation.suggestion else { return text }
         return text + String(
-            localized: "; did you mean \(suggestion)?", table: "LibraryUI", bundle: RedlampLocalization.bundle
+            localized: "; did you mean \(suggestion)?", table: "LibraryUI", bundle: RedlampLocalization.bundle,
         )
     }
 }
@@ -68,7 +68,11 @@ public extension FileConflict {
         case .gone:
             String(localized: "\(path) isn't there any more", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .changed:
-            String(localized: "\(path) has changed since the batch was planned", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            String(
+                localized: "\(path) has changed since the batch was planned",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case .noFolder:
             String(localized: "\(path) has no folder to go in", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
@@ -81,26 +85,70 @@ public extension FileOperationError {
         case let .conflicts(conflicts):
             let shown = conflicts.prefix(3).map(\.localizedDescription).joined(separator: "; ")
             let more = conflicts.count > 3
-                ? String(localized: ", and \(conflicts.count - 3) more", table: "LibraryUI", bundle: RedlampLocalization.bundle) : ""
-            return String(localized: "Nothing was moved: \(shown)\(more)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                ? String(
+                    localized: ", and \(conflicts.count - 3) more",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) : ""
+            return String(
+                localized: "Nothing was moved: \(shown)\(more)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case .unfinished:
-            return String(localized: "A rename, move or copy a forced quit cut short is still being finished", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "A rename, move or copy a forced quit cut short is still being finished",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case .noSuchBatch, .damagedJournal:
-            return String(localized: "The journal no longer has it, so it can't be undone", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "The journal no longer has it, so it can't be undone",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case .newerJournal:
-            return String(localized: "A newer Redlamp wrote it in the journal, so this one can't undo it", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "A newer Redlamp wrote it in the journal, so this one can't undo it",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case .nothingToUndo:
-            return String(localized: "Nothing it did is left to undo", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Nothing it did is left to undo",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .notInLibrary(path):
-            return String(localized: "\((path as NSString).lastPathComponent) isn't in the library's folders", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\((path as NSString).lastPathComponent) isn't in the library's folders",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .insideItself(path):
-            return String(localized: "\((path as NSString).lastPathComponent) can't go inside itself", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\((path as NSString).lastPathComponent) can't go inside itself",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .isRoot(path):
-            return String(localized: "\((path as NSString).lastPathComponent) is a folder added to the library", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\((path as NSString).lastPathComponent) is a folder added to the library",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .failed(path, message):
-            return String(localized: "\((path as NSString).lastPathComponent): \(message); everything it had done was put back", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\((path as NSString).lastPathComponent): \(message); everything it had done was put back",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .stuck(_, path, message):
-            return String(localized: "\((path as NSString).lastPathComponent): \(message); it couldn't be put back, and waits in the journal for the next launch", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\((path as NSString).lastPathComponent): \(message); it couldn't be put back, and waits in the journal for the next launch",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 }
@@ -112,7 +160,11 @@ public extension RedlampLocalization {
             known.contains(value) ? libraryTitle(value) : value
         }
         guard let stack = SensorDescriptionPresentation.focusStack(canonical) else { return sensor(canonical) }
-        let title = String(localized: "Focus stack of \(stack.frames), \(sensor(stack.sensor))", table: "LibraryUI", bundle: bundle)
+        let title = String(
+            localized: "Focus stack of \(stack.frames), \(sensor(stack.sensor))",
+            table: "LibraryUI",
+            bundle: bundle,
+        )
         guard let failed = stack.failedFrames else { return title }
         return failed == 1
             ? String(localized: "\(title), 1 frame couldn't be read", table: "LibraryUI", bundle: bundle)
@@ -125,7 +177,11 @@ public extension LibraryQueryError {
         guard let presentation else { return message }
         return NamingTemplateError(
             range: range, message: message,
-            presentation: .init(key: presentation.key, arguments: presentation.arguments, suggestion: presentation.suggestion)
+            presentation: .init(
+                key: presentation.key,
+                arguments: presentation.arguments,
+                suggestion: presentation.suggestion,
+            ),
         ).localizedMessage
     }
 }

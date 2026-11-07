@@ -104,11 +104,22 @@ public struct ExportSheet: View {
                         .lineLimit(2)
                 }
                 Spacer()
-                Button(String(localized: "Cancel", table: "Export", bundle: RedlampLocalization.bundle), role: .cancel, action: onCancel).keyboardShortcut(.cancelAction)
+                Button(
+                    String(localized: "Cancel", table: "Export", bundle: RedlampLocalization.bundle),
+                    role: .cancel,
+                    action: onCancel,
+                ).keyboardShortcut(.cancelAction)
                     .automationIdentifier("export.cancel")
-                Button(count > 1 ? Self.title(count) : String(localized: "Export", table: "Export", bundle: RedlampLocalization.bundle), action: export)
-                    .keyboardShortcut(.defaultAction)
-                    .disabled(problem != nil)
+                Button(
+                    count > 1 ? Self.title(count) : String(
+                        localized: "Export",
+                        table: "Export",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    action: export,
+                )
+                .keyboardShortcut(.defaultAction)
+                .disabled(problem != nil)
             }
             .padding(16)
         }
@@ -122,8 +133,13 @@ public struct ExportSheet: View {
                 }
             },
         )) {
-            Button(String(localized: "Replace", table: "Export", bundle: RedlampLocalization.bundle), role: .destructive) { answer(.overwrite) }
-            Button(String(localized: "Keep Both", table: "Export", bundle: RedlampLocalization.bundle)) { answer(.addNumber) }
+            Button(
+                String(localized: "Replace", table: "Export", bundle: RedlampLocalization.bundle),
+                role: .destructive,
+            ) { answer(.overwrite) }
+            Button(String(localized: "Keep Both", table: "Export", bundle: RedlampLocalization.bundle)) {
+                answer(.addNumber)
+            }
             if count > 1 {
                 Button(String(localized: "Skip", table: "Export", bundle: RedlampLocalization.bundle)) { answer(.skip) }
             }
@@ -131,7 +147,10 @@ public struct ExportSheet: View {
         } message: {
             Text(conflictMessage)
         }
-        .alert(String(localized: "Save Preset", table: "Export", bundle: RedlampLocalization.bundle), isPresented: $isNamingPreset) {
+        .alert(
+            String(localized: "Save Preset", table: "Export", bundle: RedlampLocalization.bundle),
+            isPresented: $isNamingPreset,
+        ) {
             TextField(String(localized: "Name", table: "Export", bundle: RedlampLocalization.bundle), text: $presetName)
             Button(String(localized: "Save", table: "Export", bundle: RedlampLocalization.bundle)) {
                 let name = presetName.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -140,7 +159,11 @@ public struct ExportSheet: View {
             }
             Button(String(localized: "Cancel", table: "Export", bundle: RedlampLocalization.bundle), role: .cancel) {}
         } message: {
-            Text(String(localized: "Saving under the name of one of your presets replaces it.", table: "Export", bundle: RedlampLocalization.bundle))
+            Text(String(
+                localized: "Saving under the name of one of your presets replaces it.",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
     }
 
@@ -168,16 +191,32 @@ public struct ExportSheet: View {
                 sizing: $settings.sizing,
             )
             Section {
-                Picker(String(localized: "Metadata", table: "Export", bundle: RedlampLocalization.bundle), selection: $settings.metadata) {
-                    ForEach(ExportMetadataPolicy.allCases, id: \.self) { Text(RedlampLocalization.exportTitle($0.name)).tag($0) }
+                Picker(
+                    String(localized: "Metadata", table: "Export", bundle: RedlampLocalization.bundle),
+                    selection: $settings.metadata,
+                ) {
+                    ForEach(ExportMetadataPolicy.allCases, id: \.self) {
+                        Text(RedlampLocalization.exportTitle($0.name)).tag($0)
+                    }
                 }
-                Toggle(String(localized: "Show in Finder after export", table: "Export", bundle: RedlampLocalization.bundle), isOn: $settings.revealInFinder)
+                Toggle(
+                    String(
+                        localized: "Show in Finder after export",
+                        table: "Export",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: $settings.revealInFinder,
+                )
             } footer: {
-                Text(String(localized: """
-                Camera, lens, exposure and capture date come from the original. Location is \
-                its GPS position and the city and country fields. All and All Except Location \
-                also embed the edit, so the file says how it was made.
-                """, table: String(localized: "Export", table: "Export", bundle: RedlampLocalization.bundle), bundle: RedlampLocalization.bundle))
+                Text(String(
+                    localized: """
+                    Camera, lens, exposure and capture date come from the original. Location is \
+                    its GPS position and the city and country fields. All and All Except Location \
+                    also embed the edit, so the file says how it was made.
+                    """,
+                    table: String(localized: "Export", table: "Export", bundle: RedlampLocalization.bundle),
+                    bundle: RedlampLocalization.bundle,
+                ))
                 .formFooter()
             }
         }
@@ -197,7 +236,11 @@ public struct ExportSheet: View {
             return String(localized: "Enter a size above zero.", table: "Export", bundle: RedlampLocalization.bundle)
         }
         if let folder = settings.destinationFolder, !FileManager.default.fileExists(atPath: folder.path) {
-            return String(localized: "The folder “\(folder.lastPathComponent)” isn't there any more.", table: "Export", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "The folder “\(folder.lastPathComponent)” isn't there any more.",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         return nil
     }
@@ -251,21 +294,45 @@ public struct ExportSheet: View {
     }
 
     static func conflictTitle(_ url: URL) -> String {
-        String(localized: "“\(url.lastPathComponent)” already exists.", table: "Export", bundle: RedlampLocalization.bundle)
+        String(
+            localized: "“\(url.lastPathComponent)” already exists.",
+            table: "Export",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     static func conflictMessage(_ url: URL) -> String {
-        String(localized: "It's in “\(url.deletingLastPathComponent().lastPathComponent)”. Replace it, or keep both and number the new file.", table: "Export", bundle: RedlampLocalization.bundle)
+        String(
+            localized: "It's in “\(url.deletingLastPathComponent().lastPathComponent)”. Replace it, or keep both and number the new file.",
+            table: "Export",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     static func conflictTitle(_ asked: Int, of count: Int) -> String {
-        asked == 1 ? String(localized: "1 of the \(count) files already exists.", table: "Export", bundle: RedlampLocalization.bundle) : String(localized: "\(asked) of the \(count) files already exist.", table: "Export", bundle: RedlampLocalization.bundle)
+        asked == 1 ? String(
+            localized: "1 of the \(count) files already exists.",
+            table: "Export",
+            bundle: RedlampLocalization.bundle,
+        ) : String(
+            localized: "\(asked) of the \(count) files already exist.",
+            table: "Export",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     static func conflictMessage(several asked: Int) -> String {
         asked == 1
-            ? String(localized: "It's an earlier export. Replace it, keep both and number the new file, or skip its photo.", table: "Export", bundle: RedlampLocalization.bundle)
-            : String(localized: "They're earlier exports. Replace them, keep both and number the new files, or skip their photos.", table: "Export", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "It's an earlier export. Replace it, keep both and number the new file, or skip its photo.",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "They're earlier exports. Replace them, keep both and number the new files, or skip their photos.",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 }
 
@@ -288,11 +355,22 @@ private struct PresetMenu: View {
                     }
                 }
                 Divider()
-                Button(String(localized: "Save as Preset…", table: "Export", bundle: RedlampLocalization.bundle), action: onSaveAs)
+                Button(
+                    String(localized: "Save as Preset…", table: "Export", bundle: RedlampLocalization.bundle),
+                    action: onSaveAs,
+                )
                 if let preset, !preset.isBuiltIn {
-                    Button(String(localized: "Update “\(preset.localizedName)”", table: "Export", bundle: RedlampLocalization.bundle)) { store.updatePreset(preset.id, settings: settings) }
+                    Button(String(
+                        localized: "Update “\(preset.localizedName)”",
+                        table: "Export",
+                        bundle: RedlampLocalization.bundle,
+                    )) { store.updatePreset(preset.id, settings: settings) }
                         .disabled(!isEdited)
-                    Button(String(localized: "Delete “\(preset.localizedName)”", table: "Export", bundle: RedlampLocalization.bundle)) {
+                    Button(String(
+                        localized: "Delete “\(preset.localizedName)”",
+                        table: "Export",
+                        bundle: RedlampLocalization.bundle,
+                    )) {
                         store.deletePreset(preset.id)
                         presetID = nil
                     }
@@ -312,8 +390,13 @@ private struct PresetMenu: View {
     }
 
     private var title: String {
-        guard let preset else { return String(localized: "Custom", table: "Export", bundle: RedlampLocalization.bundle) }
-        return isEdited ? String(localized: "\(preset.localizedName) (edited)", table: "Export", bundle: RedlampLocalization.bundle) : preset.localizedName
+        guard let preset
+        else { return String(localized: "Custom", table: "Export", bundle: RedlampLocalization.bundle) }
+        return isEdited ? String(
+            localized: "\(preset.localizedName) (edited)",
+            table: "Export",
+            bundle: RedlampLocalization.bundle,
+        ) : preset.localizedName
     }
 
     private func item(_ preset: ExportPreset) -> some View {

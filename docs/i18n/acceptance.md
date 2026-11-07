@@ -1,6 +1,6 @@
 # 中文版构建与验收
 
-本文件是可重复执行的验收说明，不是通过证明。当前源码本地化仍在进行；本次环境没有 Xcode、mise，构建 Mac 无法解析。已安装的 `/Applications/Redlamp.app` 不是本次源码的构建结果。
+本文件是可重复执行的验收说明，不是通过证明。Xcode 27.2、mise 与构建输入现已安装在 SSD，Debug 构建通过，构建 Mac 仍无法解析。实际结果见 [构建验收记录](build-acceptance.md)。已安装的 `/Applications/Redlamp.app` 已替换为当前 Debug 中文构建，完整验收未完成。
 
 ## 构建与启动
 
@@ -12,7 +12,7 @@ mise run build
 mise run run
 ```
 
-本次检出还缺少 `vendor/build`、`vendor/cache`、`Tuist/.build` 和测试 RAW 夹具。以上直接生成命令要求先恢复这些构建输入；首次准备可按 README 的 Build and run 流程执行 `mise run generate`，它会构建 vendored 库、解析 Swift packages 并生成工作区。本轮未安装任何包或下载夹具。
+本次 SSD 构建工作区已准备 `vendor/build`、`vendor/cache`、`Tuist/.build` 和测试 RAW 夹具。运行前加载 `/Volumes/Extra/RedlampBuild/environment.sh`，使用该 SSD 上的 Xcode 和工具缓存。全新检出仍需按 README 的 Build and run 流程恢复固定版本的构建输入。
 
 这些命令使用仓库自己的配置。不要用已安装的旧版应用验证本次改动，也不要覆盖私人照片；使用测试照片的副本。
 
@@ -47,7 +47,9 @@ mise run e2e
 6. 检查导入、导出、设置、反馈、权限提示、错误信息和帮助窗口；验证动态计数、路径及文件名完整。
 7. 比较同一参数下的图像输出，确认本地化没有改变像素处理。运行仓库已有的回归与过程稳定性测试，并保留实际日志。
 
-## 当前证据
+## 源码阶段历史记录
+
+以下为安装工具链之前的记录；当前运行结果以 [构建验收记录](build-acceptance.md) 为准。
 
 - 2026-11-07：Settings、Shortcuts、InfoPlist 三个 catalog 共 331 条通过静态资源检查。
 - 恢复后的第一批 69 个 Swift 文件通过 `swiftc -frontend -parse`；后续变更需重新检查。

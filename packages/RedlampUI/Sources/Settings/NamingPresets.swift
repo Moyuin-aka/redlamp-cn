@@ -103,7 +103,12 @@ public final class NamingPresetStore {
 
     func setLastRename(_ template: NamingTemplate, options: NamingOptions) {
         guard lastRename?.template != template || lastRename?.options != options else { return }
-        lastRename = NamingPreset(id: "last-rename", name: String(localized: "Last Rename", table: "Settings", bundle: RedlampLocalization.bundle), template: template, options: options)
+        lastRename = NamingPreset(
+            id: "last-rename",
+            name: String(localized: "Last Rename", table: "Settings", bundle: RedlampLocalization.bundle),
+            template: template,
+            options: options,
+        )
         write()
     }
 

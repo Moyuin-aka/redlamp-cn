@@ -30,8 +30,18 @@ struct AcknowledgementsView: View {
     private var sidebar: some View {
         List(selection: $model.selection) {
             Section("Redlamp") {
-                Label(String(localized: "Licence and Source Code", table: "Auxiliary", bundle: RedlampLocalization.bundle), systemImage: "doc.text").tag(AcknowledgementsModel.Entry.redlamp)
-                Label(String(localized: "Trademarks", table: "Auxiliary", bundle: RedlampLocalization.bundle), systemImage: "c.circle").tag(AcknowledgementsModel.Entry.trademarks)
+                Label(
+                    String(
+                        localized: "Licence and Source Code",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    systemImage: "doc.text",
+                ).tag(AcknowledgementsModel.Entry.redlamp)
+                Label(
+                    String(localized: "Trademarks", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    systemImage: "c.circle",
+                ).tag(AcknowledgementsModel.Entry.trademarks)
             }
             Section(String(localized: "Built In", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
                 ForEach(model.components) { component in
@@ -41,7 +51,11 @@ struct AcknowledgementsView: View {
             Section(String(localized: "Downloadable Models", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
                 if let models = model.models {
                     if models.isEmpty {
-                        Text(String(localized: "None in this build", table: "Auxiliary", bundle: RedlampLocalization.bundle)).foregroundStyle(.secondary)
+                        Text(String(
+                            localized: "None in this build",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        )).foregroundStyle(.secondary)
                     }
                     ForEach(models) { info in
                         Text(info.name).tag(AcknowledgementsModel.Entry.model(info.id))
@@ -76,7 +90,14 @@ struct AcknowledgementsView: View {
         VStack(alignment: .leading, spacing: 12) {
             heading("Redlamp", model.version)
             Text(auxiliaryText(Acknowledgements.redlampNotice))
-            Link(String(localized: "Redlamp's source code on GitHub", table: "Auxiliary", bundle: RedlampLocalization.bundle), destination: model.source)
+            Link(
+                String(
+                    localized: "Redlamp's source code on GitHub",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                destination: model.source,
+            )
             texts([Acknowledgements.redlampLicence])
         }
     }
@@ -104,7 +125,10 @@ struct AcknowledgementsView: View {
             if let note = component.note {
                 Text(auxiliaryText(note))
             }
-            Link(String(localized: "Its source code, as built", table: "Auxiliary", bundle: RedlampLocalization.bundle), destination: component.source)
+            Link(
+                String(localized: "Its source code, as built", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                destination: component.source,
+            )
             texts(component.texts)
         }
     }
@@ -114,24 +138,57 @@ struct AcknowledgementsView: View {
             heading(info.name, ModelLicence.localizedSummary(info))
             Text(info.localizedPurpose)
             if !info.trainingData.isEmpty {
-                Text(String(localized: "Trained on \(info.trainingData.joined(separator: "; ")).", table: "Auxiliary", bundle: RedlampLocalization.bundle)).foregroundStyle(.secondary)
+                Text(String(
+                    localized: "Trained on \(info.trainingData.joined(separator: "; ")).",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )).foregroundStyle(.secondary)
             }
             switch ModelLicence(info) {
             case let .downloaded(file):
-                Text(String(localized: "Its licence, which came with its files:", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                Text(String(
+                    localized: "Its licence, which came with its files:",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 licence((try? String(contentsOf: file, encoding: .utf8)) ?? "")
             case let .withDownload(url):
-                Text(String(localized: "Its licence comes with its files when it downloads.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                Link(String(localized: "Read its licence", table: "Auxiliary", bundle: RedlampLocalization.bundle), destination: url)
+                Text(String(
+                    localized: "Its licence comes with its files when it downloads.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                Link(
+                    String(localized: "Read its licence", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    destination: url,
+                )
             case let .byName(page, standard):
                 Text(info.licence.map { name in
-                    String(localized: "Its files come without a licence file. Its publisher releases it under the \(name) licence, as the model's page says.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-                } ?? String(localized: "Its files come without a licence file. Its publisher releases it under the licence its page names, as the model's page says.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    String(
+                        localized: "Its files come without a licence file. Its publisher releases it under the \(name) licence, as the model's page says.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )
+                } ?? String(
+                    localized: "Its files come without a licence file. Its publisher releases it under the licence its page names, as the model's page says.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 if let page {
-                    Link(String(localized: "The model's page", table: "Auxiliary", bundle: RedlampLocalization.bundle), destination: page)
+                    Link(
+                        String(localized: "The model's page", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                        destination: page,
+                    )
                 }
                 if let standard, let name = info.licence {
-                    Link(String(localized: "The \(name) licence", table: "Auxiliary", bundle: RedlampLocalization.bundle), destination: standard)
+                    Link(
+                        String(
+                            localized: "The \(name) licence",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                        destination: standard,
+                    )
                 }
             }
         }

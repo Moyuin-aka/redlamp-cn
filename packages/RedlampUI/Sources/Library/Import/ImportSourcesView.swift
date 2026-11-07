@@ -12,8 +12,14 @@ final class ImportSourcesViewController: NSViewController, NSTableViewDataSource
     /// Add Folder…: the window asks for the folder.
     var onAddFolder: (() -> Void)?
     let table = NSTableView()
-    private let addButton = ImportSourcesViewController.barButton("plus", String(localized: "Add Folder…", table: "LibraryUI", bundle: RedlampLocalization.bundle))
-    private let removeButton = ImportSourcesViewController.barButton("minus", String(localized: "Remove", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+    private let addButton = ImportSourcesViewController.barButton(
+        "plus",
+        String(localized: "Add Folder…", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+    )
+    private let removeButton = ImportSourcesViewController.barButton(
+        "minus",
+        String(localized: "Remove", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+    )
     private var reloading = false
     /// What each row showed when the table was last loaded: it's loaded again only when that changes.
     private var shownRows: [String] = []
@@ -29,7 +35,11 @@ final class ImportSourcesViewController: NSViewController, NSTableViewDataSource
     }
 
     override func loadView() {
-        let title = NSTextField(labelWithString: String(localized: "From", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        let title = NSTextField(labelWithString: String(
+            localized: "From",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         title.font = .systemFont(ofSize: NSFont.smallSystemFontSize, weight: .semibold)
         title.textColor = .secondaryLabelColor
         let column = NSTableColumn(identifier: NSUserInterfaceItemIdentifier("source"))
@@ -152,14 +162,26 @@ final class ImportSourceRow: NSTableCellView {
         box.isEnabled = source.problem == nil && !source.isEjected
         box.target = self
         box.action = #selector(toggled)
-        box.setAccessibilityLabel(String(localized: "Import from \(source.source.name)", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        box.setAccessibilityLabel(String(
+            localized: "Import from \(source.source.name)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         box.setAccessibilityIdentifier("import.source." + source.source.name)
         let symbol = NSImageView(image: PixelSymbol.image(
             source.isCard ? "sdcard" : "folder", pointSize: 13,
-            accessibilityDescription: source.isCard ? String(localized: "Card", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Folder", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            accessibilityDescription: source.isCard ? String(
+                localized: "Card",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "Folder", table: "LibraryUI", bundle: RedlampLocalization.bundle),
         ))
         symbol.contentTintColor = .secondaryLabelColor
-        symbol.toolTip = source.isCard ? String(localized: "Card", table: "LibraryUI", bundle: RedlampLocalization.bundle) : source.source.url.path
+        symbol.toolTip = source.isCard ? String(
+            localized: "Card",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) : source.source.url.path
         let name = NSTextField(labelWithString: source.source.name)
         name.font = .systemFont(ofSize: NSFont.systemFontSize, weight: .medium)
         name.lineBreakMode = .byTruncatingMiddle
@@ -172,10 +194,22 @@ final class ImportSourceRow: NSTableCellView {
         text.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         var top: [NSView] = [box, symbol, name]
         if source.isCard, source.source.medium.isEjectable, !source.isEjected, source.progress == nil {
-            ejectButton.image = PixelSymbol.image("eject", pointSize: 13, accessibilityDescription: String(localized: "Eject", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+            ejectButton.image = PixelSymbol.image(
+                "eject",
+                pointSize: 13,
+                accessibilityDescription: String(
+                    localized: "Eject",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            )
             ejectButton.isBordered = false
             ejectButton.contentTintColor = .secondaryLabelColor
-            ejectButton.toolTip = String(localized: "Eject \(source.source.name)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            ejectButton.toolTip = String(
+                localized: "Eject \(source.source.name)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             ejectButton.target = self
             ejectButton.action = #selector(eject)
             ejectButton.setAccessibilityIdentifier("import.eject." + source.source.name)

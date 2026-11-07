@@ -73,7 +73,11 @@ struct PaletteSliderBar: View {
                     Spacer(minLength: 8)
                     PaletteQueryField(
                         text: palette.text,
-                        placeholder: String(localized: "type a value or a name", table: "Palette", bundle: RedlampLocalization.bundle),
+                        placeholder: String(
+                            localized: "type a value or a name",
+                            table: "Palette",
+                            bundle: RedlampLocalization.bundle,
+                        ),
                         font: .monospacedDigitSystemFont(ofSize: 12, weight: .regular),
                         alignment: .right,
                         textColor: palette.typedIsInvalid ? .systemRed : colors.tokens.value.nsColor,
@@ -95,7 +99,11 @@ struct PaletteSliderBar: View {
             PaletteHintCapsule(hints: palette.hints)
         }
         .accessibilityElement(children: .contain)
-        .accessibilityLabel(String(localized: "\(parameter.localizedDisplayName) slider", table: "Palette", bundle: RedlampLocalization.bundle))
+        .accessibilityLabel(String(
+            localized: "\(parameter.localizedDisplayName) slider",
+            table: "Palette",
+            bundle: RedlampLocalization.bundle,
+        ))
         .accessibilityValue(editor.info == nil ? "" : spec.formatted(editor.sliderValue(parameter)))
         .accessibilityHint(palette.hints.map { "\($0.title): \($0.keys.joined(separator: " "))" }
             .joined(separator: ", "))

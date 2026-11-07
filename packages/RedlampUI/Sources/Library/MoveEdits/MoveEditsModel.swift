@@ -250,63 +250,139 @@ final class MoveEditsModel {
     }
 
     var heading: String {
-        String(localized: "Move Edits and Metadata of “\(root.name)”", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        String(
+            localized: "Move Edits and Metadata of “\(root.name)”",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     /// How many photos have edits or metadata in the place they'd leave: the index's count until the disk's is in.
     var count: String {
         let place = Self.localizedPlace(source)
         guard let photos = plan.map({ $0.items.count + $0.conflicts.count }) ?? indexed else {
-            return String(localized: "Counting the photos with edits or metadata \(place)…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Counting the photos with edits or metadata \(place)…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        guard photos > 0 else { return String(localized: "No photo has edits or metadata \(place).", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
-        return String(localized: "\(Self.localizedPhotos(photos)) \(photos == 1 ? String(localized: "has", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "have", table: "LibraryUI", bundle: RedlampLocalization.bundle)) edits or metadata \(place).", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        guard photos > 0 else { return String(
+            localized: "No photo has edits or metadata \(place).",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) }
+        return String(
+            localized: "\(Self.localizedPhotos(photos)) \(photos == 1 ? String(localized: "has", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "have", table: "LibraryUI", bundle: RedlampLocalization.bundle)) edits or metadata \(place).",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     var kept: String {
         placement == .besidePhotos
-            ? String(localized: "Beside the photos, in a .redlamp file next to each one", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "In Redlamp on this Mac, in its library", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "Beside the photos, in a .redlamp file next to each one",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "In Redlamp on this Mac, in its library",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     var goingTo: String {
-        destination == .besidePhotos ? String(localized: "Beside the photos", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Redlamp on this Mac", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        destination == .besidePhotos ? String(
+            localized: "Beside the photos",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) : String(localized: "Redlamp on this Mac", table: "LibraryUI", bundle: RedlampLocalization.bundle)
     }
 
-    static let how = String(localized: "Each photo's edits and metadata are copied to the new place and checked against the original, and only then is the original removed. Nothing already there is overwritten. If Redlamp quits during the move, it finishes the move the next time it opens. Other apps' .xmp files stay beside the photos, where those apps look for them.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+    static let how = String(
+        localized: "Each photo's edits and metadata are copied to the new place and checked against the original, and only then is the original removed. Nothing already there is overwritten. If Redlamp quits during the move, it finishes the move the next time it opens. Other apps' .xmp files stay beside the photos, where those apps look for them.",
+        table: "LibraryUI",
+        bundle: RedlampLocalization.bundle,
+    )
 
     var what: String {
         destination == .onThisMac
-            ? String(localized: "In Redlamp on this Mac they're found again wherever the disk is connected, but other Macs and other apps don't see them.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "Beside the photos they go wherever the photos go, and another Mac with the folder reads them too.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "In Redlamp on this Mac they're found again wherever the disk is connected, but other Macs and other apps don't see them.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "Beside the photos they go wherever the photos go, and another Mac with the folder reads them too.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     /// What the status line says: progress, a refusal, or how the move went.
     var status: String {
         switch phase {
         case .checking:
-            return String(localized: "Finding the edits and metadata in the folder…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Finding the edits and metadata in the folder…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case .saving:
-            return String(localized: "Saving the open photo's edit first…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Saving the open photo's edit first…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .moving(progress):
             if unfinished != nil, progress.total == 0 {
-                return String(localized: "Finishing the move Redlamp was making when it quit…", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                return String(
+                    localized: "Finishing the move Redlamp was making when it quit…",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
-            let doing = progress.isRollingBack ? String(localized: "Putting back", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Moving", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            return String(localized: "\(doing): \(Self.count(progress.done)) of \(Self.localizedPhotos(progress.total))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            let doing = progress.isRollingBack ? String(
+                localized: "Putting back",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "Moving", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\(doing): \(Self.count(progress.done)) of \(Self.localizedPhotos(progress.total))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .done(message), let .settled(message), let .failed(message):
             return message
         case .ready:
             if let refusal {
-                return String(localized: "\(refusal), so its edits and metadata stay \(Self.localizedPlace(source)).", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                return String(
+                    localized: "\(refusal), so its edits and metadata stay \(Self.localizedPlace(source)).",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
             if !conflicts.isEmpty {
                 let names = conflicts.prefix(3).map { ($0.photo as NSString).lastPathComponent }
-                let more = conflicts.count > 3 ? String(localized: " and \(conflicts.count - 3) more", table: "LibraryUI", bundle: RedlampLocalization.bundle) : ""
-                return String(localized: "\(Self.localizedPhotos(conflicts.count)) \(conflicts.count == 1 ? String(localized: "has", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "have", table: "LibraryUI", bundle: RedlampLocalization.bundle)) edits and metadata in both places: \(names.joined(separator: ", "))\(more). Moving keeps the copy saved last, which Redlamp reads, and sets the other aside.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                let more = conflicts.count > 3 ? String(
+                    localized: " and \(conflicts.count - 3) more",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) : ""
+                return String(
+                    localized: "\(Self.localizedPhotos(conflicts.count)) \(conflicts.count == 1 ? String(localized: "has", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "have", table: "LibraryUI", bundle: RedlampLocalization.bundle)) edits and metadata in both places: \(names.joined(separator: ", "))\(more). Moving keeps the copy saved last, which Redlamp reads, and sets the other aside.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
             if plan?.items.isEmpty == true {
-                return String(localized: "Moving keeps new edits and metadata \(Self.localizedPlace(destination)).", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+                return String(
+                    localized: "Moving keeps new edits and metadata \(Self.localizedPlace(destination)).",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
             return ""
         }
@@ -340,7 +416,11 @@ final class MoveEditsModel {
     }
 
     static func localizedSettled(_ photos: Int, keptIn destination: RootRecord.Sidecars) -> String {
-        String(localized: "\(localizedPhotos(photos)) had edits and metadata in both places: the copy saved last was kept \(localizedPlace(destination)), and the other set aside.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        String(
+            localized: "\(localizedPhotos(photos)) had edits and metadata in both places: the copy saved last was kept \(localizedPlace(destination)), and the other set aside.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     static func count(_ number: Int) -> String {

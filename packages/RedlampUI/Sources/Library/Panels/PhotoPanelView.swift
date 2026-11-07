@@ -78,11 +78,36 @@ final class PhotoPanelView: PanelStackView {
         case .folder: return URL(fileURLWithPath: item.folderPath).lastPathComponent
         case .size: return ByteCountFormatter.string(fromByteCount: item.size, countStyle: .file)
         case .modified: return item.modified.formatted(date: .abbreviated, time: .shortened)
-        case .rating: return metadata.rating > 0 ? String(repeating: "★", count: metadata.rating) : String(localized: "None", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case .flag: return metadata.flag.map { $0 == .pick ? String(localized: "Pick", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "Rejected", table: "LibraryUI", bundle: RedlampLocalization.bundle) } ?? String(localized: "None", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case .label: return metadata.label.map { libraryPanelText($0.rawValue.capitalized) } ?? metadata.customLabel ?? String(localized: "None", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case .marked: return metadata.mark ? String(localized: "Yes", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "No", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        case .edited: return item.hasEdits ? String(localized: "Yes", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "No", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .rating: return metadata.rating > 0 ? String(repeating: "★", count: metadata.rating) : String(
+                localized: "None",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .flag: return metadata.flag.map { $0 == .pick ? String(
+                localized: "Pick",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "Rejected", table: "LibraryUI", bundle: RedlampLocalization.bundle) } ?? String(
+                localized: "None",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .label: return metadata.label.map { libraryPanelText($0.rawValue.capitalized) } ?? metadata
+            .customLabel ?? String(
+                localized: "None",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .marked: return metadata.mark ? String(
+                localized: "Yes",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "No", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .edited: return item.hasEdits ? String(
+                localized: "Yes",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "No", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 }

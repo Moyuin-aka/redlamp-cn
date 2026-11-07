@@ -24,19 +24,37 @@ final class LibraryFilterBarView: NSView, NSTokenFieldDelegate, ThemeFollowing {
     private var counts: LibraryObservation?
     private let status = filterLabel("")
     /// The whole library's photos, which a click searches with the same query (DEC-67).
-    private let searchAll = FilterBarButton(identifier: "library.filter.search-all", tip: String(localized: "Search All Photographs", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+    private let searchAll = FilterBarButton(
+        identifier: "library.filter.search-all",
+        tip: String(localized: "Search All Photographs", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+    )
     /// While the filter is off (⌘L) with a query: turns it on.
-    private let filterOff = FilterBarButton(identifier: "library.filter.none", tip: String(localized: "Filter Off", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+    private let filterOff = FilterBarButton(
+        identifier: "library.filter.none",
+        tip: String(localized: "Filter Off", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+    )
     /// While the filter finds none of the source's photos: what it offers in place of the term in its way.
     private let offers: FilterOffersView
-    private let sort = FilterPopUp(identifier: "library.filter.sort", tip: String(localized: "Sort", table: "LibraryUI", bundle: RedlampLocalization.bundle), large: true)
+    private let sort = FilterPopUp(
+        identifier: "library.filter.sort",
+        tip: String(localized: "Sort", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        large: true,
+    )
     private let direction = FilterBarButton(
         identifier: "library.filter.direction",
         symbol: "arrow.up",
         tip: String(localized: "Ascending", table: "LibraryUI", bundle: RedlampLocalization.bundle),
     )
-    private let presets = FilterPopUp(identifier: "library.filter.presets", tip: String(localized: "Filter Presets", table: "LibraryUI", bundle: RedlampLocalization.bundle), large: true)
-    private let lock = FilterBarButton(identifier: "library.filter.lock", symbol: "lock.open", tip: String(localized: "Lock Filters", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+    private let presets = FilterPopUp(
+        identifier: "library.filter.presets",
+        tip: String(localized: "Filter Presets", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        large: true,
+    )
+    private let lock = FilterBarButton(
+        identifier: "library.filter.lock",
+        symbol: "lock.open",
+        tip: String(localized: "Lock Filters", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+    )
     let field = FilterSearchField()
     /// The field's capsule: the regular glass of the toolbar's own buttons and the Library and Develop picker, in
     /// either appearance.
@@ -62,16 +80,28 @@ final class LibraryFilterBarView: NSView, NSTokenFieldDelegate, ThemeFollowing {
         layer?.backgroundColor = LibraryLook.bar
         setAccessibilityElement(true)
         setAccessibilityRole(.group)
-        setAccessibilityLabel(String(localized: "Library Filter", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        setAccessibilityLabel(String(
+            localized: "Library Filter",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         setAccessibilityIdentifier("library.filter")
         status.font = .systemFont(ofSize: NSFont.systemFontSize)
         status.alignment = .right
         searchAll.onPress = { [weak self] in self?.model.searchAllPhotographs() }
-        searchAll.toolTip = String(localized: "Search All Photographs for this filter", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        searchAll.toolTip = String(
+            localized: "Search All Photographs for this filter",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         searchAll.isHidden = true
         filterOff.title = String(localized: "Filter Off", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         filterOff.isHidden = true
-        filterOff.toolTip = String(localized: "The filter is off: click to turn it on (\(ShortcutAction.toggleFilters.title))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        filterOff.toolTip = String(
+            localized: "The filter is off: click to turn it on (\(ShortcutAction.toggleFilters.title))",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         filterOff.onPress = { [weak self] in self?.model.perform(.toggleFilters) }
         sort.onChoose = { [weak self] tag in
             guard LibrarySortField.allCases.indices.contains(tag) else { return }
@@ -80,7 +110,11 @@ final class LibraryFilterBarView: NSView, NSTokenFieldDelegate, ThemeFollowing {
         direction.onPress = { [weak self] in self?.model.perform(.reverseSort) }
         presets.onChoose = { [weak self] tag in self?.presetChosen(tag) }
         lock.onPress = { [weak self] in self?.model.perform(.lockFilters) }
-        lock.toolTip = String(localized: "Lock Filters: keep this filter as sources change", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        lock.toolTip = String(
+            localized: "Lock Filters: keep this filter as sources change",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         offers.onResize = { [weak self] in self?.needsLayout = true }
         field.delegate = self
         field.clearButton.target = self
@@ -89,7 +123,11 @@ final class LibraryFilterBarView: NSView, NSTokenFieldDelegate, ThemeFollowing {
         field.attributeButton.action = #selector(attributeChosen)
         field.metadataButton.target = self
         field.metadataButton.action = #selector(metadataChosen)
-        field.toolTip = String(localized: "Words find names, folders, keywords and captions; terms such as rating>=3 camera:X-T5 kw:birds -flag:reject filter, Tab completing them", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        field.toolTip = String(
+            localized: "Words find names, folders, keywords and captions; terms such as rating>=3 camera:X-T5 kw:birds -flag:reject filter, Tab completing them",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         fieldGlass.cornerRadius = FilterSearchField.height / 2
         fieldGlass.contentView = field
         fieldGlass.style = .regular
@@ -211,8 +249,16 @@ final class LibraryFilterBarView: NSView, NSTokenFieldDelegate, ThemeFollowing {
         )
         direction.symbol = filters.sort.ascending ? "arrow.up" : "arrow.down"
         let directionTip = filters.sort.ascending
-            ? String(localized: "Ascending (\(ShortcutAction.reverseSort.title))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "Descending (\(ShortcutAction.reverseSort.title))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "Ascending (\(ShortcutAction.reverseSort.title))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "Descending (\(ShortcutAction.reverseSort.title))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         if direction.toolTip != directionTip {
             direction.toolTip = directionTip
             direction.setAccessibilityLabel(directionTip)
@@ -242,9 +288,17 @@ final class LibraryFilterBarView: NSView, NSTokenFieldDelegate, ThemeFollowing {
     /// "Search" and the source shown, whose photos typing narrows (DEC-67).
     private var placeholder: String {
         if let source = model.library.shownSource {
-            return String(localized: "Search \(model.librarySources.title(of: source))", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Search \(model.librarySources.title(of: source))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        return model.folder.map { String(localized: "Search \($0.lastPathComponent)", table: "LibraryUI", bundle: RedlampLocalization.bundle) } ?? String(localized: "Search", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        return model.folder.map { String(
+            localized: "Search \($0.lastPathComponent)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) } ?? String(localized: "Search", table: "LibraryUI", bundle: RedlampLocalization.bundle)
     }
 
     /// What the field can't read, while it can't; else the photos found, or what the library is waiting for.
@@ -253,7 +307,12 @@ final class LibraryFilterBarView: NSView, NSTokenFieldDelegate, ThemeFollowing {
         let total = filters.listed?.total ?? model.library.count
         let shown = model.library.isFiltered ? model.library.count : total
         let count = !model.hasFilterSource ? "" : shown == total
-            ? String(localized: "\(total.formatted()) photos", table: "LibraryUI", bundle: RedlampLocalization.bundle) : String(localized: "\(shown.formatted()) of \(total.formatted())", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            ? String(localized: "\(total.formatted()) photos", table: "LibraryUI", bundle: RedlampLocalization.bundle) :
+            String(
+                localized: "\(shown.formatted()) of \(total.formatted())",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         let error = filters.error?.localizedMessage
         set(status, error ?? (note.isEmpty ? count : note))
         let color: NSColor = error == nil ? LibraryLook.tokens.secondaryLabel.nsColor : .systemRed
@@ -271,7 +330,11 @@ final class LibraryFilterBarView: NSView, NSTokenFieldDelegate, ThemeFollowing {
         searchAllWanted = model.library.shownSource != .allPhotographs && model.hasFilterSource
             && !filters.filter.text.trimmingCharacters(in: .whitespaces).isEmpty
             && model.library.service?.isReady == true
-        let title = model.librarySources.count(of: .allPhotographs).map { String(localized: "Search All \($0.formatted())", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+        let title = model.librarySources.count(of: .allPhotographs).map { String(
+            localized: "Search All \($0.formatted())",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) }
             ?? String(localized: "Search All Photographs", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         if searchAll.title != title {
             searchAll.title = title
@@ -280,11 +343,31 @@ final class LibraryFilterBarView: NSView, NSTokenFieldDelegate, ThemeFollowing {
 
     private func updatePresets(_ filters: LibraryFilters) {
         let current = filters.preset
-        var items: [(title: String?, tag: Int)] = current == nil ? [(String(localized: "Custom Filter", table: "LibraryUI", bundle: RedlampLocalization.bundle), -1), (nil, 0)] : []
+        var items: [(title: String?, tag: Int)] = current == nil ? [
+            (String(localized: "Custom Filter", table: "LibraryUI", bundle: RedlampLocalization.bundle), -1),
+            (nil, 0),
+        ] : []
         items += filters.presets.enumerated().map { ($1.localizedName, $0) }
-        items += [(nil, 0), (String(localized: "Save Current Settings as New Preset…", table: "LibraryUI", bundle: RedlampLocalization.bundle), -2)]
+        items += [
+            (nil, 0),
+            (
+                String(
+                    localized: "Save Current Settings as New Preset…",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                -2,
+            ),
+        ]
         if let current, !current.isBuiltIn {
-            items.append((String(localized: "Delete Preset “\(current.name)”…", table: "LibraryUI", bundle: RedlampLocalization.bundle), -3))
+            items.append((
+                String(
+                    localized: "Delete Preset “\(current.name)”…",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                -3,
+            ))
         }
         presets.set(items, chosen: current.flatMap { preset in filters.presets.firstIndex(of: preset) } ?? -1)
     }
@@ -489,10 +572,22 @@ extension LibraryFilterBarView {
     private func savePreset() {
         guard let filters = model.libraryFilters else { return }
         let alert = NSAlert()
-        alert.messageText = String(localized: "New Filter Preset", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        alert.informativeText = String(localized: "The filter, its rows and its columns are saved under this name.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        alert.messageText = String(
+            localized: "New Filter Preset",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        alert.informativeText = String(
+            localized: "The filter, its rows and its columns are saved under this name.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         let name = NSTextField(frame: CGRect(x: 0, y: 0, width: 240, height: 22))
-        name.placeholderString = String(localized: "Preset Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        name.placeholderString = String(
+            localized: "Preset Name",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         alert.accessoryView = name
         alert.addButton(withTitle: String(localized: "Create", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         alert.addButton(withTitle: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle))
@@ -577,6 +672,10 @@ extension EditorModel {
             return "\(waiting)…"
         }
         guard folder != nil, !library.isShownFromLibrary, libraryFilters?.filter.isEmpty == false else { return "" }
-        return String(localized: "Filters apply once the library has indexed this folder", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "Filters apply once the library has indexed this folder",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 }

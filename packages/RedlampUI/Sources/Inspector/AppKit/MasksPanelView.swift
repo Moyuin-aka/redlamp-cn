@@ -22,17 +22,23 @@ final class MasksPanelView: ColumnView {
     private lazy var messages = panelRows.native(MaskMessages())
     private lazy var peoplePicker = panelRows.native(OpenPeoplePicker())
     private lazy var landscapePicker = panelRows.native(OpenLandscapePicker())
-    private lazy var picker = panelRows.native(
-        MaskPicker(mode: .new, inline: true)
-            .padding(.horizontal, Metrics.panelPadding)
-            .padding(.bottom, 12),
-    )
-    private lazy var list = panelRows.native(
-        MaskList()
-            .padding(.horizontal, Metrics.panelPadding)
-            .padding(.bottom, 8)
-            .background(MaskThumbnailRefresher()),
-    )
+    private lazy var picker = { @MainActor in
+        panelRows.native(
+            MaskPicker(mode: .new, inline: true)
+                .padding(.horizontal, Metrics.panelPadding)
+                .padding(.bottom, 12),
+        )
+    }()
+
+    private lazy var list = { @MainActor in
+        panelRows.native(
+            MaskList()
+                .padding(.horizontal, Metrics.panelPadding)
+                .padding(.bottom, 8)
+                .background(MaskThumbnailRefresher()),
+        )
+    }()
+
     private lazy var noSelection = panelRows.native(NoMaskSelected())
     private let divider = DividerView()
     /// Each mask's settings, kept while the mask exists so switching between masks reuses them.
@@ -150,7 +156,12 @@ final class MasksPanelView: ColumnView {
     /// the adjustments.
     private func editorColumn(_ mask: MaskOutline, tools: MaskKind?, rows: PanelRows) -> ColumnView {
         var views: [NSView] = [
-            rows.header(mask.name, [], localizesTitle: false, accessory: rows.native(HStack { MaskHeaderControls(mask: mask) })),
+            rows.header(
+                mask.name,
+                [],
+                localizesTitle: false,
+                accessory: rows.native(HStack { MaskHeaderControls(mask: mask) }),
+            ),
             rows.slider(.maskAmount),
             rows.gap(6),
             rows.header("Components, applied top to bottom", []),

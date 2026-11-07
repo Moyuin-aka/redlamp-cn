@@ -15,9 +15,17 @@ public extension LibrarySources {
     /// Why `name` can't name a place inside `set`, in words; nil when it can. `renaming` is the place being
     /// renamed, which may keep its name.
     func problem(naming name: String, inside set: CollectionPath?, renaming: CollectionPath? = nil) -> String? {
-        guard let path = place(named: name, inside: set) else { return String(localized: "Give it a name.", table: "LibraryUI", bundle: RedlampLocalization.bundle) }
+        guard let path = place(named: name, inside: set) else { return String(
+            localized: "Give it a name.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) }
         guard path != renaming, collections[path] != nil else { return nil }
-        return String(localized: "“\(path.displayName)” is in the collection list already.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "“\(path.displayName)” is in the collection list already.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     /// Makes a set, or a collection inside `set`; `adding` the selection's photos to a collection, and making it
@@ -36,14 +44,31 @@ public extension LibrarySources {
         }
         let title = "New \(kind == .set ? "collection set" : "collection") “\(path.displayName)”"
         let displayTitle = kind == .set
-            ? String(localized: "New collection set “\(path.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-            : String(localized: "New collection “\(path.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        guard adding, kind == .collection, model.selectedCount > 0 else { return make(changes, title: title, displayTitle: displayTitle) }
+            ? String(
+                localized: "New collection set “\(path.displayName)”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "New collection “\(path.displayName)”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        guard adding, kind == .collection, model.selectedCount > 0 else { return make(
+            changes,
+            title: title,
+            displayTitle: displayTitle,
+        ) }
         let photos = selectedPhotosNow()
         Task { [weak self] in
             guard let self else { return }
             let ids = await photos()
-            make(ids.isEmpty ? changes : changes + [.collections(.add(ids, to: path))], title: title, displayTitle: displayTitle, onSelection: true)
+            make(
+                ids.isEmpty ? changes : changes + [.collections(.add(ids, to: path))],
+                title: title,
+                displayTitle: displayTitle,
+                onSelection: true,
+            )
         }
         return true
     }
@@ -62,7 +87,11 @@ public extension LibrarySources {
         changes.append(.collections(.smart(path, query: query)))
         let title = editing == nil ? "New smart collection “\(path.displayName)”" : "Edit “\(path.displayName)”"
         let displayTitle = editing == nil
-            ? String(localized: "New smart collection “\(path.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "New smart collection “\(path.displayName)”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             : String(localized: "Edit “\(path.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         let reshow = editing.map { shown == .collection($0) && $0 != path } ?? false
         return make(changes, title: title, displayTitle: displayTitle) { [weak self] in
@@ -79,7 +108,16 @@ public extension LibrarySources {
         guard problem(naming: name, inside: path.parent, renaming: path) == nil,
               let renamed = place(named: name, inside: path.parent), renamed != path
         else { return false }
-        return move(path, to: renamed, title: "Rename “\(path.displayName)” to “\(renamed.name)”", displayTitle: String(localized: "Rename “\(path.displayName)” to “\(renamed.name)”", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        return move(
+            path,
+            to: renamed,
+            title: "Rename “\(path.displayName)” to “\(renamed.name)”",
+            displayTitle: String(
+                localized: "Rename “\(path.displayName)” to “\(renamed.name)”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+        )
     }
 
     /// Moves the place at `path` into `set`, or to the top of the list.
@@ -88,7 +126,16 @@ public extension LibrarySources {
         guard set != path.parent, !(set?.isWithin(path) ?? false), let moved = place(named: path.name, inside: set),
               collections[moved] == nil
         else { return false }
-        return move(path, to: moved, title: "Move “\(path.displayName)” to “\(set?.displayName ?? "Collections")”", displayTitle: String(localized: "Move “\(path.displayName)” to “\(set?.displayName ?? String(localized: "Collections", table: "LibraryUI", bundle: RedlampLocalization.bundle))”", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        return move(
+            path,
+            to: moved,
+            title: "Move “\(path.displayName)” to “\(set?.displayName ?? "Collections")”",
+            displayTitle: String(
+                localized: "Move “\(path.displayName)” to “\(set?.displayName ?? String(localized: "Collections", table: "LibraryUI", bundle: RedlampLocalization.bundle))”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+        )
     }
 
     private func move(_ path: CollectionPath, to moved: CollectionPath, title: String, displayTitle: String) -> Bool {
@@ -114,7 +161,15 @@ public extension LibrarySources {
         } else {
             false
         }
-        return make([.collections(.delete([path]))], title: "Delete “\(path.displayName)”", displayTitle: String(localized: "Delete “\(path.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle)) { [weak self] in
+        return make(
+            [.collections(.delete([path]))],
+            title: "Delete “\(path.displayName)”",
+            displayTitle: String(
+                localized: "Delete “\(path.displayName)”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+        ) { [weak self] in
             if shownWithin {
                 self?.show(.allPhotographs)
             }
@@ -129,7 +184,11 @@ public extension LibrarySources {
         return make(
             [.collections(.target(path))],
             title: path.map { "Make “\($0.displayName)” the target" } ?? "Make Marked the target",
-            displayTitle: path.map { String(localized: "Make “\($0.displayName)” the target", table: "LibraryUI", bundle: RedlampLocalization.bundle) } ?? String(localized: "Make Marked the target", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            displayTitle: path.map { String(
+                localized: "Make “\($0.displayName)” the target",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) } ?? String(localized: "Make Marked the target", table: "LibraryUI", bundle: RedlampLocalization.bundle),
         )
     }
 
@@ -162,7 +221,12 @@ public extension LibrarySources {
             let ids = await photos()
             guard !ids.isEmpty else { return }
             make(
-                [.collections(.add(ids, to: path))], title: "Add \(Self.count(ids.count)) to “\(path.displayName)”", displayTitle: String(localized: "Add \(LibraryPanels.localizedCount(ids.count)) to “\(path.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                [.collections(.add(ids, to: path))], title: "Add \(Self.count(ids.count)) to “\(path.displayName)”",
+                displayTitle: String(
+                    localized: "Add \(LibraryPanels.localizedCount(ids.count)) to “\(path.displayName)”",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
                 onSelection: true,
             )
         }
@@ -203,7 +267,11 @@ public extension LibrarySources {
             guard !ids.isEmpty else { return }
             make(
                 [.collections(.remove(ids, from: path))],
-                title: "Remove \(Self.count(ids.count)) from “\(path.displayName)”", displayTitle: String(localized: "Remove \(LibraryPanels.localizedCount(ids.count)) from “\(path.displayName)”", table: "LibraryUI", bundle: RedlampLocalization.bundle), onSelection: true,
+                title: "Remove \(Self.count(ids.count)) from “\(path.displayName)”", displayTitle: String(
+                    localized: "Remove \(LibraryPanels.localizedCount(ids.count)) from “\(path.displayName)”",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ), onSelection: true,
             )
         }
         return true
@@ -226,7 +294,8 @@ extension LibrarySources {
     ) -> Bool {
         guard let model else { return false }
         let panels = model.libraryPanels
-        guard panels.make(changes, title: title, displayTitle: displayTitle, onSelection: onSelection) else { return false }
+        guard panels.make(changes, title: title, displayTitle: displayTitle, onSelection: onSelection)
+        else { return false }
         Task { [weak self] in
             await panels.written()
             self?.recount()

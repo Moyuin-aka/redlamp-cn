@@ -193,9 +193,17 @@ public enum ModelLicence: Equatable {
 
 public extension ModelLicence {
     static func localizedSummary(_ model: ModelInfo) -> String {
-        let weights = model.licence ?? String(localized: "Not stated", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        let weights = model.licence ?? String(
+            localized: "Not stated",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
         guard let code = model.codeLicence, code != weights else { return weights }
-        return String(localized: "Weights: \(weights). Code: \(code).", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "Weights: \(weights). Code: \(code).",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 }
 

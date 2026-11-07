@@ -58,7 +58,8 @@ public struct ThemeFamily: Identifiable, Sendable, Hashable {
     public var light: ThemeSource
 
     public var localizedDisplayName: String {
-        guard ThemeCatalog.families.contains(where: { $0.id == id && $0.displayName == displayName }) else { return displayName }
+        guard ThemeCatalog.families.contains(where: { $0.id == id && $0.displayName == displayName })
+        else { return displayName }
         return DesignLocalization.text(displayName)
     }
 

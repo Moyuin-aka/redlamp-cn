@@ -143,7 +143,15 @@ public enum ExportActions {
         }
         let answers: [ExistingFilePolicy] = several ? [.overwrite, .addNumber, .skip] : [.overwrite, .addNumber]
         for answer in answers {
-            alert.addButton(withTitle: answer == .overwrite ? String(localized: "Replace", table: "Export", bundle: RedlampLocalization.bundle) : answer == .addNumber ? String(localized: "Keep Both", table: "Export", bundle: RedlampLocalization.bundle) : String(localized: "Skip", table: "Export", bundle: RedlampLocalization.bundle))
+            alert.addButton(withTitle: answer == .overwrite ? String(
+                localized: "Replace",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            ) : answer == .addNumber ? String(
+                localized: "Keep Both",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "Skip", table: "Export", bundle: RedlampLocalization.bundle))
         }
         alert.addButton(withTitle: String(localized: "Cancel", table: "Export", bundle: RedlampLocalization.bundle))
         alert.beginSheetModal(for: window) { response in
@@ -208,7 +216,11 @@ public enum ExportActions {
                 let alert = NSAlert(error: error)
                 alert.messageText = localizedEditingError(error, preserving: alert.messageText)
                 alert.addButton(withTitle: String(localized: "OK", table: "Export", bundle: RedlampLocalization.bundle))
-                alert.addButton(withTitle: String(localized: "Report This Problem…", table: "Export", bundle: RedlampLocalization.bundle))
+                alert.addButton(withTitle: String(
+                    localized: "Report This Problem…",
+                    table: "Export",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 show(alert, on: window) { response in
                     if response == .alertSecondButtonReturn {
                         model.sendFeedback(FeedbackPrefill(
@@ -236,14 +248,30 @@ public enum ExportActions {
         let alert = NSAlert()
         alert.alertStyle = .warning
         alert.messageText = report.failures.count == 1
-            ? String(localized: "1 of the \(report.total) photos wasn't exported.", table: "Export", bundle: RedlampLocalization.bundle)
-            : String(localized: "\(report.failures.count) of the \(report.total) photos weren't exported.", table: "Export", bundle: RedlampLocalization.bundle)
+            ? String(
+                localized: "1 of the \(report.total) photos wasn't exported.",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "\(report.failures.count) of the \(report.total) photos weren't exported.",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            )
         alert.informativeText = failureList(report.failures)
         alert.addButton(withTitle: String(localized: "OK", table: "Export", bundle: RedlampLocalization.bundle))
         if !report.written.isEmpty {
-            alert.addButton(withTitle: String(localized: "Show in Finder", table: "Export", bundle: RedlampLocalization.bundle))
+            alert.addButton(withTitle: String(
+                localized: "Show in Finder",
+                table: "Export",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
-        alert.addButton(withTitle: String(localized: "Report This Problem…", table: "Export", bundle: RedlampLocalization.bundle))
+        alert.addButton(withTitle: String(
+            localized: "Report This Problem…",
+            table: "Export",
+            bundle: RedlampLocalization.bundle,
+        ))
         let showsFinder = !report.written.isEmpty
         show(alert, on: window) { response in
             switch response {
@@ -260,7 +288,11 @@ public enum ExportActions {
     /// Each photo and why, the first ten, then how many more.
     static func failureList(_ failures: [BatchExport.Failure]) -> String {
         let shown = failures.prefix(10).map { "\($0.photo.lastPathComponent): \($0.localizedReason)" }
-        let more = failures.count > shown.count ? [String(localized: "And \(failures.count - shown.count) more.", table: "Export", bundle: RedlampLocalization.bundle)] : []
+        let more = failures.count > shown.count ? [String(
+            localized: "And \(failures.count - shown.count) more.",
+            table: "Export",
+            bundle: RedlampLocalization.bundle,
+        )] : []
         return (shown + more).joined(separator: "\n")
     }
 

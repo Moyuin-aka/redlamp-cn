@@ -180,13 +180,25 @@ import UniformTypeIdentifiers
             if let message = model.errorMessage {
                 HStack(spacing: 10) {
                     Label(message, systemImage: "exclamationmark.triangle")
-                    Button(model.formatNotSupportedYet ? String(localized: "Send Feedback…", table: "Develop", bundle: RedlampLocalization.bundle) : String(localized: "Report…", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    Button(model.formatNotSupportedYet ? String(
+                        localized: "Send Feedback…",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ) : String(localized: "Report…", table: "Develop", bundle: RedlampLocalization.bundle)) {
                         model.sendFeedback(model.openErrorReport)
                     }
                     .buttonStyle(.borderless)
                     .help(model.formatNotSupportedYet
-                        ? String(localized: "Ask for these files to be supported. You can follow the reply in Your Reports.", table: "Develop", bundle: RedlampLocalization.bundle)
-                        : String(localized: "Report a Bug about this photo not opening", table: "Develop", bundle: RedlampLocalization.bundle))
+                        ? String(
+                            localized: "Ask for these files to be supported. You can follow the reply in Your Reports.",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        )
+                        : String(
+                            localized: "Report a Bug about this photo not opening",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                 }
                 .font(.callout)
                 .padding(.horizontal, 14)
@@ -205,22 +217,46 @@ import UniformTypeIdentifiers
             return status
         }
         if let kind = model.drawingKind {
-            return String(localized: "Drag on the photo to draw a \(String(describing: kind.name))  ·  Esc to cancel", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Drag on the photo to draw a \(String(describing: kind.name))  ·  Esc to cancel",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if model.eyedropperActive {
-            return String(localized: "Click a neutral area to set white balance  ·  Esc to cancel", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Click a neutral area to set white balance  ·  Esc to cancel",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if model.pointColorEyedropperActive {
-            return String(localized: "Click a colour to add a Point Color swatch  ·  Esc to cancel", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Click a colour to add a Point Color swatch  ·  Esc to cancel",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if model.calibrationTargetActive {
-            return String(localized: "Click the target's grey patch to calibrate  ·  Esc to cancel", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Click the target's grey patch to calibrate  ·  Esc to cancel",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if let recipe = model.previewingRecipe {
-            return String(localized: "Preview: \(String(describing: recipe.name))", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Preview: \(String(describing: recipe.name))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if let look = model.previewingLook {
-            return String(localized: "Preview: \(String(describing: look.look.name))", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "Preview: \(String(describing: look.look.name))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if model.previewingEdit != nil {
             return String(localized: "Preview", table: "Develop", bundle: RedlampLocalization.bundle)
@@ -232,9 +268,17 @@ import UniformTypeIdentifiers
             return notice
         }
         if let standIn = model.cameraProfileStandIn {
-            return String(localized: "\(String(describing: model.baseLook.name)) isn't on this Mac  ·  \(String(describing: standIn.name)) stands in", table: "Develop", bundle: RedlampLocalization.bundle)
+            return String(
+                localized: "\(String(describing: model.baseLook.name)) isn't on this Mac  ·  \(String(describing: standIn.name)) stands in",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        return String(localized: "Base Look “\(String(describing: model.baseLook.name))” isn't installed  ·  Showing the photo without it", table: "Develop", bundle: RedlampLocalization.bundle)
+        return String(
+            localized: "Base Look “\(String(describing: model.baseLook.name))” isn't installed  ·  Showing the photo without it",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 }
 
@@ -285,9 +329,15 @@ private struct DamagedEditBanner: View {
         HStack(spacing: 10) {
             Label(notice, systemImage: "exclamationmark.triangle.fill")
                 .symbolRenderingMode(.multicolor)
-            Button(String(localized: "Start Over", table: "Develop", bundle: RedlampLocalization.bundle)) { model.startOver() }
-                .buttonStyle(.borderless)
-                .help(String(localized: "Start a new edit. The damaged file is kept in the photo's sidecar.", table: "Develop", bundle: RedlampLocalization.bundle))
+            Button(String(localized: "Start Over", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                model.startOver()
+            }
+            .buttonStyle(.borderless)
+            .help(String(
+                localized: "Start a new edit. The damaged file is kept in the photo's sidecar.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         .font(.system(size: 12, weight: .medium))
         .padding(.horizontal, 14)
@@ -322,10 +372,14 @@ private struct CanvasControls: View {
                     zoomButton(String(localized: "Fill", table: "Develop", bundle: RedlampLocalization.bundle), .fill)
                     zoomButton("1:1", .oneToOne)
                     zoomButton("2:1", .twoToOne)
-                    Text(String(localized: "\(String(describing: model.canvas.zoomPercent))%", table: "Develop", bundle: RedlampLocalization.bundle))
-                        .font(Theme.captionFont.monospacedDigit())
-                        .foregroundStyle(Theme.secondaryLabel)
-                        .frame(width: 38)
+                    Text(String(
+                        localized: "\(String(describing: model.canvas.zoomPercent))%",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .font(Theme.captionFont.monospacedDigit())
+                    .foregroundStyle(Theme.secondaryLabel)
+                    .frame(width: 38)
                 }
                 .padding(.horizontal, 8)
                 .padding(.vertical, 5)
@@ -333,7 +387,15 @@ private struct CanvasControls: View {
 
                 HStack(spacing: 4) {
                     HStack(spacing: 0) {
-                        iconToggle(model.compareLayout.symbol, isOn: $model.showBefore, help: String(localized: "Before / After (\\)", table: "Develop", bundle: RedlampLocalization.bundle))
+                        iconToggle(
+                            model.compareLayout.symbol,
+                            isOn: $model.showBefore,
+                            help: String(
+                                localized: "Before / After (\\)",
+                                table: "Develop",
+                                bundle: RedlampLocalization.bundle,
+                            ),
+                        )
                         Menu {
                             CompareLayoutPicker()
                         } label: {
@@ -346,11 +408,39 @@ private struct CanvasControls: View {
                         .buttonStyle(.plain)
                         .menuIndicator(.hidden)
                         .fixedSize()
-                        .help(String(localized: "Before / After Layout (Y)", table: "Develop", bundle: RedlampLocalization.bundle))
+                        .help(String(
+                            localized: "Before / After Layout (Y)",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                     }
-                    iconToggle("exclamationmark.triangle", isOn: $model.showClipping, help: String(localized: "Show Clipping (J)", table: "Develop", bundle: RedlampLocalization.bundle))
-                    iconToggle("camera.aperture", isOn: $model.showRawClipping, help: String(localized: "Show Sensor Clipping (⌥J)", table: "Develop", bundle: RedlampLocalization.bundle))
-                    iconToggle("square.dashed", isOn: $model.colorAssessment, help: String(localized: "Color Assessment View (⇧L)", table: "Develop", bundle: RedlampLocalization.bundle))
+                    iconToggle(
+                        "exclamationmark.triangle",
+                        isOn: $model.showClipping,
+                        help: String(
+                            localized: "Show Clipping (J)",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                    )
+                    iconToggle(
+                        "camera.aperture",
+                        isOn: $model.showRawClipping,
+                        help: String(
+                            localized: "Show Sensor Clipping (⌥J)",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                    )
+                    iconToggle(
+                        "square.dashed",
+                        isOn: $model.colorAssessment,
+                        help: String(
+                            localized: "Color Assessment View (⇧L)",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                    )
                 }
                 .padding(.horizontal, 6)
                 .padding(.vertical, 5)
@@ -366,7 +456,11 @@ private struct CanvasControls: View {
                     .padding(.horizontal, 10)
                     .padding(.vertical, 7)
                     .glassEffect(.regular, in: .capsule)
-                    .help(String(localized: "GPU render time of the last frame", table: "Develop", bundle: RedlampLocalization.bundle))
+                    .help(String(
+                        localized: "GPU render time of the last frame",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                 }
             }
         }
@@ -406,10 +500,13 @@ public struct CompareLayoutPicker: View {
     public init() {}
 
     public var body: some View {
-        Picker(String(localized: "Before / After Layout", table: "Develop", bundle: RedlampLocalization.bundle), selection: Binding(
-            get: { model.compareLayout },
-            set: { model.showComparison(in: $0) },
-        )) {
+        Picker(
+            String(localized: "Before / After Layout", table: "Develop", bundle: RedlampLocalization.bundle),
+            selection: Binding(
+                get: { model.compareLayout },
+                set: { model.showComparison(in: $0) },
+            ),
+        ) {
             ForEach(CompareLayout.allCases) { layout in
                 Label(layout.title, systemImage: layout.symbol).tag(layout)
             }
@@ -427,19 +524,30 @@ private struct EmptyStateView: View {
             Image(systemName: "photo.stack")
                 .font(.system(size: 44, weight: .light))
                 .foregroundStyle(Theme.secondaryLabel)
-            Text(String(localized: "Open a folder of photos to start editing", table: "Develop", bundle: RedlampLocalization.bundle))
-                .font(.title3)
-                .foregroundStyle(Theme.value)
+            Text(String(
+                localized: "Open a folder of photos to start editing",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .font(.title3)
+            .foregroundStyle(Theme.value)
             Text(
-                String(localized: "RAW from most cameras (ARW, CR3, NEF, RAF, DNG…), plus JPEG, HEIC and TIFF.\nOr drop files and folders here.", table: "Develop", bundle: RedlampLocalization.bundle),
+                String(
+                    localized: "RAW from most cameras (ARW, CR3, NEF, RAF, DNG…), plus JPEG, HEIC and TIFF.\nOr drop files and folders here.",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
             .multilineTextAlignment(.center)
             .font(.callout)
             .foregroundStyle(Theme.secondaryLabel)
-            Button(String(localized: "Open Folder…", table: "Develop", bundle: RedlampLocalization.bundle), action: onOpen)
-                .buttonStyle(.glassProminent)
-                .controlSize(.large)
-                .keyboardShortcut("o")
+            Button(
+                String(localized: "Open Folder…", table: "Develop", bundle: RedlampLocalization.bundle),
+                action: onOpen,
+            )
+            .buttonStyle(.glassProminent)
+            .controlSize(.large)
+            .keyboardShortcut("o")
         }
         .padding(40)
     }

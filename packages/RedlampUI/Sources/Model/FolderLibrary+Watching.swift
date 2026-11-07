@@ -63,7 +63,7 @@ extension FolderLibrary {
             }
         }
         replaced?.stop()
-        scheduler.submit(.lookAhead) {
+        scheduler.submit(.lookAhead) { [self] in
             // `realpath`, not `resolvingSymlinksInPath`, which strips `/private` back off.
             let aliases = paths.map { path in
                 guard let real = realpath(path, nil) else { return (path, path) }
@@ -155,7 +155,7 @@ extension FolderLibrary {
         guard !isShownFromLibrary else { return }
         let generation = generation
         let url = URL(fileURLWithPath: directory, isDirectory: true)
-        scheduler.submit(.onScreen, key: keyPrefix + "relist:\(generation):\(directory)") {
+        scheduler.submit(.onScreen, key: keyPrefix + "relist:\(generation):\(directory)") { [self] in
             let listing = try? FolderScanner.list(url)
             Task { @MainActor [weak self] in
                 guard let self, self.generation == generation else { return }
@@ -301,7 +301,7 @@ extension FolderLibrary {
         let generation = generation
         let snapshot = items.allRows
         let cached = stackCache.mapValues(\.signature)
-        scheduler.submit(.background, key: keyPrefix + "stacks:\(generation)") {
+        scheduler.submit(.background, key: keyPrefix + "stacks:\(generation)") { [self] in
             var groups: [String: [LibraryItem]] = [:]
             for item in snapshot where item.version == nil {
                 groups[item.folderPath, default: []].append(item)
@@ -337,7 +337,7 @@ extension FolderLibrary {
         onStacks?(shown.flatMap { stackCache[$0]?.suggestions ?? [] })
         guard let next = remaining.first else { return }
         let files = files
-        scheduler.submit(.background, key: keyPrefix + "stacks:\(generation):\(next.directory)") {
+        scheduler.submit(.background, key: keyPrefix + "stacks:\(generation):\(next.directory)") { [self] in
             let found = StackDetector.suggestions(in: next.urls, reading: files, concurrently: false)
             Task { @MainActor [weak self] in
                 guard let self, self.generation == generation else { return }

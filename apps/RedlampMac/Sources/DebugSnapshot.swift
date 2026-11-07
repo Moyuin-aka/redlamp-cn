@@ -356,7 +356,11 @@
         /// Opens the welcome window on the capture screen, playing its film (`film`) or on a page
         /// (`about`, `help`).
         private static func openWelcome(at step: String) async {
-            openMenuWindow(titled: String(localized: "Welcome to Redlamp", table: "Shell", bundle: RedlampLocalization.bundle))
+            openMenuWindow(titled: String(
+                localized: "Welcome to Redlamp",
+                table: "Shell",
+                bundle: RedlampLocalization.bundle,
+            ))
             guard let welcome = NSApp.windows.lazy.compactMap({ $0.windowController as? WelcomeWindowController })
                 .first else {
                 return

@@ -28,14 +28,28 @@ struct AreaPicker: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            TextField(String(localized: "Search, for example “object selector” or “export”", table: "Auxiliary", bundle: RedlampLocalization.bundle), text: $query)
-                .textFieldStyle(.roundedBorder)
-                .padding(10)
+            TextField(
+                String(
+                    localized: "Search, for example “object selector” or “export”",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                text: $query,
+            )
+            .textFieldStyle(.roundedBorder)
+            .padding(10)
             if let suggestion, !searching {
                 Button {
                     choose(suggestion.feature.id)
                 } label: {
-                    Label(String(localized: "Suggested from what you were doing: \(suggestion.localizedPath)", table: "Auxiliary", bundle: RedlampLocalization.bundle), systemImage: "sparkle")
+                    Label(
+                        String(
+                            localized: "Suggested from what you were doing: \(suggestion.localizedPath)",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                        systemImage: "sparkle",
+                    )
                 }
                 .buttonStyle(.link)
                 .padding(.horizontal, 12)
@@ -81,8 +95,16 @@ struct AreaPicker: View {
         return Group {
             if found.isEmpty {
                 VStack(spacing: 6) {
-                    Text(String(localized: "Nothing matches “\(query)”.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                    Text(String(localized: "Try another word, or choose Something Else › Not Sure.", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.caption)
+                    Text(String(
+                        localized: "Nothing matches “\(query)”.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    Text(String(
+                        localized: "Try another word, or choose Something Else › Not Sure.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )).font(.caption)
                         .foregroundStyle(.secondary)
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)

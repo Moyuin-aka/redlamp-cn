@@ -101,12 +101,23 @@ struct BaseLookBrowser: View {
                 slotSwitches
                 Divider()
                 HStack(alignment: .firstTextBaseline) {
-                    Text(String(localized: "Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                        .fixedSize(horizontal: false, vertical: true)
+                    Text(String(
+                        localized: "Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
                     Spacer()
-                    Link(String(localized: "Get Them from Fujifilm…", table: "Auxiliary", bundle: RedlampLocalization.bundle), destination: FujifilmLUT.downloadPage).font(.caption)
+                    Link(
+                        String(
+                            localized: "Get Them from Fujifilm…",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                        destination: FujifilmLUT.downloadPage,
+                    ).font(.caption)
                 }
             }
             .padding(14)
@@ -126,17 +137,23 @@ struct BaseLookBrowser: View {
         let imported = library.importedSlotLooks
         let slots = FilmSlot.allCases.filter { imported[$0] != nil }
         if !slots.isEmpty {
-            Text(String(localized: "Recipe Cards", table: "Auxiliary", bundle: RedlampLocalization.bundle)).font(.headline)
-            Text(String(localized: "Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look.", table: "Auxiliary", bundle: RedlampLocalization.bundle))
-                .font(.caption)
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
+            Text(String(localized: "Recipe Cards", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                .font(.headline)
+            Text(String(
+                localized: "Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .font(.caption)
+            .foregroundStyle(.secondary)
+            .fixedSize(horizontal: false, vertical: true)
             ForEach(slots, id: \.self) { slot in
                 Toggle(isOn: Binding(
                     get: { !library.slotsKeepingRedlampLooks.contains(slot) },
                     set: { model.recipes.setUsesImportedLook(slot, $0) },
                 )) {
-                    Text(verbatim: "\(auxiliaryText(slot.name)): \(imported[slot]?.name ?? "")").font(.caption).lineLimit(1)
+                    Text(verbatim: "\(auxiliaryText(slot.name)): \(imported[slot]?.name ?? "")").font(.caption)
+                        .lineLimit(1)
                 }
                 .toggleStyle(.switch)
                 .controlSize(.mini)

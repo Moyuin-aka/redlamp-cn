@@ -6,7 +6,11 @@ import SwiftUI
 /// Help › What's New in Redlamp. Return and → go on, ← goes back, and Escape closes it.
 @MainActor
 public final class WhatsNewWindowController: NSWindowController, NSWindowDelegate {
-    public static let title = String(localized: "What's New in Redlamp", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+    public static let title = String(
+        localized: "What's New in Redlamp",
+        table: "Auxiliary",
+        bundle: RedlampLocalization.bundle,
+    )
 
     let model: WhatsNewModel
     private let onClose: () -> Void

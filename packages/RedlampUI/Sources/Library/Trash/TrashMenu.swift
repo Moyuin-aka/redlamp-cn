@@ -17,7 +17,11 @@ enum TrashMenu {
     }
 
     private static func putBack(_ photo: URL, count: Int, model: EditorModel) -> NSMenuItem {
-        let title: String = count > 1 ? String(localized: "Put Back \(count) Photos", table: "LibraryUI", bundle: RedlampLocalization.bundle) : ShortcutAction.putBack.title
+        let title: String = count > 1 ? String(
+            localized: "Put Back \(count) Photos",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) : ShortcutAction.putBack.title
         let item = NSMenuItem(title: title) {
             model.putBack(photo)
             model.activity.record(.action, ShortcutAction.putBack.title)
@@ -29,12 +33,20 @@ enum TrashMenu {
     }
 
     private static func putBackBatch(_ photo: URL, trashed: TrashedPhoto, model: EditorModel) -> NSMenuItem {
-        let item = NSMenuItem(title: String(localized: "Put Back All of “\(trashed.title)”", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
+        let item = NSMenuItem(title: String(
+            localized: "Put Back All of “\(trashed.title)”",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )) {
             model.putBackBatch(of: photo)
             model.activity.record(.action, ShortcutAction.putBackBatch.title)
         }
         let when: String = trashed.trashed.formatted(date: .abbreviated, time: .shortened)
-        item.toolTip = String(localized: "Every photo still in the Trash that went there with this one, \(when)", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        item.toolTip = String(
+            localized: "Every photo still in the Trash that went there with this one, \(when)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         item.setAccessibilityIdentifier("library.menu.putBackBatch")
         return item
     }

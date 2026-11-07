@@ -7,8 +7,11 @@ struct PrivacySettings: View {
     var body: some View {
         Form {
             Section {
-                Toggle(String(localized: "Keep an activity log", table: "Settings", bundle: RedlampLocalization.bundle), isOn: $activityLog.isOn)
-                    .accessibilityIdentifier("settings.privacy.activity-log")
+                Toggle(
+                    String(localized: "Keep an activity log", table: "Settings", bundle: RedlampLocalization.bundle),
+                    isOn: $activityLog.isOn,
+                )
+                .accessibilityIdentifier("settings.privacy.activity-log")
             } header: {
                 Text(String(localized: "Activity Log", table: "Settings", bundle: RedlampLocalization.bundle))
             } footer: {
@@ -19,7 +22,7 @@ struct PrivacySettings: View {
                 from Help › Report a Bug or Send Feedback. Turned off, Redlamp keeps no log and deletes \
                 the one it has kept, and reports go without it.
                 """, table: "Settings", bundle: RedlampLocalization.bundle))
-                .formFooter()
+                    .formFooter()
             }
         }
         .overlayScrollers()

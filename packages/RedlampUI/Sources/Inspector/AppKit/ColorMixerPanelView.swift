@@ -12,11 +12,17 @@ import SwiftUI
         let rows = PanelRows(model: model)
         let state = ColorMixerState(mixer: initial)
         let mixer = PaddingView(
-            ControlRowView(label: String(localized: "Mixer", table: "Develop", bundle: RedlampLocalization.bundle), controls: [rows.native(MixerPicker(state: state))]),
+            ControlRowView(
+                label: String(localized: "Mixer", table: "Develop", bundle: RedlampLocalization.bundle),
+                controls: [rows.native(MixerPicker(state: state))],
+            ),
             bottom: 4,
         )
         let attribute = PaddingView(
-            ControlRowView(label: String(localized: "Adjust", table: "Develop", bundle: RedlampLocalization.bundle), controls: [rows.native(AttributePicker(state: state))]),
+            ControlRowView(
+                label: String(localized: "Adjust", table: "Develop", bundle: RedlampLocalization.bundle),
+                controls: [rows.native(AttributePicker(state: state))],
+            ),
             bottom: 4,
         )
         let swatches = rows.native(BandSwatches(state: state).padding(.bottom, 6))
@@ -41,9 +47,18 @@ import SwiftUI
                 return [
                     mixer,
                     swatches,
-                    rows.slider(band.hueParameter, label: String(localized: "Hue", table: "Develop", bundle: RedlampLocalization.bundle)),
-                    rows.slider(band.saturationParameter, label: String(localized: "Saturation", table: "Develop", bundle: RedlampLocalization.bundle)),
-                    rows.slider(band.luminanceParameter, label: String(localized: "Luminance", table: "Develop", bundle: RedlampLocalization.bundle)),
+                    rows.slider(
+                        band.hueParameter,
+                        label: String(localized: "Hue", table: "Develop", bundle: RedlampLocalization.bundle),
+                    ),
+                    rows.slider(
+                        band.saturationParameter,
+                        label: String(localized: "Saturation", table: "Develop", bundle: RedlampLocalization.bundle),
+                    ),
+                    rows.slider(
+                        band.luminanceParameter,
+                        label: String(localized: "Luminance", table: "Develop", bundle: RedlampLocalization.bundle),
+                    ),
                 ]
             case .pointColor:
                 let groups = PointColorGroup.all.flatMap { group -> [NSView] in
