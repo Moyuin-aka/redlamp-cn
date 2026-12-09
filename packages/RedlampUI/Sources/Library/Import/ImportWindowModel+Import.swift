@@ -398,15 +398,10 @@ extension ImportWindowModel {
     }
 
     var localizedDestinationLines: [String] {
-        guard phase == .copying || phase == .finished else { return [] }
         let roots = [settings.destination] + (settings.backup.map { [$0] } ?? [])
-        let (verified, total): (Int, Int) = if let progress {
-            (progress.done, progress.photos)
-        } else if let outcome {
-            (outcome.verified, outcome.photos)
-        } else {
-            return []
-        }
+        let verified = progress?.done ?? outcome?.verified
+        let total = progress?.photos ?? outcome?.photos
+        guard let verified, let total, phase == .copying || phase == .finished, rollback == nil else { return [] }
         return roots.map { root in
             String(
                 localized: "\(root.lastPathComponent): \(verified) of \(RedlampLocalization.libraryCount(total, "photo")) verified",
