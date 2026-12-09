@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/brand/images/app-icon.png" width="128" height="128" alt="The Redlamp app icon: a glowing ruby safelight lens in a steel bezel">
+  <img src="docs/brand/images/app-icon.png" width="128" height="128" alt="Redlamp 应用图标：钢制边框中发出红光的暗房安全灯">
 </p>
 
 <h1 align="center">
@@ -9,794 +9,814 @@
   </picture>
 </h1>
 
-<p align="center"><a href="README.zh-CN.md"><b>简体中文说明与下载</b></a> · English</p>
+<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
 
-> **About this fork (`redlamp-cn`):** This repository is a **continuously maintained, unofficial Simplified Chinese localization fork** of [pdcgomes/redlamp](https://github.com/pdcgomes/redlamp), released under the same **MPL-2.0** license. It tracks upstream updates, provides full Simplified Chinese UI localization using standard photography terminology, and publishes macOS `.dmg` builds on [GitHub Releases](https://github.com/Moyuin-aka/redlamp-cn/releases/latest). Please report localization or fork-specific issues in [redlamp-cn Issues](https://github.com/Moyuin-aka/redlamp-cn/issues) rather than upstream. See [README.zh-CN.md](README.zh-CN.md) for Chinese installation and usage notes.
-
-<p align="center"><b>A native, open-source RAW photo editor for Mac, iPad, and iPhone that anyone who knows Lightroom will find familiar.</b></p>
+<p align="center"><b>面向 Mac、iPad 和 iPhone 的原生开源 RAW 照片编辑器，为熟悉 Lightroom 的摄影师提供熟悉的工作流程。</b></p>
 
 <p align="center">
-  <a href="https://github.com/pdcgomes/redlamp/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/pdcgomes/redlamp/ci.yml?branch=main&style=flat&label=CI&logo=githubactions&logoColor=white&labelColor=57504E" alt="CI status on main"></a>
-  <a href="https://github.com/pdcgomes/redlamp/releases/latest"><img src="https://img.shields.io/github/v/release/pdcgomes/redlamp?style=flat&label=release&color=E0402E&labelColor=57504E" alt="Latest release"></a>
-  <a href="#installation"><img src="https://img.shields.io/badge/macOS-26%2B%20%C2%B7%20Apple%20Silicon-1A1414?style=flat&logo=apple&logoColor=white&labelColor=57504E" alt="macOS 26 or later, on Apple Silicon"></a>
+  <a href="https://github.com/Moyuin-aka/redlamp-cn/releases/latest"><img src="https://img.shields.io/github/v/release/Moyuin-aka/redlamp-cn?include_prereleases&style=flat&label=%E4%B8%AD%E6%96%87%E7%89%88%E4%B8%8B%E8%BD%BD&color=E0402E&labelColor=57504E" alt="中文版最新 DMG 发布"></a>
+  <a href="https://github.com/pdcgomes/redlamp/releases/latest"><img src="https://img.shields.io/github/v/release/pdcgomes/redlamp?style=flat&label=upstream&color=57504E&labelColor=1A1414" alt="上游最新版本"></a>
+  <a href="#installation"><img src="https://img.shields.io/badge/macOS-26%2B%20%C2%B7%20Apple%20Silicon-1A1414?style=flat&logo=apple&logoColor=white&labelColor=57504E" alt="macOS 26 或更新版本，Apple Silicon"></a>
   <a href="#architecture"><img src="https://img.shields.io/badge/Swift-6.2-1A1414?style=flat&logo=swift&logoColor=white&labelColor=57504E" alt="Swift 6.2"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/pdcgomes/redlamp?style=flat&color=1A1414&labelColor=57504E" alt="License: MPL-2.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Moyuin-aka/redlamp-cn?style=flat&color=1A1414&labelColor=57504E" alt="许可证：MPL-2.0"></a>
   <br>
-  <a href="https://redlamp.app"><img src="https://img.shields.io/badge/website-redlamp.app-1A1414?style=flat&labelColor=57504E" alt="Redlamp's website, redlamp.app"></a>
-  <a href="https://discord.gg/4VZpxpgRCA"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=flat&logo=discord&logoColor=white&labelColor=57504E" alt="Join Redlamp on Discord"></a>
-  <a href="https://ko-fi.com/pdcgomes"><img src="https://img.shields.io/badge/support-Ko--fi-E0402E?style=flat&logo=kofi&logoColor=white&labelColor=57504E" alt="Support Redlamp on Ko-fi"></a>
+  <a href="https://redlamp.app"><img src="https://img.shields.io/badge/upstream-redlamp.app-1A1414?style=flat&labelColor=57504E" alt="Redlamp 上游官网"></a>
+  <a href="https://discord.gg/4VZpxpgRCA"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=flat&logo=discord&logoColor=white&labelColor=57504E" alt="加入 Redlamp 的 Discord 社区"></a>
+  <a href="https://ko-fi.com/pdcgomes"><img src="https://img.shields.io/badge/support%20upstream-Ko--fi-E0402E?style=flat&logo=kofi&logoColor=white&labelColor=57504E" alt="通过 Ko-fi 支持 Redlamp 上游作者"></a>
 </p>
 
-Redlamp is built from scratch in Swift and Metal for Apple Silicon. It focuses on one thing, *developing* photos, and aims to do it faster and more natively than anything else on the platform.
-
-![Redlamp editing a Sony α7R V raw file](docs/images/hero.png)
-
-<p align="center"><a href="https://www.youtube.com/watch?v=lvdLOtdbUX4"><b>Watch the film: Introducing Redlamp</b></a> (1:42, on YouTube)</p>
-
-> **Status: alpha, iteration 2 (macOS).** The core RAW pipeline and the Develop workspace work today: Basic (with Texture, Clarity and Dehaze), Tone Curve, Color Mixer, Color Grading, Detail (noise reduction and sharpening), Effects, lens corrections, crop and Upright, **masking** (gradients, brush, color and luminance range, Subject, Sky, Background, People and its parts, Objects, Landscape and Depth Range) with local adjustments, **healing and removal** (Heal, Clone, Remove, content-aware or generative, and Remove Dust), **focus stacking**, and **Base Looks** and **Recipes**, Redlamp's profiles and presets, with film looks measured from cameras' own renderings and **[film simulations](#film-simulations)** of 36 film looks from 30 stocks, built from the manufacturers' datasheets. AI Denoise and the rest of Develop parity are next, then 1.0 and the iPad and iPhone apps. See [Where we are](#where-we-are), the [Roadmap](#roadmap), and [how Redlamp compares with Lightroom](docs/lightroom-comparison.md).
+> **关于本仓库（`redlamp-cn`）：** 本仓库是开源项目 [pdcgomes/redlamp](https://github.com/pdcgomes/redlamp) 的**持续维护简体中文汉化版本**（非官方社区本地化分支），与上游保持相同的 **MPL-2.0** 开源协议并持续同步上游最新功能与修复。
 >
-> This README is the project's primary status page and is kept up to date as work lands. *Last updated: 2 November 2026.*
+> - **完整中文界面**：已覆盖 macOS 应用全模块（菜单栏、图库、显影、蒙版、修复、导出、SD 卡导入、Apple 照片与 Lightroom 迁移、命令面板、快捷键与设置等，共 4,650+ 条本地化词条），统一采用国内摄影与 Lightroom / 暗房常见专业术语（如暗角、去边、明度/色彩降噪、红/绿/蓝原色、原照设置、背阴、景深堆栈、锉边片夹、正片负冲、跳漂等），并保留中英文双语搜索与中文输入法兼容。
+> - **直接下载 DMG**：可前往本仓库 [Releases 页面](https://github.com/Moyuin-aka/redlamp-cn/releases/latest)下载最新简体中文版 `.dmg` 安装包（见下方[安装说明](#installation)）。
+> - **独立维护与反馈说明**：本项目与上游 Redlamp 作者无从属关系。如遇到**汉化文案、术语建议或本中文版构建问题**，请在 [Moyuin-aka/redlamp-cn/issues](https://github.com/Moyuin-aka/redlamp-cn/issues) 提交，请勿将汉化相关问题提交给上游仓库。
+> - **上游同步状态**：当前已同步至上游 `pdcgomes/redlamp` 最新 `main` 分支（含导出输出锐化、显影背景颜色切换及近期导入/图库改进）。
 
-<!-- performance-card:begin -->
+Redlamp 使用 Swift 和 Metal，从零为 Apple Silicon 构建。它专注于照片的*显影与调整*，以原生体验和快速响应为目标。
+
+![Redlamp 编辑 Sony α7R V 的 RAW 文件](docs/images/hero.png)
+
+<p align="center"><a href="https://www.youtube.com/watch?v=lvdLOtdbUX4"><b>观看介绍影片：Introducing Redlamp</b></a>（YouTube，1 分 42 秒）</p>
+
+> **当前状态：Alpha，第 2 轮迭代（macOS）。** RAW 核心管线和显影工作区已经可用，包括基本调整（含纹理、清晰度和去朦胧）、色调曲线、混色器、颜色分级、细节（降噪与锐化）、效果、镜头校正、裁剪与 Upright 透视校正；支持带局部调整的**蒙版**（渐变、画笔、颜色与明亮度范围、主体、天空、背景、人物及其部位、物体、风景和深度范围）、**修复与移除**（修复、仿制、内容识别或生成式移除、除尘）、**焦点堆栈**，以及 Redlamp 对配置文件与预设的命名——**基础外观（Base Looks）**和**配方（Recipes）**。部分外观来自相机自身成像的实测拟合；另有根据厂商数据表构建的 **[胶片模拟](#film-simulations)**，覆盖 30 种胶片的 36 种外观。下一步是 AI 降噪及其余显影功能，随后是 1.0 和 iPad、iPhone 应用。详见[当前进展](#where-we-are)、[路线图](#roadmap)和[与 Lightroom 的对比](docs/lightroom-comparison.md)。
+>
+> 英文 README 是项目的主要状态页，随功能落地持续更新。*英文原文最后更新：2026 年 11 月 2 日。*
+
 <p align="center">
   <a href="https://redlamp.app/performance">
     <picture>
       <source media="(prefers-color-scheme: light)" srcset="docs/images/performance-card-light.svg">
-      <img src="docs/images/performance-card.svg" width="880" alt="Redlamp's measured performance on an Apple M1 Ultra with a Release build, 29 Sep – 2 Nov 2026: 1.8 ms to render a slider change; 160 ms to open a 24 MP raw; 317 MB peak, browsing 50,000 photos (measured under load); 1.3 GB GPU, 1:1 with noise reduction; 31.2 MB to download; 69.2 MB installed.">
+      <img src="docs/images/performance-card.svg" width="880" alt="Apple M1 Ultra 上 Release 构建的实测性能，2026 年 9 月 29 日至 11 月 2 日：滑块变化渲染 1.8 ms；打开 2400 万像素 RAW 160 ms；浏览 5 万张照片时峰值内存 317 MB（有其他负载）；1:1 降噪时 GPU 内存 1.3 GB；下载 31.2 MB，安装后 69.2 MB。">
     </picture>
   </a>
 </p>
-<!-- performance-card:end -->
 
 ---
 
-## Contents
+## 目录
 
-- [Why Redlamp](#why-redlamp)
-- [Goals](#goals)
-- [Where we are](#where-we-are)
-- [Film simulations](#film-simulations)
-- [Screenshots](#screenshots)
-- [Roadmap](#roadmap)
-- [Installation](#installation)
-- [Getting started](#getting-started)
-- [Component harness](#component-harness)
-- [Using Redlamp](#using-redlamp)
-- [Architecture](#architecture)
-- [Contributing](#contributing)
-- [Support Redlamp](#support-redlamp)
-- [License and acknowledgements](#license-and-acknowledgements)
+- [为什么做 Redlamp](#why-redlamp)
+- [项目目标](#goals)
+- [当前进展](#where-we-are)
+- [胶片模拟](#film-simulations)
+- [截图](#screenshots)
+- [路线图](#roadmap)
+- [安装](#installation)
+- [开发入门](#getting-started)
+- [组件测试应用](#component-harness)
+- [使用 Redlamp](#using-redlamp)
+- [架构](#architecture)
+- [参与贡献](#contributing)
+- [支持 Redlamp](#support-redlamp)
+- [许可证与致谢](#license-and-acknowledgements)
 
 ---
 
-## Why Redlamp
+<a id="why-redlamp"></a>
 
-A **red lamp** is the darkroom safelight: the one light you can work by without fogging the paper. That is the idea behind the project: you can see and shape your photo freely, and the original is never harmed.
+## 为什么做 Redlamp
 
-Lightroom defined how millions of photographers edit, but it is a cross-platform application that doesn't feel at home on a Mac, iPad, or iPhone, and it is tied to a subscription and a cloud. Redlamp keeps the workflow photographers already know, including the panel layout, slider names and ranges, and keyboard shortcuts, and rebuilds everything underneath as a native, GPU-first, open-source application.
+**红灯（red lamp）**是暗房里的安全灯，让你可以在不使相纸灰雾的情况下工作。这也是项目的理念：自由查看和调整照片，同时始终保护原片。
 
-**Redlamp works on your folders.** It keeps a working set of folders, as Lightroom Classic's Folders panel does, and stores edits in small sidecar files next to the photos. Its library is built the same way: folders on your disk stay the organisation, ratings, keywords and collections are saved with each photo, and an index on your Mac, there only for speed, is designed for libraries of a million photos. Albums from Apple Photos can join it too, kept in Photos or copied into a folder, and what's still to come is on the [roadmap](#roadmap).
+Lightroom 塑造了数百万摄影师的编辑习惯，但作为跨平台应用，它在 Mac、iPad 和 iPhone 上并不总像原生应用，而且与订阅和云服务绑定。Redlamp 保留摄影师熟悉的流程，包括面板布局、滑块名称与范围、键盘快捷键，再以原生、GPU 优先、开源的方式重新构建底层。
 
-## Goals
+**Redlamp 直接使用你的文件夹。** 它像 Lightroom Classic 的 Folders 面板一样记住一组工作文件夹，将调整保存在照片旁的小型附属文件（sidecar）中。图库也沿用这一组织方式：磁盘上的文件夹仍是照片的组织结构，评分、关键词和收藏集随照片保存；Mac 上的索引只负责加速，按百万张照片的规模设计。Apple 照片中的相簿也能加入，既可保留在照片图库中，也可复制到文件夹。后续计划见[路线图](#roadmap)。
 
-1. **Immediately familiar to Lightroom users.** The Develop module's layout, panel order, slider names, ranges and defaults, and single-key shortcuts all carry over. We copy conventions, never Adobe's assets. Profiles and presets are kept apart, as in Lightroom, under Redlamp's own names: a profile, film stock or LUT is a **Base Look**, and a preset is a **Recipe**, which can set a Base Look as a preset can include a profile. Base Looks have a panel of their own, before Recipes in the left column, because a photographer chooses the look first and edits from there. Lightroom's words still work as tooltips and in search.
-2. **Best-in-class masks.** Masks are part of the architecture from day one. Every edit is a layer (adjustments plus a mask), with Lightroom's model of components combined by add, subtract, and intersect, and on-device AI masks built on Apple Vision and SAM-class models.
-3. **Modern, native UI and great UX.** The UI follows the macOS and iOS 26 design language. Liquid Glass is used only on floating chrome, and editing surfaces stay neutral grey so nothing distorts your color judgment. It is direct-manipulation first, every action can be undone, and there are no modal dialogs while you edit.
-4. **Extreme responsiveness.** Rendering and UI are strictly separated. Slider changes should reach the screen within a frame (under 16 ms), and the UI thread never waits on the engine, the disk, or the GPU.
-5. **Serious color science.** The pipeline is linear and scene-referred up to the tone curve: white balance, exposure, tone, Dehaze and the detail stage, and their masked versions, work on the light the camera recorded, and the color controls, the point curve, vignette and grain work on the tone-mapped image after it ([the pipeline](#architecture)). It uses the camera profiles DNG files embed, and has LUTs, lens profiles, and our own looks. Some looks are fitted by measurement to cameras' own renderings.
-6. **Computational photography built into the editing workflow.**
-   - **Best-in-class denoise:** a classical, noise-profiled denoiser plus an on-device AI denoiser that runs directly on raw data.
-   - **Focus stacking in one click,** from detecting a bracketed sequence to an editable result, with pro-level strategies and retouching. This is something Lightroom doesn't offer at all, and dedicated tools only offer with a lot of friction.
-   - **AI where it clearly wins:** masks, removal and upscaling, running on the device with no cloud and no credits.
-7. **Mac first, then iPad and iPhone from the same engine.** A single platform-neutral engine sits under thin, native shells. The Mac editor comes first; iPad and iPhone follow once the main features are complete, and edits will move between devices through iCloud Drive, Files, and Photos.
-8. **Open source (MPL-2.0).** The license is compatible with the App Store. Algorithms are implemented clean-room from papers and specifications.
+<a id="goals"></a>
 
-## Where we are
+## 项目目标
 
-### What works today (macOS)
+1. **让 Lightroom 用户容易上手。** 沿用显影模块的布局、面板顺序、滑块名称、范围、默认值和单键快捷键，只借鉴操作惯例，不使用 Adobe 的素材。配置文件与预设仍然分开：配置文件、胶片或 LUT 称为 **Base Look（基础外观）**，预设称为 **Recipe（配方）**；配方可以指定基础外观。Base Looks 位于左栏 Recipes 之前，先选外观，再做调整。工具提示和搜索仍支持 Lightroom 的术语。
+2. **完善蒙版能力。** 从一开始就将蒙版纳入架构。每次编辑由调整与蒙版构成图层；组件按 Lightroom 的方式相加、相减、相交，并利用 Apple Vision 和 SAM 类模型在设备上生成 AI 蒙版。
+3. **原生界面与直接操作。** 遵循 macOS 和 iOS 26 的设计语言，Liquid Glass 只用于悬浮界面，编辑区域保持中性灰，避免干扰色彩判断。以直接操作为主，操作可以撤销，编辑时不弹出模态对话框。
+4. **快速响应。** 严格分离渲染与界面，滑块变化应在一帧内显示（低于 16 ms），界面线程不等待引擎、磁盘或 GPU。
+5. **严谨的色彩处理。** 色调曲线之前使用线性、场景参照管线：白平衡、曝光、色调、去朦胧、细节及相应局部调整处理相机记录的光；颜色控制、点曲线、暗角和颗粒作用于之后的色调映射图像，见[架构](#architecture)。支持 DNG 内嵌相机配置文件、LUT、镜头配置文件和自有外观，部分外观通过相机实测拟合。
+6. **将计算摄影融入编辑流程。** 降噪结合基于噪声模型的传统算法与直接处理 RAW 数据的设备端 AI；一键焦点堆栈从包围序列检测直达可编辑结果，并提供合成策略与修饰工具；在蒙版、移除和放大等适合的场景使用 AI，无需云端或点数。
+7. **Mac 优先，同一引擎扩展到 iPad 和 iPhone。** 平台无关引擎之上是轻量原生界面。先完成 Mac 核心功能，再通过 iCloud Drive、“文件”和“照片”在设备间传递编辑。
+8. **采用 MPL-2.0 开源。** 许可证兼容 App Store；算法根据论文和规范独立实现。
 
-**RAW pipeline (our own, GPU-first)**
-- [x] Decodes RAW files through LibRaw (unpacking only). Black levels, white balance, demosaicing, and color are all done by Redlamp on the GPU.
-- [x] Bayer demosaic by directional filtering with a posteriori decision (Menon, Andriani and Calvagno, 2007), with a dual pass that takes plain green where the neighbours differ only by noise, Markesteijn's X-Trans demosaic (ported from LibRaw under its CDDL licence), and linear DNG support (for example iPhone ProRAW).
-- [x] Hot pixels are repaired before demosaicing, judged against each photo's own noise level.
-- [x] Row and column banding is measured in the sensor's masked (optical-black) margins and subtracted with the black level, only where the margins show more than their own noise.
-- [x] **DNG gain maps** (OpcodeList2), such as phones' lens shading correction, are applied before demosaicing, and noise reduction scales with the noise they amplify.
-- [x] **Highlight reconstruction:** channels are no longer clipped at 1 after white balance, and photosites that did clip are rebuilt from their bright unclipped neighbours, using the colour measured around the clipped area. Fully blown areas stay neutral. From process version 15, highlights clipped in one or two colours keep the colour of what's around them when Highlights or Exposure pull them below white, so a clipped sky stays blue instead of turning lilac, and areas clipped in every colour fade smoothly to neutral.
-- [x] **Each camera's brightness:** for new edits (process version 16), a raw opens about as bright as its camera's own JPEG, from a table of 576 cameras Redlamp measures from the camera bench's CC0 files, never from Adobe's data; a camera it lacks gets its maker's value, and a calibration from a target takes its place. Held out, every maker's photos open within a tenth of a stop of their JPEGs in the median, where Redlamp's default ran up to 0.6 stops darker (CAM-29).
-- [x] Tested on Sony **ARW**, Canon **CR3**, Nikon **NEF**, Fujifilm **RAF** (X-Trans), Apple **ProRAW DNG** and Google **Pixel DNG**, plus JPEG, HEIC, TIFF, and PNG.
-- [x] The demosaiced image is cached as a full mip pyramid, so interactive renders sample the right resolution for the zoom level.
-- [x] A single fused Metal kernel applies every per-pixel adjustment. Frames are delivered as IOSurfaces, so pixels are never copied between engine and UI.
-- [x] Latest-wins render scheduling: a burst of slider events collapses to the newest one. Stills wait in two lanes, previews (look thumbnails) ahead of exports, and yield to the canvas between tiles, so an export never holds up a frame by more than a tile; a cancelled still stops at its next tile, and exports rest between tiles when the Mac runs hot.
-- [x] Rendering stays off the main thread while you drag a slider. Frames go straight to the canvas, which a dedicated display-link thread presents, and each view observes only the values it shows.
-- [x] Both side panels are AppKit: the histogram, tool strip and every Develop and Masking panel on the right, and the Navigator, Folders, Base Looks, Recipes, Snapshots and History on the left, built from the same panel component. The right column's panels match their SwiftUI originals pixel for pixel, and a component harness is used to build and review them (see [Component harness](#component-harness)).
-- [x] Temperature and tint use a proper camera white-balance model (Robertson's method with the camera's color matrix). As Shot, Auto, and the illuminant presets all work.
+<a id="where-we-are"></a>
 
-**Develop adjustments that render**
-- [x] **White balance:** Temp and Tint, the presets, Auto, and the eyedropper.
-- [x] **Basic:** Exposure, Contrast, Highlights, Shadows, Whites, Blacks, Vibrance, and Saturation, plus the **Auto** button.
-- [x] **Treatment** (Color or B&W) and **Base Looks** (Lightroom's profiles) with an Amount slider (0–200) and a browser that renders every look on the photo. There are six built-in looks (Redlamp Color, Neutral, Vivid, Landscape, Portrait and Monochrome) and 15 film-style looks built on 3D look tables: slide, chrome, negative, cinema, bleach and black and white through color filters. Four of them are measured from cameras' own renderings by the look profiler (see [Recipes and looks](#recipes-and-looks)). The Base Look menu lists these, Redlamp Reproduction and a photo's own camera look, and for a raw, the photographer's own Adobe camera profiles for its camera, read where Lightroom Classic or Camera Raw installs them or from files they choose and used on that Mac only (TON-51, TON-52); it shows a film look or an imported LUT first only while it's the photo's look (DEC-74). Every look, film stock and LUT is listed in the **Base Looks** panel, before Recipes in the left column, in folders (Favorites, In This Photo, the photo's camera profiles, Redlamp, Film Styles, Film Stocks, Fujifilm LUTs, Imported and Reproduction) and with its own search, which reads names, summaries, makers and kinds: hover a look to preview it, click it to apply it, and the photo's look is highlighted in its folder. Its **+** menu imports a LUT, chooses camera profiles or opens Fujifilm's LUT page. Right-click an imported look for **Show in Finder** and **Move to Trash**, or an installed look no recipe uses for **Remove from Base Looks**; a look moved to the Trash or removed is listed nowhere afterwards, and the photos that use it keep rendering with it. Right-click a built-in folder (Adobe Raw, Camera Matching, Creative, Redlamp, Film Styles, Film Stocks, Firmware Model or Reproduction) to hide it from the panel, its search and ⌘K, as in **Hide “Film Stocks”**; the panel header's right-click menu shows it again (UX-55). Wherever a look is chosen, a film stock brings its own grain, halation and bloom, and B&W for a monochrome stock, and leaves every other setting as it was; a look that isn't a film stock, chosen in place of one, takes the film's grain, halation and bloom away, and a colour look chosen in place of a monochrome one sets Color (UX-54).
-- [x] **Tone Curve:** a parametric curve with split points, and a point curve with presets, for all three channels together or for red, green and blue on their own.
-- [x] **Color Mixer:** HSL (Hue, Saturation, Luminance, and All) and a per-color mode, working in OKLCh.
-- [x] **Color Grading:** 3-way and individual wheels, Blending, and Balance. It also tints B&W images for split-toning.
-- [x] **Effects:** post-crop vignette (amount, midpoint, roundness, feather, and Highlights to keep bright areas bright under a darkening vignette) and zoom-stable film grain.
-- [x] **Noise reduction** (Detail panel): Luminance with Detail and Contrast, and Color with Detail and Smoothness. It is scaled to each photo's own noise: the DNG NoiseProfile tag, else its camera's calibrated profile at its ISO, else measured from the raw data when the file opens (a raw far cleaner than its camera's profile has had noise reduction in camera, so the measurement wins). Luminance keeps fine texture: wavelet shrinkage judges each detail by its neighbourhood, and at 1:1 and in exports a non-local-means pass guided by that result brings back texture where the photo repeats it. It runs as a cached stage in front of the fused kernel, so other sliders stay as fast as before, and exports render in tiles. For new edits (process version 16), values below black are kept from the raw data until after it, so the noise in the deepest shadows averages to their true level: at very high ISO they no longer lift and turn magenta (DN-12).
-- [x] **Sharpening** (Detail panel): Amount, Radius, Detail and Masking, in the same cached stage after noise reduction. It is noise-aware: detail is measured on a denoised copy of the luminance and applied to the untouched image, so the photo's noise and grain pass through as they were instead of being sharpened. Detail moves from a halo-limited unsharp mask towards Richardson–Lucy deconvolution of the Radius's blur, and holds back halos on strong edges; Masking keeps flat areas untouched. It boosts luminance detail in stops, so it doesn't depend on exposure and leaves colors alone.
-- [x] **Texture and Clarity** (global): gains on medium (about 2–8 px) and larger (about 8–64 px) luminance detail, taken from the image pyramid in the same cached stage, so tiles and zoom levels agree. Negative values soften. For new edits (process version 9) Clarity is edge-aware: a strong edge isn't its detail, so it puts no bright and dark bands along a skyline or around a tree. From process 11, Texture, Clarity and sharpening read one decomposition of the noise-reduced photo: Texture keeps its strength on texture but no longer outlines strong edges, adds less noise, and matches a downscaled export at every preview size, and dragging Texture, Clarity, Amount, Detail or Masking takes a fraction of a millisecond at 1:1.
-- [x] **Dehaze** (global and in masks): the dark channel prior (He, Sun and Tang, 2009) with the airlight and a haze map measured when the photo opens; negative values add a veil. For new edits (process version 8) the haze map follows the photo's edges, so the sky beside a tree or a ridge has no pale glow. From process version 18, negative values add haze where the haze map finds it, toward a slightly cool veil, so the distance and bright, unsaturated areas fog over while nearby dark, saturated things keep their contrast (TON-55).
+## 当前进展
 
-**Masking** (Lightroom's model)
-- [x] Each mask is a layer: its own adjustments plus a mask built from components. Components combine with **Add**, **Subtract**, and **Intersect**, and each can be inverted, as can the whole mask (**Invert**, as Lightroom's).
-- [x] **Linear and radial gradient** components.
-  - Draw them on the photo.
-  - Drag the handles to move, resize, and rotate; radial gradients also have a Feather control.
-  - Pins select the other masks.
-- [x] **Brush** (`K`): A and B brushes and Erase (hold Option), with Size, Feather, Flow, Density and Auto Mask, and pen pressure. Strokes are kept as vectors in the edit and painted on the GPU in mask space (up to 4096 px), redrawing only the stroke being painted. `[` and `]` or ⌘-scroll change the size, with Shift the feather; the brush's ring shows its size as it changes, also from the panel's sliders, and Space-drag moves the photo while you paint. In every tool the wheel and pinch zoom.
-- [x] **Luminance Range** (`⇧Q`) and **Color Range** (`⇧J`): sample with the eyedropper, then shape the range with four handles (Show Luminance Map) or Refine up to five color samples. They select on the photo with its global edit, so the selection follows white balance and exposure.
-- [x] **AI masks:** Subject, Background and People (each person, or parts: face skin, eyebrows, eye sclera, iris, lips, teeth, and hair from iPhone mattes), with Apple Vision's built-in models and nothing to download. **Objects:** hover to preview, then click, drag a box around the thing or brush over it to select it; click or brush again to add, with Option to take away (Segment Anything 2.1, an 80 MB download on first use). **Depth Range:** from a photo's own depth map (iPhone), or estimated by Depth Anything 3 (or V2 Small). **Landscape:** a picker lists the regions found (water, vegetation, mountains, architecture, natural and artificial ground, and snow), each with its share of the photo, to mask together or one each, with adaptive presets such as Brighten Snow: SAM 3, converted to Core ML (a 988 MB download, under Meta's SAM License, which comes with it; Snow's prompt, added later, is in the app with a copy of the licence, so it needs no new download); the same model adds hair on any photo, facial hair, body skin and clothes to People. Sky is Segment Anything prompted inside a classical sky estimate, combined with Depth Anything 3 (converted to Core ML, a 336 MB download); the first time Sky is chosen without them, Redlamp offers both (416 MB together), and without them Sky is the classical estimate alone, which misses sky that objects cut off from the top of the frame; then every edge pixel is solved at full size against the sky's own colour, so twigs, leaf gaps and wires keep their own coverage. Subject, Background, People and Objects edges are solved per pixel too (closed-form matting), which brings back stray hairs and beard curls (see the [bake-off](docs/research/notes/MSK-17-sky-bakeoff.md)); with ViTMatte downloaded (Settings › Models, 111 MB), Subject, Background and People also gain the stray strands it finds beyond them.
-- [x] AI masks are computed from the photo without its edit and kept as bitmaps in the edit, so they never move when you edit and render the same everywhere. **Update AI Masks** recomputes them with today's models, pasted settings recompute them for the new photo, **Refine Edges** solves their edges again from the photo, as masks of their kind are made now (bringing back strands an older mask missed), the **Refine Edge Brush** solves an edge again, hair by hair, wherever you paint over it (kept with the mask, so Update AI Masks applies it again), and **Feather** and **Edge** soften an AI mask's edge or move it out or in. From process version 13, coarse AI masks (iPhone mattes, face parts) are refined again at the size the photo is drawn at, so they stay sharp at full size. From process version 14, a Sky mask's edit reaches only the sky's share of each pixel along its edge, so twigs and leaves keep their own colour and brightness when the sky is darkened or warmed, and **Feather** and **Edge** shape an AI mask's body while keeping its stray hairs.
-- [x] **Mask presets:** Blue Sky, Brighten Subject, Darken Background, Smooth Skin, Even Skin Tone, Whiten Teeth, Pop Eyes, Brighten Snow and Enhance Vegetation compute their masks for each photo, on one photo or every selected photo at once; save your own from any mask.
-- [x] **Beyond Lightroom:** a mask's **Detail** keeps only its textured (or only its flat) areas, and any mask can be reused as a component of another (**Existing Mask** in Add, Subtract and Intersect).
-- [x] **Local adjustments:** Temp, Tint, Exposure, Contrast, Highlights, Shadows, Whites, Blacks, Texture, Clarity, Dehaze, Hue, Saturation, Sharpness, Noise, a Color swatch that tints what the mask covers, and Curves (RGB, red, green and blue), plus the mask's Amount (0–200%). **Effects**, as in Lightroom's Effect menu, set a mask's sliders and Curves in one choice: Dodge, Burn, Warm, Cool, Add Detail, Reduce Haze, Smooth Skin, Whiten Teeth and Pop Eyes, with values of Redlamp's own, and your own saved from any mask.
-- [x] **Mask management:** one picker for every mask, also behind a mask's Add, Subtract and Intersect, which asks for a model's download in place. The list shows a thumbnail of each mask's coverage, and the photo shows the overlay while the pointer is over a mask, a component or a mask's pin. Each mask and each component has a menu (show and hide, rename, duplicate, "duplicate and invert", invert, reset, delete), masks and components drag to reorder, and Option-click on an eye shows one mask alone. **People** opens a picker of who is in the photo, as crops to tick, with the parts to mask, and a mask for each person if you like. A mask overlay (`O`) in Lightroom's modes (Color Overlay, on B&W, Image on Black or White, B&W, Image on B&W), colors and opacity.
-- [x] **Fast by design:** gradients and ranges are evaluated per pixel inside the same fused GPU kernel, and brush and AI masks are read from GPU textures. Up to 16 masks cost well under a millisecond extra at Fit.
-- [x] **Models on demand:** Settings › Models lists the downloadable models with their size, and removes them. Every model runs on the Mac; photos are never uploaded. Each shows its licence, which comes with the download. Models still under licence review are offered only when you turn on evaluation models.
+### 已可用的功能（macOS）
 
-**Focus stacking** (a separate Stack workspace)
-- [x] **Stacks are found for you:** runs of frames with the same camera settings a moment apart, whose sharp region moves from frame to frame, get a "Focus stack detected: N frames" banner with **Merge**, and the filmstrip slides up for a few seconds to show it. Bursts, time-lapses and pans aren't offered. **Photo › Merge to Focus Stack…** and **Edit Focus Stack…**, also in the command palette, open the Stack workspace from the menus.
-- [x] **The result develops like a raw.** Frames are stacked as demosaiced camera RGB before any edit, so every Develop slider, white balance included, works on it. The stack is a small `.redlampstack` document beside the frames; the merged pixels are cached and rebuilt when needed.
-- [x] Alignment follows focus breathing, rotation and shift, brightness is matched frame to frame, and a depth map records which frame is sharpest where.
-- [x] **Auto, Smooth and Detail:** Auto takes tone and color from the depth map and fine detail from the sharpest frames near it; Smooth blends between frames for clean surfaces; Detail keeps the sharpest detail from anywhere, for hair and bristles.
-- [x] **The Stack workspace:** leave frames out, switch methods (each merge is cached), view the depth map, and **retouch** by painting the frame under the cursor, a chosen frame or another method's result over the merge.
-- [x] One frame is in memory at a time, and `redlamp stack` does the same from the command line.
+**RAW 管线（自行实现，GPU 优先）**
 
-**Workspace**
-- [x] A Lightroom-style layout. On the left: Navigator, Folders, Base Looks, Recipes, Snapshots, and History, as collapsible panels like the Develop panels. In the center: the photo, with the filmstrip below. The filmstrip slides in when the pointer reaches the bottom of the window and away once it leaves; pinned, with the pin at the right end of its line of text, or with **Hide Automatically** turned off (View › Filmstrip, the filmstrip's own right-click menu, or Settings › Appearance), it stays up, and the photo is fitted above it. F6 hides it altogether. On the right: histogram, tool strip, and the Develop panels in Lightroom's order, each a card whose header shows a grey Edited chip while the panel has edits, with how many kinds of setting it has changed, as Copy Settings lists them ("Edited · 2"); hovering it lists them.
-- [x] **Folders**, as in Lightroom Classic: add folders with **+**, ⌘O or by dropping them on the window, and they're remembered (by bookmark, so a folder that's renamed or moved is followed). Each shows as a tree with the number of photos in every folder; click one to show it and everything beneath it in the filmstrip, its number counting its subfolders' photos too, as in Lightroom Classic, or turn off **Show Photos in Subfolders** (View menu or the folder's context menu) to see only its own photos. Nothing on disk is moved or changed. The filmstrip follows the disk by itself: photos copied in, deleted, renamed or rewritten appear, leave or update in place, a photo still being copied waits until it's complete, and the selection moves to the next photo when its own is deleted. A folder on a disk that isn't connected is dimmed with a question mark, **Locate…** points it at where it went, and it comes back when the disk does. Each folder reopens on the photo you last had in it.
-- [x] **Built to stay fast with any number of photos:** a folder lists without reading a single sidecar (badges follow from light reads, visible photos first); thumbnails decode in parallel on every core at the cell's size, from the smallest preview the raw file embeds that's big enough (found by LibRaw; 3 to 11 times faster than ImageIO's full-size one for Sony, Canon and Nikon files), are kept within a 128 MB budget in memory and cached on disk in one file per folder (at most 1 GB), and are warmed in the background while you're not waiting; the filmstrip is AppKit with reused cells, so 50,000 photos cost what a screenful does. Focus stacks are looked for one folder at a time in the background, and remembered. See [Measured performance](#measured-performance) and the [design](docs/plans/2026-10-02-folders-design.md).
-- [x] **Sliders:** click to jump, drag to adjust, Shift-drag for fine control, double-click to reset, and click the value to type one in or drag it to scrub (Shift for fine control). Option-dragging a tone slider shows clipping, as in Lightroom. The Color Grading wheels' hue, saturation and luminance, the tone curve's splits and its selected point's Input and Output, Base Look Amount, and in the Masks panel the overlay's Opacity, the Refine Edge brush's Size and the four stops of a luminance or depth range have values too.
-- [x] **Panels:** double-click a panel or group title to reset it, and Option-click a header for Solo Mode. The left column's panels collapse the same way when you click their headers, and Option-click shows only one.
-- [x] **Panel switches,** as in Lightroom: the eye at the right of every Develop panel's header but Basic's turns the panel's settings off and on, each a step in History. A panel that's off keeps its settings, dimmed, and does nothing to the photo, so Detail off is no sharpening and no noise reduction, and Lens Corrections off leaves out the lens correction the file carries. Changing one of its settings, or resetting it, turns it back on. The switches are saved with the edit and travel with the panel's settings when they're copied, pasted or synced.
-- [x] **Histogram:** clipping indicators, and you can drag across it to adjust Blacks, Shadows, Exposure, Highlights, or Whites. While the pointer is over the photo, the line under it shows the R, G and B percentages there, or its L\*a\*b\* values (relative to D50) with **Show L\*a\*b\* Values** in the histogram's right-click menu, the View menu or ⌘K, read from the render without the overlays.
-- [x] **Recipes** (Lightroom's presets), after Base Looks in the left column: 77 bundled recipes in ten folders, 39 of them in eight groups, including camera-style ones built from Fujifilm-style recipe cards, 20 in Mood and 18 in Borders (see [Borders](#borders)). Hover to preview, click to apply, then adjust the recipe's Amount (0–200) at the top of the panel, drawn as the Develop panels' sliders are; a recipe's right-click menu has **Apply Base Look Only**, which previews its look alone while highlighted. Your own and installed recipes also have **Show in Finder**, which selects the recipe's file, and **Move to Trash** in place of Delete Recipe: every version of the recipe goes to the Trash, where it can be recovered, and photos edited with it keep their settings. A bundled folder hides from its right-click menu, as in **Hide “Night”**, and the panel header's right-click menu shows it again; Favorites, My Recipes, your own lists and Installed can't be hidden. A recipe that sets a Base Look still sets it, as a Lightroom preset that includes a profile does, and shows it on its row (the look's icon, such as a film's, or the Base Looks symbol) and names it in its tooltip. You can search recipes (Lightroom's words work; looks are searched in Base Looks), mark favorites, save the current edit as a recipe with a settings checklist (⇧⌘N), and import or export `.redrecipe` files. `.cube`, `.3dl` and HaldCLUT files import into Base Looks, from its + menu or dropped on either panel (LUTs made for camera log footage too, with their input space chosen on import, there and in the Recipe Lab). Lightroom develop presets (`.xmp`) import too, one, several or a folder at a time, by the menu or by dropping them on the panel, with a report of what came across exactly, approximately or not at all ([what maps](docs/recipes/lightroom-presets.md)). Snapshots are also available.
-- [x] **History** with full undo and redo. Each step shows an icon for what it did, and the value before and after ("Exposure 0.00 → +0.50"). Every time you open a photo a new session starts. The earlier sessions are kept with the photo (the last 20) and listed under the current one, and choosing one of their steps brings that edit back as a new step.
-- [x] **Camera-recipe controls** in the Effects panel: Dynamic Range, Color Chrome, Chrome FX Blue, and red and blue white-balance shift.
-- [x] **Viewing:** Fit, Fill, 1:1, and 2:1 zoom, click to zoom, pan, pinch, and a clipping overlay. Zooming out goes past Fit to a quarter of it, to see the photo as from a distance or on a small screen; the wheel and a pinch hold at Fit for a few steps first, so it's easy to stop there. **Sensor clipping** (`⌥J`) marks the photosites the camera clipped, in the colour of each clipped channel (black where all three did), whatever the edit has done since; the **colour-assessment view** (`⇧L`) puts the photo on middle grey inside a white frame (ISO 12646). **Before/After** (`\`) in three layouts, full frame, side by side and a diagonal split, cycled with `Y` and `⇧Y`; the original is rendered once and cached, so edits don't re-render it.
-- [x] **Themes:** Neutral greys by default, so nothing tints your judgment of color, plus a Redlamp theme and 20 dark and light families with a tint control, from the toolbar's Theme button or **Settings** (⌘,), which also has an About tab. The command palette follows the app's theme or takes one of its own.
-- [x] **Lightroom Classic's keyboard shortcuts**: 186 actions on 135 key bindings, from one registry that also drives the menus and an in-app ⌘/ reference (see [Keyboard shortcuts](#keyboard-shortcuts)). Settings › Shortcuts puts any action on the key you choose, with keymaps for people coming from Photo Mechanic and Bridge.
-- [x] **Command palette** (⌘K): every action, with its shortcut shown beside it, every Develop slider, and pickers for white balance, treatment, Base Looks, recipes, Before / After, snapshots and history, all from the keyboard.
-  - ↵ on a slider shrinks the palette to a slider bar over the photo: ← → step it (⇧ ×10, ⌥ finer), ↑ ↓ move to the next slider, and you can type a value or `x+0.3`. A run of presses is one history step.
-  - Typing a name and a value, such as `exposure 0.7` or `temp 5600k`, sets it straight from the search.
-  - Moving through a picker previews each choice on the photo; Esc goes back one level.
-  - A hint bar always shows the keys that work right now, and each opening shows a tip.
-  - ⌘F opens it for sliders only, searching by name or the words people use (Lightroom's older names too).
-- [x] **Sliders by hand:** ⌘-scroll over any slider adjusts it (Shift coarse, Option fine), and value fields accept arithmetic such as `x+10`.
-- [x] **Culling while you develop:** star ratings, pick/reject flags and color labels, shown on the filmstrip. There's also an Info overlay (`I`), Lights Out (`L`), full-screen preview (`F`), and Paste from Previous (`⌥⌘V` and the Previous button).
-- [x] **Copy, paste and sync settings, as Lightroom does:** Copy Settings… (`⇧⌘C`) opens a checklist of every setting and mask, remembered for next time; Paste (`⇧⌘V`) applies what was ticked, and recomputes the pasted AI masks for the photo. ⌘- and ⇧-click select several photos in the filmstrip: Sync… (`⇧⌘S`) and Paste reach all of them in the background, with Undo, and Auto Sync (`⌥⇧⌘A`) repeats every change. Right-click a photo in the filmstrip to copy its settings or paste onto it without opening it; on a selected photo, the menu has the same Copy, Paste and Sync items.
-- [x] Non-destructive edits, saved automatically to a sidecar file next to each photo (`IMG_1234.ARW.redlamp`).
-- [x] **Export dialog** (`⇧⌘E`): JPEG, HEIC, AVIF and JPEG XL (lossy, with quality and an optional file size limit) or PNG, TIFF and JPEG XL (lossless, with TIFF compression), 8, 10 or 16 bits, sRGB or Display P3. Resize by long edge, short edge, width and height, megapixels or percentage, keep all metadata, all but the location, or none (the first two also embed the edit recipe in the file's XMP, [format](docs/recipes/sidecar-format.md)), and choose the folder and file name. Built-in and saved presets, and Export with Previous (`⌥⇧⌘E`) repeats the last export without the dialog.
-- [x] **Report a Bug or Send Feedback** (the toolbar's Feedback button, the Help menu or the command palette, and Report… beside an error): files a GitHub issue for you, with no GitHub account needed, under an area picked from a list that mirrors the app (such as Masking › Objects), suggested from what you were doing. The report carries what you did in the last minutes, the open photo's camera and edit, and the Mac's details, and you see all of it before it's sent ([what it contains](#reporting-bugs-and-feedback)). Help › Your Reports lists what you've sent, with each issue's state and replies.
-- [x] **Test Your Camera** (Help menu or the command palette): the camera bench checks how your camera's raw files decode and compares Redlamp's rendering of each with the JPEG the camera saved inside it, on your Mac. It groups photos by camera and raw mode, picks a few of each, shows them side by side and asks one question, then sends only the measurements, which you see first, to add to the [cameras page](https://redlamp.app/cameras) ([how it works](docs/camera-bench.md)). `redlamp camera-bench` runs the same checks from the command line.
-- [x] **What's New:** after an update, the release's highlights open once, in the welcome window's look: the logo rises, the highlights are listed, and each has a page with a screenshot and a button that opens it, such as Test Your Camera…. **Help › What's New in Redlamp** shows the recent ones again. They come from redlamp.app, so they can be written after a release ships; when they can't be had, nothing opens and the next launch tries again.
-- [x] A headless `redlamp` command-line tool for rendering and export. Exports smaller than the photo are developed at full resolution and downscaled last, so sharpening, noise reduction and texture look the same at every size.
+- [x] 使用 LibRaw 解包 RAW，黑电平、白平衡、去马赛克和颜色处理均由 Redlamp 在 GPU 上完成。
+- [x] Bayer 使用带后验决策的方向滤波去马赛克（Menon、Andriani、Calvagno，2007）；双遍处理在相邻像素仅有噪声差异时使用普通绿色插值。支持 Markesteijn X-Trans 去马赛克（按 CDDL 许可证从 LibRaw 移植），以及 iPhone ProRAW 等线性 DNG。
+- [x] 去马赛克之前按每张照片自身的噪声水平修复热像素。
+- [x] 在传感器遮光边缘测量行列条纹，与黑电平一并扣除；仅在测得条纹超过边缘自身噪声时处理。
+- [x] 去马赛克前应用 **DNG 增益图**（OpcodeList2），例如手机镜头阴影校正；降噪强度相应适配其放大的噪声。
+- [x] **高光重建：** 白平衡后不再将通道截断在 1；已饱和的感光点利用周围未饱和的明亮像素重建颜色，完全过曝区域保持中性。从处理版本 15 起，单通道或双通道饱和的高光被 Highlights 或 Exposure 拉回白点以下时，保留周边颜色，避免蓝天变紫；所有通道都饱和的区域平滑过渡到中性。
+- [x] **相机亮度匹配：** 新编辑（处理版本 16）通过 576 款相机的测量表，使 RAW 初始亮度接近机内 JPEG。测量来自相机测试平台的 CC0 文件，不使用 Adobe 数据；缺少机型时采用厂商值，色卡校准可覆盖它。留出验证中，各厂商照片的亮度与 JPEG 的差异中位数在 0.1 档以内；原默认值最多偏暗 0.6 档（CAM-29）。
+- [x] 已测试 Sony **ARW**、Canon **CR3**、Nikon **NEF**、Fujifilm **RAF**（X-Trans）、Apple **ProRAW DNG**、Google **Pixel DNG**，以及 JPEG、HEIC、TIFF、PNG。
+- [x] 去马赛克结果缓存为完整的 mip 金字塔，交互渲染按缩放级别选择分辨率。
+- [x] 单个融合 Metal 内核执行所有逐像素调整，通过 IOSurface 交付画面，引擎和界面之间不复制像素。
+- [x] 渲染调度只保留最新滑块请求。静态图像使用两条队列，外观缩略图预览优先于导出；分块之间让出 GPU，导出最多阻塞画布一个分块的时间。取消在下一分块生效，Mac 过热时在分块间休息。
+- [x] 拖动滑块时渲染不占用主线程；画面直接送到画布，由专用显示同步线程呈现，各视图只观察自身显示的值。
+- [x] 两侧面板均使用 AppKit：右侧直方图、工具栏、显影与蒙版面板，以及左侧导航、文件夹、基础外观、配方、快照和历史记录共用面板组件。右侧与原 SwiftUI 面板逐像素对齐，使用[组件测试应用](#component-harness)开发与检查。
+- [x] 色温和色调采用结合相机颜色矩阵的 Robertson 白平衡模型，支持 As Shot（拍摄时设置）、Auto（自动）和光源预设。
 
-**Library** (Lightroom Classic's model)
-- [x] **Library and Develop in one window:** `G`, `E`, `C` and `N` show the grid, the loupe, Compare and Survey, `D` opens Develop (`R`, `Q` and `⇧W` open it on Crop, Healing and Masking), `⌥⌘1` and `⌥⌘2` switch between the two and `⌥⌘↑` returns to the one before, as do the toolbar's picker, the View menu and ⌘K. The selection, source, filter, sort and filmstrip carry across, and one Undo covers both: `⌘Z` takes back the newest change made in either.
-- [x] **An index built for a million photos:** every photo under the folders you add is indexed on your Mac, one read per file, and kept current as the disks change; its thumbnails and previews are kept, so slow, network and disconnected drives can still be browsed, and the whole index can be rebuilt from the photos and their sidecars. Edits and metadata stay beside each photo, or in Redlamp on this Mac for folders it can't write to, moved between the two with **Move Edits and Metadata…** in a folder's menu. At a million photos a search's first page and count take about 2 ms, and a relaunch is searchable within half a second ([measurements](docs/plans/2026-10-05-library-design.md#results)).
-- [x] **Grid and loupe:** thumbnails from 80 to 400 points (`=` and `-`, or the slider) in three cell styles (`J`), selected by click, ⌘-click, ⇧-click or a rubber band; Return, Space or a double-click opens the loupe, where `Z` switches between Fit and 1:1. Each source keeps its own size, style, place and selection. Thumbnails and previews show your edit: the embedded preview at once, then Redlamp's render of the edit, made ahead in the background and made again when the edit changes.
-- [x] **Compare and Survey:** Compare (`C`) sets the active photo beside the next, ← and → changing the candidate, ↑ making it the select and ↓ swapping the two, with zoom and pan synced until a lock unlinks them; Survey (`N`) lays out the selection as large as it fits, and a photo leaves it by its ×. Held arrow keys move through the grid, the loupe and Develop without a blank frame, the next photos read ahead in the direction of travel.
-- [x] **Judging tools** in the loupe and Compare, since a raw's embedded preview hides what the sensor clipped: sensor clipping (`⌥J`), a raw histogram of what each channel clipped, focus peaking, the AF point where the camera records one (Canon, Nikon Z, Sony, Fujifilm, Panasonic and iPhone files), and a loupe that magnifies the photo under the pointer.
-- [x] **Culling whole selections:** ratings, flags, colour labels (purple too), custom labels named and coloured as you like (**Custom Labels…**) and marks (`B`, which adds to the target collection instead when one is set, as Lightroom Classic's Quick Collection works) reach every selected photo at once, by key, by clicking a cell's stars, flag or label, or from the menus and ⌘K, with Undo and Redo, and **Auto Advance** (on in the loupe, off in the grid).
-- [x] **Moments, stacks and soft frames:** Group By moment (from pauses in shooting, made tighter or looser), day, folder, camera, lens or orientation, each group with its count and picks, opened and closed, `⌥←` and `⌥→` between groups, and **Only Moments without a Pick**. Raw and JPEG pairs and bursts are stacked for you and focus stacks suggested; stacks are also made by hand (`⌘G`), opened and closed (`S`), split and reordered, the order kept in each photo's sidecar. The filter bar proposes the sharpest frame of each burst or moment at the camera's focus point, never applied to a frame you've decided; its threshold is still to be tuned on real shoots.
-- [x] **Search and the filter bar:** a search field above the grid takes the query's terms as tokens, completed as you type from keywords, cameras, lenses, folders, labels and collections, with **Search All Photographs** beside it; `\` opens the Attribute row (flags, stars, labels, edited, raw, JPEG or HEIC, originals and versions, missing and offline) and up to eight Metadata columns with counts, each narrowing the next, and `⌘L` turns filters off and on. Seven sorts, saved filters, a filter kept with each source, and one query language for the filter bar, smart collections, ⌘K and `redlamp library`. Text is found whatever its accents, so sao finds São Paulo, and a search that finds nothing names the term in its way, with a button that takes it out, or a name a typo away ("Did you mean Lisbon?"). ⌘K finds the library's folders, collections, keywords, cameras, lenses, places and photos by name.
-- [x] **Keywords:** the Keywording and Keyword List panels on the selection, with completion, counts, keyword sets on `⌥1` to `⌥9`, the **Keyword Painter** (`⌥⌘K`) and keywords dragged onto photos; synonyms, export flags, merges in one step, and Lightroom Classic's keyword file both ways (**Import Keywords…** and **Export Keywords…**). Each photo's keywords are kept in its sidecar by their full path.
-- [x] **Metadata:** the Metadata panel sets title, caption, creator, copyright and location on many photos at once, with presets that replace, append or prefix, code replacements and **Edit Capture Time…** with the camera's time zone, each with Undo and carried into exports. Other apps' ratings, labels, keywords and captions are read from their XMP and IPTC, and their later changes merged in; standard `.xmp` sidecars are written beside photos only once **Write .xmp sidecars for other apps** is on in Settings › Library, as Lightroom's Automatically write changes into XMP does, and originals are never changed.
-- [x] **Collections and smart collections**, in the left panel with All Photographs, Previous Import, Marked and Rejected: collections and sets (`⌘N`), photos dragged onto them, a target collection, and smart collections from a rule editor that is the query's text. Each photo's collections are saved in its sidecar, so moving photos never breaks them.
-- [x] **Versions**, as Lightroom Classic's virtual copies: each version of a photo (**Create Version**, `⌘'`, in Develop or a filmstrip photo's menu) is a photo of its own in the library, with its own rating, flag, label, keywords and collections, shown beside its photo in an open stack, found by the filter bar's Originals and Versions, and compared, synced and exported as itself.
-- [x] **Files on disk:** **Rename Photos…** (`F2`) with naming templates, Lightroom Classic's nine among the presets, and a live preview of every new name; **Move to Folder…**, **Copy to Folder…**, photos dragged onto a folder (⌥ to copy) and new folders, each with Undo and Stop partway, a raw's JPEG, sidecar and other apps' `.xmp` going with it. **Move to Trash** (`⌫` or `⌘⌫`) moves the selection to the Trash with Undo, and **Recently Trashed** puts photos back after Undo is gone.
-- [x] **Library Health:** exact duplicates (confirmed by a full hash), damaged and misnamed files, and a rule for raw and JPEG pairs, each listed only while it has findings and moved to the Trash only from a list you confirm, with Undo and **Keep Anyway**; a photo whose file went missing is found again with **Locate…** or removed from the library.
-- [x] **Import from cards and cameras** (**Import Photos…**, `⇧⌘I`, or by itself when a card is inserted, which Settings › Import can turn off): a card's photos browsed and culled from their previews before anything is copied, those already imported left out, folder and name templates, metadata presets, a backup copy, and every copy read back and matched by size and SHA-256 before the card is said to be safe to erase.
-- [x] **Coming from Lightroom Classic** (**Import from Lightroom Classic…**): a catalog is read without ever being written, for its folders, ratings, picks, labels, keywords, titles, captions, collections and the smart collections whose rules map, with each photo's develop settings and snapshots converted once and its virtual copies brought as versions, a report before anything is written and Undo Import, in a window that shows each stage with its rate and time left. Masks, spots, Upright, panel switches, turns made in Lightroom and the tone of its 2003 and 2010 process versions aren't brought across yet.
-- [x] **Albums from Apple Photos** (**Add Albums from Apple Photos…**): **Keep in Photos**, the default, copies nothing. The albums appear in an Apple Photos section beside Folders, shown from Photos' own thumbnails and previews, a photo's original downloaded from iCloud only when you view it at full size, edit it or export it (into a cache of 20 GB to start with), Photos' changes followed and its favourites read as picks; **Copy to Folder…** copies photos kept in Photos into a folder of your own, with their Redlamp edits, metadata and history. **Copy into a Folder** copies the albums as an import instead, each album a collection, and offers the new photos those albums gain. Redlamp only reads your Photos library; [Known limitations](#known-limitations) says what it can't bring across.
-- [x] **`redlamp library`** on the command line indexes, searches and counts a library, renames, moves, copies and trashes its photos, finds stacks and duplicates, checks its health and reads a Lightroom Classic catalog, in text or JSON.
+**已参与渲染的显影调整**
 
-### Recipes and looks
+- [x] **白平衡（White Balance）：** 色温、色调、预设、自动和吸管。
+- [x] **基本（Basic）：** 曝光、对比度、高光、阴影、白色色阶、黑色色阶、自然饱和度、饱和度，以及 Auto 按钮。
+- [x] **处理方式与基础外观：** Treatment 选择彩色或黑白；Base Looks 对应 Lightroom 的配置文件，带 0–200 的 Amount 滑块和当前照片上的实时浏览预览。内置 Redlamp Color、Neutral、Vivid、Landscape、Portrait、Monochrome 六种基础外观，以及 15 种由 3D 外观表构建的胶片风格；其中四种来自相机实测，见[配方与外观](#recipes-and-looks)。菜单还列出 Redlamp Reproduction、照片自带的相机外观；RAW 可读取摄影师已安装或自行选择的 Adobe 相机配置文件，仅在该 Mac 使用（TON-51、TON-52）。胶片和导入 LUT 仅在当前照片使用时优先出现在菜单中（DEC-74）。
+  Base Looks 面板位于左栏 Recipes 之前，按 Favorites、In This Photo、相机配置文件、Redlamp、Film Styles、Film Stocks、Fujifilm LUTs、Imported、Reproduction 等分组，可按名称、简介、厂商和种类搜索，悬停预览、点击应用。**+** 菜单可导入 LUT、选择相机配置文件或打开富士 LUT 网页。导入的外观可在 Finder 中显示或移到废纸篓；未被配方使用的已安装外观可移除，已有照片仍能正常渲染。内置分组可右键隐藏，面板标题右键菜单可恢复（UX-55）。选择胶片会应用其颗粒、光晕和柔光，黑白胶片还会切换为黑白，其他设置不变；改选非胶片外观会撤掉这些胶片效果，从黑白胶片改为彩色外观会切回彩色（UX-54）。
+- [x] **色调曲线（Tone Curve）：** 带分割点的参数曲线，以及带预设的点曲线；支持 RGB 整体及红、绿、蓝独立通道。
+- [x] **混色器（Color Mixer）：** 色相、饱和度、明亮度、全部和逐色模式，使用 OKLCh 色彩空间。
+- [x] **颜色分级（Color Grading）：** 三向与独立色轮、混合和平衡，也可给黑白照片分离色调。
+- [x] **效果（Effects）：** 裁剪后暗角（数量、中点、圆度、羽化和高光保护）及缩放稳定的胶片颗粒。
+- [x] **降噪（Detail 面板）：** 明亮度降噪带细节和对比度，颜色降噪带细节和平滑度。优先读取 DNG NoiseProfile，其次采用相机对应 ISO 的标定噪声，否则在打开时从 RAW 测量；若 RAW 明显比相机模型干净，视为机内已降噪，以测量为准。小波收缩按邻域判断细节，在 1:1 与导出时再以其结果引导非局部均值处理，恢复重复纹理。该阶段在融合内核之前缓存，导出按块处理。新编辑（处理版本 16）在降噪后才截去黑电平以下数值，让深阴影噪声回到真实均值，避免高 ISO 阴影发亮、偏紫（DN-12）。
+- [x] **锐化（Detail 面板）：** 数量、半径、细节和蒙版，与降噪共用缓存阶段。以降噪后的明亮度副本测量细节，再应用到未修改图像，避免锐化噪声和颗粒。Detail 从限制光晕的反差锐化逐渐过渡到按 Radius 模糊核做 Richardson–Lucy 反卷积，抑制强边缘光晕；Masking 保护平坦区域。明亮度细节以曝光档位增强，不依赖曝光且不改颜色。
+- [x] **纹理与清晰度（Texture、Clarity，全局）：** 在缓存细节阶段中，从图像金字塔提取中尺度（约 2–8 px）和较大尺度（约 8–64 px）的明亮度细节，保证分块和缩放一致，负值柔化。从处理版本 9 起 Clarity 识别边缘，避免天际线或树木周围出现明暗条带。从版本 11 起 Texture、Clarity 和锐化共用降噪图像的分解，保留纹理强度而不勾勒强边缘，减少噪声，并与缩小导出保持一致；1:1 拖动相关滑块仅需不到 1 ms 的处理时间。
+- [x] **去朦胧（Dehaze，全局和蒙版）：** 使用暗通道先验（He、Sun、Tang，2009），打开照片时估计大气光和雾图，负值加雾。新编辑（处理版本 8）让雾图跟随边缘，减少树木或山脊旁的浅色光晕。版本 18 起，负值依据雾图向略冷的雾幕过渡，远处和明亮低饱和区域起雾，近处深色、高饱和物体保留对比度（TON-55）。
 
-- [x] **One `.redrecipe` format** for presets, profiles and LUTs: an explicit list of setting groups, an optional Base Look pinned by content hash, immutable versions, and namespaced ids ready for sharing ([format](docs/recipes/recipe-format.md), [JSON Schema](docs/recipes/recipe-format.schema.json)).
-- [x] **Camera recipe cards:** Fujifilm-style recipes (film simulation, dynamic range, highlight and shadow tone, color, Color Chrome, white balance shift, grain) are a recipe dialect you can type in as the card lists them ([mapping](docs/recipes/camera-card-mapping.md)).
-- [x] **Fujifilm's published LUTs.** Download Fujifilm's film-simulation LUTs from [its LUT page](https://www.fujifilm-x.com/global/support/download/lut/) (**Get Fujifilm's LUTs…** in the Base Looks panel's + menu opens it) and drop the unzipped folder on the Base Looks panel: Redlamp recognises each file, reads it in the F-Log, F-Log2 or F-Log2 C space it names, and imports one look per simulation (ten from the GFX ETERNA 55 pack) into its **Fujifilm LUTs** folder, for any camera's raws. Fujifilm's terms allow personal use only, so the looks stay on your Mac and exported recipes carry only a reference to them ([details](docs/recipes/recipe-format.md#fujifilms-published-luts)).
-- [x] **Measured film looks.** The profiler fits a look to cameras' own JPEGs of the same raw files: Fujifilm raws carry the camera's rendering inside. On photos the fit never saw:
+**蒙版（沿用 Lightroom 的组件模型）**
 
-  | Base Look | Like | Measured from | ΔE to the camera (lower is closer) |
+- [x] 每个蒙版是独立图层，由局部调整和蒙版组件构成。组件支持 **Add（添加）**、**Subtract（减去）**、**Intersect（相交）**；组件和整个蒙版都可反转。
+- [x] **线性和径向渐变：** 直接在照片上绘制，拖动控制点移动、缩放和旋转；径向渐变带羽化，通过图钉选择其他蒙版。
+- [x] **画笔（`K`）：** A、B 两套画笔及按住 Option 的橡皮擦，支持大小、羽化、流量、密度、自动蒙版和笔压。笔画以矢量保存，在最长 4096 px 的 GPU 蒙版空间绘制，只重绘当前笔画。`[`、`]` 或 ⌘-滚动调整大小，加 Shift 调羽化；圆环随面板滑块同步显示尺寸，按住空格拖动画面，各工具均支持滚轮和捏合缩放。
+- [x] **明亮度范围（`⇧Q`）与颜色范围（`⇧J`）：** 吸管取样后，用四个控制点调整明亮度范围（可显示明亮度图），或细化最多五个颜色样本。选择依据应用全局调整后的照片，随白平衡和曝光变化。
+- [x] **AI 蒙版：** Subject（主体）、Background（背景）、People（人物，支持逐人或面部皮肤、眉毛、眼白、虹膜、嘴唇、牙齿，以及 iPhone 蒙版中的头发）使用 Apple Vision 内置模型，无需下载。Objects（物体）支持悬停预览、点击、框选或涂画，再次操作可添加，Option 可减去；使用首次下载 80 MB 的 Segment Anything 2.1。Depth Range（深度范围）读取 iPhone 自带深度图，或用 Depth Anything 3 / V2 Small 估计。
+  Landscape（风景）列出水、植被、山体、建筑、自然与人工地面、雪等区域及面积比例，可合并或分别生成蒙版，并提供 Brighten Snow 等自适应预设；使用转换为 Core ML 的 SAM 3（988 MB，附 Meta SAM License；后加入的雪地提示随应用及许可证提供，无需重新下载模型）。它也为 People 增加任意照片的头发、面部毛发、身体皮肤和衣物。
+  Sky（天空）在传统天空估计内向 Segment Anything 提示，结合 Core ML 版 Depth Anything 3（336 MB）；首次使用会提示下载两者（合计 416 MB）。没有模型时使用传统估计，可能漏掉被物体隔断、与画面顶部不相连的天空。边缘按天空颜色在原尺寸逐像素求解，保留细枝、叶间空隙和电线的覆盖率。主体、背景、人物和物体也使用闭式抠图细化边缘，恢复散发与卷曲胡须，见[对比评测](docs/research/notes/MSK-17-sky-bakeoff.md)。在 Settings › Models 下载 ViTMatte（111 MB）后，主体、背景和人物可恢复更多边缘外发丝。
+- [x] AI 蒙版基于未编辑照片计算，以位图随编辑保存，调整照片时不会漂移，跨设备渲染一致。**Update AI Masks** 用当前模型重算，粘贴到新照片时重新生成；**Refine Edges** 按当前算法重做边缘；**Refine Edge Brush** 在涂画处逐发丝求解，笔画保存后会在更新 AI 蒙版时重用；**Feather** 和 **Edge** 控制柔化与向内、向外扩展。从处理版本 13 起，低分辨率蒙版按显示分辨率再次细化；版本 14 起，天空调整只作用于边缘像素中的天空部分，压暗或暖化天空不改变细枝和树叶自身的颜色亮度，羽化和边缘调整也会保留散发。
+- [x] **蒙版预设：** Blue Sky、Brighten Subject、Darken Background、Smooth Skin、Even Skin Tone、Whiten Teeth、Pop Eyes、Brighten Snow、Enhance Vegetation，支持对单张或全部选中照片分别计算；可从任意蒙版保存自定义预设。
+- [x] **扩展蒙版能力：** Detail 仅保留蒙版内有纹理或平坦区域；任意蒙版可通过 Existing Mask 作为另一蒙版的添加、减去或相交组件。
+- [x] **局部调整：** 色温、色调、曝光、对比度、高光、阴影、白色色阶、黑色色阶、纹理、清晰度、去朦胧、色相、饱和度、锐度、噪声、染色，以及 RGB 和各通道曲线，蒙版总量为 0–200%。Effects 可一次设置局部滑块与曲线，包含 Dodge、Burn、Warm、Cool、Add Detail、Reduce Haze、Smooth Skin、Whiten Teeth、Pop Eyes，参数由 Redlamp 自行定义，也可自存。
+- [x] **蒙版管理：** 创建及添加、减去、相交共用选择器，在原处提示下载缺少的模型。列表显示覆盖缩略图；悬停蒙版、组件或图钉时显示叠加。蒙版及组件支持显示/隐藏、重命名、复制、复制并反转、反转、重置和删除，可拖动排序，Option-点眼睛可单独查看。People 用人物裁剪图与部位选项进行选择，可逐人生成蒙版。按 `O` 切换叠加，支持 Lightroom 的彩色、黑白底彩色、黑/白底图像、黑白、黑白底图像等模式，以及颜色和不透明度。
+- [x] **性能：** 渐变与范围在同一融合 GPU 内核中逐像素求值，画笔和 AI 蒙版读取 GPU 纹理。Fit 视图下最多 16 个蒙版的额外耗时远低于 1 ms。
+- [x] **按需模型：** Settings › Models 显示可下载模型、大小并支持删除；所有模型在 Mac 上运行，不上传照片，下载附带许可证。仍在许可证审查中的模型仅在启用 evaluation models 后提供。
+
+**焦点堆栈（独立 Stack 工作区）**
+
+- [x] **自动检测：** 相同拍摄参数、时间相近且清晰区域逐帧移动的序列会显示“Focus stack detected: N frames”和 Merge 按钮，并短暂展开胶片条。不会将普通连拍、延时和摇摄作为堆栈推荐。菜单 **Photo › Merge to Focus Stack…**、**Edit Focus Stack…** 和命令面板也可打开 Stack 工作区。
+- [x] **结果像 RAW 一样显影：** 在任何编辑之前，以去马赛克后的相机 RGB 合成，白平衡等所有显影滑块仍可使用。小型 `.redlampstack` 文档保存在源照片旁，合成像素缓存并在需要时重建。
+- [x] 对齐补偿呼吸效应、旋转与位移，匹配帧间亮度，并生成各位置最清晰帧的深度图。
+- [x] **Auto、Smooth、Detail：** Auto 从深度图取色调与颜色，从其附近最清晰帧取细节；Smooth 平滑融合以保持表面干净；Detail 从任意位置提取最清晰细节，适合头发和刚毛。
+- [x] **Stack 工作区：** 可排除帧、切换并缓存不同合成方法、查看深度图，或将光标下的帧、指定帧、其他方法的合成结果涂画到当前结果上进行修饰。
+- [x] 内存中一次只载入一帧，命令行 `redlamp stack` 提供相同功能。
+
+**工作区**
+
+- [x] Lightroom 风格布局：左侧是可折叠的 Navigator、Folders、Base Looks、Recipes、Snapshots、History，中间为照片和胶片条，右侧为直方图、工具栏及按 Lightroom 顺序排列的显影面板。指针到窗口底部时胶片条滑入，离开时隐藏；固定图钉或关闭 **Hide Automatically** 后常驻，照片适应其上方空间。可在 View › Filmstrip、右键菜单或 Settings › Appearance 设置；`F6` 完全隐藏。显影面板标题有灰色 Edited 标记和已变更设置组数量，如“Edited · 2”，悬停查看详情。
+- [x] **文件夹：** 用 **+**、`⌘O` 或拖入窗口添加，通过书签跟踪移动和重命名。树状列表显示含子文件夹的照片数；点击显示该文件夹及子文件夹，关闭 **Show Photos in Subfolders** 后只显示本层，不移动或改写磁盘文件。新增、删除、重命名与改写会自动反映在胶片条，复制中的照片等待完成后出现，删除当前照片时选中下一张。离线磁盘显示问号，**Locate…** 可重新定位，磁盘重新连接时自动恢复，每个文件夹记住上次照片。
+- [x] **大规模照片：** 列目录无需读 sidecar，标记随后轻量读取并优先处理可见照片。各 CPU 核心按缩略图所需尺寸并行解码，LibRaw 选择够用的最小内嵌预览（Sony、Canon、Nikon 上比 ImageIO 全尺寸预览快 3–11 倍）；内存预算 128 MB，每个文件夹一个磁盘缓存文件，总预算 1 GB，空闲时后台预热。AppKit 胶片条复用单元格，5 万张照片与一屏照片的界面成本相近；按文件夹后台检测并记住焦点堆栈。见[实测性能](#measured-performance)与[设计说明](docs/plans/2026-10-02-folders-design.md)。
+- [x] **滑块：** 点击跳转、拖动调整、Shift 微调、双击重置；点击数值输入或拖动数值调整，Shift 微调；Option-拖动色调滑块显示剪切。颜色分级的色相/饱和度/明亮度、曲线分割点和选中点的 Input/Output、基础外观强度、蒙版叠加不透明度、边缘细化画笔大小，以及明亮度/深度范围的四个端点也有可编辑数值。
+- [x] **面板：** 双击面板或组标题重置，Option-点标题切换 Solo Mode；左侧也可点击折叠、Option-点仅显示一个。
+- [x] **面板开关：** 除 Basic 外的显影面板标题右侧眼睛图标可启停该面板，每次操作记入历史。关闭后保留并灰显设置，但不参与渲染；例如关闭 Detail 会禁用锐化与降噪，关闭 Lens Corrections 会忽略文件内镜头校正。修改或重置任一设置会重新启用，开关随编辑保存，并随设置复制、粘贴、同步。
+- [x] **直方图：** 剪切指示，可拖动不同区域调整黑色、阴影、曝光、高光和白色。指针在照片上时显示该点 RGB 百分比；右键、View 或 `⌘K` 的 **Show L\*a\*b\* Values** 可显示 D50 参照的 L\*a\*b\*，从不含叠加层的渲染结果取值。
+- [x] **配方：** 左栏 Recipes 在 Base Looks 之后，内置 77 个配方、10 个文件夹，其中 39 个分为八组（含富士风格配方卡）、Mood 20 个、Borders 18 个，见[边框](#borders)。悬停预览、点击应用，面板顶部可调 Amount（0–200）。右键 **Apply Base Look Only** 只应用外观，突出显示时也仅预览外观。自有与安装配方可在 Finder 显示，或将全部版本移到废纸篓，已编辑照片保留设置。内置文件夹可隐藏并从标题右键恢复；Favorites、My Recipes、自有列表和 Installed 不能隐藏。指定基础外观的配方会应用它，并在行图标和工具提示中注明。
+  支持搜索（兼容 Lightroom 术语）、收藏、按设置清单保存当前编辑（`⇧⌘N`）、导入导出 `.redrecipe`。从 Base Looks 的 **+** 菜单或向两个面板拖入 `.cube`、`.3dl`、HaldCLUT 可导入基础外观，支持相机 Log LUT 并指定输入色彩空间，Recipe Lab 亦可。Lightroom `.xmp` 显影预设支持单个、多个或整文件夹导入，并报告准确、近似和未导入项目，见[映射说明](docs/recipes/lightroom-presets.md)。也支持快照。
+- [x] **历史记录：** 完整撤销与重做，步骤显示操作图标及前后值，如“Exposure 0.00 → +0.50”。每次打开照片开始新会话，保留最近 20 次会话；选择旧会话步骤会将该编辑作为新步骤恢复。
+- [x] **相机配方控制：** Effects 面板包含 Dynamic Range、Color Chrome、Chrome FX Blue，以及红、蓝白平衡偏移。
+- [x] **查看：** Fit、Fill、1:1、2:1，点击缩放、平移、捏合及剪切叠加。可缩小到 Fit 的四分之一模拟远看或小屏；滚轮和捏合在 Fit 附近会停留几步以便停准。**传感器剪切（`⌥J`）**按饱和通道颜色标记感光点，三个通道全饱和显示黑色，不受后续编辑影响。**色彩评估视图（`⇧L`）**在中灰背景中加白框（ISO 12646）。**Before/After（`\`）**提供全图、并排与对角分割，`Y` / `⇧Y` 切换；原图渲染一次后缓存。
+- [x] **主题：** 默认中性灰，另有 Redlamp 主题及 20 组深浅主题，可调色调强度。工具栏 Theme 按钮或 **Settings（`⌘,`）**中选择，设置含 About；命令面板可跟随应用或独立设主题。
+- [x] **快捷键：** 186 个动作、135 个绑定来自同一注册表，同时驱动菜单和应用内 `⌘/` 参考。Settings › Shortcuts 支持自定义，以及 Photo Mechanic、Bridge 键位，见[快捷键](#keyboard-shortcuts)。
+- [x] **命令面板（`⌘K`）：** 包含所有动作及快捷键、所有显影滑块，以及白平衡、处理方式、基础外观、配方、前后对比、快照和历史选择器。滑块上按回车缩成浮于照片上的滑块条：左右步进，Shift ×10，Option 微调，上下换滑块；可输入数值或 `x+0.3`，连续按键只记一步历史。输入 `exposure 0.7`、`temp 5600k` 可直接设置；选择器逐项预览，Esc 返回上层。提示栏显示当前可用按键，每次打开提供提示。`⌘F` 只搜索滑块，兼容常用说法和 Lightroom 旧术语。
+- [x] **手动微调：** 在滑块上 ⌘-滚动调整，Shift 粗调、Option 微调，数值框接受 `x+10` 等算式。
+- [x] **边显影边选片：** 星级、选中/拒绝旗标、颜色标签显示在胶片条；支持信息叠加（`I`）、熄灯（`L`）、全屏预览（`F`）及粘贴上一张设置（`⌥⌘V` / Previous）。
+- [x] **复制、粘贴、同步：** Copy Settings…（`⇧⌘C`）打开记住勾选项的完整设置与蒙版清单，Paste（`⇧⌘V`）应用并为新照片重算 AI 蒙版。⌘/⇧-点击多选胶片条照片，Sync…（`⇧⌘S`）和粘贴后台作用于全部选择，支持撤销；Auto Sync（`⌥⇧⌘A`）同步每次修改。右键胶片条照片可不打开直接复制或粘贴，已选照片菜单提供同样的复制、粘贴、同步项。
+- [x] 非破坏编辑，自动保存到照片旁的 sidecar，如 `IMG_1234.ARW.redlamp`。
+- [x] **导出（`⇧⌘E`）：** JPEG、HEIC、AVIF、JPEG XL 有损（质量与可选文件大小限制），或 PNG、TIFF、JPEG XL 无损（TIFF 可选压缩），支持 8/10/16 位、sRGB / Display P3。按长边、短边、宽高、百万像素数或百分比缩放；保留全部元数据、去掉位置或全部移除，前两种还会将编辑配方嵌入 XMP，见[格式](docs/recipes/sidecar-format.md)。可选目录与命名，支持内置/自存预设，**Export with Previous（`⌥⇧⌘E`）**重复上次导出。
+- [x] **报告问题与反馈：** 工具栏 Feedback、Help、命令面板或错误旁 Report… 可创建 GitHub issue，无需 GitHub 账户。按与应用对应的区域（如 Masking › Objects）分类，根据当前操作推荐。附最近操作、相机与编辑、Mac 信息，发送前可完整查看，见[反馈内容](#reporting-bugs-and-feedback)。Help › Your Reports 显示已发送报告、状态和回复。
+- [x] **Test Your Camera：** Help 或命令面板打开相机测试平台，在本机检查 RAW 解码，并与 RAW 内嵌机内 JPEG 对比。按相机和 RAW 模式分组、抽样、并排显示并询问一个问题，只上传事先展示的测量结果，以补充[相机页面](https://redlamp.app/cameras)。见[工作方式](docs/camera-bench.md)；`redlamp camera-bench` 提供相同检查。
+- [x] **What's New：** 更新后以欢迎窗口样式展示一次版本要点，每项配截图及打开功能的按钮。Help › What's New in Redlamp 可重看近期内容。内容来自 redlamp.app，发布后也可更新；无法获取时不打开，下次启动重试。
+- [x] 无界面的 `redlamp` 命令行渲染与导出。小尺寸导出先全分辨率显影，再缩小，保证锐化、降噪与纹理在不同尺寸下保持一致。
+
+**图库（采用 Lightroom Classic 的模型）**
+
+- [x] **同窗图库与显影：** `G`、`E`、`C`、`N` 对应网格、放大、比较和筛选视图，`D` 进入显影；`R`、`Q`、`⇧W` 直接进入裁剪、修复、蒙版。`⌥⌘1` / `⌥⌘2` 切模块，`⌥⌘↑` 返回上一个；工具栏、View 和 `⌘K` 也可切换。保留选择、来源、筛选、排序及胶片条，两个模块共享撤销，`⌘Z` 撤回最近修改。
+- [x] **百万张索引：** 在 Mac 本地索引所添加文件夹中的照片，每个文件读一次，随磁盘更新。保留缩略图和预览以浏览慢速、网络及离线磁盘，索引可从照片和 sidecar 重建。编辑与元数据在照片旁；不可写目录存于本机 Redlamp，通过文件夹菜单 **Move Edits and Metadata…** 在两处迁移。百万张时搜索首页及计数约 2 ms，重新启动后半秒内可搜索，见[测量](docs/plans/2026-10-05-library-design.md#results)。
+- [x] **网格与放大视图：** 缩略图 80–400 pt（`=` / `-` 或滑块），三种单元格样式（`J`）；支持点击、⌘/⇧-点击、框选。回车、空格、双击打开放大视图，`Z` 切 Fit / 1:1。各来源记住大小、样式、位置和选择；先显示内嵌预览，再替换为后台预渲染的编辑结果，编辑变化时更新。
+- [x] **比较与筛选：** Compare（`C`）并排显示当前照片和下一张，左右换候选，上键设为选定，下键交换；缩放与平移同步，可解锁。Survey（`N`）尽量放大排列选中照片，点 × 移出。按住方向键浏览网格、放大视图和显影时无空白帧，并按前进方向预读。
+- [x] **判断工具：** 放大与比较视图提供传感器剪切（`⌥J`）、RAW 通道剪切直方图、峰值对焦、相机记录的自动对焦点（Canon、Nikon Z、Sony、Fujifilm、Panasonic、iPhone）及指针放大镜，避免内嵌预览掩盖传感器过曝。
+- [x] **批量选片：** 对全部选择设置评分、旗标、颜色标签（含紫色）、自定义名称/颜色标签及标记。`B` 标记照片，若设置了目标收藏集则添加到该收藏集，类似 Lightroom Quick Collection。支持按键、单元格星级/旗标/标签、菜单、`⌘K`，可撤销重做；Auto Advance 在放大视图默认开启，网格默认关闭。
+- [x] **拍摄时刻、堆叠与模糊帧：** 可按拍摄间隔划分时刻，或按日期、文件夹、相机、镜头、方向分组，调整分组宽松程度，显示数量和已选照片，折叠展开，`⌥←` / `⌥→` 换组，并可只看未选出照片的时刻。自动堆叠 RAW/JPEG 配对与连拍，推荐焦点堆栈；也可 `⌘G` 手动堆叠、`S` 展开/折叠、拆分排序，顺序存 sidecar。筛选栏按相机焦点推荐每个连拍或时刻的最清晰帧，不覆盖用户已决定的照片；阈值仍需真实拍摄调校。
+- [x] **搜索与筛选栏：** 网格上方搜索框将查询项显示为词块，输入时从关键词、相机、镜头、文件夹、标签、收藏集补全，旁有 Search All Photographs。`\` 展开 Attribute 行（旗标、星级、标签、已编辑、RAW、JPEG/HEIC、原片/版本、缺失/离线）和最多八列依次收窄的 Metadata 计数，`⌘L` 启停筛选。支持七种排序、保存筛选、逐来源记忆；筛选栏、智能收藏集、`⌘K` 和 CLI 共用查询语言。忽略重音符号，如 sao 可找到 São Paulo；无结果时提示阻碍结果的条件并允许移除，或建议拼写相近的名字。`⌘K` 可搜文件夹、收藏集、关键词、相机、镜头、地点和照片名。
+- [x] **关键词：** Keywording / Keyword List 面板支持补全、计数、`⌥1`–`⌥9` 关键词集、**Keyword Painter（`⌥⌘K`）**及拖拽关键词到照片；支持同义词、导出开关、单步合并和 Lightroom Classic 关键词文件双向导入导出。完整关键词路径随照片存 sidecar。
+- [x] **元数据：** 批量设置标题、说明、创作者、版权、位置，预设可替换/追加/前缀，支持代码替换和含相机时区的 **Edit Capture Time…**，可撤销并写入导出。读取其他应用 XMP/IPTC 中的评分、标签、关键词、说明，并合并后续变化；仅在 Settings › Library 开启 **Write .xmp sidecars for other apps** 后写标准 `.xmp`，不改原片。
+- [x] **收藏集与智能收藏集：** 左栏包含 All Photographs、Previous Import、Marked、Rejected，支持收藏集与集合组（`⌘N`）、拖入照片、目标收藏集及与查询文本一致的规则编辑器。照片所属收藏集存于 sidecar，移动照片不丢失。
+- [x] **版本：** 类似 Lightroom 虚拟副本，通过 Develop 或胶片条菜单 **Create Version（`⌘'`）**创建。版本有独立评分、旗标、标签、关键词和收藏集，在展开堆叠中与原片并排；可按 Originals / Versions 筛选，独立比较、同步和导出。
+- [x] **文件操作：** **Rename Photos…（`F2`）**提供命名模板（含 Lightroom 九种）和实时预览；移动、复制、拖入文件夹（Option 复制）、新建文件夹支持撤销与中途停止，RAW 配对 JPEG、sidecar 和其他应用 `.xmp` 一同处理。**Move to Trash（`⌫` / `⌘⌫`）**可撤销，撤销失效后仍可通过 Recently Trashed 恢复。
+- [x] **Library Health：** 检测完整哈希确认的重复、损坏或命名错误文件，以及 RAW/JPEG 配对规则；仅有发现时显示，经确认才移入废纸篓，支持撤销和 Keep Anyway。缺失照片可 Locate… 重新定位或从图库移除。
+- [x] **存储卡/相机导入：** **Import Photos…（`⇧⌘I`）**或插卡自动打开（可在 Settings › Import 关闭）。复制前浏览预览选片、跳过已导入项，支持目录/命名模板、元数据预设和备份；回读每份副本并核对大小与 SHA-256 后才提示可安全清卡。
+- [x] **Lightroom Classic 迁移：** **Import from Lightroom Classic…**只读目录库，不改写它，导入文件夹、评分、旗标、标签、关键词、标题、说明、收藏集和可映射智能收藏集；一次转换显影设置及快照，虚拟副本转为版本。写入前报告，支持 Undo Import，窗口显示阶段速度与剩余时间。尚不迁移蒙版、修复点、Upright、面板开关、Lightroom 内旋转，以及 2003/2010 处理版本的色调。
+- [x] **Apple 照片相簿：** **Add Albums from Apple Photos…** 默认 **Keep in Photos** 不复制，相簿显示在 Folders 旁的 Apple Photos 区域，使用照片图库的缩略图/预览；仅在全尺寸查看、编辑、导出时从 iCloud 下载原片，初始缓存 20 GB，跟踪照片图库变化，将个人收藏作为选中旗标。**Copy to Folder…** 可将其照片连同 Redlamp 编辑、元数据、历史复制到自选目录；**Copy into a Folder** 则以导入方式复制相簿，每个相簿为收藏集，并提示新增照片。Redlamp 只读照片图库，限制见[已知限制](#known-limitations)。
+- [x] 命令行 **`redlamp library`**可索引、搜索、计数、重命名、移动、复制、移至废纸篓、找堆叠与重复、检查图库健康、读取 Lightroom 目录库，输出文本或 JSON。
+
+<a id="recipes-and-looks"></a>
+
+### 配方与外观
+
+- [x] **统一 `.redrecipe` 格式：** 预设、配置文件和 LUT 共用，明确列出设置组，可按内容哈希固定 Base Look，版本不可变，使用带命名空间的 ID 便于分享。见[格式](docs/recipes/recipe-format.md)及 [JSON Schema](docs/recipes/recipe-format.schema.json)。
+- [x] **相机配方卡：** 富士风格的胶片模拟、动态范围、高光/阴影、颜色、Color Chrome、白平衡偏移和颗粒可按卡片逐项输入，见[映射](docs/recipes/camera-card-mapping.md)。
+- [x] **富士官方 LUT：** 从[下载页](https://www.fujifilm-x.com/global/support/download/lut/)获取（Base Looks 的 **+ › Get Fujifilm's LUTs…**可打开），解压后拖入 Base Looks。自动识别文件，以其标注的 F-Log、F-Log2、F-Log2 C 输入空间读取，每种模拟导入一个外观（GFX ETERNA 55 包有十种），存入 Fujifilm LUTs，适用于任意相机 RAW。富士条款仅允许个人使用，因此外观只留在本机，导出配方只带引用，见[详情](docs/recipes/recipe-format.md#fujifilms-published-luts)。
+- [x] **实测外观：** 拟合相机对同一 RAW 的机内 JPEG，富士 RAW 内嵌了该渲染结果。在未参与拟合的照片上：
+
+  | 基础外观 | 类似风格 | 测量样本 | 与相机的 ΔE（越低越接近） |
   | --- | --- | --- | --- |
-  | Standard v3 | Provia | 120 photos, 50 bodies | 3.26 (Redlamp Color: 5.38) |
-  | Vivid Slide v2 | Velvia | 10 bodies | 3.39 (4.45) |
-  | Chrome v3 | Classic Chrome | 18 photos, 5 bodies | 4.61 (5.72) |
-  | Soft Slide v2 | Astia | 5 photos, 3 bodies, provisional | 4.57 (12.84) |
+  | Standard v3 | Provia | 120 张照片，50 台机身 | 3.26（Redlamp Color：5.38） |
+  | Vivid Slide v2 | Velvia | 10 台机身 | 3.39（4.45） |
+  | Chrome v3 | Classic Chrome | 18 张照片，5 台机身 | 4.61（5.72） |
+  | Soft Slide v2 | Astia | 5 张照片，3 台机身，暂定 | 4.57（12.84） |
 
-  The others are hand-designed until there's data for them ([look development](docs/recipes/look-development.md#measured-base-looks-the-profiler)). Looks keep Redlamp's own names.
-- [x] **Film simulations:** 36 looks from 30 stocks, built physically from the manufacturers' datasheets, including pushed, overexposed, bleach-bypass and cross-processed variants, with halation, bloom and film grain, a **Film Looks** window and each film's icon in the Base Looks panel ([details](#film-simulations)).
-- [x] **Look-development tools:** lint (neutral axis, skin hue, monotonic lightness, banding, clipping) on a synthetic chart, golden renders per recipe version, style fingerprints and a fitter, and the **Recipe Lab** in the [component harness](#component-harness).
-- [x] **An agent recipe studio** ([docs](docs/recipes/agent-studio.md)): curator, colorist and critic agents work through `redlamp mcp` on briefs drawn from public-domain references. People approve the briefs and pick the winners in the Recipe Lab, and the critics are only trusted after they agree with human picks on held-out pairs.
+  其他外观在有数据前由人工设计，保持 Redlamp 自有名称，见[外观开发](docs/recipes/look-development.md#measured-base-looks-the-profiler)。
+- [x] **胶片模拟：** 根据厂商数据表物理建模，30 种胶片、36 种外观，含增感、过曝、跳漂、交叉冲洗变体，以及光晕、柔光、颗粒、Film Looks 窗口和胶片图标，见[详情](#film-simulations)。
+- [x] **外观开发工具：** 合成测试图上的中性轴、肤色色相、明亮度单调性、色带、剪切检查；各配方版本黄金参考渲染、风格指纹、拟合器，以及[组件测试应用](#component-harness)的 Recipe Lab。
+- [x] **Agent 配方工作室：** 策展、调色和评论 agent 通过 `redlamp mcp`，按公有领域参考制定的简报协作。人类批准简报并在 Recipe Lab 选结果；评论 agent 需在留出配对上与人类选择一致后才受信任，见[文档](docs/recipes/agent-studio.md)。
 
-### In progress
+### 正在进行
 
-- **Focus stacking:** lens corrections before alignment, halo handling, vendor focus-bracketing tags for detection, and baking a stack to DNG.
-- **Remove, Heal and Clone** (`Q`): click the photo to add a spot. **Remove** fills it from the photo around it, patch by patch, continuing edges that run into it (content-aware fill), and with Click picks set to Person or Object, a click removes the whole person or object, shaped by its mask. With Object, a box dragged around a thing or a stroke brushed over it removes it too, as the Drag menu says (Rectangle or Brush, the same choice as the Objects mask's), and a stroke over a part a pick left out, such as a cup's handle, adds it to that pick. **Find** outlines things named in words wherever they are in the photo (trash, litter, plastic bags, bottles, cans, cigarette butts, power lines, cables, signs, traffic cones, cars, people and birds, with OWLv2 from Settings › Models), and a click on one removes it the same way, or **Remove All** removes them all; Heal and Clone find their own source nearby; drag the spot or its source to move it, or its handle to resize it, and change Heal or Clone, Size, Feather and Opacity in the panel. Heal matches the source's texture to the light around the spot. Drag instead of clicking to brush a spot along a scratch, wire or twig. `H`, or **Show Spots** at the top of the panel, hides the spots, their outlines and pins, and shows them again, so a fill can be judged with nothing drawn over it; the selected spot stays selected, with its fills still to choose from. **Remove Dust** finds the soft, colourless specks sensor dust leaves on smooth areas (sky, walls, water) and heals them in one step; with several photos selected, it heals the specks found in the same place on the sensor in two or more of them (frames showing the same scene around a speck, as from a tripod, count as one), in all of them (one Undo puts the others back), and **Visualize Spots** shows the photo's edges in white so the rest stand out. Spots are saved with the edit, paste with Copy Settings, and `redlamp render --remove x,y,radius`, `--heal` or `--clone` (or `--remove-brush` and the others through several points) adds one from the command line, as `--remove-dust 50` heals the dust found and `--remove-found car` removes what's found by name.
-- **Tools not yet working:** the Red Eye tool shows what is coming and when.
+- **焦点堆栈：** 对齐前镜头校正、光晕处理、利用厂商包围对焦标签检测、输出 DNG。
+- **Remove / Heal / Clone（`Q`）：** 点击添加修复点。Remove 根据邻域逐块填补，延续进入区域的边缘；Click picks 选择 Person / Object 后点击移除整个人或物体，按其蒙版塑形。Object 支持框选和涂画，与 Objects 蒙版共用 Rectangle / Brush 选择；遗漏的杯柄等可补画到该选择。**Find** 通过 Settings › Models 中的 OWLv2，按名称找垃圾、塑料袋、瓶罐、烟头、电线电缆、标志、交通锥、车辆、人物和鸟，点击移除或 **Remove All**。Heal / Clone 自动找邻近来源，可拖动目标/来源、调整尺寸、模式、羽化、不透明度；Heal 将来源纹理与目标周围光照匹配。拖动画笔处理划痕、电线、细枝。`H` 或 **Show Spots** 隐藏/显示修复点与轮廓、图钉，不影响当前选择和候选填充。
+  **Remove Dust** 检测天空、墙、水等平坦区域中柔和无色的传感器灰尘并一次修复。多选时将在至少两张照片中出现在传感器同处的灰尘应用到全部照片；灰尘周围场景相同的帧（如三脚架连拍）只计一份，单次撤销可恢复其他照片。**Visualize Spots** 以白色边缘突出污点。修复点随编辑保存、通过 Copy Settings 粘贴；CLI 支持 `redlamp render --remove x,y,radius`、`--heal`、`--clone`，以及 `--remove-brush` 等多点笔画、`--remove-dust 50` 和 `--remove-found car`。
+- **尚未工作的工具：** Red Eye 当前只展示未来功能和预计阶段。
 
-### Measured performance
+<a id="measured-performance"></a>
 
-Measured on an Apple M1 Ultra with a Release build. Every figure since 29 September, the benchmark harness's runs, and what's got faster or slower are at [redlamp.app/performance](https://redlamp.app/performance), from [`docs/performance/history.jsonl`](docs/performance/history.jsonl); `scripts/perf-record.sh` records a run. The card at the top of this README is drawn from the same history by `scripts/perf-card.py`, each figure from its latest quiet record, and CI fails when the card falls behind the history.
+### 实测性能
 
-Each release's download and installed size is recorded from its zip on GitHub (`scripts/perf-history.py release`). 0.3.5 is a 31.2 MB download and 69.2 MB installed; the AI models download only when a feature first needs them. 0.2.5 added Generative Remove and its MLX frameworks and grew to 115.6 MB installed; 0.2.6 ships stripped of debugging symbols, with LibRaw built hidden so unused code is dropped and the decode service sharing the app's frameworks (AUD-11), and is smaller than 0.2.4 was. 0.2.7 ships its 69 Base Look tables compressed, each read when a render first uses it (AUD-11), and is 17% smaller installed than 0.2.6. 0.3.0 adds the library and is 17.8 MB larger installed than 0.2.9, 10.3 MB of it the library's own framework and 6.1 MB the interface's; its size budget was raised to 64,000 KB, and ARC-18 looks for savings to bring the app back under 60,000 KB. 0.3.1 adds JPEG XL export's encoder (libjxl, about 2 MB) and is still 1.8 MB smaller installed than 0.3.0, its Base Look tables shipped as binary differences under LZMA and MLX's core exporting only its C API (ARC-18). 0.3.2 is 1.0 MB larger installed than 0.3.1, 0.6 MB of it the interface's framework and 0.2 MB the recipes'. 0.3.3 is 3.0 MB larger installed than 0.3.2, 1.4 MB of it the interface's framework and 0.5 MB the library's, and its size budget was raised to 66,000 KB. 0.3.4 is 2.1 MB larger installed than 0.3.3, 1.1 MB of it the interface's framework, 0.7 MB the library's and 0.2 MB the document's, and its size budget was raised to 68,000 KB. 0.3.5 is 1.8 MB larger installed than 0.3.4, 1.2 MB of it the library's framework and 0.5 MB the interface's, and its size budget was raised to 70,000 KB. The release check fails a bundle with an Intel slice, debugging symbols or more than its size budget (`scripts/check-release-bundle.sh`).
+数据来自 Apple M1 Ultra 上的 Release 构建。2026 年 9 月 29 日以来的每次测量、基准测试记录和性能变化，见 [redlamp.app/performance](https://redlamp.app/performance)，源数据为 [`docs/performance/history.jsonl`](docs/performance/history.jsonl)，由 `scripts/perf-record.sh` 记录。README 顶部性能卡片由 `scripts/perf-card.py` 从同一历史中提取各指标最近一次安静环境记录生成；卡片落后于历史时 CI 失败。
 
-| Operation | Time |
+每次发布从 GitHub zip 记录下载和安装大小（`scripts/perf-history.py release`）。0.3.5 下载 31.2 MB，安装后 69.2 MB，AI 模型在首次需要时下载。0.2.5 因生成式移除与 MLX 框架增至 115.6 MB；0.2.6 去除调试符号、隐藏 LibRaw 符号以裁掉无用代码、让解码服务共享框架（AUD-11），小于 0.2.4；0.2.7 压缩 69 个基础外观表，首次用到时读取，安装体积比 0.2.6 小 17%。0.3.0 加入图库后比 0.2.9 大 17.8 MB（图库框架 10.3 MB、界面 6.1 MB），预算提高至 64,000 KB，ARC-18 目标回到 60,000 KB 以下。0.3.1 加入约 2 MB 的 libjxl，却因外观表的 LZMA 二进制差分及 MLX 仅导出 C API，比 0.3.0 小 1.8 MB。0.3.2 增加 1.0 MB（界面 0.6、配方 0.2）；0.3.3 增加 3.0 MB（界面 1.4、图库 0.5），预算 66,000 KB；0.3.4 增加 2.1 MB（界面 1.1、图库 0.7、文档 0.2），预算 68,000 KB；0.3.5 增加 1.8 MB（图库 1.2、界面 0.5），预算 70,000 KB。`scripts/check-release-bundle.sh` 会拒绝含 Intel 架构、调试符号或超预算的发布包。
+
+| 操作 | 耗时 |
 | --- | --- |
-| Open a 24–26 MP raw file (decode, GPU upload, demosaic, pyramid) | 70–250 ms |
-| Interactive render at Fit (every adjustment, fused) | 0.6–3 ms |
-| Interactive render at Fit with two gradient masks | ~1.3 ms |
-| Interactive render at 1:1 (full 26 MP frame) | ~13 ms |
-| Full-resolution export render (24–26 MP) | ~45 ms |
-| Full-resolution export render with noise reduction (24 MP, tiled) | ~100 ms |
-| Focus stack of 25 × 17 MP Canon CR3 frames (decode, align, depth map, fuse) | ~8 s |
-| Focus stack of 109 × 4 MP JPEG frames | ~15 s |
-| Reopen a merged focus stack from its cache | ~0.1 s |
-| Detail stage on a 1:1 region (about 10 MP of pyramid texels), GPU time: noise reduction, Texture and Clarity | ~5 ms, ~1 ms |
-| Detail stage for a 2560 × 1600 view at 1:1 of a 24 MP frame, GPU time: noise reduction alone (Luminance 50); default sharpening, first render; while dragging Radius; while dragging Amount, Detail or Masking (cached analysis); while dragging Luminance | ~3.6 ms, ~7.2 ms, ~5.5 ms, ~2.2 ms, ~4.3 ms |
+| 打开 2400–2600 万像素 RAW（解码、GPU 上传、去马赛克、金字塔） | 70–250 ms |
+| Fit 交互渲染（融合全部调整） | 0.6–3 ms |
+| Fit 交互渲染，两个渐变蒙版 | 约 1.3 ms |
+| 1:1 交互渲染（完整 2600 万像素画面） | 约 13 ms |
+| 全分辨率导出渲染（2400–2600 万像素） | 约 45 ms |
+| 含降噪的全分辨率导出渲染（2400 万像素，分块） | 约 100 ms |
+| 25 张 1700 万像素 Canon CR3 焦点堆栈（解码、对齐、深度、融合） | 约 8 s |
+| 109 张 400 万像素 JPEG 焦点堆栈 | 约 15 s |
+| 从缓存重开已合成堆栈 | 约 0.1 s |
+| 1:1 区域细节阶段（约 1000 万金字塔纹素）的 GPU 耗时：降噪；纹理与清晰度 | 约 5 ms；约 1 ms |
+| 2400 万像素照片在 2560 × 1600 的 1:1 视图中，依次为仅明亮度降噪 50、默认锐化首帧、拖动 Radius、拖动 Amount/Detail/Masking（缓存分析）、拖动 Luminance 的 GPU 耗时 | 约 3.6 / 7.2 / 5.5 / 2.2 / 4.3 ms |
 
-The detail stage holds about 1.3 GB of GPU memory at 1:1 on a 24 MP photo and 2.3 GB on a 60 MP one, with noise reduction and sharpening on (3.1 GB and 7.5 GB before the [memory audit](docs/research/research-tracker.md), AUD-03); large views render in tiles within its budget, and nothing is kept once rendering stops for half a second.
+开启降噪和锐化时，2400 万像素照片的 1:1 细节阶段占约 1.3 GB GPU 内存，6000 万像素约 2.3 GB；[内存审计](docs/research/research-tracker.md) AUD-03 前分别为 3.1 / 7.5 GB。大视图在预算内分块渲染，停止渲染半秒后不再保留这些资源。
 
-Folders and the filmstrip on 50,000 photos in 500 folders (`scripts/make-folder-fixture.sh`, then `--folders-perf`), measured while the Mac was busy with other work (load average about 18):
+500 个文件夹、5 万张照片的文件夹与胶片条测试（`scripts/make-folder-fixture.sh`，随后 `--folders-perf`），测量时 Mac 同时处理其他工作，平均负载约 18：
 
-| Operation | Time |
+| 操作 | 耗时 / 速度 |
 | --- | --- |
-| First photos in the filmstrip, Show Photos in Subfolders on | 14 ms |
-| All 50,000 photos listed (500 folders, in parallel, in order) | 209 ms |
-| The visible thumbnails, decoded from the raw files | 33 ms |
-| Background warming from the raw files | 705 a second |
-| Thumbnails from the disk cache | 6,210 a second |
-| Main thread while listing, decoding and warming (p99) | 0.15 ms |
-| Main thread while scrolling the filmstrip end to end (p99) | 1.4 ms |
-| Peak memory, 152 MB before opening | 317 MB (531 MB before the [memory budgets](docs/plans/2026-10-02-folders-design.md#memory-budgets)); 207 MB idle after a memory-pressure trim |
+| 开启子文件夹照片显示后，首批照片出现在胶片条 | 14 ms |
+| 有序并行列出全部 5 万张照片 | 209 ms |
+| 从 RAW 解码可见缩略图 | 33 ms |
+| 从 RAW 后台预热 | 705 张/秒 |
+| 从磁盘缓存读取缩略图 | 6,210 张/秒 |
+| 列目录、解码、预热期间主线程 p99 | 0.15 ms |
+| 胶片条从头滚到尾期间主线程 p99 | 1.4 ms |
+| 峰值内存（打开前 152 MB） | 317 MB；[内存预算](docs/plans/2026-10-02-folders-design.md#memory-budgets)前 531 MB；内存压力回收后空闲 207 MB |
 
-Dragging a slider at 120 events a second (`scripts/perf-sweep.sh`), with every panel open:
+全部面板打开，每秒 120 个滑块事件（`scripts/perf-sweep.sh`）：
 
-| Main thread during the drag | Iteration 2 | Off-main rendering | AppKit panels |
+| 拖动期间主线程指标 | 第 2 轮迭代 | 渲染移出主线程后 | AppKit 面板 |
 | --- | --- | --- | --- |
-| Time busy | 100% | ~54% | ~34% |
-| Typical run-loop iteration (median) | — | 2.3 ms | 0.17 ms |
-| Slowest 5% of iterations | 157 ms | ~8 ms | ~5 ms |
-| Slowest 1% of iterations | — | ~13 ms | ~8 ms |
+| 忙碌占比 | 100% | 约 54% | 约 34% |
+| 典型运行循环耗时（中位数） | — | 2.3 ms | 0.17 ms |
+| 最慢 5% 的循环 | 157 ms | 约 8 ms | 约 5 ms |
+| 最慢 1% 的循环 | — | 约 13 ms | 约 8 ms |
 
-With both side panels in AppKit, most of what remains is Core Animation committing the redrawn layers and the engine's frames arriving; SwiftUI is down to about 2% of the main thread.
+两侧均改为 AppKit 后，主要余量来自 Core Animation 提交重绘图层和引擎交付画面，SwiftUI 占主线程约 2%。
 
-### Known limitations
+<a id="known-limitations"></a>
 
-- Highlights and Shadows are edge-aware for new edits (process version 7): each region moves by its brightness and keeps the texture inside it. Edits made before keep the per-pixel version, and they haven't yet been compared against Lightroom's own exports.
-- Redlamp's exposure for Fujifilm raws differs from the camera's by up to ±0.9 EV depending on the body; the profiler removes it when measuring looks, and the engine fix is tracked (TON-14).
-- Non-DNG raws use a single-illuminant Adobe-derived matrix (LibRaw's). DNGs interpolate their two calibrations by white balance, and since process 4 apply their embedded profile's HueSatMap, but the Temperature and Tint model still converts with one matrix. The profile's look (LookTable and tone curve) is offered as a Base Look under "In This Photo", Apple ProRAW's look comes with its gain table map, Apple's local tone mapping, so it renders the way the iPhone does. Importing `.dcp` files is deferred.
-- Landscape masks (mountains, water, vegetation, ground, architecture, snow) and people parts beyond the face (body skin, clothes, and hair without an iPhone matte) come from SAM 3, under Meta's SAM License; a model trained on data Redlamp has rights to, which would replace it, doesn't exist yet ([plan](docs/plans/2026-10-01-masking-plan.md#m8-trained-heads-msk-12-msk-13-only-if-m7-says-so)).
-- Objects (Segment Anything 2.1), Depth Range and Sky (Depth Anything V2 Small and 3) use open models trained partly on data Redlamp couldn't use itself, offered to everyone by the owner's decisions (tracker DEC-24, DEC-02). Vision's own tap-to-segment arrives with macOS 27.
-- AI mask edges are solved per pixel when the mask is made, at up to 4096 px on the long side, so on larger photos they're slightly soft at 100%. For new edits (process version 13), masks coarser than that (iPhone mattes, face parts, masks made before edges were solved per pixel) are refined again where the photo is drawn, at its resolution (a guided filter, freedom-to-operate pending as DEC-05); where the photo has no edge for such a mask's to follow, it keeps its own, which is soft at full size.
-- The app is not sandboxed yet (required later for the Mac App Store), but photos and focus-stack frames decode in a sandboxed service with no file access (`RedlampDecoder.xpc`, sent each file's bytes), never in the app, so a damaged file can't crash the editor while it decodes. These reads still parse files in the app itself: filmstrip thumbnails (a raw's embedded preview, through LibRaw, or ImageIO), the Portrait mattes and depth a photo carries, focus-stack detection, the metadata an export copies from its source, an imported HALD look, and the Camera Bench window (Help › Test Your Camera…). iPad and iPhone come in Phase 5.
-- Sidecars are read and written under file coordination, so iCloud Drive syncs them safely and conflicting copies merge (the newest edit wins, the others become snapshots, and the rating, flag and label each come from the newest copy that set them). A photo that is open doesn't reload when another Mac changes its edit, but its next save merges the two edits instead of writing over the other Mac's.
-- Albums added from Apple Photos, kept in Photos or copied into a folder, bring each photo's favourite as a pick, its dates and its original name. What Redlamp keeps of photos kept in Photos, their edits among it, is on this Mac only, so Redlamp on another Mac doesn't see it. Photos' ratings, captions and keywords need macOS 27 and a build made with the macOS 27 SDK; builds are made with the macOS 26.5 SDK for now, so they don't come across yet, even on macOS 27. Titles, people and pets, and memories stay in Photos, since Apple's Photos framework doesn't give them.
-- Generative Remove has been tested only on Macs with 16 GB of memory or more. Macs with less are offered it with a note that it hasn't been tested on them, where it may be slow or not work (RM-15).
-- Nikon's High Efficiency NEFs (HE and HE\*) open from the Z 9, Z 8, Z f, Z 6III, Z5 II and Z50 II, through Redlamp's fork of LibRaw (CAM-12, CAM-30); other bodies' HE files, the ZR's among them, are refused until one of their samples is verified. The Z5 II's and Z50 II's NEFs, HE or lossless, open without a colour matrix (CAM-21).
+### 已知限制
 
-**Fixed in iteration 2:**
-- Phase One IIQ files develop with the back's black levels subtracted and its calibration applied; they had a magenta cast.
-- Hasselblad FFF files (Phocus's format) open as raws.
-- White balance now works for linear DNGs such as iPhone ProRAW.
-- The Navigator outlines the zoomed viewport.
-- The loading placeholder now shows while a photo decodes.
-- Dragging a slider no longer stutters. Every change used to re-render every panel and wait on the canvas's drawable on the main thread.
+- 新编辑（处理版本 7）的 Highlights / Shadows 已能保护区域纹理、识别边缘，旧编辑保留逐像素版本；尚未与 Lightroom 自身导出对比。
+- 富士 RAW 曝光与相机差异依机身最高可达 ±0.9 EV，外观拟合时已去除该差异，引擎修复由 TON-14 跟踪。
+- 非 DNG RAW 使用 LibRaw 中源自 Adobe 的单光源矩阵。DNG 按白平衡插值两个校准，从处理版本 4 起应用内嵌 HueSatMap，但色温/色调模型仍用一个矩阵。配置文件的 LookTable 和色调曲线作为 In This Photo 基础外观提供；Apple ProRAW 外观包含增益表映射（Apple 局部色调映射），以接近 iPhone 成像。导入 `.dcp` 暂缓。
+- 风景区域和面部之外的人物部位来自 Meta SAM License 下的 SAM 3；尚无使用 Redlamp 有权使用的数据训练的替代模型，见[计划](docs/plans/2026-10-01-masking-plan.md#m8-trained-heads-msk-12-msk-13-only-if-m7-says-so)。
+- 物体、深度范围与天空使用的开放模型（SAM 2.1、Depth Anything V2 Small / 3）部分训练数据无法由 Redlamp 自行使用，根据项目所有者决定向所有人提供（DEC-24、DEC-02）。Vision 的点击分割随 macOS 27 提供。
+- AI 蒙版生成时最长边最多 4096 px，更大照片在 100% 下边缘稍软。新编辑（处理版本 13）按显示分辨率再次用引导滤波细化更粗糙的蒙版（iPhone 蒙版、面部部位、旧蒙版）；该方案的自由实施（FTO）评估尚未完成，由 DEC-05 跟踪。照片没有可跟随边缘时保留原有柔边。
+- 应用尚未启用沙盒（未来 Mac App Store 需要），但照片和堆栈帧通过无文件访问权限的沙盒服务 `RedlampDecoder.xpc` 解码，只传文件字节，损坏文件不会因解码而使编辑器崩溃。胶片条缩略图、肖像蒙版/深度、堆栈检测、导出元数据、HALD 外观导入和 Camera Bench 仍在应用内解析。iPad / iPhone 属于阶段 5。
+- Sidecar 通过文件协调读写，支持 iCloud Drive 安全同步及冲突合并：最新编辑获胜，其余成为快照，评分/旗标/标签各取最近设置它的副本。当前打开照片不会因另一台 Mac 修改而自动重载，但下次保存会合并而非覆盖。
+- Apple 照片相簿带入个人收藏（作为选中）、日期和原始名称。保留在照片图库中的照片，其 Redlamp 数据和编辑只存在本机，不在其他 Mac 可见。读取评分、说明、关键词需要 macOS 27 及其 SDK 构建，目前使用 macOS 26.5 SDK，因此即使运行在 27 也无法带入。标题、人物、宠物、回忆不通过 Photos 框架提供。
+- 生成式移除仅在内存至少 16 GB 的 Mac 测试过，更小内存会提示尚未测试，可能较慢或不可用（RM-15）。
+- Nikon HE / HE\* NEF 支持 Z 9、Z 8、Z f、Z 6III、Z5 II、Z50 II，使用 Redlamp 的 LibRaw 分支（CAM-12、CAM-30）；包括 ZR 在内的其他机型需验证样本后开放。Z5 II / Z50 II 的 HE 或无损 NEF 目前缺少颜色矩阵（CAM-21）。
 
-## Film simulations
+**第 2 轮迭代已修复：**
 
-Redlamp's film looks are **physical simulations**, built from the data in each manufacturer's own datasheet: characteristic curves, spectral sensitivities and dye spectra, digitised into [`research/film-data/`](research/film-data/). Most film presets are tuned by eye.
+- Phase One IIQ 扣除后背黑电平并应用校准，修复偏紫。
+- Hasselblad FFF（Phocus 格式）可作为 RAW 打开。
+- 修复 iPhone ProRAW 等线性 DNG 的白平衡。
+- Navigator 显示缩放视口范围。
+- 照片解码时显示加载占位。
+- 拖动滑块不再卡顿；过去每次变化都会重绘所有面板并在主线程等待画布 drawable。
+
+<a id="film-simulations"></a>
+
+## 胶片模拟
+
+Redlamp 的胶片外观是根据厂商数据表构建的**物理模拟**：将特性曲线、光谱感光度和染料光谱数字化，保存在 [`research/film-data/`](research/film-data/)。常见胶片预设通常依靠肉眼调校。
 
 <table>
   <tr>
-    <td align="center" width="16%"><a href="#portra-160"><img src="docs/images/film/icon-portra-160.png" width="72" alt="Portra 160 icon"></a><br><b>Portra 160</b><br><sub>Colour negative</sub></td>
-    <td align="center" width="16%"><a href="#portra-400"><img src="docs/images/film/icon-portra-400.png" width="72" alt="Portra 400 icon"></a><br><b>Portra 400</b><br><sub>Colour negative</sub></td>
-    <td align="center" width="16%"><a href="#portra-800"><img src="docs/images/film/icon-portra-800.png" width="72" alt="Portra 800 icon"></a><br><b>Portra 800</b><br><sub>Colour negative</sub></td>
-    <td align="center" width="16%"><a href="#ektar-100"><img src="docs/images/film/icon-ektar-100.png" width="72" alt="Ektar 100 icon"></a><br><b>Ektar 100</b><br><sub>Colour negative</sub></td>
-    <td align="center" width="16%"><a href="#gold-200"><img src="docs/images/film/icon-gold-200.png" width="72" alt="Gold 200 icon"></a><br><b>Gold 200</b><br><sub>Colour negative</sub></td>
-    <td align="center" width="16%"><a href="#ultramax-400"><img src="docs/images/film/icon-ultramax-400.png" width="72" alt="UltraMax 400 icon"></a><br><b>UltraMax 400</b><br><sub>Colour negative</sub></td>
+    <td align="center" width="16%"><a href="#portra-160"><img src="docs/images/film/icon-portra-160.png" width="72" alt="Portra 160 图标"></a><br><b>Portra 160</b><br><sub>彩色负片</sub></td>
+    <td align="center" width="16%"><a href="#portra-400"><img src="docs/images/film/icon-portra-400.png" width="72" alt="Portra 400 图标"></a><br><b>Portra 400</b><br><sub>彩色负片</sub></td>
+    <td align="center" width="16%"><a href="#portra-800"><img src="docs/images/film/icon-portra-800.png" width="72" alt="Portra 800 图标"></a><br><b>Portra 800</b><br><sub>彩色负片</sub></td>
+    <td align="center" width="16%"><a href="#ektar-100"><img src="docs/images/film/icon-ektar-100.png" width="72" alt="Ektar 100 图标"></a><br><b>Ektar 100</b><br><sub>彩色负片</sub></td>
+    <td align="center" width="16%"><a href="#gold-200"><img src="docs/images/film/icon-gold-200.png" width="72" alt="Gold 200 图标"></a><br><b>Gold 200</b><br><sub>彩色负片</sub></td>
+    <td align="center" width="16%"><a href="#ultramax-400"><img src="docs/images/film/icon-ultramax-400.png" width="72" alt="UltraMax 400 图标"></a><br><b>UltraMax 400</b><br><sub>彩色负片</sub></td>
   </tr>
   <tr>
-    <td align="center" width="16%"><a href="#superia-400"><img src="docs/images/film/icon-superia-400.png" width="72" alt="Superia 400 icon"></a><br><b>Superia 400</b><br><sub>Colour negative</sub></td>
-    <td align="center" width="16%"><a href="#pro-400h"><img src="docs/images/film/icon-pro-400h.png" width="72" alt="Pro 400H icon"></a><br><b>Pro 400H</b><br><sub>Colour negative</sub></td>
-    <td align="center" width="16%"><a href="#cinestill-800t"><img src="docs/images/film/icon-cinestill-800t.png" width="72" alt="CineStill 800T icon"></a><br><b>CineStill 800T</b><br><sub>Tungsten negative</sub></td>
-    <td align="center" width="16%"><a href="#cinestill-50d"><img src="docs/images/film/icon-cinestill-50d.png" width="72" alt="CineStill 50D icon"></a><br><b>CineStill 50D</b><br><sub>Daylight negative</sub></td>
-    <td align="center" width="16%"><a href="#vision3-500t-2383"><img src="docs/images/film/icon-vision3-500t-2383.png" width="72" alt="Vision3 500T icon"></a><br><b>Vision3 500T</b><br><sub>Cinema print</sub></td>
-    <td align="center" width="16%"><a href="#vision3-250d-2383"><img src="docs/images/film/icon-vision3-250d-2383.png" width="72" alt="Vision3 250D icon"></a><br><b>Vision3 250D</b><br><sub>Cinema print</sub></td>
+    <td align="center" width="16%"><a href="#superia-400"><img src="docs/images/film/icon-superia-400.png" width="72" alt="Superia 400 图标"></a><br><b>Superia 400</b><br><sub>彩色负片</sub></td>
+    <td align="center" width="16%"><a href="#pro-400h"><img src="docs/images/film/icon-pro-400h.png" width="72" alt="Pro 400H 图标"></a><br><b>Pro 400H</b><br><sub>彩色负片</sub></td>
+    <td align="center" width="16%"><a href="#cinestill-800t"><img src="docs/images/film/icon-cinestill-800t.png" width="72" alt="CineStill 800T 图标"></a><br><b>CineStill 800T</b><br><sub>Tungsten negative</sub></td>
+    <td align="center" width="16%"><a href="#cinestill-50d"><img src="docs/images/film/icon-cinestill-50d.png" width="72" alt="CineStill 50D 图标"></a><br><b>CineStill 50D</b><br><sub>Daylight negative</sub></td>
+    <td align="center" width="16%"><a href="#vision3-500t-2383"><img src="docs/images/film/icon-vision3-500t-2383.png" width="72" alt="Vision3 500T 图标"></a><br><b>Vision3 500T</b><br><sub>电影印片</sub></td>
+    <td align="center" width="16%"><a href="#vision3-250d-2383"><img src="docs/images/film/icon-vision3-250d-2383.png" width="72" alt="Vision3 250D 图标"></a><br><b>Vision3 250D</b><br><sub>电影印片</sub></td>
   </tr>
   <tr>
-    <td align="center" width="16%"><a href="#vision3-50d-2383"><img src="docs/images/film/icon-vision3-50d-2383.png" width="72" alt="Vision3 50D icon"></a><br><b>Vision3 50D</b><br><sub>Cinema print</sub></td>
-    <td align="center" width="16%"><a href="#eterna-vivid-250d-2383"><img src="docs/images/film/icon-eterna-vivid-250d-2383.png" width="72" alt="Eterna Vivid icon"></a><br><b>Eterna Vivid</b><br><sub>Cinema print</sub></td>
-    <td align="center" width="16%"><a href="#provia-100f"><img src="docs/images/film/icon-provia-100f.png" width="72" alt="Provia 100F icon"></a><br><b>Provia 100F</b><br><sub>Slide</sub></td>
-    <td align="center" width="16%"><a href="#velvia-50"><img src="docs/images/film/icon-velvia-50.png" width="72" alt="Velvia 50 icon"></a><br><b>Velvia 50</b><br><sub>Slide</sub></td>
-    <td align="center" width="16%"><a href="#velvia-100"><img src="docs/images/film/icon-velvia-100.png" width="72" alt="Velvia 100 icon"></a><br><b>Velvia 100</b><br><sub>Slide</sub></td>
-    <td align="center" width="16%"><a href="#ektachrome-e100"><img src="docs/images/film/icon-ektachrome-e100.png" width="72" alt="Ektachrome icon"></a><br><b>Ektachrome</b><br><sub>Slide</sub></td>
+    <td align="center" width="16%"><a href="#vision3-50d-2383"><img src="docs/images/film/icon-vision3-50d-2383.png" width="72" alt="Vision3 50D 图标"></a><br><b>Vision3 50D</b><br><sub>电影印片</sub></td>
+    <td align="center" width="16%"><a href="#eterna-vivid-250d-2383"><img src="docs/images/film/icon-eterna-vivid-250d-2383.png" width="72" alt="Eterna Vivid 图标"></a><br><b>Eterna Vivid</b><br><sub>电影印片</sub></td>
+    <td align="center" width="16%"><a href="#provia-100f"><img src="docs/images/film/icon-provia-100f.png" width="72" alt="Provia 100F 图标"></a><br><b>Provia 100F</b><br><sub>反转片</sub></td>
+    <td align="center" width="16%"><a href="#velvia-50"><img src="docs/images/film/icon-velvia-50.png" width="72" alt="Velvia 50 图标"></a><br><b>Velvia 50</b><br><sub>反转片</sub></td>
+    <td align="center" width="16%"><a href="#velvia-100"><img src="docs/images/film/icon-velvia-100.png" width="72" alt="Velvia 100 图标"></a><br><b>Velvia 100</b><br><sub>反转片</sub></td>
+    <td align="center" width="16%"><a href="#ektachrome-e100"><img src="docs/images/film/icon-ektachrome-e100.png" width="72" alt="Ektachrome 图标"></a><br><b>Ektachrome</b><br><sub>反转片</sub></td>
   </tr>
   <tr>
-    <td align="center" width="16%"><a href="#kodachrome-64"><img src="docs/images/film/icon-kodachrome-64.png" width="72" alt="Kodachrome 64 icon"></a><br><b>Kodachrome 64</b><br><sub>Slide</sub></td>
-    <td align="center" width="16%"><a href="#tri-x-400"><img src="docs/images/film/icon-tri-x-400.png" width="72" alt="Tri-X 400 icon"></a><br><b>Tri-X 400</b><br><sub>Black and white</sub></td>
-    <td align="center" width="16%"><a href="#t-max-100"><img src="docs/images/film/icon-t-max-100.png" width="72" alt="T-Max 100 icon"></a><br><b>T-Max 100</b><br><sub>Black and white</sub></td>
-    <td align="center" width="16%"><a href="#t-max-400"><img src="docs/images/film/icon-t-max-400.png" width="72" alt="T-Max 400 icon"></a><br><b>T-Max 400</b><br><sub>Black and white</sub></td>
-    <td align="center" width="16%"><a href="#hp5-plus"><img src="docs/images/film/icon-hp5-plus.png" width="72" alt="HP5 Plus icon"></a><br><b>HP5 Plus</b><br><sub>Black and white</sub></td>
-    <td align="center" width="16%"><a href="#delta-100"><img src="docs/images/film/icon-delta-100.png" width="72" alt="Delta 100 icon"></a><br><b>Delta 100</b><br><sub>Black and white</sub></td>
+    <td align="center" width="16%"><a href="#kodachrome-64"><img src="docs/images/film/icon-kodachrome-64.png" width="72" alt="Kodachrome 64 图标"></a><br><b>Kodachrome 64</b><br><sub>反转片</sub></td>
+    <td align="center" width="16%"><a href="#tri-x-400"><img src="docs/images/film/icon-tri-x-400.png" width="72" alt="Tri-X 400 图标"></a><br><b>Tri-X 400</b><br><sub>黑白</sub></td>
+    <td align="center" width="16%"><a href="#t-max-100"><img src="docs/images/film/icon-t-max-100.png" width="72" alt="T-Max 100 图标"></a><br><b>T-Max 100</b><br><sub>黑白</sub></td>
+    <td align="center" width="16%"><a href="#t-max-400"><img src="docs/images/film/icon-t-max-400.png" width="72" alt="T-Max 400 图标"></a><br><b>T-Max 400</b><br><sub>黑白</sub></td>
+    <td align="center" width="16%"><a href="#hp5-plus"><img src="docs/images/film/icon-hp5-plus.png" width="72" alt="HP5 Plus 图标"></a><br><b>HP5 Plus</b><br><sub>黑白</sub></td>
+    <td align="center" width="16%"><a href="#delta-100"><img src="docs/images/film/icon-delta-100.png" width="72" alt="Delta 100 图标"></a><br><b>Delta 100</b><br><sub>黑白</sub></td>
   </tr>
   <tr>
-    <td align="center" width="16%"><a href="#delta-3200"><img src="docs/images/film/icon-delta-3200.png" width="72" alt="Delta 3200 icon"></a><br><b>Delta 3200</b><br><sub>Black and white</sub></td>
-    <td align="center" width="16%"><a href="#fp4-plus"><img src="docs/images/film/icon-fp4-plus.png" width="72" alt="FP4 Plus icon"></a><br><b>FP4 Plus</b><br><sub>Black and white</sub></td>
-    <td align="center" width="16%"><a href="#pan-f-plus"><img src="docs/images/film/icon-pan-f-plus.png" width="72" alt="Pan F Plus icon"></a><br><b>Pan F Plus</b><br><sub>Black and white</sub></td>
-    <td align="center" width="16%"><a href="#tri-x-multigrade"><img src="docs/images/film/icon-tri-x-multigrade.png" width="72" alt="Darkroom Print icon"></a><br><b>Darkroom Print</b><br><sub>Grade 2 print</sub></td>
-    <td align="center" width="16%"><a href="#tri-x-multigrade-soft"><img src="docs/images/film/icon-tri-x-multigrade-soft.png" width="72" alt="Soft Print icon"></a><br><b>Soft Print</b><br><sub>Grade 1 print</sub></td>
-    <td align="center" width="16%"><a href="#tri-x-multigrade-hard"><img src="docs/images/film/icon-tri-x-multigrade-hard.png" width="72" alt="Hard Print icon"></a><br><b>Hard Print</b><br><sub>Grade 4 print</sub></td>
+    <td align="center" width="16%"><a href="#delta-3200"><img src="docs/images/film/icon-delta-3200.png" width="72" alt="Delta 3200 图标"></a><br><b>Delta 3200</b><br><sub>黑白</sub></td>
+    <td align="center" width="16%"><a href="#fp4-plus"><img src="docs/images/film/icon-fp4-plus.png" width="72" alt="FP4 Plus 图标"></a><br><b>FP4 Plus</b><br><sub>黑白</sub></td>
+    <td align="center" width="16%"><a href="#pan-f-plus"><img src="docs/images/film/icon-pan-f-plus.png" width="72" alt="Pan F Plus 图标"></a><br><b>Pan F Plus</b><br><sub>黑白</sub></td>
+    <td align="center" width="16%"><a href="#tri-x-multigrade"><img src="docs/images/film/icon-tri-x-multigrade.png" width="72" alt="暗房放大 图标"></a><br><b>暗房放大</b><br><sub>2 号相纸</sub></td>
+    <td align="center" width="16%"><a href="#tri-x-multigrade-soft"><img src="docs/images/film/icon-tri-x-multigrade-soft.png" width="72" alt="低反差放大 图标"></a><br><b>低反差放大</b><br><sub>1 号相纸</sub></td>
+    <td align="center" width="16%"><a href="#tri-x-multigrade-hard"><img src="docs/images/film/icon-tri-x-multigrade-hard.png" width="72" alt="高反差放大 图标"></a><br><b>高反差放大</b><br><sub>4 号相纸</sub></td>
   </tr>
   <tr>
-    <td align="center" width="16%"><a href="#portra-400-overexposed"><img src="docs/images/film/icon-portra-400-overexposed.png" width="72" alt="Portra 400 · +2 icon"></a><br><b>Portra 400 · +2</b><br><sub>Overexposed</sub></td>
-    <td align="center" width="16%"><a href="#portra-800-1600"><img src="docs/images/film/icon-portra-800-1600.png" width="72" alt="Portra 800 · 1600 icon"></a><br><b>Portra 800 · 1600</b><br><sub>Pushed</sub></td>
-    <td align="center" width="16%"><a href="#tri-x-1600"><img src="docs/images/film/icon-tri-x-1600.png" width="72" alt="Tri-X · 1600 icon"></a><br><b>Tri-X · 1600</b><br><sub>Pushed</sub></td>
-    <td align="center" width="16%"><a href="#vision3-2383-bleach-bypass"><img src="docs/images/film/icon-vision3-2383-bleach-bypass.png" width="72" alt="2383 Bleach Bypass icon"></a><br><b>2383 Bleach Bypass</b><br><sub>Cinema print</sub></td>
-    <td align="center" width="16%"><a href="#velvia-50-cross"><img src="docs/images/film/icon-velvia-50-cross.png" width="72" alt="Velvia 50 · Cross icon"></a><br><b>Velvia 50 · Cross</b><br><sub>Cross-processed</sub></td>
-    <td align="center" width="16%"><a href="#provia-100f-cross"><img src="docs/images/film/icon-provia-100f-cross.png" width="72" alt="Provia 100F · Cross icon"></a><br><b>Provia 100F · Cross</b><br><sub>Cross-processed</sub></td>
+    <td align="center" width="16%"><a href="#portra-400-overexposed"><img src="docs/images/film/icon-portra-400-overexposed.png" width="72" alt="Portra 400 · +2 图标"></a><br><b>Portra 400 · +2</b><br><sub>过曝</sub></td>
+    <td align="center" width="16%"><a href="#portra-800-1600"><img src="docs/images/film/icon-portra-800-1600.png" width="72" alt="Portra 800 · 1600 图标"></a><br><b>Portra 800 · 1600</b><br><sub>增感</sub></td>
+    <td align="center" width="16%"><a href="#tri-x-1600"><img src="docs/images/film/icon-tri-x-1600.png" width="72" alt="Tri-X · 1600 图标"></a><br><b>Tri-X · 1600</b><br><sub>增感</sub></td>
+    <td align="center" width="16%"><a href="#vision3-2383-bleach-bypass"><img src="docs/images/film/icon-vision3-2383-bleach-bypass.png" width="72" alt="2383 跳漂 图标"></a><br><b>2383 跳漂</b><br><sub>电影印片</sub></td>
+    <td align="center" width="16%"><a href="#velvia-50-cross"><img src="docs/images/film/icon-velvia-50-cross.png" width="72" alt="Velvia 50 · Cross 图标"></a><br><b>Velvia 50 · Cross</b><br><sub>交叉冲洗</sub></td>
+    <td align="center" width="16%"><a href="#provia-100f-cross"><img src="docs/images/film/icon-provia-100f-cross.png" width="72" alt="Provia 100F · Cross 图标"></a><br><b>Provia 100F · Cross</b><br><sub>交叉冲洗</sub></td>
   </tr>
 </table>
 
-### How the film engine works
+### 胶片引擎的工作方式
 
-The datasheets drive an offline model that bakes each film into a Base Look table and its effects settings. Only those ship, and the GPU applies them while you edit:
+数据表驱动离线模型，将每种胶片烘焙为基础外观表和效果参数。应用仅附带这些结果，编辑时由 GPU 执行：
 
 ```mermaid
 flowchart LR
-    pdf["Makers' datasheets<br/>Kodak · Fujifilm · Ilford"] --> data["research/film-data<br/>curves · sensitivities · dyes · granularity"]
-    subgraph model["Film model (offline)"]
+    pdf["厂商数据表<br/>Kodak · Fujifilm · Ilford"] --> data["research/film-data<br/>曲线 · 感光度 · 染料 · 颗粒度"]
+    subgraph model["胶片模型（离线）"]
         direction LR
-        spectrum["Scene colour<br/>to spectrum"] --> layers["Layer exposures<br/>spectral sensitivities"]
-        layers --> density["Dye density<br/>curves · interlayer · masking"]
-        density --> view["Print, scan<br/>or light box"]
-        view --> eye["Colour as seen<br/>CIE observer"]
+        spectrum["场景颜色<br/>转为光谱"] --> layers["分层曝光<br/>光谱感光度"]
+        layers --> density["染料密度<br/>曲线 · 层间效应 · 掩蔽"]
+        density --> view["印片、扫描<br/>或灯箱"]
+        view --> eye["可见颜色<br/>CIE 观察者"]
     end
     data --> model
-    eye --> table["Base Look<br/>scene-referred 33³ table"]
-    data -- granularity --> effects["Grain · halation · bloom"]
-    table --> recipe["Bundled film recipe"]
+    eye --> table["基础外观<br/>场景参照 33³ 表"]
+    data -- 颗粒度 --> effects["颗粒 · 光晕 · 柔光"]
+    table --> recipe["内置胶片配方"]
     effects --> recipe
-    recipe --> engine["Develop kernel (Metal)<br/>halation and bloom → film table → grain"]
+    recipe --> engine["显影内核（Metal）<br/>光晕与柔光 → 胶片表 → 颗粒"]
 ```
 
-The [film model](docs/plans/2026-09-30-film-looks-design.md) follows the scene's light through the film:
-1. Each colour becomes a spectrum.
-2. The film's three layers record that spectrum through their own sensitivities.
-3. The characteristic curves turn exposure into dye, with interlayer effects and colour masking.
-4. A negative is printed on its print stock or scanned the way a lab scanner reads it. A slide is lit on a light box.
-5. The result is seen through the colour-matching functions of human vision.
+[胶片模型](docs/plans/2026-09-30-film-looks-design.md)追踪场景光线穿过胶片的过程：
+1. 将每种颜色转换为光谱。
+2. 胶片三层乳剂按各自感光度记录光谱。
+3. 特性曲线将曝光转换为染料密度，包含层间效应与颜色掩蔽。
+4. 负片在相应印片材料上印制，或按冲扫店扫描仪的方式读取；反转片在灯箱上透射照明。
+5. 通过人眼的颜色匹配函数得到可见颜色。
 
-Each look ships as a scene-referred Base Look. It takes the place of Redlamp's tone curve, so the film's own toe, shoulder and colour crossovers reach the photo. Each look also comes with the film's **grain, halation and bloom** in the Effects panel. Grain follows each datasheet's published granularity, and halation is strongest on CineStill, which has no anti-halation layer.
+每个外观都以场景参照的 Base Look 提供，替代 Redlamp 的色调曲线，让胶片自身的趾部、肩部和通道交叉特征作用于照片。Effects 面板还带有该胶片的**颗粒（Grain）、光晕（Halation）和柔光（Bloom）**。颗粒遵循厂商公开的颗粒度，去掉防光晕层的 CineStill 光晕最强。
 
-![The Film Looks window: the open photo in every film, with Portra 400 applied](docs/images/film-catalog.png)
+![Film Looks 窗口：每种胶片下的当前照片，已应用 Portra 400](docs/images/film-catalog.png)
 
-**Using them:**
-- **Window ▸ Film Looks** (`⇧⌘L`) shows the open photo in every film. Hover over a card to preview the look in the editor; click to apply it with its grain, halation and bloom, as the Base Looks panel does. Hold `⌥` over a card to see the photo before the look. Star a look to keep it under **Favourites**, and in the Base Looks panel's Favorites. The applied look's card has Grain, Halation and Bloom sliders, and the header the Base Look's Amount, as in Basic. Tabs filter by colour negative, cinema, slide, and black and white.
-- **Base Looks ▸ Film Stocks** in the sidebar lists every film once, with its icon, by kind, each variant beside its stock. Hover to preview, click to apply the look with its grain, halation and bloom, keeping the vignette, light leak, dust and frame as they were; right-click a film and choose **Apply Without Grain, Halation and Bloom** for its colour alone, as a Lightroom profile does, previewed while the item is highlighted. Right-click the Film Stocks folder to open the Film Looks window.
-- **Basic ▸ Base Look** shows the film first in its menu while it's the photo's look, and otherwise leaves the film stocks to the Base Looks panel (DEC-74).
-- **Effects ▸ Grain** (with a new **Color** slider for grain in each dye layer), **Halation** and **Bloom** work on any photo. Masks have their own **Halation** and **Bloom** sliders, to add glow to a sign or hold it back from a face.
+**使用方法：**
+- **Window ▸ Film Looks（`⇧⌘L`）**在每种胶片下展示当前照片。悬停卡片在编辑器中预览，点击连同颗粒、光晕、柔光一起应用，与 Base Looks 面板一致；悬停时按住 `⌥` 查看应用前照片。加星后显示在窗口 Favourites 和面板 Favorites 中。当前外观卡片提供 Grain、Halation、Bloom 滑块，窗口标题区提供基础外观 Amount，与 Basic 一致。标签页按彩色负片、电影胶片、反转片和黑白筛选。
+- 侧栏 **Base Looks ▸ Film Stocks** 按种类列出每种胶片及图标，变体紧邻原胶片。悬停预览、点击应用外观及颗粒/光晕/柔光，保持原有暗角、漏光、灰尘和边框。右键 **Apply Without Grain, Halation and Bloom** 可仅应用颜色，类似 Lightroom 配置文件，高亮该菜单项时也可预览。右键 Film Stocks 文件夹可打开 Film Looks 窗口。
+- **Basic ▸ Base Look** 仅在照片当前使用某胶片时将其置于菜单首位，其余胶片留在 Base Looks 面板中（DEC-74）。
+- **Effects ▸ Grain**（含按染料层模拟颗粒的 Color 滑块）、**Halation** 和 **Bloom** 可用于任何照片。蒙版有独立的 Halation / Bloom，可让招牌发光或抑制面部光晕。
 
-![CineStill 800T applied in the editor, with its grain, halation and bloom in the Effects panel](docs/images/film-editor.png)
+![编辑器应用 CineStill 800T，Effects 面板显示颗粒、光晕、柔光](docs/images/film-editor.png)
 
-### The catalogue
+### 胶片目录
 
-| | Look | Film | Rendered as | Grain / halation |
+| | 外观 | 胶片 | 呈现方式 | 颗粒 / 光晕 |
 | --- | --- | --- | --- | --- |
-| <img src="docs/images/film/icon-portra-160.png" width="32" alt=""> | [Portra 160](#portra-160) | Kodak · Colour negative · ISO 160 | Scanned, Frontier-like | 15 / 7 |
-| <img src="docs/images/film/icon-portra-400.png" width="32" alt=""> | [Portra 400](#portra-400) | Kodak · Colour negative · ISO 400 | Scanned, Frontier-like | 20 / 8 |
-| <img src="docs/images/film/icon-portra-800.png" width="32" alt=""> | [Portra 800](#portra-800) | Kodak · Colour negative · ISO 800 | Scanned, Frontier-like | 27 / 9 |
-| <img src="docs/images/film/icon-portra-800-1600.png" width="32" alt=""> | [Portra 800 · Pushed to 1600](#portra-800-1600) | Kodak · Colour negative · ISO 800 pushed to 1600 | Scanned, Frontier-like | 32 / 9 |
-| <img src="docs/images/film/icon-ektar-100.png" width="32" alt=""> | [Ektar 100](#ektar-100) | Kodak · Colour negative · ISO 100 | Scanned, Frontier-like | 8 / 6 |
-| <img src="docs/images/film/icon-gold-200.png" width="32" alt=""> | [Gold 200](#gold-200) | Kodak · Colour negative · ISO 200 | Scanned, Frontier-like | 23 / 9 |
-| <img src="docs/images/film/icon-ultramax-400.png" width="32" alt=""> | [UltraMax 400](#ultramax-400) | Kodak · Colour negative · ISO 400 | Scanned, Frontier-like | 25 / 9 |
-| <img src="docs/images/film/icon-superia-400.png" width="32" alt=""> | [Superia 400](#superia-400) | Fujifilm · Colour negative · ISO 400 | Scanned, Frontier-like | 24 / 8 |
-| <img src="docs/images/film/icon-pro-400h.png" width="32" alt=""> | [Pro 400H](#pro-400h) | Fujifilm · Colour negative · ISO 400 (discontinued) | Scanned, Frontier-like | 24 / 8 |
-| <img src="docs/images/film/icon-cinestill-800t.png" width="32" alt=""> | [CineStill 800T](#cinestill-800t) | CineStill · Tungsten colour negative · ISO 800 | Scanned, Noritsu-like | 26 / 70, bloom 8 |
-| <img src="docs/images/film/icon-cinestill-50d.png" width="32" alt=""> | [CineStill 50D](#cinestill-50d) | CineStill · Daylight colour negative · ISO 50 | Scanned, Noritsu-like | 12 / 60, bloom 6 |
-| <img src="docs/images/film/icon-vision3-500t-2383.png" width="32" alt=""> | [Vision3 500T · 2383](#vision3-500t-2383) | Kodak · Cinema negative on print film · ISO 500 | Printed on 2383 and projected | 24 / 14, bloom 6 |
-| <img src="docs/images/film/icon-vision3-250d-2383.png" width="32" alt=""> | [Vision3 250D · 2383](#vision3-250d-2383) | Kodak · Cinema negative on print film · ISO 250 | Printed on 2383 and projected | 20 / 12, bloom 6 |
-| <img src="docs/images/film/icon-vision3-50d-2383.png" width="32" alt=""> | [Vision3 50D · 2383](#vision3-50d-2383) | Kodak · Cinema negative on print film · ISO 50 | Printed on 2383 and projected | 12 / 10, bloom 5 |
-| <img src="docs/images/film/icon-eterna-vivid-250d-2383.png" width="32" alt=""> | [Eterna Vivid 250D · 2383](#eterna-vivid-250d-2383) | Fujifilm · Cinema negative on print film · ISO 250 (discontinued) | Printed on 2383 and projected | 21 / 12, bloom 6 |
-| <img src="docs/images/film/icon-provia-100f.png" width="32" alt=""> | [Provia 100F](#provia-100f) | Fujifilm · Slide film · ISO 100 | Slide, viewed on a light box | 8 / 4 |
-| <img src="docs/images/film/icon-velvia-50.png" width="32" alt=""> | [Velvia 50](#velvia-50) | Fujifilm · Slide film · ISO 50 | Slide, viewed on a light box | 9 / 4 |
-| <img src="docs/images/film/icon-velvia-100.png" width="32" alt=""> | [Velvia 100](#velvia-100) | Fujifilm · Slide film · ISO 100 | Slide, viewed on a light box | 8 / 4 |
-| <img src="docs/images/film/icon-ektachrome-e100.png" width="32" alt=""> | [Ektachrome E100](#ektachrome-e100) | Kodak · Slide film · ISO 100 | Slide, viewed on a light box | 8 / 4 |
-| <img src="docs/images/film/icon-kodachrome-64.png" width="32" alt=""> | [Kodachrome 64](#kodachrome-64) | Kodak · Slide film · ISO 64 (discontinued) | Slide, viewed on a light box | 10 / 4 |
-| <img src="docs/images/film/icon-tri-x-400.png" width="32" alt=""> | [Tri-X 400](#tri-x-400) | Kodak · Black and white negative · ISO 400 | Scanned | 37 / 5 |
-| <img src="docs/images/film/icon-t-max-100.png" width="32" alt=""> | [T-Max 100](#t-max-100) | Kodak · Black and white negative · ISO 100 | Scanned | 18 / 4 |
-| <img src="docs/images/film/icon-t-max-400.png" width="32" alt=""> | [T-Max 400](#t-max-400) | Kodak · Black and white negative · ISO 400 | Scanned | 22 / 5 |
-| <img src="docs/images/film/icon-hp5-plus.png" width="32" alt=""> | [HP5 Plus](#hp5-plus) | Ilford · Black and white negative · ISO 400 | Scanned | 40 / 5 |
-| <img src="docs/images/film/icon-delta-100.png" width="32" alt=""> | [Delta 100](#delta-100) | Ilford · Black and white negative · ISO 100 | Scanned | 16 / 4 |
-| <img src="docs/images/film/icon-delta-3200.png" width="32" alt=""> | [Delta 3200](#delta-3200) | Ilford · Black and white negative · ISO 3200 | Scanned | 52 / 6 |
-| <img src="docs/images/film/icon-fp4-plus.png" width="32" alt=""> | [FP4 Plus](#fp4-plus) | Ilford · Black and white negative · ISO 125 | Scanned | 24 / 5 |
-| <img src="docs/images/film/icon-pan-f-plus.png" width="32" alt=""> | [Pan F Plus](#pan-f-plus) | Ilford · Black and white negative · ISO 50 | Scanned | 12 / 4 |
-| <img src="docs/images/film/icon-tri-x-multigrade.png" width="32" alt=""> | [Tri-X · Darkroom Print](#tri-x-multigrade) | Kodak · Ilford · Black and white print · grade 2 | Printed on paper | 34 / 5 |
-| <img src="docs/images/film/icon-portra-400-overexposed.png" width="32" alt=""> | [Portra 400 · +2](#portra-400-overexposed) | Kodak · Colour negative · ISO 400 rated 100 | Scanned, Frontier-like | 16 / 8 |
-| <img src="docs/images/film/icon-tri-x-1600.png" width="32" alt=""> | [Tri-X 400 · Pushed to 1600](#tri-x-1600) | Kodak · Black and white negative · ISO 400 pushed to 1600 | Scanned | 46 / 6 |
-| <img src="docs/images/film/icon-tri-x-multigrade-soft.png" width="32" alt=""> | [Tri-X · Soft Print](#tri-x-multigrade-soft) | Kodak · Ilford · Black and white print · grade 1 | Printed on paper | 34 / 5 |
-| <img src="docs/images/film/icon-tri-x-multigrade-hard.png" width="32" alt=""> | [Tri-X · Hard Print](#tri-x-multigrade-hard) | Kodak · Ilford · Black and white print · grade 4 | Printed on paper | 34 / 5 |
-| <img src="docs/images/film/icon-vision3-2383-bleach-bypass.png" width="32" alt=""> | [Vision3 500T · 2383 Bleach Bypass](#vision3-2383-bleach-bypass) | Kodak · Cinema negative on print film, bleach bypass · ISO 500 | Printed on 2383 and projected | 26 / 12, bloom 6 |
-| <img src="docs/images/film/icon-velvia-50-cross.png" width="32" alt=""> | [Velvia 50 · Cross-Processed](#velvia-50-cross) | Fujifilm · Slide film in C-41 · ISO 50 | Developed in C-41, scanned | 12 / 5 |
-| <img src="docs/images/film/icon-provia-100f-cross.png" width="32" alt=""> | [Provia 100F · Cross-Processed](#provia-100f-cross) | Fujifilm · Slide film in C-41 · ISO 100 | Developed in C-41, scanned | 11 / 5 |
+| <img src="docs/images/film/icon-portra-160.png" width="32" alt=""> | [Portra 160](#portra-160) | Kodak · 彩色负片 · ISO 160 | 扫描，Frontier 风格 | 15 / 7 |
+| <img src="docs/images/film/icon-portra-400.png" width="32" alt=""> | [Portra 400](#portra-400) | Kodak · 彩色负片 · ISO 400 | 扫描，Frontier 风格 | 20 / 8 |
+| <img src="docs/images/film/icon-portra-800.png" width="32" alt=""> | [Portra 800](#portra-800) | Kodak · 彩色负片 · ISO 800 | 扫描，Frontier 风格 | 27 / 9 |
+| <img src="docs/images/film/icon-portra-800-1600.png" width="32" alt=""> | [Portra 800 · 增感至 1600](#portra-800-1600) | Kodak · 彩色负片 · ISO 800 增感至 1600 | 扫描，Frontier 风格 | 32 / 9 |
+| <img src="docs/images/film/icon-ektar-100.png" width="32" alt=""> | [Ektar 100](#ektar-100) | Kodak · 彩色负片 · ISO 100 | 扫描，Frontier 风格 | 8 / 6 |
+| <img src="docs/images/film/icon-gold-200.png" width="32" alt=""> | [Gold 200](#gold-200) | Kodak · 彩色负片 · ISO 200 | 扫描，Frontier 风格 | 23 / 9 |
+| <img src="docs/images/film/icon-ultramax-400.png" width="32" alt=""> | [UltraMax 400](#ultramax-400) | Kodak · 彩色负片 · ISO 400 | 扫描，Frontier 风格 | 25 / 9 |
+| <img src="docs/images/film/icon-superia-400.png" width="32" alt=""> | [Superia 400](#superia-400) | Fujifilm · 彩色负片 · ISO 400 | 扫描，Frontier 风格 | 24 / 8 |
+| <img src="docs/images/film/icon-pro-400h.png" width="32" alt=""> | [Pro 400H](#pro-400h) | Fujifilm · 彩色负片 · ISO 400 （已停产） | 扫描，Frontier 风格 | 24 / 8 |
+| <img src="docs/images/film/icon-cinestill-800t.png" width="32" alt=""> | [CineStill 800T](#cinestill-800t) | CineStill · 灯光型彩色负片 · ISO 800 | 扫描，Noritsu 风格 | 26 / 70，柔光 8 |
+| <img src="docs/images/film/icon-cinestill-50d.png" width="32" alt=""> | [CineStill 50D](#cinestill-50d) | CineStill · 日光型彩色负片 · ISO 50 | 扫描，Noritsu 风格 | 12 / 60，柔光 6 |
+| <img src="docs/images/film/icon-vision3-500t-2383.png" width="32" alt=""> | [Vision3 500T · 2383](#vision3-500t-2383) | Kodak · 电影负片印片 · ISO 500 | 2383 印片后放映 | 24 / 14，柔光 6 |
+| <img src="docs/images/film/icon-vision3-250d-2383.png" width="32" alt=""> | [Vision3 250D · 2383](#vision3-250d-2383) | Kodak · 电影负片印片 · ISO 250 | 2383 印片后放映 | 20 / 12，柔光 6 |
+| <img src="docs/images/film/icon-vision3-50d-2383.png" width="32" alt=""> | [Vision3 50D · 2383](#vision3-50d-2383) | Kodak · 电影负片印片 · ISO 50 | 2383 印片后放映 | 12 / 10，柔光 5 |
+| <img src="docs/images/film/icon-eterna-vivid-250d-2383.png" width="32" alt=""> | [Eterna Vivid 250D · 2383](#eterna-vivid-250d-2383) | Fujifilm · 电影负片印片 · ISO 250 （已停产） | 2383 印片后放映 | 21 / 12，柔光 6 |
+| <img src="docs/images/film/icon-provia-100f.png" width="32" alt=""> | [Provia 100F](#provia-100f) | Fujifilm · 反转片 · ISO 100 | 灯箱查看反转片 | 8 / 4 |
+| <img src="docs/images/film/icon-velvia-50.png" width="32" alt=""> | [Velvia 50](#velvia-50) | Fujifilm · 反转片 · ISO 50 | 灯箱查看反转片 | 9 / 4 |
+| <img src="docs/images/film/icon-velvia-100.png" width="32" alt=""> | [Velvia 100](#velvia-100) | Fujifilm · 反转片 · ISO 100 | 灯箱查看反转片 | 8 / 4 |
+| <img src="docs/images/film/icon-ektachrome-e100.png" width="32" alt=""> | [Ektachrome E100](#ektachrome-e100) | Kodak · 反转片 · ISO 100 | 灯箱查看反转片 | 8 / 4 |
+| <img src="docs/images/film/icon-kodachrome-64.png" width="32" alt=""> | [Kodachrome 64](#kodachrome-64) | Kodak · 反转片 · ISO 64 （已停产） | 灯箱查看反转片 | 10 / 4 |
+| <img src="docs/images/film/icon-tri-x-400.png" width="32" alt=""> | [Tri-X 400](#tri-x-400) | Kodak · 黑白负片 · ISO 400 | 扫描 | 37 / 5 |
+| <img src="docs/images/film/icon-t-max-100.png" width="32" alt=""> | [T-Max 100](#t-max-100) | Kodak · 黑白负片 · ISO 100 | 扫描 | 18 / 4 |
+| <img src="docs/images/film/icon-t-max-400.png" width="32" alt=""> | [T-Max 400](#t-max-400) | Kodak · 黑白负片 · ISO 400 | 扫描 | 22 / 5 |
+| <img src="docs/images/film/icon-hp5-plus.png" width="32" alt=""> | [HP5 Plus](#hp5-plus) | Ilford · 黑白负片 · ISO 400 | 扫描 | 40 / 5 |
+| <img src="docs/images/film/icon-delta-100.png" width="32" alt=""> | [Delta 100](#delta-100) | Ilford · 黑白负片 · ISO 100 | 扫描 | 16 / 4 |
+| <img src="docs/images/film/icon-delta-3200.png" width="32" alt=""> | [Delta 3200](#delta-3200) | Ilford · 黑白负片 · ISO 3200 | 扫描 | 52 / 6 |
+| <img src="docs/images/film/icon-fp4-plus.png" width="32" alt=""> | [FP4 Plus](#fp4-plus) | Ilford · 黑白负片 · ISO 125 | 扫描 | 24 / 5 |
+| <img src="docs/images/film/icon-pan-f-plus.png" width="32" alt=""> | [Pan F Plus](#pan-f-plus) | Ilford · 黑白负片 · ISO 50 | 扫描 | 12 / 4 |
+| <img src="docs/images/film/icon-tri-x-multigrade.png" width="32" alt=""> | [Tri-X · 暗房放大](#tri-x-multigrade) | Kodak · Ilford · 黑白放大 · 2 号反差 | 相纸放大 | 34 / 5 |
+| <img src="docs/images/film/icon-portra-400-overexposed.png" width="32" alt=""> | [Portra 400 · +2](#portra-400-overexposed) | Kodak · 彩色负片 · ISO 400 按 ISO 100 拍摄 | 扫描，Frontier 风格 | 16 / 8 |
+| <img src="docs/images/film/icon-tri-x-1600.png" width="32" alt=""> | [Tri-X 400 · 增感至 1600](#tri-x-1600) | Kodak · 黑白负片 · ISO 400 增感至 1600 | 扫描 | 46 / 6 |
+| <img src="docs/images/film/icon-tri-x-multigrade-soft.png" width="32" alt=""> | [Tri-X · 低反差放大](#tri-x-multigrade-soft) | Kodak · Ilford · 黑白放大 · 1 号反差 | 相纸放大 | 34 / 5 |
+| <img src="docs/images/film/icon-tri-x-multigrade-hard.png" width="32" alt=""> | [Tri-X · 高反差放大](#tri-x-multigrade-hard) | Kodak · Ilford · 黑白放大 · 4 号反差 | 相纸放大 | 34 / 5 |
+| <img src="docs/images/film/icon-vision3-2383-bleach-bypass.png" width="32" alt=""> | [Vision3 500T · 2383 跳漂](#vision3-2383-bleach-bypass) | Kodak · 电影负片印片，跳漂 · ISO 500 | 2383 印片后放映 | 26 / 12，柔光 6 |
+| <img src="docs/images/film/icon-velvia-50-cross.png" width="32" alt=""> | [Velvia 50 · 交叉冲洗](#velvia-50-cross) | Fujifilm · 反转片按 C-41 冲洗 · ISO 50 | C-41 冲洗后扫描 | 12 / 5 |
+| <img src="docs/images/film/icon-provia-100f-cross.png" width="32" alt=""> | [Provia 100F · 交叉冲洗](#provia-100f-cross) | Fujifilm · 反转片按 C-41 冲洗 · ISO 100 | C-41 冲洗后扫描 | 11 / 5 |
 
-Every look on the same photo:
+同一张照片应用所有胶片外观：
 
-![Every film look on one photo](docs/images/film/overview.jpg)
+![同一照片的全部胶片外观](docs/images/film/overview.jpg)
 
-### Examples
+### 示例
 
-Each example shows three CC0 photos from the [look-development set](docs/recipes/look-development.md#the-look-development-set): a landscape, flowers and a night street. The top row is Redlamp's default rendering, the bottom row the film look with its grain, halation and bloom.
+每个示例使用[外观开发数据集](docs/recipes/look-development.md#the-look-development-set)中的三张 CC0 照片：风景、花卉和夜间街景。上排是 Redlamp 默认渲染，下排是含颗粒、光晕和柔光的胶片外观。
 
 <a id="portra-400"></a>
 
 #### <img src="docs/images/film/icon-portra-400.png" width="24" alt=""> Portra 400
 
-Warm and gentle. Kind to skin, with soft greens and a little extra warmth in the highlights, as a Frontier lab scan renders it.
+温暖柔和，肤色自然，绿色柔软，高光略暖，模拟 Frontier 冲扫效果。
 
-![Portra 400: the original above, the look below](docs/images/film/look-portra-400.jpg)
+![Portra 400: 上排为原图，下排为胶片外观](docs/images/film/look-portra-400.jpg)
 
 <a id="portra-160"></a>
 
 #### <img src="docs/images/film/icon-portra-160.png" width="24" alt=""> Portra 160
 
-Portra's slower sister: finer grain and an even gentler rendering, for portraits in good light.
+Portra 的低感版本：颗粒更细、成像更柔和，适合光线充足的人像。
 
-![Portra 160: the original above, the look below](docs/images/film/look-portra-160.jpg)
+![Portra 160: 上排为原图，下排为胶片外观](docs/images/film/look-portra-160.jpg)
 
 <a id="portra-800"></a>
 
 #### <img src="docs/images/film/icon-portra-800.png" width="24" alt=""> Portra 800
 
-Fast Portra: warmer and richer, with more grain and a little more contrast.
+高感 Portra：颜色更暖更浓，颗粒更多，对比度略高。
 
-![Portra 800: the original above, the look below](docs/images/film/look-portra-800.jpg)
+![Portra 800: 上排为原图，下排为胶片外观](docs/images/film/look-portra-800.jpg)
 
 <a id="portra-800-1600"></a>
 
-#### <img src="docs/images/film/icon-portra-800-1600.png" width="24" alt=""> Portra 800 · Pushed to 1600
+#### <img src="docs/images/film/icon-portra-800-1600.png" width="24" alt=""> Portra 800 · 增感至 1600
 
-Portra 800 rated at 1600 and pushed a stop, from Kodak's own push curves: denser shadows, more contrast and grain.
+将 Portra 800 按 ISO 1600 拍摄并增感一档，依据柯达公开的增感曲线：阴影更浓、对比与颗粒更强。
 
-![Portra 800 · Pushed to 1600: the original above, the look below](docs/images/film/look-portra-800-1600.jpg)
+![Portra 800 · 增感至 1600: 上排为原图，下排为胶片外观](docs/images/film/look-portra-800-1600.jpg)
 
 <a id="ektar-100"></a>
 
 #### <img src="docs/images/film/icon-ektar-100.png" width="24" alt=""> Ektar 100
 
-Kodak's finest-grained colour negative: richer reds and deeper colour than Portra.
+柯达细颗粒彩色负片，红色更浓，色彩比 Portra 更深。
 
-![Ektar 100: the original above, the look below](docs/images/film/look-ektar-100.jpg)
+![Ektar 100: 上排为原图，下排为胶片外观](docs/images/film/look-ektar-100.jpg)
 
 <a id="gold-200"></a>
 
 #### <img src="docs/images/film/icon-gold-200.png" width="24" alt=""> Gold 200
 
-Warm consumer film. Golden yellows, slightly greener foliage and more grain.
+偏暖的消费级胶片，金黄的黄色、略偏绿的树叶，以及更明显的颗粒。
 
-![Gold 200: the original above, the look below](docs/images/film/look-gold-200.jpg)
+![Gold 200: 上排为原图，下排为胶片外观](docs/images/film/look-gold-200.jpg)
 
 <a id="ultramax-400"></a>
 
 #### <img src="docs/images/film/icon-ultramax-400.png" width="24" alt=""> UltraMax 400
 
-Kodak's punchy everyday film: warm, saturated and a little grainy.
+柯达日常胶片：暖色、高饱和，略带颗粒。
 
-![UltraMax 400: the original above, the look below](docs/images/film/look-ultramax-400.jpg)
+![UltraMax 400: 上排为原图，下排为胶片外观](docs/images/film/look-ultramax-400.jpg)
 
 <a id="superia-400"></a>
 
 #### <img src="docs/images/film/icon-superia-400.png" width="24" alt=""> Superia 400
 
-Cooler than the Kodak stocks, with Fujifilm's greens.
+比柯达胶片偏冷，带有富士的绿色风格。
 
-![Superia 400: the original above, the look below](docs/images/film/look-superia-400.jpg)
+![Superia 400: 上排为原图，下排为胶片外观](docs/images/film/look-superia-400.jpg)
 
 <a id="pro-400h"></a>
 
 #### <img src="docs/images/film/icon-pro-400h.png" width="24" alt=""> Pro 400H
 
-Fujifilm's discontinued wedding film, with its fourth colour layer: soft contrast, pastel skin and minty greens.
+富士已停产的婚礼胶片，采用第四感色层：柔和对比、粉彩肤色和薄荷绿。
 
-![Pro 400H: the original above, the look below](docs/images/film/look-pro-400h.jpg)
+![Pro 400H: 上排为原图，下排为胶片外观](docs/images/film/look-pro-400h.jpg)
 
 <a id="cinestill-800t"></a>
 
 #### <img src="docs/images/film/icon-cinestill-800t.png" width="24" alt=""> CineStill 800T
 
-Vision3 500T without its anti-halation backing. Bright lights glow red-orange, the look of night streets and neon.
+去掉防光晕背层的 Vision3 500T，明亮灯光呈红橙色光晕，适合夜街与霓虹。
 
-![CineStill 800T: the original above, the look below](docs/images/film/look-cinestill-800t.jpg)
+![CineStill 800T: 上排为原图，下排为胶片外观](docs/images/film/look-cinestill-800t.jpg)
 
 <a id="cinestill-50d"></a>
 
 #### <img src="docs/images/film/icon-cinestill-50d.png" width="24" alt=""> CineStill 50D
 
-Vision3 50D without its anti-halation backing: very fine grain, daylight colour and glowing highlights.
+去掉防光晕背层的 Vision3 50D：极细颗粒、日光色彩，以及发光的高光。
 
-![CineStill 50D: the original above, the look below](docs/images/film/look-cinestill-50d.jpg)
+![CineStill 50D: 上排为原图，下排为胶片外观](docs/images/film/look-cinestill-50d.jpg)
 
 <a id="vision3-500t-2383"></a>
 
 #### <img src="docs/images/film/icon-vision3-500t-2383.png" width="24" alt=""> Vision3 500T · 2383
 
-The motion-picture look: a cinema negative printed on release print film. Softer and denser, with cool shadows and warm highlights.
+电影外观：电影负片印在发行正片上，柔和浓郁，阴影偏冷、高光偏暖。
 
-![Vision3 500T · 2383: the original above, the look below](docs/images/film/look-vision3-500t-2383.jpg)
+![Vision3 500T · 2383: 上排为原图，下排为胶片外观](docs/images/film/look-vision3-500t-2383.jpg)
 
 <a id="vision3-250d-2383"></a>
 
 #### <img src="docs/images/film/icon-vision3-250d-2383.png" width="24" alt=""> Vision3 250D · 2383
 
-Kodak's daylight cinema negative printed on 2383: the bright exterior look of feature films.
+柯达日光电影负片印在 2383 上，呈现长片外景的明亮质感。
 
-![Vision3 250D · 2383: the original above, the look below](docs/images/film/look-vision3-250d-2383.jpg)
+![Vision3 250D · 2383: 上排为原图，下排为胶片外观](docs/images/film/look-vision3-250d-2383.jpg)
 
 <a id="vision3-50d-2383"></a>
 
 #### <img src="docs/images/film/icon-vision3-50d-2383.png" width="24" alt=""> Vision3 50D · 2383
 
-The finest-grained cinema negative on 2383: clean, saturated daylight.
+细颗粒电影负片印在 2383 上，日光色彩干净饱满。
 
-![Vision3 50D · 2383: the original above, the look below](docs/images/film/look-vision3-50d-2383.jpg)
+![Vision3 50D · 2383: 上排为原图，下排为胶片外观](docs/images/film/look-vision3-50d-2383.jpg)
 
 <a id="eterna-vivid-250d-2383"></a>
 
 #### <img src="docs/images/film/icon-eterna-vivid-250d-2383.png" width="24" alt=""> Eterna Vivid 250D · 2383
 
-Fujifilm's discontinued vivid daylight cinema negative, printed on 2383: more saturated than Vision3.
+富士已停产的鲜艳日光电影负片印在 2383 上，饱和度比 Vision3 更高。
 
-![Eterna Vivid 250D · 2383: the original above, the look below](docs/images/film/look-eterna-vivid-250d-2383.jpg)
+![Eterna Vivid 250D · 2383: 上排为原图，下排为胶片外观](docs/images/film/look-eterna-vivid-250d-2383.jpg)
 
 <a id="provia-100f"></a>
 
 #### <img src="docs/images/film/icon-provia-100f.png" width="24" alt=""> Provia 100F
 
-Clean, natural slide film. Contrasty, with deep skies and dense shadows, exposed for the highlights.
+干净自然的反转片，高对比、深蓝天空与浓重阴影，适合按高光曝光。
 
-![Provia 100F: the original above, the look below](docs/images/film/look-provia-100f.jpg)
+![Provia 100F: 上排为原图，下排为胶片外观](docs/images/film/look-provia-100f.jpg)
 
 <a id="velvia-50"></a>
 
 #### <img src="docs/images/film/icon-velvia-50.png" width="24" alt=""> Velvia 50
 
-The landscape slide: saturated greens, yellows and blues, and more contrast still.
+风景反转片：饱满的绿、黄、蓝色，更强的对比。
 
-![Velvia 50: the original above, the look below](docs/images/film/look-velvia-50.jpg)
+![Velvia 50: 上排为原图，下排为胶片外观](docs/images/film/look-velvia-50.jpg)
 
 <a id="velvia-100"></a>
 
 #### <img src="docs/images/film/icon-velvia-100.png" width="24" alt=""> Velvia 100
 
-Velvia's faster sibling: just as saturated, a touch gentler in the shadows.
+Velvia 的高感版本，同样高饱和，阴影稍柔和。
 
-![Velvia 100: the original above, the look below](docs/images/film/look-velvia-100.jpg)
+![Velvia 100: 上排为原图，下排为胶片外观](docs/images/film/look-velvia-100.jpg)
 
 <a id="ektachrome-e100"></a>
 
 #### <img src="docs/images/film/icon-ektachrome-e100.png" width="24" alt=""> Ektachrome E100
 
-Kodak's modern slide film: clean, neutral to cool, with fine grain.
+柯达现代反转片：干净、中性略冷，颗粒细腻。
 
-![Ektachrome E100: the original above, the look below](docs/images/film/look-ektachrome-e100.jpg)
+![Ektachrome E100: 上排为原图，下排为胶片外观](docs/images/film/look-ektachrome-e100.jpg)
 
 <a id="kodachrome-64"></a>
 
 #### <img src="docs/images/film/icon-kodachrome-64.png" width="24" alt=""> Kodachrome 64
 
-The legendary K-14 slide film, from Kodak's archived datasheet: warm reds, deep blues and dense shadows.
+依据柯达存档数据表构建的 K-14 反转片：暖红、深蓝和浓重阴影。
 
-![Kodachrome 64: the original above, the look below](docs/images/film/look-kodachrome-64.jpg)
+![Kodachrome 64: 上排为原图，下排为胶片外观](docs/images/film/look-kodachrome-64.jpg)
 
 <a id="tri-x-400"></a>
 
 #### <img src="docs/images/film/icon-tri-x-400.png" width="24" alt=""> Tri-X 400
 
-Classic black and white. Bright and crisp, with pronounced, sharp grain.
+经典黑白，明亮清脆，颗粒清晰明显。
 
-![Tri-X 400: the original above, the look below](docs/images/film/look-tri-x-400.jpg)
+![Tri-X 400: 上排为原图，下排为胶片外观](docs/images/film/look-tri-x-400.jpg)
 
 <a id="t-max-100"></a>
 
 #### <img src="docs/images/film/icon-t-max-100.png" width="24" alt=""> T-Max 100
 
-Kodak's finest-grained black and white: smooth, sharp and long in tone.
+柯达细颗粒黑白胶片，平滑锐利，色调层次绵长。
 
-![T-Max 100: the original above, the look below](docs/images/film/look-t-max-100.jpg)
+![T-Max 100: 上排为原图，下排为胶片外观](docs/images/film/look-t-max-100.jpg)
 
 <a id="t-max-400"></a>
 
 #### <img src="docs/images/film/icon-t-max-400.png" width="24" alt=""> T-Max 400
 
-Modern fast black and white: tighter grain than Tri-X and a longer tonal range.
+现代高感黑白，颗粒比 Tri-X 紧密，色调范围更宽。
 
-![T-Max 400: the original above, the look below](docs/images/film/look-t-max-400.jpg)
+![T-Max 400: 上排为原图，下排为胶片外观](docs/images/film/look-t-max-400.jpg)
 
 <a id="hp5-plus"></a>
 
 #### <img src="docs/images/film/icon-hp5-plus.png" width="24" alt=""> HP5 Plus
 
-Softer and grainier than Tri-X, with a gentler shoulder.
+比 Tri-X 更柔和、颗粒更明显，肩部过渡更平缓。
 
-![HP5 Plus: the original above, the look below](docs/images/film/look-hp5-plus.jpg)
+![HP5 Plus: 上排为原图，下排为胶片外观](docs/images/film/look-hp5-plus.jpg)
 
 <a id="delta-100"></a>
 
 #### <img src="docs/images/film/icon-delta-100.png" width="24" alt=""> Delta 100
 
-Ilford's fine-grained modern black and white.
+伊尔福现代细颗粒黑白胶片。
 
-![Delta 100: the original above, the look below](docs/images/film/look-delta-100.jpg)
+![Delta 100: 上排为原图，下排为胶片外观](docs/images/film/look-delta-100.jpg)
 
 <a id="delta-3200"></a>
 
 #### <img src="docs/images/film/icon-delta-3200.png" width="24" alt=""> Delta 3200
 
-Ilford's fastest film: big, gritty grain and hard contrast for low light.
+伊尔福高感胶片，以粗粝大颗粒和高对比适应弱光。
 
-![Delta 3200: the original above, the look below](docs/images/film/look-delta-3200.jpg)
+![Delta 3200: 上排为原图，下排为胶片外观](docs/images/film/look-delta-3200.jpg)
 
 <a id="fp4-plus"></a>
 
 #### <img src="docs/images/film/icon-fp4-plus.png" width="24" alt=""> FP4 Plus
 
-Classic medium-speed black and white with a gentle shoulder.
+经典中感黑白胶片，肩部过渡柔和。
 
-![FP4 Plus: the original above, the look below](docs/images/film/look-fp4-plus.jpg)
+![FP4 Plus: 上排为原图，下排为胶片外观](docs/images/film/look-fp4-plus.jpg)
 
 <a id="pan-f-plus"></a>
 
 #### <img src="docs/images/film/icon-pan-f-plus.png" width="24" alt=""> Pan F Plus
 
-Slow, ultra-fine black and white with rich contrast.
+低感、超细颗粒黑白胶片，对比丰富。
 
-![Pan F Plus: the original above, the look below](docs/images/film/look-pan-f-plus.jpg)
+![Pan F Plus: 上排为原图，下排为胶片外观](docs/images/film/look-pan-f-plus.jpg)
 
 <a id="tri-x-multigrade"></a>
 
-#### <img src="docs/images/film/icon-tri-x-multigrade.png" width="24" alt=""> Tri-X · Darkroom Print
+#### <img src="docs/images/film/icon-tri-x-multigrade.png" width="24" alt=""> Tri-X · 暗房放大
 
-A darkroom print: deeper blacks and the paper's own contrast.
+暗房放大效果：更深的黑色和相纸自身的对比。
 
-![Tri-X · Darkroom Print: the original above, the look below](docs/images/film/look-tri-x-multigrade.jpg)
+![Tri-X · 暗房放大: 上排为原图，下排为胶片外观](docs/images/film/look-tri-x-multigrade.jpg)
 
-### Variants and processes
+### 曝光与冲洗变体
 
-The same datasheets also describe how a film behaves when it's exposed or processed differently, and the model follows them:
-- **Exposure.** A lab calibrates its scanner at box speed and prints each frame up or down until mid-grey is right. Overexposed highlights crowd onto the film's shoulder, and underexposed shadows block up at the film base.
-- **Push processing** uses the datasheet's own curves for longer development.
-- **Paper grades** use Ilford's published curve for each Multigrade filter.
-- **Bleach bypass** leaves the developed silver in with the dyes, as neutral density where dye formed.
-- **Cross-processing** develops a slide emulsion as a negative: its curves are mirrored and there's no orange mask. Slide datasheets don't publish C-41 curves, so this one is an approximation.
+同一数据表还描述不同曝光和冲洗方式下的胶片表现，模型据此模拟：
+- **曝光：** 冲扫店按标称感光度校准扫描仪，再逐张调亮或调暗使中灰正确。过曝高光挤入胶片肩部，欠曝阴影在片基处堵塞。
+- **增感冲洗：** 使用数据表中延长显影时间的曲线。
+- **相纸反差等级：** 使用 Ilford 对每种 Multigrade 滤镜公开的曲线。
+- **跳漂：** 将显影银留在染料中，在形成染料的位置增加中性密度。
+- **交叉冲洗：** 将反转片乳剂作为负片显影，镜像其曲线且没有橙色掩蔽。反转片数据表没有 C-41 曲线，因此这部分是近似模拟。
 
 <a id="portra-400-overexposed"></a>
 
 #### <img src="docs/images/film/icon-portra-400-overexposed.png" width="24" alt=""> Portra 400 · +2
 
-The popular overexposed Portra: two stops of extra exposure crowd the highlights onto the film's shoulder, for an airy, pastel, soft look.
+常见的过曝 Portra 效果：多曝两档使高光进入肩部，呈现轻盈、粉彩、柔和的质感。
 
-![Portra 400 · +2: the original above, the look below](docs/images/film/look-portra-400-overexposed.jpg)
+![Portra 400 · +2: 上排为原图，下排为胶片外观](docs/images/film/look-portra-400-overexposed.jpg)
 
 <a id="tri-x-1600"></a>
 
-#### <img src="docs/images/film/icon-tri-x-1600.png" width="24" alt=""> Tri-X 400 · Pushed to 1600
+#### <img src="docs/images/film/icon-tri-x-1600.png" width="24" alt=""> Tri-X 400 · 增感至 1600
 
-Push processing: two stops underexposed and developed longer, using the datasheet's own longest D-76 curve. The shadows block up and grain and contrast rise.
+增感两档：欠曝两档再延长显影，使用数据表中最长时间的 D-76 曲线，阴影堵塞，颗粒和对比增强。
 
-![Tri-X 400 · Pushed to 1600: the original above, the look below](docs/images/film/look-tri-x-1600.jpg)
+![Tri-X 400 · 增感至 1600: 上排为原图，下排为胶片外观](docs/images/film/look-tri-x-1600.jpg)
 
 <a id="tri-x-multigrade-soft"></a>
 
-#### <img src="docs/images/film/icon-tri-x-multigrade-soft.png" width="24" alt=""> Tri-X · Soft Print
+#### <img src="docs/images/film/icon-tri-x-multigrade-soft.png" width="24" alt=""> Tri-X · 低反差放大
 
-A gentle, open darkroom print on a soft grade, using Ilford's published grade 1 curve.
+柔和、通透的低反差暗房放大，采用 Ilford 公开的 1 号曲线。
 
-![Tri-X · Soft Print: the original above, the look below](docs/images/film/look-tri-x-multigrade-soft.jpg)
+![Tri-X · 低反差放大: 上排为原图，下排为胶片外观](docs/images/film/look-tri-x-multigrade-soft.jpg)
 
 <a id="tri-x-multigrade-hard"></a>
 
-#### <img src="docs/images/film/icon-tri-x-multigrade-hard.png" width="24" alt=""> Tri-X · Hard Print
+#### <img src="docs/images/film/icon-tri-x-multigrade-hard.png" width="24" alt=""> Tri-X · 高反差放大
 
-A hard grade: deep blacks and bright whites, using Ilford's published grade 4 curve.
+高反差相纸效果：深黑与亮白，采用 Ilford 公开的 4 号曲线。
 
-![Tri-X · Hard Print: the original above, the look below](docs/images/film/look-tri-x-multigrade-hard.jpg)
+![Tri-X · 高反差放大: 上排为原图，下排为胶片外观](docs/images/film/look-tri-x-multigrade-hard.jpg)
 
 <a id="vision3-2383-bleach-bypass"></a>
 
-#### <img src="docs/images/film/icon-vision3-2383-bleach-bypass.png" width="24" alt=""> Vision3 500T · 2383 Bleach Bypass
+#### <img src="docs/images/film/icon-vision3-2383-bleach-bypass.png" width="24" alt=""> Vision3 500T · 2383 跳漂
 
-The bleach-bypass print: the silver is left in with the dyes, so the image is desaturated, dense and hard, the look of many war films.
+跳漂印片：银保留在染料中，使图像低饱和、浓重、高对比，常见于战争片风格。
 
-![Vision3 500T · 2383 Bleach Bypass: the original above, the look below](docs/images/film/look-vision3-2383-bleach-bypass.jpg)
+![Vision3 500T · 2383 跳漂: 上排为原图，下排为胶片外观](docs/images/film/look-vision3-2383-bleach-bypass.jpg)
 
 <a id="velvia-50-cross"></a>
 
-#### <img src="docs/images/film/icon-velvia-50-cross.png" width="24" alt=""> Velvia 50 · Cross-Processed
+#### <img src="docs/images/film/icon-velvia-50-cross.png" width="24" alt=""> Velvia 50 · 交叉冲洗
 
-Slide film developed as a negative: punchy, with the colour shifts that a slide emulsion with no orange mask gives.
+反转片按负片工艺冲洗，高对比，带有无橙色掩蔽乳剂产生的色偏。
 
-![Velvia 50 · Cross-Processed: the original above, the look below](docs/images/film/look-velvia-50-cross.jpg)
+![Velvia 50 · 交叉冲洗: 上排为原图，下排为胶片外观](docs/images/film/look-velvia-50-cross.jpg)
 
 <a id="provia-100f-cross"></a>
 
-#### <img src="docs/images/film/icon-provia-100f-cross.png" width="24" alt=""> Provia 100F · Cross-Processed
+#### <img src="docs/images/film/icon-provia-100f-cross.png" width="24" alt=""> Provia 100F · 交叉冲洗
 
-Provia cross-processed: contrasty, with cool green-cyan shadows.
+Provia 交叉冲洗：高对比，阴影偏冷绿青色。
 
-![Provia 100F · Cross-Processed: the original above, the look below](docs/images/film/look-provia-100f-cross.jpg)
+![Provia 100F · 交叉冲洗: 上排为原图，下排为胶片外观](docs/images/film/look-provia-100f-cross.jpg)
 
-### Mood looks
+### 氛围外观
 
-One-tap looks in the spirit of Prequel's filters. Each starts from a film look, with its grain, halation and bloom, and adds the Effects **Light Leak** (Amount, Warmth and Variation) and **Dust & Scratches**. They're in the sidebar under **Recipes ▸ Mood**, and the effects work on any photo. A mood never sets or takes away a border: borders are their own recipes, under [Borders](#borders).
+借鉴 Prequel 滤镜思路的一键氛围外观，以胶片及其颗粒、光晕、柔光为起点，叠加 **Light Leak**（强度、暖度、变化）和 **Dust & Scratches**。位于 **Recipes ▸ Mood**，这些效果也可用于任意照片。氛围配方不会设置或移除边框，边框有独立的 [Borders](#borders) 配方。
 
-| Mood | Built on | Adds |
+| 氛围配方 | 基础外观 | 叠加效果 |
 | --- | --- | --- |
-| Golden Leak | Portra 400 · +2 | a warm light leak and soft bloom |
-| Lost Roll | Gold 200 | leaks, dust and scratches |
-| Summer '98 | UltraMax 400 | a warm leak |
-| Night Glow | CineStill 800T | strong halation, bloom and a little dust |
-| Blue Hour | Pro 400H | a cool leak and a soft mist |
-| Mist | Portra 160 | a diffusion filter's glow and gentler contrast |
-| Home Movie | Vision3 50D · 2383 | projector scratches, dust and a dark edge |
-| Slide Show | Kodachrome 64 | a few specks of dust, as on projected slides |
-| Contact Sheet | Tri-X · Hard Print | darkroom dust |
-| Neon Rain | Provia 100F · Cross-Processed | halation and a cool leak |
+| Golden Leak | Portra 400 · +2 | 暖色漏光与柔光 |
+| Lost Roll | Gold 200 | 漏光、灰尘、划痕 |
+| Summer '98 | UltraMax 400 | 暖色漏光 |
+| Night Glow | CineStill 800T | 强光晕、柔光、少量灰尘 |
+| Blue Hour | Pro 400H | 冷色漏光与轻雾 |
+| Mist | Portra 160 | 柔焦滤镜的发光感与柔和对比 |
+| Home Movie | Vision3 50D · 2383 | 放映机划痕、灰尘与暗边 |
+| Slide Show | Kodachrome 64 | 投影幻灯片般的少量灰尘 |
+| Contact Sheet | Tri-X · 高反差放大 | 暗房灰尘 |
+| Neon Rain | Provia 100F · 交叉冲洗 | 光晕与冷色漏光 |
 
-![The ten mood looks on three photos, beside the original](docs/images/film/moods.jpg)
+![三张照片上的十种氛围外观，与原图对照](docs/images/film/moods.jpg)
 
-Lost Roll, Summer '98, Home Movie, Slide Show and Contact Sheet used to carry a frame drawn over the photo's edges; their new versions leave it to [Borders](#borders), and edits made with the old versions keep their frames.
+Lost Roll、Summer '98、Home Movie、Slide Show、Contact Sheet 过去直接在照片边缘绘制边框；新版本交给 [Borders](#borders)，旧版本编辑仍保留原边框。
 
-Ten more are **tuned on the photographs shot on each film**. `redlamp recipe film --fit-moods` fits the style fingerprint of a film's 20 reference photographs with the recipe studio's fitter, adjusting tone, saturation, grading and grain on top of the film's own look. The fitted values are pinned in the source. Shared film scans are bright and open, and the moods carry that. The fit leaves out per-colour hue and saturation, which follow the photographs' subjects more than the film.
+另有十种根据**真实胶片拍摄照片调校**的外观。`redlamp recipe film --fit-moods` 使用配方工作室拟合器，匹配每种胶片 20 张参考照片的风格指纹，在胶片外观之上调整色调、饱和度、颜色分级和颗粒；拟合值固定在源码中。共享扫描图通常明亮通透，这些氛围外观延续该特征。拟合不调逐色色相/饱和度，因为它们更多反映拍摄对象而非胶片。
 
-| Mood | Built on | Fitted to |
+| 氛围配方 | 基础外观 | 拟合目标 |
 | --- | --- | --- |
-| Portra Days | Portra 400 | bright, airy scans |
-| Ektar Colour | Ektar 100 | warm, vivid colour with open shadows |
-| Gold Summer | Gold 200 | sunny warmth, soft contrast, more grain |
-| Superia Snapshots | Superia 400 | bright, cool-leaning snapshots |
-| Wedding Day | Pro 400H | pastel, soft wedding scans |
-| CineStill Nights | CineStill 800T | deep shadows and a cool split tone |
-| Velvia Landscapes | Velvia 50 | open shadows and rich colour |
-| Kodachrome Memories | Kodachrome 64 | bright slides with cool shadows |
-| Tri-X Street | Tri-X 400 | open, bright street prints |
-| HP5 Documentary | HP5 Plus | bright midtones with deep blacks |
+| Portra Days | Portra 400 | 明亮轻盈的扫描 |
+| Ektar Colour | Ektar 100 | 暖而鲜艳的色彩、通透阴影 |
+| Gold Summer | Gold 200 | 阳光暖调、柔和对比、更多颗粒 |
+| Superia Snapshots | Superia 400 | 明亮偏冷的快照 |
+| Wedding Day | Pro 400H | 柔和粉彩婚礼扫描 |
+| CineStill Nights | CineStill 800T | 深邃阴影与冷色分离色调 |
+| Velvia Landscapes | Velvia 50 | 通透阴影与浓郁颜色 |
+| Kodachrome Memories | Kodachrome 64 | 明亮反转片与冷色阴影 |
+| Tri-X Street | Tri-X 400 | 通透明亮的街头放大照片 |
+| HP5 Documentary | HP5 Plus | 明亮中间调与深黑 |
 
-![The ten fitted moods on three photos, beside the original](docs/images/film/moods-fitted.jpg)
+![三张照片上的十种拟合氛围外观，与原图对照](docs/images/film/moods-fitted.jpg)
 
-### Borders
+<a id="borders"></a>
 
-A border goes **around** the photo: the canvas grows to hold it, so nothing of the photo is hidden, as borders made with Lightroom Classic's Print to JPEG or export plug-ins are. Lightroom has no border in Develop; here it's the **Border** panel, the last in Develop, and the **Recipes ▸ Borders** folder, apart from looks and moods, so a mood never sets or takes away a border and a border recipe never touches the look.
+### 边框
 
-- **Plain:** Even (the same margin all round), or a shape, 1:1, 4:5, 3:4, 2:3, 9:16, 5:7, 11:14, A paper or custom, turned with the photo or kept Portrait or Landscape, so a carousel of portrait and landscape photos shares one 4:5 canvas. **Size** is the margin on the narrowest sides, in percent of the photo's long side, so a border looks the same at 1080 pixels and at full size; **Vertical** raises the photo for the heavier bottom margin a framer's mat has. **Color** has White, Paper, Grey and Black, and a colour well whose magnifier picks a colour from the photo; a **Keyline** adds a line around the photo, with its width, gap and colour.
-- **Film and instant frames,** at their formats' published proportions, scaled to the photo: 35 mm film with its rebate, sprocket holes and dot-matrix edge print (the frame number, following the file's number so a set reads as one roll, and the film look's name when the Base Look is a film stock), medium format, instant square, mini and wide cards, card and plastic slide mounts, and a filed-out negative carrier's rough black edge. **Crop to Format** crops the photo to the frame's own shape.
-- **While editing,** the histogram and clipping warnings count the photo alone, so a white border never reads as clipped; masks, spots and samplers ignore the border; the crop tool and the colour-assessment view (`⇧L`) show the photo without it; the panel's switch takes it away to judge tone, since a white mat makes a photo look darker.
-- **Recipes ▸ Borders:** White 4:5, Black 4:5, White 3:4, White Square, Black Square, Story 9:16, Thin White, Thin Black, Gallery Mat, Gallery Mat with Keyline, Print 8×10, and the film and instant frames, each previewed on the photo as the pointer passes. Create Recipe leaves Border unticked unless asked, and Copy Settings leaves it unticked too, as it does the crop.
-- **Export:** a **Border** menu, As Edited, None (for a lab or a client), or a border recipe on every photo exported, saved with presets; sizes include the border, so Long Edge 1350 with White 4:5 writes 1080 × 1350. `redlamp export --border` does the same.
+边框加在照片**外围**，扩展画布而不遮挡照片，类似 Lightroom Classic 的 Print to JPEG 或导出插件。Lightroom 的 Develop 没有边框功能；Redlamp 在显影末尾提供 **Border** 面板和独立 **Recipes ▸ Borders** 文件夹，因此氛围配方不影响边框，边框配方也不改外观。
 
-TON-25's frames, drawn over the photo's edges, keep rendering in the edits that have them; the Effects panel shows them only there, with **Move to Border**.
+- **纯色边框：** Even 等宽，或 1:1、4:5、3:4、2:3、9:16、5:7、11:14、A 系纸张、自定义画布；方向可随照片或固定横/竖，让横竖照片共用同一个 4:5 画布。Size 是最窄侧留白占照片长边的百分比，1080 px 与全尺寸效果一致；Vertical 上移照片，形成装裱卡纸般较厚的下边距。Color 有 White、Paper、Grey、Black 和可用放大镜从照片取色的颜色框；Keyline 添加可调宽度、间隔、颜色的细线。
+- **胶片与拍立得边框：** 按格式公开比例缩放，包括带片边、齿孔、点阵边印的 35 mm 胶片（帧号随文件编号，使用胶片外观时带胶片名），中画幅、方形/mini/wide 即时成像卡片、纸质/塑料幻灯片框、磨扩底片夹的粗黑边。Crop to Format 将照片裁成边框格式。
+- **编辑时：** 直方图和剪切警告只计照片，白边不会被视为过曝；蒙版、修复点、取样器忽略边框；裁剪与色彩评估视图（`⇧L`）不显示边框；可用面板开关暂时移除边框判断色调，避免白色卡纸造成照片显暗的视觉影响。
+- **Recipes ▸ Borders：** White 4:5、Black 4:5、White 3:4、White Square、Black Square、Story 9:16、Thin White、Thin Black、Gallery Mat、Gallery Mat with Keyline、Print 8×10，以及胶片/拍立得边框，悬停即预览。Create Recipe 与 Copy Settings 默认不勾选 Border，如同裁剪设置。
+- **导出：** Border 菜单可选 As Edited、None（交给冲印店或客户），或为所有导出照片应用某个边框配方，并随预设保存。尺寸含边框，例如 Long Edge 1350 + White 4:5 输出 1080 × 1350；`redlamp export --border` 相同。
 
-![The Borders recipes on one photo](docs/images/borders.jpg)
+TON-25 中直接覆盖照片边缘的旧边框继续按原样渲染，Effects 仅在使用这些编辑时显示，并提供 Move to Border。
 
-### Checked against photographs shot on the films
+![同一照片的边框配方](docs/images/borders.jpg)
 
-`research/film-references/` lists 477 photographs from Wikimedia Commons whose pages name the film. There are 8 to 20 per stock, licensed CC0, CC BY or CC BY-SA, and they're used as references only, never shipped or committed. `redlamp recipe film --validate` renders each look on the look-development set, and `research/film-references/analyse.py` compares them with the photographs in OKLab. It compares contrast and saturation, and the colour of foliage, sky, skin and near-neutral shadows and highlights.
+### 与真实胶片照片对照验证
 
-The two sets show different scenes, so the useful tests are relative ones:
-- **Ranking:** do the looks order the stocks as the photographs do?
-- **Same-scene comparison:** what does each look change against Redlamp's own rendering of the same photos?
+`research/film-references/` 记录 Wikimedia Commons 上 477 张页面注明胶片的照片，每种 8–20 张，许可证为 CC0、CC BY 或 CC BY-SA；仅作参考，不随应用发布或提交。`redlamp recipe film --validate` 在开发数据集上渲染外观，`research/film-references/analyse.py` 在 OKLab 中比较对比、饱和度，以及植被、天空、皮肤、近中性阴影/高光的颜色。
 
-The check found one clear error, now fixed. The slides were *less* saturated than Redlamp's default, though in the photographs slide films are the most saturated of all. Slides get much of their saturation from strong interimage effects between their layers, which the model had set as mildly as for negatives. With stronger effects calibrated to the photographs' order (version 2 of the slide looks), saturation against the default rendering is:
+两组照片场景不同，因此有意义的是相对比较：
+- **排序：** 模拟中各种胶片的相对顺序是否与参考照片一致？
+- **同场景比较：** 相比 Redlamp 对同一照片的默认渲染，各外观改变了什么？
 
-| Look | Saturation |
+检查发现并修复了一个明显错误：模拟反转片的饱和度曾低于默认渲染，而实拍中反转片最高。反转片很大一部分饱和度来自强烈层间效应，旧模型却与负片一样温和。按参考照片的相对排序加强后（反转片外观版本 2），相对默认渲染的饱和度变化为：
+
+| 外观 | 饱和度变化 |
 | --- | --- |
 | Velvia 50 | +31% |
 | Velvia 100 | +20% |
@@ -804,262 +824,287 @@ The check found one clear error, now fixed. The slides were *less* saturated tha
 | Ektachrome E100 | +10% |
 | Kodachrome 64 | +7% |
 
-The colour negatives stay within a few percent of the default in saturation and are slightly softer, as lab scans are. The reference photographs differ too much in subject for finer conclusions: Pro 400H's are mostly weddings, CineStill's night streets, and Velvia's landscapes.
+彩色负片饱和度与默认值相差几个百分点，对比略柔，接近冲扫效果。参考照片的题材差异太大，难以给出更细结论：Pro 400H 多为婚礼，CineStill 多为夜街，Velvia 多为风景。
 
-### How faithful are they?
+### 模拟有多准确？
 
-- **The colour comes from the datasheets.** It follows each stock's own curves, sensitivities and dyes, and the stocks keep their published order of contrast and grain.
-- **A lab's scan or print timing shapes the rest.** Negatives are scanned by a modelled lab scanner calibrated on a grey scale. Its Frontier-like and Noritsu-like profiles are characterised from how labs describe the two scanners, not measured from them. The 2383 print is timed partway back to neutral, as a colourist would.
-- **Some data is fitted or uncertain.** Nine colour negatives publish no individual dye curves: Portra 160, 400 and 800, Ektar, Gold, UltraMax, Superia, Pro 400H and Eterna Vivid. Their dyes are Vision3's shapes, fitted until together they match the stock's own published mid-scale neutral. Kodak 2383's sensitivity was re-traced, and both 2383 looks are on version 2. Kodachrome 64 and Eterna Vivid come from Internet Archive copies of Kodak's and Fujifilm's own pages. Ilford publishes only relative scales, which the model's grey balance makes up for.
-- **CineStill is modelled with no anti-halation layer,** as CineStill sells it. Kodak's current Vision3 datasheets describe an anti-halation undercoat in place of the old rem-jet backing, and no document settles which current CineStill stock has.
-- **Grain follows film** (process 2, TON-19). It's sized to the frame, so it looks the same on any camera's resolution, and it's strongest in the low midtones and shadows. The fitted preview shows the grain the export will have.
+- **颜色来自数据表。** 遵循各胶片曲线、感光度和染料，保持公开的对比与颗粒相对顺序。
+- **扫描或印片校光决定其余表现。** 负片由灰阶校准的模拟冲扫扫描仪读取；Frontier / Noritsu 风格来自冲扫店对设备的描述，未对真实扫描仪实测。2383 印片像调色师一样部分校回中性。
+- **部分数据来自拟合或存在不确定性。** Portra 160/400/800、Ektar、Gold、UltraMax、Superia、Pro 400H、Eterna Vivid 九种彩色负片未公开独立染料曲线，使用 Vision3 的曲线形状，拟合至共同匹配各胶片公开的中阶中性密度。Kodak 2383 感光度重新描绘，两种 2383 外观已到版本 2。Kodachrome 64、Eterna Vivid 来自 Internet Archive 保存的厂商网页；Ilford 只公开相对刻度，由模型灰平衡补偿。
+- **CineStill 按无防光晕层建模，** 与其销售描述一致。柯达当前 Vision3 数据表描述防光晕底涂取代旧 rem-jet 背层，但尚无文件明确现有 CineStill 究竟使用哪种。
+- **颗粒遵循胶片尺度**（处理版本 2，TON-19），按画幅尺寸确定，任意相机分辨率下观感一致，在较暗中间调和阴影最强。适应窗口预览显示的就是导出颗粒效果。
 
-Kodak, Portra, Ektar, Gold, Vision3, Tri-X, Fujifilm, Superia, Provia, Velvia, Ilford, HP5, Multigrade and CineStill are trademarks of their owners. Redlamp isn't affiliated with them: its looks are built from the published technical data.
+Kodak、Portra、Ektar、Gold、Vision3、Tri-X、Fujifilm、Superia、Provia、Velvia、Ilford、HP5、Multigrade、CineStill 均为各自所有者的商标。Redlamp 与这些厂商无关联，外观依据公开技术数据构建。
 
-**Rebuilding them:** `redlamp recipe film --all --install --readme` builds every look from the datasheets, installs the tables the app bundles, and regenerates the icons and images on this page. Bundled looks are versioned and never change once published; a test fails if the datasheets or the model would build a different look under the same version.
+**重新生成：** `redlamp recipe film --all --install --readme` 根据数据表构建全部外观，安装应用内置的外观表，并重生成本页图标和图片。内置外观按版本管理，发布后不再修改；若数据表或模型在同一版本下生成不同外观，测试会失败。
 
-## Screenshots
+<a id="screenshots"></a>
 
-**The command palette (⌘K).** One search for every action, with its shortcut beside it, every Develop slider with its value, and pickers for white balance, treatment, Base Looks, recipes, Before / After, snapshots and history.
+## 截图
 
-![The command palette over a Sony α7R V raw file, searching for “white”: the White Balance and Treatment pickers, sliders with their values, and actions with their shortcuts](docs/images/hero-palette.png)
+**命令面板（⌘K）。** 一次搜索所有动作（附快捷键）、显影滑块（附数值），以及白平衡、处理方式、基础外观、配方、前后对比、快照和历史选择器。
 
-**Adjusting from the keyboard.** ↵ on a slider shrinks the palette to a slider bar over the photo: ← → step it (⇧ ×10, ⌥ finer), ↑ ↓ move to the next slider, and you can type a value or `x+0.3`. A run of presses is one history step.
+![在 Sony α7R V RAW 上搜索 white 的命令面板，显示选择器、滑块和动作快捷键](docs/images/hero-palette.png)
 
-![The slider bar for Exposure at +0.85 over the photo, with Tint and Contrast beside it and its keys in a hint bar](docs/images/hero-slider.png)
+**键盘调整。** 在滑块上按回车缩为照片上的滑块条：左右步进，Shift ×10、Option 微调，上下换滑块，也可输入数值或 `x+0.3`；连续按键只记一步历史。
 
-**A Subject mask in the red overlay.** Made on the device by Apple Vision, with nothing to download, and given its own Exposure and Clarity. The Masks panel lists the mask's components, which combine by add, subtract and intersect.
+![曝光 +0.85 的键盘滑块条与操作提示](docs/images/hero-slider.png)
 
-![The dancer selected by a Subject mask, shown in the red mask overlay, with the mask's Exposure and Clarity raised in the Masks panel on the right](docs/images/hero-masks.png)
+**红色叠加的主体蒙版。** Apple Vision 在本机生成，无需下载，独立设置曝光和清晰度；Masks 面板列出可相加、相减、相交的组件。
 
-**Masking on a Sony A7 III ARW.** A linear gradient darkens and cools the sky, and a feathered radial gradient warms and lifts the trees. The red overlay shows the selected mask's coverage.
+![红色主体蒙版选中舞者，右侧增加局部曝光和清晰度](docs/images/hero-masks.png)
 
-![Masking](docs/images/masking.png)
+**Sony A7 III ARW 上的蒙版。** 线性渐变压暗并冷化天空，羽化径向渐变暖化并提亮树木，红色叠加显示所选蒙版覆盖。
 
-**Color grading on a Canon EOS R6 CR3.** Split-toned shadows and highlights with the 3-way wheels.
+![蒙版](docs/images/masking.png)
 
-![Color grading](docs/images/color-grading.png)
+**Canon EOS R6 CR3 上的颜色分级。** 用三向色轮为阴影与高光分离色调。
 
-**A camera recipe on a Fujifilm X-T3 RAF.** Chrome Street, built from a Fujifilm-style recipe card, on the measured Chrome Base Look. Base Looks is above Recipes in the left column, and the recipe's tone, Color Chrome and grain settings land in the Basic and Effects panels like any other edit.
+![颜色分级](docs/images/color-grading.png)
 
-![A camera recipe](docs/images/recipes.png)
+**Fujifilm X-T3 RAF 上的相机配方。** Chrome Street 根据富士风格配方卡构建，使用实测 Chrome 基础外观。左栏 Base Looks 在 Recipes 之上，配方的色调、Color Chrome、颗粒像其他编辑一样进入 Basic / Effects。
 
-**Black & white on a Sony A7 III ARW.** The Selenium recipe plus vignette and grain, with every step in History.
+![相机配方](docs/images/recipes.png)
 
-![Black and white](docs/images/black-and-white.png)
+**Sony A7 III ARW 的黑白。** Selenium 配方加暗角与颗粒，每一步记入 History。
 
-**Detail at 1:1 on a Canon EOS R6 CR3.** Noise reduction scaled to the photo's measured noise, and noise-aware sharpening that measures detail on a denoised copy, so grain isn't sharpened.
+![黑白](docs/images/black-and-white.png)
 
-![Detail at 1:1](docs/images/detail.png)
+**Canon EOS R6 CR3 的 1:1 细节。** 降噪按照片实测噪声缩放，锐化在降噪副本上测细节，避免增强颗粒。
 
-**Before and after, side by side, on a Nikon Z 6 NEF.** Exposure, Highlights, Shadows, Dehaze, Clarity and Vibrance; the original renders once and is cached.
+![1:1 细节](docs/images/detail.png)
 
-![Before and after](docs/images/before-after.png)
+**Nikon Z 6 NEF 的并排前后对比。** 曝光、高光、阴影、去朦胧、清晰度、自然饱和度；原图渲染一次后缓存。
 
-**Fujifilm X-T3 X-Trans RAF at 1:1.** The full-resolution frame renders in about 13 ms, and the Color Mixer is shown in HSL mode.
+![前后对比](docs/images/before-after.png)
 
-![X-Trans at 100%](docs/images/zoom-xtrans.png)
+**Fujifilm X-T3 X-Trans RAF 的 1:1 视图。** 全分辨率画面约 13 ms 渲染，混色器显示 HSL 模式。
 
-**iPhone 12 Pro ProRAW (linear DNG).** Portrait orientation, with highlight recovery and blues tuned in the Color Mixer.
+![X-Trans 100% 视图](docs/images/zoom-xtrans.png)
+
+**iPhone 12 Pro ProRAW（线性 DNG）。** 竖向照片，高光恢复，并在混色器调整蓝色。
 
 ![ProRAW](docs/images/proraw.png)
 
-### The Recipe Lab
+<a id="the-recipe-lab"></a>
 
-The Lab lives in the [component harness](#component-harness). It renders every recipe, Base Look and imported LUT on a 40-image CC0 look-development set.
+### 配方实验室（Recipe Lab）
 
-**Gallery and split compare.** Thumbnails of every item on the chosen photo, filtered by kind, group, tag and lint result. On the right, the selected recipe (Chrome Street) against the original, with a draggable divider.
+Recipe Lab 位于[组件测试应用](#component-harness)，在 40 张 CC0 外观开发照片上渲染所有配方、基础外观和导入 LUT。
 
-![The Recipe Lab gallery and split compare](docs/images/lab-gallery.png)
+**图库与分割对比。** 按种类、分组、标签和检查结果筛选当前照片上的所有缩略图；右侧以可拖动分割线对比选中配方 Chrome Street 与原图。
 
-**One recipe across the set.** Gritty Street on landscapes, animals, night streets, foliage and interiors at once, to catch a look that only works on one kind of photo.
+![Recipe Lab 图库与分割比较](docs/images/lab-gallery.png)
 
-![A recipe across the look-development set](docs/images/lab-across-set.png)
+**同一配方遍历数据集。** 同时查看 Gritty Street 在风景、动物、夜街、植被、室内的效果，发现只适合单一题材的外观。
 
-**A against B.** Two camera recipes, Chrome Street and Bright Slide, on the same photo.
+![同一配方应用于整个开发数据集](docs/images/lab-across-set.png)
 
-![Two recipes side by side](docs/images/lab-side-by-side.png)
+**A/B 对比。** 在同一照片上比较 Chrome Street 与 Bright Slide 两种相机配方。
 
-**Inspect.** Every included setting with its key, the camera card the recipe was built from, and the Base Look's table statistics and lint.
+![两个配方并排比较](docs/images/lab-side-by-side.png)
 
-![Inspecting a recipe](docs/images/lab-inspect.png)
+**检查。** 列出设置及键名、原始相机配方卡、基础外观表统计与检查结果。
 
-**Agent studio runs.** A brief with the public-domain references it was drawn from, and the candidates developed against it with their lineage, lint and distance to the references. Each candidate opens in Compare at full size; pairwise picks and final picks are recorded for the critics' evals.
+![检查配方](docs/images/lab-inspect.png)
 
-![A studio run in the Recipe Lab](docs/images/lab-runs.png)
+**Agent 工作室记录。** 展示简报、公有领域参考及候选的来源关系、检查、参考距离；候选可全尺寸比较，配对与最终选择用于评论 agent 的评估。
 
-<sub>The hero image at the top and the first three screenshots are the author's own photos, captured in the default Neutral theme by `scripts/capture-hero.sh`. The other sample images are CC0 files from [raw.pixls.us](https://raw.pixls.us); the brief's references are public-domain and CC0 photos from Wikimedia Commons. Those screenshots are generated by `mise run screenshots`.</sub>
+![Recipe Lab 的 Agent 工作室记录](docs/images/lab-runs.png)
 
-## Roadmap
+<sub>页首主图与前三张截图来自上游作者的照片，由 `scripts/capture-hero.sh` 在默认 Neutral 主题截取。其他示例来自 [raw.pixls.us](https://raw.pixls.us) 的 CC0 文件，简报参考来自 Wikimedia Commons 的公有领域/CC0 照片。通过 `mise run screenshots` 生成这些截图。</sub>
 
-The Mac comes first: Phases 1 to 4 build a high-quality editor and engine on macOS, and iPad and iPhone follow in Phase 5, once the main features are complete. The engine stays platform-neutral throughout, so the port is a new shell rather than a rewrite. Where each Lightroom feature stands, done, in progress, planned or left out, is in [Redlamp and Lightroom compared](docs/lightroom-comparison.md), also at [redlamp.app/compare](https://redlamp.app/compare); the [Lightroom feature inventory](docs/lightroom-feature-inventory.md) is the detailed reference.
+<a id="roadmap"></a>
 
-Each item names the [tracker](docs/research/research-tracker.md) rows behind it in a comment, and `scripts/roadmap-sync.py` keeps the boxes in step with them.
+## 路线图
 
-### Phase 0: Foundations *(largely done)*
-- [x] mise and Tuist workspace, module graph with enforced boundaries, and an engine purity gate
-- [x] LibRaw vendored as a pinned, static XCFramework (macOS, iOS, and Simulator; arm64 only)
-- [x] Engine API contract, headless CLI, and a unit and engine smoke-test suite
-- [x] Lightroom feature inventory
-- [x] GitHub Actions CI: purity gate, SwiftFormat lint, build, and tests, with cached LibRaw and fixtures
-- [x] A benchmark harness and a recorded performance history, drawn at [redlamp.app/performance](https://redlamp.app/performance) <!-- internal -->
-- [ ] Performance lab: a CI runner on Apple Silicon with regression gates that block merges (iPhone and iPad tiers come with Phase 5) <!-- internal; tracker: ARC-06 -->
-- [x] An end-to-end regression suite that works the app through every feature by its keys, menus, clicks and drags, checks for crashes, hangs and slowdowns, and gates every release <!-- internal; tracker: ARC-07, ARC-08 -->
-- [x] Golden-image color regression tests (ΔE2000) for camera files, and a golden render for every bundled recipe version
-- [ ] Written clean-room policy and a license-audit gate in CI <!-- internal -->
+Mac 优先：阶段 1–4 在 macOS 构建编辑器与引擎，核心功能完成后在阶段 5 扩展到 iPad / iPhone。引擎始终平台无关，移植只需新界面。各 Lightroom 功能的已完成、进行中、计划或不纳入状态见[功能对比](docs/lightroom-comparison.md)，也可在 [redlamp.app/compare](https://redlamp.app/compare) 查看；[Lightroom 功能清单](docs/lightroom-feature-inventory.md)提供详细参考。
 
-### Phase 1: First light *(done)*
-- [x] RAW pipeline core, fused develop kernel, cached pyramid, and latest-wins rendering
-- [x] Develop workspace on macOS, Basic panel, histogram, before/after, sidecars, undo, and export
-- [x] Layer and mask engine, with linear and radial gradient masks, local adjustments, and the Masking panel
-- [x] Sandboxed XPC decode helper
-- [x] Render scheduler with priority lanes, tile cancellation, and thermal awareness
-- [x] Coordinated sidecar I/O for iCloud Drive
+每项通过注释关联[追踪表](docs/research/research-tracker.md)，`scripts/roadmap-sync.py` 据此同步英文路线图的勾选状态。以下勾选保留英文原文状态；部分大项虽然已有可用部分，仍因未全部完成而保持未勾选。
 
-### Phase 2: Develop parity *(in progress)*
-- [x] Texture, Clarity and Dehaze, globally and inside masks, and Moiré and Defringe inside masks <!-- tracker: MSK-03, TON-27 -->
-- [x] Copy Settings with Lightroom's checklist, Sync and Auto Sync across a filmstrip selection <!-- tracker: EDT-08, EDT-17, EDT-18, EDT-19, EDT-20 -->
-- [x] Detail panel: noise reduction scaled to each photo's measured noise, and noise-aware sharpening, with Lightroom's controls <!-- tracker: DN-02, SHP-01 -->
-- [x] Menon Bayer demosaic with a dual pass for flat noisy areas, hot-pixel repair and highlight reconstruction that keeps a clipped sky's colour <!-- tracker: CAM-05, CAM-06, CAM-08, CAM-31 -->
-- [x] **Recipes:** one format for presets, profiles and LUTs, Base Look tables, camera recipe cards, `.cube`, `.3dl` and HaldCLUT import (with LUTs for S-Log3, LogC3, V-Log and Apple Log footage), 39 bundled recipes, and the Recipe Lab <!-- tracker: EDT-07, TON-11, TON-28 -->
-- [x] Before/After layouts, themes and a Settings window
-- [x] **Export dialog:** JPEG, HEIC, AVIF, PNG and TIFF, a file size limit, 8, 10 or 16 bits, sRGB or Display P3, resizing, metadata, presets and Export with Previous, developed at full resolution and downscaled last <!-- tracker: EDT-15, EDT-13 -->
-- [x] **Command palette** (⌘K): every action, Develop slider and picker from the keyboard, and a slider bar that adjusts by key <!-- tracker: UX-07 -->
-- [x] **Folders,** as in Lightroom Classic: remembered folders as a tree with counts, and a filmstrip that follows the disk and stays fast with any number of photos <!-- tracker: UX-08 -->
-- [x] Versions of a photo, as Lightroom's virtual copies, kept in its one sidecar <!-- tracker: EDT-09 -->
-- [x] Edge-aware Highlights and Shadows, and edge-refined Dehaze <!-- tracker: TON-05, TON-27 -->
-- [x] Red, green and blue curves in the Tone Curve, as Lightroom's point curve has <!-- tracker: TON-40 -->
-- [x] **Film effects for recipes:** halation (the red glow around bright lights), bloom and diffusion, film grain that varies with density and scales with output size, and light leaks, dust and scratches, and frames, with Mood recipes built on them <!-- tracker: TON-17, TON-18, TON-19, TON-25 -->
-- [x] **Film simulations:** 36 looks from 30 stocks, built physically from the manufacturers' datasheets, including pushed, overexposed, bleach-bypass and cross-processed variants, with a Film Looks window and each film's icon in the Base Looks panel <!-- tracker: TON-26 -->
-- [x] DNG camera profiles: dual-illuminant colour, the embedded HueSatMap, and the profile's own look offered as a Base Look <!-- tracker: CAM-04 -->
-- [ ] Your own Adobe camera profiles in the Base Look menu: each camera's Adobe Standard and Camera Matching profiles, and Adobe Color and Adobe's other looks with their Amount, where Lightroom Classic or Camera Raw installs them or from files you choose, used on your Mac only; where a profile isn't on the Mac, Redlamp's look of the same name stands in <!-- tracker: TON-51, TON-52 -->
-- [x] Calibration panel: Shadows Tint and the red, green and blue primaries' Hue and Saturation, and the Process version, which moves an edit to a newer rendering only when you ask
-- [x] Remove Chromatic Aberration, from the lens profile or measured from the photo's own edges, and Lightroom's Defringe (Purple and Green Amount and Hue) <!-- tracker: LNS-09 -->
-- [x] Lens corrections the raw file carries (DNG opcodes, Sony's and Fujifilm's), and manual Distortion and Vignetting, in the same geometry map
-- [x] Adobe LCP lens profiles you put in Redlamp's Lens Profiles folder, named in the Lens Corrections panel <!-- tracker: LNS-04, LNS-11 -->
-- [x] Lens profiles as Lightroom uses them: those Lightroom Classic and Camera Raw install, read where they are, profiles made on another body whose sensor covers the photo's, and Lightroom's Setup, Make, Model and Profile menus to choose one by hand <!-- tracker: LNS-14, LNS-15, LNS-16 -->
-- [x] **Crop and straighten** (aspect presets and lock, composition overlays, Angle and the Straighten tool, Constrain to Image), rotate and flip, and the manual Transform sliders, all one geometry map that masks follow <!-- tracker: LNS-06 -->
-- [x] Crop: custom aspect ratios kept in the Aspect menu, a button that swaps portrait and landscape, and turning the photo by dragging outside the crop <!-- tracker: LNS-12, LNS-13 -->
-- [x] Upright: Auto, Level, Vertical and Full from the photo's own straight edges, found by Redlamp's line detector, and Guided from drawn guides. A correction is applied only when the edges agree on it, so a landscape or a still life is levelled at most, and Auto leaves strong perspective partly in place <!-- tracker: LNS-07 -->
-- [x] Brush, color range, and luminance range masks, and Vision AI masks (subject, sky, background, people) <!-- tracker: MSK-05, MSK-08, MSK-16 -->
-- [x] Lightroom XMP preset import, setting by setting, with a report of what came across
-- [ ] **Best-in-class classical noise reduction** on raw data, profiled per camera and ISO, with the mosaic cleaned before demosaicing and deep shadows kept true <!-- tracker: DN-01, DN-05, DN-10, DN-12, DN-13 -->
-- [x] Better X-Trans demosaicing (Markesteijn) <!-- tracker: CAM-07 -->
-- [x] **Camera bench:** test your own camera's raws against the camera's own JPEG on your Mac, and send only the measurements, which build the evidence on the cameras page <!-- tracker: CAM-14, CAM-15, CAM-16, CAM-17 -->
-- [x] Nikon's High Efficiency NEFs and newer bodies such as the Sony A7 V, through Redlamp's own fork of LibRaw <!-- tracker: CAM-12, CAM-13, CAM-30 -->
-- [ ] ICC input profiles <!-- tracker: TON-10 -->
-- [x] **Point Color**, globally and inside masks, with Capture One's uniformity for evening out skin tones <!-- tracker: TON-29 -->
-- [ ] Lens corrections from the lensfun database (waits on counsel) <!-- tracker: LNS-03 -->
-- [ ] Slider-feel calibration against Lightroom: response curves fitted against Lightroom's renders <!-- tracker: EDT-11 -->
-- [ ] Photos library integration and a Photos editing extension <!-- tracker: EXT-04 -->
-- [x] Tools that behave like Lightroom's: zoom and pan in every tool, and every brush sized from the keyboard and pointer with its size shown as it changes <!-- tracker: UX-15 -->
-- [x] The filmstrip hidden automatically or kept up, from its pin or a setting, with the photo fitted above it <!-- tracker: UX-19, UX-43 -->
-- [x] The filmstrip: a scroll bar, thumbnails you can resize, Home and End for the first and last photo, and its line of text made optional <!-- tracker: UX-42 -->
-- [x] Looks in one place: each film stock listed once, with its film's icon, and a short Base Look menu <!-- tracker: UX-45 -->
-- [x] A Base Looks panel before Recipes: every look, film stock and LUT in one searchable panel, Recipes as presets, and your own recipes and imported looks shown in Finder or moved to the Trash, with built-in folders hidden <!-- tracker: UX-54, UX-55 -->
-- [x] The pixel under the pointer under the histogram: its RGB percentages or L\*a\*b\* values <!-- tracker: UX-32 -->
-- [ ] The camera's settings, such as the lens, exposure and ISO, listed in Develop's right panel and the Library's Photo panel <!-- tracker: UX-58 -->
-- [x] Panel on/off switches, as Lightroom's, and a value on every control that has one, to type (with arithmetic) or scrub <!-- tracker: UX-30, UX-01, UX-28, UX-29 -->
-- [x] Sensor clipping, which marks the photosites the camera clipped, and a colour-assessment view <!-- tracker: UX-05 -->
-- [x] A welcome at first launch, What's New after each update, and Report a Bug or Send Feedback from the app with no GitHub account needed, with crash and hang reports offered on the next launch <!-- tracker: UX-09, UX-10, UX-11, UX-14 -->
-- [x] Masks: reorder masks and components, every overlay mode and its opacity <!-- tracker: MSK-21 -->
-- [x] Masks: a Color swatch <!-- tracker: MSK-23 -->
-- [x] Masks: local Whites and Blacks as true end points <!-- tracker: MSK-24 -->
-- [x] Masks: Detail, which keeps only a mask's textured or flat areas, and any mask reused inside another <!-- tracker: MSK-04, MSK-06 -->
-- [ ] **Mask edges that hold up:** a mask's edit applied to the sky's or the subject's own colour along its edge, so darkening a sky leaves no light rim along twigs and hair, and sky, subject and people edges refined per pixel, with the stray strands ViTMatte finds, that hold up in haze, backlight and flyaway hair <!-- tracker: MSK-27, MSK-28, MSK-29, MSK-31, MSK-32 -->
+### 阶段 0：基础设施（大部分完成）
+- [x] mise / Tuist 工作区、强制模块边界与引擎纯净性检查
+- [x] 固定版本、静态 XCFramework 形式的 LibRaw（macOS、iOS、模拟器，仅 arm64）
+- [x] 引擎 API 契约、无界面 CLI、单元与引擎冒烟测试
+- [x] Lightroom 功能清单
+- [x] GitHub Actions CI：纯净性、SwiftFormat、构建、测试，缓存 LibRaw 与样本
+- [x] 基准测试工具与[性能历史](https://redlamp.app/performance) <!-- internal -->
+- [ ] 性能实验室：Apple Silicon CI 运行器及阻止合并的回归门禁，iPhone / iPad 档位随阶段 5 <!-- internal; tracker: ARC-06 -->
+- [x] 通过按键、菜单、点击、拖动覆盖所有功能的端到端回归，检测崩溃、挂起、变慢并约束发布 <!-- internal; tracker: ARC-07, ARC-08 -->
+- [x] 相机文件的 ΔE2000 黄金图像色彩回归，以及每个内置配方版本的参考渲染
+- [ ] 书面独立实现政策与 CI 许可证审计门禁 <!-- internal -->
 
-### Phase 3: Pro masking, healing, AI denoise, focus stacking, and looks *(in progress)*
-- [x] SAM-class object and face-part masks, depth range, mask refinement, mask presets, and recomputing AI masks for pasted settings <!-- tracker: MSK-10, MSK-14, MSK-17 -->
-- [x] Updating AI masks across a selection of photos <!-- tracker: EDT-17 -->
-- [x] Heal and Clone, as spots and brushed strokes, each finding its own source <!-- tracker: RM-01 -->
-- [x] Content-aware Remove, and removing people, objects and things named in words with a click, taking their cast shadows and reflections with them <!-- tracker: RM-07, RM-08, RM-13 -->
-- [x] Removing an object picked by rectangle or brush, not only with a click <!-- tracker: RM-19 -->
-- [x] Remove Dust and Visualize Spots, for one photo or across a shoot <!-- tracker: RM-02 -->
-- [x] **Focus stacking:** stacks found in the filmstrip, alignment through focus breathing, depth-map fusion (Auto, Smooth and Detail), a retouch brush, and results that develop like a raw
-- [x] `redlamp-profiler`: look matching by black-box measurement against cameras' own JPEGs; four measured film looks ship
-- [x] Generative fill on the device, for areas too large for content-aware Remove <!-- tracker: RM-10 -->
-- [ ] **Generative Remove that holds up:** fills as sharp as the photo on large areas, clean on water and buildings, and Remove Reflections for photos taken through glass <!-- tracker: RM-20, RM-21, RM-22 -->
-- [ ] Landscape and body-part masks on a model trained on data we have rights to <!-- tracker: MSK-13 -->
-- [x] AI mask edges solved per pixel, coarse masks refined at full resolution, with Feather and Edge sliders <!-- tracker: MSK-07, MSK-18, MSK-26 -->
-- [x] Objects selected by rectangle or brush <!-- tracker: MSK-19 -->
-- [x] Curves inside masks <!-- tracker: MSK-20 -->
-- [x] Snow and adaptive Landscape presets <!-- tracker: MSK-22 -->
-- [x] The Masks panel redesigned: one picker for every mask, its actions on screen, masks that preview themselves, Invert for a whole mask, one mask shown alone, People and Landscape pickers, and presets on every selected photo <!-- tracker: UX-20, UX-21, UX-22, UX-23, UX-24, UX-25, UX-26 -->
-- [x] Effects for a mask's adjustments, as Lightroom's Effect menu has: Dodge, Burn, Smooth Skin, Whiten Teeth and others, and your own saved from a mask <!-- tracker: UX-27 -->
-- [ ] **AI Denoise:** an on-device model working on raw data, matching or beating the best commercial denoisers, with a fast 1:1 preview and non-destructive results <!-- tracker: DN-06, DN-07, DN-08, DN-17 -->
-- [ ] Focus stacking: lens corrections before alignment, halo handling, vendors' focus-bracketing tags, and baking a stack to DNG <!-- tracker: FS-01, FS-02, FS-03 -->
-- [x] Manufacturer lens corrections embedded in Panasonic and OM System raw files: their distortion, from process 16 <!-- tracker: LNS-02 -->
-- [ ] Chromatic aberration and vignetting from the corrections Panasonic and OM System raw files carry, and Fujifilm's 1.25× crop modes <!-- tracker: LNS-18 -->
-- [ ] The remaining film simulations (Eterna, Classic Negative, Nostalgic Negative, Pro Neg, Acros, Reala Ace), which need more photos with the camera's JPEG beside the raw; until then, Fujifilm's own published LUTs for ten simulations, which you download from Fujifilm, import in one step and fill the film slots that recipe cards use; and, as an experiment you turn on in Settings, a model of the camera's own processing for twenty simulations, with their Highlight and Shadow Tone, Color and D-Range settings <!-- tracker: TON-14, TON-20, TON-35, TON-43, TON-44, TON-45, TON-49, TON-50 -->
-- [x] **Borders around the photo:** plain borders and gallery mats shaped for Instagram, Stories and paper, film and instant frames, a Borders folder in Recipes apart from the moods, and borders left out or added at export <!-- tracker: TON-53, TON-54, EDT-35 -->
-- [ ] **Analogue film stocks:** film and digital shot side by side with charts, scanned and fitted by the profiler, with halation, bloom and grain per stock <!-- tracker: TON-21 -->
-- [ ] **The agent recipe studio at scale:** many more recipes developed from briefs, once the critics agree with human picks (about 200 pairwise verdicts) <!-- internal -->
-- [x] Each raw opens about as bright as its camera's own JPEG, from a table of 576 cameras Redlamp measures, never from Adobe's data <!-- tracker: CAM-29 -->
-- [ ] **Reproduction work:** a scene-referred rendering with no tone curve or look, exposure tied to each camera's metering with readouts in stops, readout points pinned on the photo, and Adobe RGB, ProPhoto and eciRGB v2 export <!-- tracker: TON-39, CAM-28, UX-40, EDT-26 -->
-- [ ] **Looks measured from other apps' filters at scale:** look references made on the iPhone with Redlamp Bench, fitted into ranked candidate looks in the Recipe Lab <!-- internal; tracker: TON-36, TON-37, TON-38 -->
+### 阶段 1：初始可用（已完成）
+- [x] RAW 核心管线、融合显影内核、缓存金字塔、最新请求优先渲染
+- [x] macOS 显影工作区、Basic、直方图、前后对比、sidecar、撤销、导出
+- [x] 图层与蒙版引擎、线性/径向渐变、局部调整、蒙版面板
+- [x] 沙盒 XPC 解码服务
+- [x] 优先队列、分块取消与温度感知的渲染调度
+- [x] 支持 iCloud Drive 的协调 sidecar 读写
 
-### Phase 4: 1.0 *(in progress)*
-- [ ] **Edits made in Lightroom:** each photo's develop settings, from its XMP sidecar or a Lightroom Classic catalog, converted once with a report of what came across, photos edited in Lightroom's first versions included, and a catalog's virtual copies as versions <!-- tracker: EDT-12, EDT-23, EDT-31 -->
-- [ ] HDR and EDR editing and export <!-- tracker: TON-42 -->
-- [x] Batch export <!-- tracker: EDT-16 -->
-- [x] JPEG XL export, lossy or lossless <!-- tracker: EDT-30 -->
-- [x] The edit embedded in exported files <!-- tracker: EDT-14 -->
-- [ ] Watermarks at export: your logo or text, such as each photo's capture date, placed, sized and faded, horizontal or vertical <!-- tracker: EDT-25 -->
-- [ ] Share…: the photos you select, exported with a preset and handed to the apps macOS's Share menu offers, such as Mail, Messages and AirDrop <!-- tracker: EDT-36 -->
-- [ ] **AI-assisted focus stacking:** learned fusion and halo suppression, occlusion and motion handling, and good stacks from fewer or handheld frames <!-- tracker: FS-14 -->
-- [ ] **AI Super Resolution** (2x and 4x) that stays faithful and doesn't invent detail <!-- tracker: SR-01, SR-02 -->
-- [ ] **A library for a million photos:** an index on your Mac of every photo under your folders, kept current as the disks change, with thumbnails and previews that let you browse slow, network and disconnected drives; edits and metadata stay beside each photo, or in Redlamp on this Mac for folders it can't write to, moved between the two from a folder's menu, and several Macs can share the same folders <!-- tracker: LIB-05, LIB-07, LIB-08, LIB-09, LIB-10, LIB-11, LIB-37 -->
-- [ ] Working on your photos away from home over your own private network, such as Tailscale, with the photos left on a drive at home: a study first <!-- tracker: LIB-47 -->
-- [ ] **Library and Develop in one window:** switch with a key or a click, with your selection, source and filmstrip carried across, and a second window for another screen <!-- tracker: LIB-13, LIB-20 -->
-- [ ] **Search and filters:** results as you type, one query language for the filter bar, the command palette, smart collections and `redlamp library`, counts for every filter, traits such as long exposures, panoramas, and wide-open, telephoto and ultra-wide shots, and an empty search that names the filter in its way or a name a typo away <!-- tracker: LIB-06, LIB-12, LIB-18, LIB-19 -->
-- [ ] **Grid and culling:** a grid and loupe that held arrow keys fly through, photos grouped into moments, days, cameras or lenses, Compare and Survey, sensor clipping, a raw histogram and focus peaking while culling, thumbnails that show your edits, and ratings, flags, colour labels and marks on whole selections, with Undo, by key, by mouse or from the command palette <!-- tracker: LIB-14, LIB-15, LIB-16, LIB-17, LIB-38, LIB-41 -->
-- [ ] **Soft frames in bursts:** the sharpest frame of each burst at the camera's focus point, proposed for you to accept <!-- tracker: LIB-42 -->
-- [x] **Your own keyboard shortcuts:** any action on the key you choose, with keymaps for people coming from Lightroom Classic, Photo Mechanic and Bridge <!-- tracker: LIB-36 -->
-- [ ] **Keywords, metadata and collections:** a keyword list with sets and a painter, IPTC fields, metadata presets and corrected capture times, and collections and smart collections, with a target collection and a rule editor, in the left panel beside All Photographs, Previous Import, Marked and Rejected, saved with each photo and carried into exports; other apps' XMP read, and written when you turn it on in Settings › Library, as Lightroom's Automatically write changes into XMP does <!-- tracker: LIB-21, LIB-22, LIB-23, LIB-24 -->
-- [x] **Versions in the library:** each version of a photo shown, rated, labelled and collected as a photo of its own, on the same file, as Lightroom Classic's virtual copies are <!-- tracker: LIB-48 -->
-- [ ] **Files on disk:** naming templates, batch rename, moving and copying files and new folders with Undo and Stop partway, removing photos to the Trash from their menu or the Delete key, importing from cards with a backup copy, stacks, and Library Health: exact duplicates, damaged and misnamed files, and a rule for raw and JPEG pairs, moved to the Trash only from a list you confirm, and photos whose files went missing, found again or removed <!-- tracker: LIB-25, LIB-26, LIB-27, LIB-28, LIB-39, LIB-40, LIB-46 -->
-- [ ] **Coming from Lightroom:** a Lightroom Classic catalog's ratings, keywords and collections, in a window that shows its progress, and other apps' libraries <!-- tracker: LIB-29, LIB-30, LIB-52, LIB-53 -->
-- [ ] **Coming from Apple Photos:** the albums you choose copied into your folders with their favourites, dates and original names, and their ratings, captions and keywords on macOS 27, each album a collection and a photo edited in Photos stacked with its edited version; new photos in those albums offered as they arrive, or imported on their own <!-- tracker: LIB-54, LIB-55 -->
-- [ ] **Apple Photos without copying:** your albums in the library beside your folders, left in Photos, with originals stored in iCloud downloaded when you view, edit or export them <!-- tracker: LIB-57, LIB-58, LIB-59, LIB-60, LIB-61, LIB-62, LIB-63, LIB-64, LIB-65 -->
-- [ ] Library research, and a design measured against a stress harness of up to two million photos on simulated spinning and network disks, with budgets that fail on regressions <!-- internal; tracker: LIB-01, LIB-02, LIB-03, LIB-04 -->
-- [ ] The app in the App Sandbox, which the Mac App Store requires, so that it reaches only the files you give it <!-- internal; tracker: ARC-17 -->
-- [ ] Accessibility, usability testing, and the Mac App Store release <!-- internal; tracker: ARC-22, ARC-23, ARC-24, ARC-25, ARC-26, ARC-27, UX-50, UX-51, UX-52 -->
+### 阶段 2：显影功能对齐（进行中）
+- [x] 全局与蒙版纹理、清晰度、去朦胧，以及蒙版内摩尔纹和去边 <!-- tracker: MSK-03, TON-27 -->
+- [x] Lightroom 式设置清单、对胶片条选择同步及自动同步 <!-- tracker: EDT-08, EDT-17, EDT-18, EDT-19, EDT-20 -->
+- [x] 细节面板：按照片噪声缩放的降噪、噪声感知锐化和 Lightroom 式控制 <!-- tracker: DN-02, SHP-01 -->
+- [x] Menon Bayer 去马赛克、平坦噪声区域双遍处理、热像素修复、保留过曝天空颜色的高光重建 <!-- tracker: CAM-05, CAM-06, CAM-08, CAM-31 -->
+- [x] **配方：**统一预设/配置文件/LUT 格式、基础外观表、相机配方卡、`.cube` / `.3dl` / HaldCLUT 导入（含 S-Log3、LogC3、V-Log、Apple Log），39 个内置配方及 Recipe Lab <!-- tracker: EDT-07, TON-11, TON-28 -->
+- [x] 前后对比布局、主题与设置窗口
+- [x] **导出对话框：**JPEG、HEIC、AVIF、PNG、TIFF，大小限制、8/10/16 位、sRGB / Display P3、缩放、元数据、预设、重复上次导出，先全尺寸显影后缩小 <!-- tracker: EDT-15, EDT-13 -->
+- [x] **命令面板（⌘K）：**键盘访问全部动作、显影滑块和选择器，键盘滑块条 <!-- tracker: UX-07 -->
+- [x] **文件夹：**记住树状目录与计数，胶片条随磁盘变化并适配大量照片 <!-- tracker: UX-08 -->
+- [x] 类似 Lightroom 虚拟副本的照片版本，保存在同一个 sidecar <!-- tracker: EDT-09 -->
+- [x] 识别边缘的高光/阴影和边缘细化的去朦胧 <!-- tracker: TON-05, TON-27 -->
+- [x] 色调曲线的红、绿、蓝独立通道曲线 <!-- tracker: TON-40 -->
+- [x] **配方胶片效果：**红色光晕、柔光/漫射、随密度与输出尺寸变化的颗粒，以及漏光、灰尘、划痕、旧式边框和相应 Mood 配方 <!-- tracker: TON-17, TON-18, TON-19, TON-25 -->
+- [x] **胶片模拟：**厂商数据表物理建模的 30 种胶片、36 种外观，含增感、过曝、跳漂、交叉冲洗，Film Looks 窗口及面板胶片图标 <!-- tracker: TON-26 -->
+- [x] DNG 双光源颜色、内嵌 HueSatMap，以及作为基础外观的配置文件外观 <!-- tracker: CAM-04 -->
+- [ ] 读取已安装或自行选择的 Adobe Standard、Camera Matching、Adobe Color 等配置文件及其 Amount，仅在本机使用；缺少时用 Redlamp 同名外观替代 <!-- tracker: TON-51, TON-52 -->
+- [x] 校准面板：阴影色调、RGB 原色色相/饱和度、处理版本；仅在主动选择时升级渲染
+- [x] 从镜头配置或照片边缘消除色差，以及 Lightroom 式紫/绿去边数量与色相 <!-- tracker: LNS-09 -->
+- [x] DNG、Sony、Fujifilm RAW 内嵌镜头校正及手动畸变/暗角，共用几何映射
+- [x] 读取 Redlamp Lens Profiles 文件夹中的 Adobe LCP，并在面板显示名称 <!-- tracker: LNS-04, LNS-11 -->
+- [x] 原位读取 Lightroom / Camera Raw 的镜头配置，适配覆盖传感器范围的其他机身配置，提供 Setup / Make / Model / Profile 手选菜单 <!-- tracker: LNS-14, LNS-15, LNS-16 -->
+- [x] **裁剪与拉直：**比例预设/锁定、构图叠加、角度与拉直、限制到图像、旋转翻转、手动变换，共用蒙版跟随的几何映射 <!-- tracker: LNS-06 -->
+- [x] 裁剪自定义比例、横竖切换按钮，以及在裁剪框外拖动旋转 <!-- tracker: LNS-12, LNS-13 -->
+- [x] Upright 自动、水平、垂直、完整、引导校正；根据线段检测，仅在边缘一致时应用，风景/静物最多调平，Auto 部分保留强透视 <!-- tracker: LNS-07 -->
+- [x] 画笔、颜色范围、明亮度范围与 Vision AI 主体/天空/背景/人物蒙版 <!-- tracker: MSK-05, MSK-08, MSK-16 -->
+- [x] 逐设置导入 Lightroom XMP 预设并提供报告
+- [ ] **RAW 传统降噪：**按机型/ISO 建模，在去马赛克前清理马赛克数据并保持深阴影真实 <!-- tracker: DN-01, DN-05, DN-10, DN-12, DN-13 -->
+- [x] 改进 X-Trans 去马赛克（Markesteijn） <!-- tracker: CAM-07 -->
+- [x] **相机测试平台：**本机比较 RAW 与机内 JPEG，只上传测量，为相机页面积累证据 <!-- tracker: CAM-14, CAM-15, CAM-16, CAM-17 -->
+- [x] 通过 Redlamp 的 LibRaw 分支支持 Nikon HE NEF、Sony A7 V 等新机型 <!-- tracker: CAM-12, CAM-13, CAM-30 -->
+- [ ] ICC 输入配置文件 <!-- tracker: TON-10 -->
+- [x] **Point Color：**全局与局部点颜色，以及 Capture One 式均匀化肤色 <!-- tracker: TON-29 -->
+- [ ] lensfun 数据库镜头校正（等待法律意见） <!-- tracker: LNS-03 -->
+- [ ] 对照 Lightroom 渲染拟合滑块响应曲线 <!-- tracker: EDT-11 -->
+- [ ] 照片图库集成与照片编辑扩展 <!-- tracker: EXT-04 -->
+- [x] 各工具统一缩放/平移，画笔可通过键盘和指针调尺寸并显示变化 <!-- tracker: UX-15 -->
+- [x] 胶片条自动隐藏或通过图钉/设置常驻，照片适应上方空间 <!-- tracker: UX-19, UX-43 -->
+- [x] 胶片条滚动条、可调缩略图、Home / End 首尾跳转、可选信息行 <!-- tracker: UX-42 -->
+- [x] 统一外观位置：每种胶片仅列一次并附图标，保持 Base Look 菜单简短 <!-- tracker: UX-45 -->
+- [x] Recipes 之前的 Base Looks 可统一搜索外观/胶片/LUT；配方作为预设，自有配方和导入外观可在 Finder 显示或移至废纸篓，支持隐藏内置分组 <!-- tracker: UX-54, UX-55 -->
+- [x] 直方图下方显示指针位置的 RGB 百分比或 L\*a\*b\* <!-- tracker: UX-32 -->
+- [ ] 在显影右栏和图库 Photo 面板显示镜头、曝光、ISO 等相机设置 <!-- tracker: UX-58 -->
+- [x] 面板开关，所有可量化控件均有可输入（支持算式）或拖动的数值 <!-- tracker: UX-30, UX-01, UX-28, UX-29 -->
+- [x] 传感器剪切标记与色彩评估视图 <!-- tracker: UX-05 -->
+- [x] 首次欢迎、更新要点、无需 GitHub 账户的应用内反馈，以及下次启动时提供崩溃/挂起报告 <!-- tracker: UX-09, UX-10, UX-11, UX-14 -->
+- [x] 蒙版/组件排序、全部叠加模式与不透明度 <!-- tracker: MSK-21 -->
+- [x] 蒙版染色色块 <!-- tracker: MSK-23 -->
+- [x] 局部白色/黑色色阶作为真实端点 <!-- tracker: MSK-24 -->
+- [x] 蒙版 Detail 保留纹理/平坦区域，支持在其他蒙版内重用 <!-- tracker: MSK-04, MSK-06 -->
+- [ ] **可靠蒙版边缘：**只调整边缘像素中天空/主体自身颜色，避免细枝与头发亮边；逐像素细化天空、主体、人物，并结合 ViTMatte 发丝，适应雾、逆光和散发 <!-- tracker: MSK-27, MSK-28, MSK-29, MSK-31, MSK-32 -->
 
-### Phase 5: iPad and iPhone
-- [ ] The iPhone design, decided before it's built: a study of how photographers edit on a phone, and concepts tried in the harness on the Mac and on the iPhone <!-- internal; tracker: MOB-01, MOB-02, MOB-03, MOB-04 -->
-- [ ] iPad and iPhone shells on the same engine (compact layout, touch, Apple Pencil), with in-process decoding <!-- tracker: MOB-05, MOB-07, MOB-08, MOB-09, MOB-10 -->
-- [ ] Coordinated sidecar I/O through Files, and edits moving between devices <!-- tracker: MOB-06 -->
-- [ ] Tiled rendering for large exports within iPhone and iPad memory <!-- internal; tracker: ARC-05 -->
-- [ ] On-device timing of the AI models on iPhone and iPad, and performance-lab tiers for both <!-- internal; tracker: DN-04 -->
-- [ ] App Store releases for iPad and iPhone <!-- tracker: MOB-11 -->
+### 阶段 3：专业蒙版、修复、AI 降噪、焦点堆栈与外观（进行中）
+- [x] SAM 类物体/面部蒙版、深度范围、边缘细化、蒙版预设、粘贴时重算 AI 蒙版 <!-- tracker: MSK-10, MSK-14, MSK-17 -->
+- [x] 批量更新 AI 蒙版 <!-- tracker: EDT-17 -->
+- [x] 自动寻找来源的修复/仿制点及画笔笔画 <!-- tracker: RM-01 -->
+- [x] 内容识别移除，点击去除人物/物体/按名称找到的对象及其投影和反射 <!-- tracker: RM-07, RM-08, RM-13 -->
+- [x] 框选或涂画移除物体 <!-- tracker: RM-19 -->
+- [x] 单张与整组拍摄除尘及污点可视化 <!-- tracker: RM-02 -->
+- [x] **焦点堆栈：**胶片条检测、呼吸效应对齐、Auto/Smooth/Detail 深度融合、修饰画笔、RAW 式显影结果
+- [x] `redlamp-profiler` 以相机 JPEG 黑盒测量拟合外观，已提供四种实测外观
+- [x] 设备端生成式填充，用于内容识别不适合的大区域 <!-- tracker: RM-10 -->
+- [ ] **可靠生成式移除：**大面积填充与原图同样清晰，水面/建筑干净，以及玻璃后拍摄照片的 Remove Reflections <!-- tracker: RM-20, RM-21, RM-22 -->
+- [ ] 以有权使用的数据训练风景和身体部位蒙版模型 <!-- tracker: MSK-13 -->
+- [x] AI 蒙版逐像素边缘求解、低分辨率蒙版全尺寸细化、Feather / Edge <!-- tracker: MSK-07, MSK-18, MSK-26 -->
+- [x] 框选或涂画物体 <!-- tracker: MSK-19 -->
+- [x] 蒙版内曲线 <!-- tracker: MSK-20 -->
+- [x] 雪地及自适应风景预设 <!-- tracker: MSK-22 -->
+- [x] 重设计蒙版面板：统一选择器、可见操作、悬停预览、整体反转、单独显示、人物/风景选择器、批量预设 <!-- tracker: UX-20, UX-21, UX-22, UX-23, UX-24, UX-25, UX-26 -->
+- [x] 局部效果菜单：Dodge、Burn、Smooth Skin、Whiten Teeth 等，支持从蒙版自存 <!-- tracker: UX-27 -->
+- [ ] **AI 降噪：**直接处理 RAW 的设备端模型、快速 1:1 预览、非破坏结果，目标达到或超过商用降噪器 <!-- tracker: DN-06, DN-07, DN-08, DN-17 -->
+- [ ] 堆栈对齐前镜头校正、光晕、厂商包围对焦标签、输出 DNG <!-- tracker: FS-01, FS-02, FS-03 -->
+- [x] 处理版本 16 起应用 Panasonic / OM System RAW 内嵌畸变校正 <!-- tracker: LNS-02 -->
+- [ ] Panasonic / OM System RAW 内嵌色差和暗角，以及富士 1.25× 裁剪模式 <!-- tracker: LNS-18 -->
+- [ ] 其余相机胶片模拟（Eterna、Classic Negative、Nostalgic Negative、Pro Neg、Acros、Reala Ace）需更多 RAW/JPEG 对；目前可从富士下载十种官方 LUT 一步导入用于配方卡，并在 Settings 主动启用实验性相机处理模型，覆盖二十种模拟及高光/阴影、Color、D-Range <!-- tracker: TON-14, TON-20, TON-35, TON-43, TON-44, TON-45, TON-49, TON-50 -->
+- [x] **照片外围边框：**Instagram / Stories / 纸张画布、卡纸、胶片/拍立得框、独立 Borders 配方及导出时添加/移除 <!-- tracker: TON-53, TON-54, EDT-35 -->
+- [ ] **实物胶片：**胶片与数码并拍色卡、扫描后用拟合器校准，逐种匹配光晕/柔光/颗粒 <!-- tracker: TON-21 -->
+- [ ] **扩大 Agent 配方工作室：**评论 agent 与约 200 组人类配对判断一致后，大规模按简报开发配方 <!-- internal -->
+- [x] 以自行测量的 576 机型表匹配 RAW 初始亮度与机内 JPEG，不使用 Adobe 数据 <!-- tracker: CAM-29 -->
+- [ ] **翻拍工作：**无色调曲线/外观的场景参照渲染，按机型测光校准曝光档位，在照片固定读数点，导出 Adobe RGB、ProPhoto、eciRGB v2 <!-- tracker: TON-39, CAM-28, UX-40, EDT-26 -->
+- [ ] **大规模测量其他应用滤镜：**用 iPhone Redlamp Bench 获取参考，在 Recipe Lab 拟合并排序候选 <!-- internal; tracker: TON-36, TON-37, TON-38 -->
 
-### Later
-- CloudKit sync with lightweight proxy RAW files
-- Panorama and HDR merge <!-- tracker: OTH-04 -->
-- **The library's AI and map:** AI-assisted culling, similar photos, suggested keywords and text search, natural-language search, people, a map, and sensor dust followed from shoot to shoot <!-- tracker: OTH-02, LIB-31, LIB-32, LIB-33, LIB-34, LIB-35, LIB-43 -->
-- **Tethered shooting:** capture sessions with settings for the next captures and a hot folder for any camera, then camera control and Live View for Canon, Nikon, Sony and Fujifilm, wireless, and focus brackets straight into a stack ([research](docs/research/tethering-findings.md)) <!-- tracker: TET-01, TET-02, TET-04, TET-06, TET-07, TET-08, TET-09, TET-11, TET-13, TET-14 -->
-- Importing your own `.dcp` camera profiles (deferred in October 2026)
-- More AI features, subject to the research below: lens blur, distraction removal, and personalized auto settings <!-- tracker: OTH-03, AUT-03, AUT-04 -->
-- **Cloud processing** for work too heavy for the Mac, generative fill first and then masking and denoise: through a provider you bring your own key for, a third-party provider, or a ComfyUI server ([study, paused](docs/research/notes/INF-11-README.md)) <!-- tracker: INF-11, INF-13, RM-17 -->
+### 阶段 4：1.0（进行中）
+- [ ] **迁移 Lightroom 编辑：**从 XMP 或 Classic 目录库一次转换显影设置并报告，覆盖早期处理版本，虚拟副本转为版本 <!-- tracker: EDT-12, EDT-23, EDT-31 -->
+- [ ] HDR / EDR 编辑与导出 <!-- tracker: TON-42 -->
+- [x] 批量导出 <!-- tracker: EDT-16 -->
+- [x] JPEG XL 有损/无损导出 <!-- tracker: EDT-30 -->
+- [x] 导出文件内嵌编辑 <!-- tracker: EDT-14 -->
+- [ ] 导出水印：文字或标志、拍摄日期等，可设位置、大小、不透明度、横竖排 <!-- tracker: EDT-25 -->
+- [ ] Share…：按预设导出选择，再交给 macOS 共享菜单中的邮件、信息、AirDrop 等 <!-- tracker: EDT-36 -->
+- [ ] **AI 辅助焦点堆栈：**学习式融合和光晕抑制、遮挡与运动处理、较少帧或手持合成 <!-- tracker: FS-14 -->
+- [ ] **AI 超分辨率（2× / 4×）：**忠实放大，不虚构细节 <!-- tracker: SR-01, SR-02 -->
+- [ ] **百万张图库：**本地索引跟踪磁盘，保留缩略图/预览以浏览慢速、网络、离线盘；编辑与元数据在照片旁或本机存储，可迁移，多台 Mac 可共享文件夹 <!-- tracker: LIB-05, LIB-07, LIB-08, LIB-09, LIB-10, LIB-11, LIB-37 -->
+- [ ] 通过 Tailscale 等私有网络远程编辑家中磁盘上的照片，先研究 <!-- tracker: LIB-47 -->
+- [ ] **同窗图库/显影：**按键或点击切换，保留选择、来源、胶片条，第二屏支持独立窗口 <!-- tracker: LIB-13, LIB-20 -->
+- [ ] **搜索筛选：**边输入边出结果，共用查询语言及条件计数，长曝光/全景/全开光圈/长焦/超广角等特征，无结果时提示阻碍条件或近似拼写 <!-- tracker: LIB-06, LIB-12, LIB-18, LIB-19 -->
+- [ ] **网格与选片：**方向键流畅浏览、拍摄时刻/日期/相机/镜头分组、Compare/Survey、剪切/RAW 直方图/峰值对焦、编辑缩略图、可撤销的批量评分/旗标/颜色/标记 <!-- tracker: LIB-14, LIB-15, LIB-16, LIB-17, LIB-38, LIB-41 -->
+- [ ] **连拍清晰度：**按相机焦点推荐最清晰帧，由用户接受 <!-- tracker: LIB-42 -->
+- [x] **自定义快捷键：**任意动作绑定，支持 Lightroom Classic、Photo Mechanic、Bridge 键位 <!-- tracker: LIB-36 -->
+- [ ] **关键词、元数据、收藏集：**关键词集/画笔、IPTC、预设、拍摄时间修正、目标/智能收藏集与规则编辑器，随照片保存并进入导出；读取其他应用 XMP，设置开启后写入 <!-- tracker: LIB-21, LIB-22, LIB-23, LIB-24 -->
+- [x] **图库版本：**同一文件的各版本独立显示、评分、标签和收藏，类似 Classic 虚拟副本 <!-- tracker: LIB-48 -->
+- [ ] **磁盘文件：**模板、批量重命名、可撤销/中断的移动复制与建目录、移至废纸篓、带备份的卡导入、堆叠、重复/损坏/错名/配对健康检查、缺失文件定位或移除 <!-- tracker: LIB-25, LIB-26, LIB-27, LIB-28, LIB-39, LIB-40, LIB-46 -->
+- [ ] **Lightroom 迁移：**Classic 评分、关键词、收藏集及进度窗口，其他应用图库 <!-- tracker: LIB-29, LIB-30, LIB-52, LIB-53 -->
+- [ ] **Apple 照片迁移：**复制所选相簿及个人收藏/日期/原名，macOS 27 上带评分/说明/关键词，相簿转收藏集，已编辑照片与编辑版本堆叠，提示或自动导入相簿新增照片 <!-- tracker: LIB-54, LIB-55 -->
+- [ ] **不复制的 Apple 照片：**相簿与目录并列，原片留在照片图库，查看/编辑/导出时才从 iCloud 下载 <!-- tracker: LIB-57, LIB-58, LIB-59, LIB-60, LIB-61, LIB-62, LIB-63, LIB-64, LIB-65 -->
+- [ ] 图库研究：模拟旋转/网络磁盘、最多 200 万张压力测试、性能预算回归门禁 <!-- internal; tracker: LIB-01, LIB-02, LIB-03, LIB-04 -->
+- [ ] 启用 Mac App Store 要求的 App Sandbox，仅访问用户授予的文件 <!-- internal; tracker: ARC-17 -->
+- [ ] 无障碍、可用性测试和 Mac App Store 发布 <!-- internal; tracker: ARC-22, ARC-23, ARC-24, ARC-25, ARC-26, ARC-27, UX-50, UX-51, UX-52 -->
 
-### Research
+### 阶段 5：iPad 与 iPhone
+- [ ] 先研究手机编辑习惯，在 Mac 测试应用及 iPhone 验证概念，再实现 iPhone 设计 <!-- internal; tracker: MOB-01, MOB-02, MOB-03, MOB-04 -->
+- [ ] 同一引擎的 iPad / iPhone 原生界面（紧凑布局、触控、Apple Pencil），进程内解码 <!-- tracker: MOB-05, MOB-07, MOB-08, MOB-09, MOB-10 -->
+- [ ] 通过“文件”协调 sidecar 读写及设备间传递编辑 <!-- tracker: MOB-06 -->
+- [ ] iPhone / iPad 内存预算下的大图分块导出 <!-- internal; tracker: ARC-05 -->
+- [ ] iPhone / iPad AI 模型实机测量和对应性能实验室档位 <!-- internal; tracker: DN-04 -->
+- [ ] iPad / iPhone App Store 发布 <!-- tracker: MOB-11 -->
 
-The [AI and computational photography brief](docs/research/ai-and-computational-photography-brief.md) covers denoise, AI across the product (upscaling, masks, removal, auto settings), and focus stacking. Its first round of [findings](docs/research/ai-findings.md) gives a verdict for each workstream, a license matrix for every candidate model and dataset, the engine AI architecture, measured Core ML and focus-stacking prototypes (in [`research/prototypes/`](research/prototypes/README.md)), and proposed changes to the phases above.
+### 更后续的计划
+- CloudKit 同步与轻量 RAW 代理文件
+- 全景与 HDR 合成 <!-- tracker: OTH-04 -->
+- **图库 AI 与地图：**辅助选片、相似照片、关键词建议/文本搜索、自然语言搜索、人物、地图、跨拍摄跟踪传感器灰尘 <!-- tracker: OTH-02, LIB-31, LIB-32, LIB-33, LIB-34, LIB-35, LIB-43 -->
+- **联机拍摄：**拍摄会话与后续拍摄设置、任意相机热文件夹；随后是 Canon/Nikon/Sony/Fujifilm 控制、Live View、无线，以及包围对焦直达堆栈，见[研究](docs/research/tethering-findings.md) <!-- tracker: TET-01, TET-02, TET-04, TET-06, TET-07, TET-08, TET-09, TET-11, TET-13, TET-14 -->
+- 导入自有 `.dcp` 相机配置文件（2026 年 10 月暂缓）
+- 根据研究增加镜头模糊、干扰移除、个性化自动设置 <!-- tracker: OTH-03, AUT-03, AUT-04 -->
+- **云处理：**将 Mac 难以承担的生成式填充，随后蒙版/降噪交给自带密钥的服务商、第三方或 ComfyUI，见[暂停中的研究](docs/research/notes/INF-11-README.md) <!-- tracker: INF-11, INF-13, RM-17 -->
 
-A [study of darktable](docs/research/darktable-findings.md), the most complete open-source raw developer, covers how it handles cameras, color science, modules and masks, presets and sidecars, lenses, performance and UX, and what Redlamp should adopt, do better or skip in each area. A [study of Topaz-style upscaling and sharpening](docs/research/notes/H-topaz-upscale-sharpen.md) includes a measured bake-off of open models. A [study of RapidRAW](docs/research/rapidraw-findings.md), an open-source raw editor whose AI runs built in, on a ComfyUI server the photographer runs or on a paid cloud, compares its AI with Redlamp's and leads to fills from a server on the local network, an AI-Free mode and Generative Remove on 8 GB Macs. Every recommendation from these studies is tracked, with its decision, phase and status, in the [research intake tracker](docs/research/research-tracker.md).
+### 研究
 
-## Installation
+[AI 与计算摄影研究简报](docs/research/ai-and-computational-photography-brief.md)覆盖降噪、放大、蒙版、移除、自动设置和焦点堆栈。首轮[研究结果](docs/research/ai-findings.md)给出各方向结论、候选模型/数据集许可证矩阵、引擎 AI 架构，以及 Core ML 和堆栈原型的实测（见 [`research/prototypes/`](research/prototypes/README.md)），并提出上述阶段的修改建议。
 
-Redlamp runs on Apple Silicon Macs with **macOS 26** or later. Download the [latest release](https://github.com/pdcgomes/redlamp/releases/latest), a signed and notarized `Redlamp.app`, install it with Homebrew, or build it yourself from source. Move a downloaded copy to Applications before you open it: a copy opened from Downloads or from the disk image can't update itself.
+[darktable 研究](docs/research/darktable-findings.md)覆盖相机、色彩、模块、蒙版、预设、sidecar、镜头、性能和体验，分析 Redlamp 应采用、改进或略过的方案。[Topaz 类放大与锐化研究](docs/research/notes/H-topaz-upscale-sharpen.md)包括开放模型实测对比。[RapidRAW 研究](docs/research/rapidraw-findings.md)比较内置、个人 ComfyUI 和付费云 AI，导向局域网服务填充、AI-Free 模式及 8 GB Mac 的生成式移除。各建议的决策、阶段和状态均记录于[研究追踪表](docs/research/research-tracker.md)。
 
-### Homebrew
+<a id="installation"></a>
+
+## 安装
+
+Redlamp 运行于 **macOS 26 或更新版本的 Apple Silicon Mac**。
+
+### 下载简体中文版 DMG（推荐）
+
+前往本仓库的 **[GitHub Releases](https://github.com/Moyuin-aka/redlamp-cn/releases/latest)** 下载最新的简体中文版 `.dmg` 安装包（基于 Release 构建，随上游版本持续跟进更新）：
+
+1. 打开下载的 `.dmg`，将 `Redlamp.app` 拖入「应用程序（`/Applications`）」文件夹。
+2. 由于本社区汉化构建采用本地 ad-hoc 签名（未经 Apple 公证），首次打开前请在终端执行以下命令解除 macOS 隔离属性：
+
+```bash
+xattr -cr /Applications/Redlamp.app
+```
+
+3. 启动 `Redlamp.app`。当 macOS 系统语言为简体中文时会自动显示中文界面；如需单独切换中文/英文，可在「系统设置 → 通用 → 语言与地区 → 应用程序」中为 Redlamp 指定 **简体中文** 或 **English**。
+
+> **说明：** 中文版构建默认不启用上游 Sparkle 自动更新（避免被上游英文版覆盖）；后续有新版中文构建时，在本仓库 Releases 下载新 `.dmg` 覆盖安装即可。你的照片编辑全部保存在原片旁的 `.redlamp` 附属文件中，升级或卸载不会影响原片与编辑记录。
+
+### 上游英文原版（Homebrew / 官方 Release）
+
+如需安装上游作者官方签名公证的英文版，可前往上游[最新发布版](https://github.com/pdcgomes/redlamp/releases/latest)或通过 Homebrew 安装：
 
 ```bash
 brew tap pdcgomes/redlamp https://github.com/pdcgomes/redlamp
 brew install --cask pdcgomes/redlamp/redlamp
 ```
 
-This installs the latest signed and notarized Redlamp.app in `/Applications` and puts the [`redlamp` command-line tool](#command-line-tool) on your `PATH`. The tap is this repository, so the explicit URL is needed the first time. Since Homebrew 7, casks from taps other than Homebrew's own load only once you trust them, and naming the cask in full, as above, trusts this one. If you tapped Redlamp earlier and Homebrew refuses to load it, run `brew trust --cask pdcgomes/redlamp/redlamp` once.
+安装最新上游签名公证版到 `/Applications`，并将 [`redlamp` 命令行工具](#command-line-tool)加入 `PATH`。Tap 就是上游仓库，首次需显式 URL。Homebrew 7 起，非官方 tap 的 cask 需信任后加载，使用上述完整名称即表示信任；若以前添加过而无法加载，执行一次 `brew trust --cask pdcgomes/redlamp/redlamp`。
 
 ```bash
 brew upgrade --cask redlamp          # update to the latest release
@@ -1067,46 +1112,50 @@ brew uninstall --cask redlamp        # remove the app and the CLI
 brew uninstall --zap --cask redlamp  # also remove your recipes, looks and preferences
 ```
 
-Edits live in sidecars next to your photos (see [where edits are stored](#where-edits-are-stored)), so no uninstall touches them.
+以上分别为更新、卸载应用与 CLI、以及连同个人配方/外观/偏好一起移除。照片编辑保存在原片旁的 sidecar，卸载不会触碰它们，见[编辑存储位置](#where-edits-are-stored)。
 
-### Updates
+### 更新
 
-From 0.2.0-prealpha, Redlamp keeps itself up to date with [Sparkle](https://sparkle-project.org), however you installed it. On its second launch it asks whether to check for updates automatically. **Redlamp › Check for Updates…** checks at any time, and **Settings › About** turns the automatic checks on or off. Copies of 0.1.0-prealpha and 0.1.1-prealpha can't update themselves, so download the latest release once more or run `brew upgrade --cask redlamp`. Builds from source never check for updates.
+从 0.2.0-prealpha 起，上游 Redlamp 无论通过何种方式安装，均用 [Sparkle](https://sparkle-project.org)自更新。第二次启动询问是否自动检查；**Redlamp › Check for Updates…**可手动检查，**Settings › About**可切换自动检查。0.1.0 / 0.1.1-prealpha 不支持自更新，需重新下载或运行 `brew upgrade --cask redlamp`。源码构建不检查更新。
 
-After an update, Redlamp asks redlamp.app for the release's highlights, its What's New, on the first launch of each new version and at most once a day after that. The request sends nothing about you, your Mac or your photos: the whole list comes down, and the app picks what its version has. **Settings › About** turns this off, and builds from source show What's New only from the Help menu.
+更新后，新版本第一次启动会从 redlamp.app 获取 What's New，之后最多每天一次；请求不发送用户、Mac 或照片信息，下载完整列表后在本地按版本选择。Settings › About 可关闭；源码构建只从 Help 菜单显示。
 
-### Build from source
+### 从源码构建中文版
 
-You need **Xcode 26** or later and [**mise**](https://mise.jdx.dev). Then:
+需要 **Xcode 26** 或更新版本及 [**mise**](https://mise.jdx.dev)。构建本简体中文版可克隆本仓库，若已在本仓库目录中则直接从 `mise install` 开始：
 
 ```bash
-git clone https://github.com/pdcgomes/redlamp.git && cd redlamp
+git clone https://github.com/Moyuin-aka/redlamp-cn.git && cd redlamp-cn
 mise install                                   # Tuist, SwiftFormat, SwiftLint at pinned versions
 mise run generate                              # builds vendored LibRaw, then generates Redlamp.xcworkspace
 CONFIGURATION=Release mise run build           # the app
 SCHEME=redlamp CONFIGURATION=Release mise run build   # the CLI
 ```
 
-Both land in `build/DerivedData/Build/Products/Release/`. Copy the app into `/Applications`, and link the CLI from somewhere on your `PATH`. The CLI loads the frameworks next to it, so link it rather than copying it:
+`mise install` 安装固定版本工具，`generate` 构建随仓库管理的 LibRaw 并生成工作区，后两行构建应用和 CLI。产物都在 `build/DerivedData/Build/Products/Release/`。将应用复制到 `/Applications`，将 CLI 链接到 `PATH` 中的目录；CLI 会加载旁边的框架，因此用符号链接，不直接复制可执行文件：
 
 ```bash
 ditto build/DerivedData/Build/Products/Release/Redlamp.app /Applications/Redlamp.app
 mkdir -p ~/.local/bin && ln -sf "$PWD/build/DerivedData/Build/Products/Release/redlamp" ~/.local/bin/redlamp
 ```
 
-Builds are signed with the project's development team. To sign with your own, set `redlampDevelopmentTeam` in `Tuist/ProjectDescriptionHelpers/Module.swift` to your team ID and run `mise run generate` again.
+默认使用项目开发团队签名。要用自己的团队，将 `Tuist/ProjectDescriptionHelpers/Module.swift` 中的 `redlampDevelopmentTeam` 改为自己的 Team ID，再运行 `mise run generate`。
 
-## Getting started
+<a id="getting-started"></a>
 
-This section is for working on Redlamp. To just use it, see [Installation](#installation).
+## 开发入门
 
-### Requirements
+本节面向参与开发的读者；仅使用应用请看[安装](#installation)。
 
-- An Apple Silicon Mac running **macOS 26** or later
-- **Xcode 26** or later
-- [**mise**](https://mise.jdx.dev), which installs the pinned Tuist, SwiftFormat, and SwiftLint versions
+### 环境要求
 
-### Build and run
+- 运行 **macOS 26** 或更新版本的 Apple Silicon Mac。
+- **Xcode 26** 或更新版本。
+- [**mise**](https://mise.jdx.dev)，负责安装固定版本 Tuist、SwiftFormat、SwiftLint。
+
+### 构建与运行
+
+参与本 fork 开发时，请将下面的克隆地址替换为本 fork 的地址；已在本仓库中则直接从 `mise install` 开始。
 
 ```bash
 git clone https://github.com/pdcgomes/redlamp.git && cd redlamp
@@ -1117,11 +1166,13 @@ mise run fixtures-shoots  # optional: about 800 MB more, for the dust evaluation
 mise run run -- tests/fixtures/raw    # build and launch, opening a folder
 ```
 
-You can also run `mise run run` on its own and choose **File → Open Folder…** (⌘O), or drop a folder or files onto the window: folders join the Folders panel. Redlamp remembers them and reopens the last folder, collection or Library entry, on the photo you were on.
+样本下载可选：`fixtures` 约 1.4 GB，存入 `tests/fixtures`；除尘评估另需 `fixtures-shoots` 约 800 MB。也可直接 `mise run run`，再 **File → Open Folder…（⌘O）**或向窗口拖入文件夹/文件。文件夹加入 Folders，下次启动恢复上次的文件夹、收藏集或图库条目及照片。
 
-### Command-line tool
+<a id="command-line-tool"></a>
 
-The `redlamp` CLI uses the same engine API as the app. It is useful for scripting, quick checks, and reproducing renders.
+### 命令行工具
+
+`redlamp` CLI 与应用使用相同的引擎 API，适合脚本、快速检查与复现渲染。
 
 ```bash
 mise run render -- info ~/Pictures/DSC01234.ARW
@@ -1129,258 +1180,318 @@ mise run render -- render ~/Pictures/DSC01234.ARW -o out.jpg --size 2048 \
   --set exposure=0.5 --set shadows=30 --wb auto --base-look vivid
 ```
 
-`redlamp export <photos or folders…> --to <folder>` exports several photos at once, as the Export dialog does: each with its own edit, read from its sidecar (a photo without one exports as shot), one at a time. A folder gives the photos in it, in name order. `--name` takes a naming template, as Rename Photos does (`{name}-redlamp` by default; `"Trip {sequence:2}"` names them Trip 01, Trip 02…), with `--text` and `--start` for the texts and the first number it asks for, and `--existing number|overwrite|skip` says what happens to an earlier export with the same name; a photo is never written over. The dialog's format, quality, file size limit, TIFF compression, size, bit depth, color space and metadata are options too (`redlamp export --help`). It prints each file it writes and each photo it couldn't export, with why, carries on past a failure, and exits 1 if a photo wasn't exported.
+`redlamp export <photos or folders…> --to <folder>` 逐张批量导出，读取各自 sidecar，没有编辑则按拍摄时设置导出；文件夹按名称顺序处理。`--name` 接受重命名模板，默认 `{name}-redlamp`，`"Trip {sequence:2}"` 得到 Trip 01、Trip 02；`--text` / `--start` 设置模板文本和起始序号，`--existing number|overwrite|skip` 决定同名导出的处理，绝不覆盖照片。格式、质量、文件大小上限、TIFF 压缩、尺寸、位深、色彩空间、元数据均可设置，见 `redlamp export --help`。逐项打印输出与失败原因，失败后继续；任一照片未导出则退出码为 1。
 
-`redlamp stack <frames or folder> -o out.jpg [--strategy auto|smooth|detail] [--depth depth.png]` merges a focus stack; `--save stack.redlampstack` writes a stack document instead, which `render` and the app open like any photo, and `--detect <folder>` lists the stacks the library would suggest.
+`redlamp stack <frames or folder> -o out.jpg [--strategy auto|smooth|detail] [--depth depth.png]` 合成焦点堆栈；`--save stack.redlampstack` 改为写堆栈文档，可由 `render` 或应用像照片一样打开；`--detect <folder>` 列出图库会推荐的堆栈。
 
-`redlamp library photos` works with Apple Photos as File › Add Albums from Apple Photos… does, only ever reading Photos and asking macOS for access the first time. `--keep` keeps the albums `--album` names in Photos, copying nothing, beside those kept already, and `--list` lists the albums kept with the photos the library has of each; `--originals` says how much the originals downloaded from iCloud take, and `--evict` empties their cache. `--albums` lists its albums, folders, smart albums and shared albums, with Photos' estimate of the photos in each and its ID. `--census` reports what importing the albums `--album` names would bring (a title, a path of titles such as `Trips/Lisbon`, or an ID, repeated for more; a folder for its albums; without one, every album but smart and shared ones), and writes nothing. `--apply --destination <folder>` imports them, in folders and names from `--folders` and `--names` (`--folders {album}` puts each photo in a folder named after its first album), and `--undo` takes the last import back, its copies to the Trash. `--include-hidden` brings hidden photos, `--index` names the library, `--simulated <manifest>` reads a simulated library instead of Photos, and `--json` prints JSON (`redlamp library photos --help`).
+`redlamp library photos` 与 **File › Add Albums from Apple Photos…**一致，只读照片图库，首次请求 macOS 授权。`--keep` 将 `--album` 指定相簿保留在 Photos，不复制；`--list` 列出已保留相簿及索引照片，`--originals` 显示从 iCloud 下载的原片占用，`--evict` 清缓存。`--albums` 列出相簿、文件夹、智能/共享相簿及估计数量、ID。`--census` 只报告 `--album` 会导入什么，不写入；相簿可按标题、`Trips/Lisbon` 等路径或 ID 指定，重复以选择多个，文件夹代表其下相簿，不指定则选择所有普通相簿。`--apply --destination <folder>` 按 `--folders` / `--names` 导入（`--folders {album}` 按照片第一个相簿建目录），`--undo` 撤回上次导入并将副本移入废纸篓。`--include-hidden` 包含隐藏照片，`--index` 指定图库，`--simulated <manifest>` 用模拟图库，`--json` 输出 JSON，见 `redlamp library photos --help`。
 
-`redlamp recipe …` holds the look-development tools: list, lint, render, contact sheets, `.cube`, `.3dl` and HaldCLUT import (`--space` for camera log LUTs), export, style fingerprints and fitting, golden renders, and rebuilding the bundled looks. `redlamp mcp` serves the engine and recipe library as an MCP server for agents. See [look development](docs/recipes/look-development.md) and the [agent recipe studio](docs/recipes/agent-studio.md).
+`redlamp recipe …` 提供列出、检查、渲染、接触印样、`.cube` / `.3dl` / HaldCLUT 导入（相机 Log 用 `--space`）、导出、风格指纹与拟合、黄金参考及内置外观重建。`redlamp mcp` 以 MCP 服务向 agent 提供引擎与配方库，见[外观开发](docs/recipes/look-development.md)和 [Agent 工作室](docs/recipes/agent-studio.md)。
 
-`redlamp camera-bench <raws or folders…>` runs the camera bench: it checks how each raw decodes and compares Redlamp's default rendering with the JPEG the camera embedded, choosing up to eight photos per camera mode (`--all` for every file), and writes the report the app would send (`-o`) and side-by-side pairs (`--pairs`). `scripts/camera-bench-seed.py` runs it over raw.pixls.us, one CC0 file per camera without a verified sample, and `scripts/camera-bench.py` turns reports into the evidence on the cameras page ([the camera bench](docs/camera-bench.md)).
+`redlamp camera-bench <raws or folders…>` 检查解码并比较默认渲染与机内 JPEG，每种相机模式最多选八张（`--all` 全部），输出与应用相同的报告（`-o`）及并排图片（`--pairs`）。`scripts/camera-bench-seed.py` 从 raw.pixls.us 为未验证机型各取一张 CC0 文件测试，`scripts/camera-bench.py` 将报告生成相机页面证据，见[说明](docs/camera-bench.md)。
 
-`redlamp noise calibrate <frames…>` fits a camera's noise profile from calibration frames (pairs of flat frames at several brightnesses per ISO, and bias frames), and `redlamp noise check <photos…>` shows which noise each photo renders with: its file's, its camera's profile or the measurement. Profiles ship in `packages/RedlampServices/Resources/NoiseProfiles`.
+`redlamp noise calibrate <frames…>` 根据每个 ISO 的多亮度成对平场及偏置帧拟合噪声模型，`redlamp noise check <photos…>` 显示每张照片使用文件噪声、相机模型还是实测值。模型随应用存于 `packages/RedlampServices/Resources/NoiseProfiles`。
 
-### Development tasks
+### 开发任务
 
-| Task | What it does |
+| 任务 | 作用 |
 | --- | --- |
-| `mise run setup` | Once per clone: use the repository's git hooks. The pre-commit hook lints the staged Swift files with SwiftFormat as CI does, and the pre-push hook runs the push gate before anything is pushed to main |
-| `mise run generate` (`g`) | Vendor LibRaw and generate the Xcode workspace |
-| `mise run build` (`b`) | Build the macOS app |
-| `mise run run` (`r`) | Build and launch; pass a folder after `--` |
-| `mise run test` (`t`) | Engine purity gate plus all unit and engine tests |
-| `mise run gate` | The push gate, which the pre-push hook runs before every push to main and which stops a push that fails. It checks a commit (HEAD by default, or `-- <commit>`) in a worktree of its own beside the main checkout that holds only what's committed: CI's quick checks, and for a push that changes code, SwiftFormat, a build of everything with its tests, and the reference tests, which compare what the code makes with what the repository records (golden renders, process references, recorded reports, the sidecar schema, scenario coverage), in a few minutes. A push that changes only docs, the site, the video, research notes or tools takes seconds. A commit whose files have passed isn't checked again, so running it before pushing makes the push itself immediate. `-- --suite` runs the whole test suite instead, and `-- --full` adds CI's Release builds |
-| `mise run e2e` (`e`) | The end-to-end regression suite: the smoke tier by default, `-- --tier full`, `release`, `performance` or `soak` (see [Regression suite](#regression-suite)) |
-| `mise run lint` (`l`) | Purity and focus ring gates, SwiftFormat (lint mode), and SwiftLint |
-| `mise run vendor` (`v`) | Build the vendored C/C++ libraries (pinned version and SHA in `config/vendored-libs.json`) |
-| `mise run fixtures` | Download CC0 sample raw files: the development samples into `tests/fixtures/raw`, and the camera coverage set (`tests/decode/samples.json`, checksums verified) into `tests/fixtures/cameras` |
-| `mise run lookdev` | Download the 40-image CC0 look-development set into `build/look-dev` (checksums verified) |
-| `mise run profile-data` | Download the CC0 Fujifilm raw and camera-JPEG pairs the look profiler fits against |
-| `mise run render` | Build and run the `redlamp` CLI |
-| `mise run screenshots` | Regenerate the README screenshots of the app and the harness, on temporary copies of the fixtures (needs Screen Recording permission, the fixtures and the look-development set) |
-| `scripts/capture-hero.sh <folder>` | Regenerate the hero shots for the README and redlamp.app (`docs/images/hero*.png`) from a folder of your own photos, in the default Neutral theme, through `scripts/capture-promo.sh`, whose header describes the folder's `promo.txt` (needs Screen Recording permission and a Debug build) |
-| `mise run harness` (`h`) | Build and launch the UI component harness |
-| `mise run release` | Build `origin/main` in a clean worktree, with the patch version bumped if it's been released, then sign, notarize and publish it as a GitHub release with its update feed (see [Releasing](#releasing)). `DRY_RUN=1` pushes nothing and stops after signing, and with it `REF=<commit>` builds another commit |
-| `mise run notarize -- <path>` | Notarize a signed `.app`, `.dmg` or `.zip`, then staple and check it with Gatekeeper |
-| `scripts/test-update.sh [--auto]` | Update an old copy of a dry run to the dry run itself through Sparkle, from a feed on 127.0.0.1 (see [Releasing](#releasing)) |
-| `scripts/perf-sweep.sh [Debug\|Release] [parameter] [script]` | Drag a slider for 3 s and report main-thread smoothness, each frame's time from request to frame and the app's CPU, with every panel open by default (`select=3,panel=all`); `REPORT_DIR` names where the run's reports go. `IDLE=<seconds>` then leaves the app alone that long with the photo open and reports its CPU, wakeups and memory; `PROFILE=1` adds a main-thread profile; `PANELS=swiftui` measures the SwiftUI panels |
-| `scripts/perf-card.py [--apply\|--check]` | Redraw the performance card at the top of this README (`docs/images/performance-card*.svg`) from `docs/performance/history.jsonl`; `scripts/perf-history.py` runs it whenever it adds a record |
-| `scripts/make-folder-fixture.sh <folder> [folders] [per-folder]` | Build a tree of photos (500 folders of 100 by default) from APFS clones of one sample raw, using no disk space. Put it in a folder ending in `.noindex` so Spotlight leaves it alone |
-| `--folders-perf <folder> [--folders-perf-warm N] [--folders-perf-quit]` (development builds) | Open a tree of photos in an editor of its own and measure listing, thumbnails, warming, the disk cache, the main thread while the filmstrip scrolls, the cores and memory; writes `/tmp/redlamp-perf.txt`, or `perf.txt` in the directory given with `--perf-report <directory>` |
-| `scripts/photos-census-kit.sh [--app <Redlamp.app>]` | Make the census of a Photos library (LIB-57) a kit for the Mac that has the library: a development build, under a bundle ID of its own, whose `--photos-census <step>` measures in the editor's place what Photos keeps under Optimize Mac Storage, through Redlamp's own PhotoKit code, with the `run.sh` its owner runs (`measure`, then `recovered`, `offline` and, a week on, `week`), zipped to send by AirDrop. `read <census.json>` checks that a report names nothing and prints it |
-| `scripts/harness-capture.sh <scene> <png> [mode]` | Screenshot a harness scene; with `side` mode, `swift scripts/parity-diff.swift <png>` scores it and `scripts/parity-rows.swift` compares it row by row |
+| `mise run setup` | 每次克隆执行一次，启用 git hooks：提交前 SwiftFormat 检查已暂存 Swift，向 main 推送前运行门禁 |
+| `mise run generate` (`g`) | 构建 LibRaw 并生成 Xcode 工作区 |
+| `mise run build` (`b`) | 构建 macOS 应用 |
+| `mise run run` (`r`) | 构建并启动，`--` 后可传文件夹 |
+| `mise run test` (`t`) | 引擎纯净性门禁、全部单元与引擎测试 |
+| `mise run gate` | 推送门禁：在主检出旁独立 worktree 中检查已提交内容，默认 HEAD，也可 `-- <commit>`。运行 CI 快检，代码变化另跑 SwiftFormat、全构建和参考测试（黄金图像、处理版本、报告、sidecar schema、场景覆盖），通常数分钟；仅文档、网站、视频、研究或工具则数秒。失败阻止推送，已通过内容不重复检查。`-- --suite` 跑完整套件，`-- --full` 加 CI Release 构建 |
+| `mise run e2e` (`e`) | 默认 smoke 回归；可用 `-- --tier full`、`release`、`performance`、`soak`，见[回归套件](#regression-suite) |
+| `mise run lint` (`l`) | 纯净性、焦点环、SwiftFormat lint、SwiftLint |
+| `mise run vendor` (`v`) | 构建固定版本与 SHA 记录在 `config/vendored-libs.json` 的 C/C++ 库 |
+| `mise run fixtures` | 下载 CC0 RAW：开发样本至 `tests/fixtures/raw`，相机覆盖样本至 `tests/fixtures/cameras`，校验清单为 `tests/decode/samples.json` |
+| `mise run lookdev` | 下载并校验 40 张 CC0 外观开发照片至 `build/look-dev` |
+| `mise run profile-data` | 下载拟合用 CC0 富士 RAW / 机内 JPEG 对 |
+| `mise run render` | 构建运行 CLI |
+| `mise run screenshots` | 在临时样本副本上重生成应用/测试应用截图，需要屏幕录制权限、样本及外观开发集 |
+| `scripts/capture-hero.sh <folder>` | 从自有照片以 Neutral 主题生成 README 和官网主图 `docs/images/hero*.png`，经 `scripts/capture-promo.sh`，其头部说明 `promo.txt`，需要屏幕录制权限和 Debug 构建 |
+| `mise run harness` (`h`) | 构建启动组件测试应用 |
+| `mise run release` | 在干净 worktree 构建 `origin/main`，必要时升补丁版本，签名、公证、发布 GitHub release 及更新源；`DRY_RUN=1` 不推送、签名后停止发布流程，配合 `REF=<commit>` 可构建指定提交，见[发布](#releasing) |
+| `mise run notarize -- <path>` | 公证已签名 `.app` / `.dmg` / `.zip`，附加票据并用 Gatekeeper 检查 |
+| `scripts/test-update.sh [--auto]` | 从本机 127.0.0.1 更新源测试旧副本经 Sparkle 升级到演练构建，见[发布](#releasing) |
+| `scripts/perf-sweep.sh [Debug\|Release] [parameter] [script]` | 默认全开面板（`select=3,panel=all`），拖滑块 3 秒，报告主线程、请求到画面耗时和 CPU；`REPORT_DIR` 指定报告目录，`IDLE=<seconds>` 追加空闲 CPU/唤醒/内存测量，`PROFILE=1` 加主线程采样，`PANELS=swiftui` 测原面板 |
+| `scripts/perf-card.py [--apply\|--check]` | 从 `docs/performance/history.jsonl` 重绘 `docs/images/performance-card*.svg`；添加性能记录时自动调用 |
+| `scripts/make-folder-fixture.sh <folder> [folders] [per-folder]` | 用一个 RAW 的 APFS 克隆建立目录树，默认 500 × 100 张，无需为副本另占数据空间；目录以 `.noindex` 结尾可避免 Spotlight 索引 |
+| `--folders-perf <folder> [--folders-perf-warm N] [--folders-perf-quit]`（开发构建） | 独立编辑器测目录列举、缩略图、预热、磁盘缓存、滚动主线程、核心和内存，写 `/tmp/redlamp-perf.txt`，或 `--perf-report <directory>` 下 `perf.txt` |
+| `scripts/photos-census-kit.sh [--app <Redlamp.app>]` | 为有照片图库的 Mac 打包 LIB-57 调研工具：独立 bundle ID 开发构建，以 `--photos-census <step>` 测优化 Mac 存储情况下 PhotoKit 行为，附 `run.sh`（measure、recovered、offline、一周后 week），zip 可 AirDrop；`read <census.json>` 检查无名称信息后输出 |
+| `scripts/harness-capture.sh <scene> <png> [mode]` | 截组件场景；side 模式可用 `swift scripts/parity-diff.swift <png>` 打分，`scripts/parity-rows.swift` 逐行比较 |
 
-### Regression suite
+<a id="regression-suite"></a>
 
-`mise run e2e` works the real app through its features the way a person does, by keys, menu items, clicks and drags, and fails if something is missing, not wired up, behaving wrongly, crashing, stalling the main thread or slow. Whether an edit renders correctly stays with the engine and golden tests; the suite checks that the features are there and work ([design](docs/plans/2026-10-05-regression-suite-design.md)).
+### 回归套件
 
-- **How it runs.** `scripts/e2e.py` builds a copy of the app with the suite's driver compiled in (`packages/RedlampAutomation`, in Debug and profiling builds only) under the bundle ID `app.redlamp.mac.e2e`, gives it a home of its own (`CFFIXED_USER_HOME`) with clones of the sample raws and of your downloaded models, points Report a Bug and the camera bench at a stub relay on 127.0.0.1, and launches it in the background: it never takes your mouse or keyboard unless you pass `--focus`, keeps out of the run any key you type while one of its menus is open, and checks before and after that your own Redlamp files and preferences are untouched. Runs from any checkout take turns, since they share the test app's defaults: one waits while another holds the test app. The driver writes what happens to `events-*.jsonl` as it goes; the supervisor stops a launch that makes no progress, collects crash reports, retries a failed scenario once in a fresh app (a pass on retry is reported as flaky), and writes `report.md` and `report.json` under `build/e2e/<commit>-<time>/`, with a window snapshot of each failure and the stack of any main-thread stall over 2 seconds.
-- **Tiers.** `smoke` (the default, about 2 to 3 minutes): every photo format opens, every action runs from its key and its menu item, every Develop slider moves and resets, the Export dialog exports, and a relaunch restores the folder, the photo and its edit. `full`: every scenario pack, with Metal's validation layer on. `soak`: a seeded random walk (5 minutes, `--soak-seconds`) over actions, sliders, masks and undo, checked after every step: no error, a consistent history, an edit that survives leaving the photo, and memory that stops growing once caches fill; a failure names its seed and its steps, which `--replay <soak-steps.jsonl>` walks again. `performance`: launch, opening, a slider drag, export, the palette and memory, on the optimised test build with validation off, against the budgets in `tests/e2e/budgets.json`. Budgets are judged only on a quiet Mac (a load average of 8 or below): a busy run waits up to 15 minutes for quiet (`--quiet-wait`), then asks whether to accept it unjudged (`--accept-busy` answers yes); `--record` adds the run to `docs/performance/history.jsonl` as source `e2e`. `release`: full and soak, then performance, the check a release needs before it's approved (see [Releasing](#releasing)).
-- **Options.** `--scenario <id>` and `--step <name>` run part of it, `--focus` lets the scenarios that need the app in front (gestures on the canvas, and menus, which a click opens in the active app) bring it there for those steps, `--app <path>` uses a test app built already, and `--scenario diagnostics.identifiers` lists every identifier on screen for writing scenarios. With `--focus`, leave the Mac alone until the run ends: a click in another app takes the focus back and fails the step. It doesn't start while the screen is locked, when the app can't come to the front.
-- **The contract.** `RedlampAutomationTests` (in `mise run test` and CI) require every action, parameter, panel, left panel, tool, mask kind and Report a Bug feature to be claimed by a scenario, or exempted with a reason in `tests/e2e/exemptions.json`, so a feature added without a scenario fails its pull request. Steps known to fail are listed with why in `tests/e2e/known-issues.json`; the report shows them, and says when one starts passing.
+`mise run e2e` 通过按键、菜单、点击和拖动操作真实应用，检查功能是否缺失、未接通、行为错误、崩溃、主线程停顿或变慢。像素是否正确由引擎和黄金参考测试负责，本套件验证功能真实可用，见[设计](docs/plans/2026-10-05-regression-suite-design.md)。
 
+- **运行方式：** `scripts/e2e.py` 将 `packages/RedlampAutomation` 驱动编入仅 Debug/性能分析构建的副本，bundle ID 为 `app.redlamp.mac.e2e`。使用独立 `CFFIXED_USER_HOME`、克隆样本与已下载模型，反馈及相机测试指向 127.0.0.1 桩服务，后台启动；除非传 `--focus`，不占用鼠标键盘，菜单展开时也会过滤用户输入。前后检查个人文件与偏好未改变。不同检出目录的测试轮流占用测试应用。驱动持续写 `events-*.jsonl`；监督器停止无进展启动、收集崩溃、在新应用重试失败场景一次（重试通过标为 flaky）。结果写入 `build/e2e/<commit>-<time>/report.md` / `report.json`，包含失败窗口截图及超过 2 秒的主线程停顿堆栈。
+- **档位：** `smoke` 默认约 2–3 分钟，覆盖格式打开、所有动作的按键/菜单、显影滑块变化/重置、导出及重启恢复。`full` 开启 Metal 验证层跑所有场景。`soak` 默认 5 分钟，以固定种子随机走动作、滑块、蒙版、撤销，检查错误、历史一致性、编辑持久化与缓存稳定后内存，`--soak-seconds` 调时间，失败保存种子/步骤，`--replay <soak-steps.jsonl>` 重放。`performance` 在关闭验证层的优化测试构建测启动、打开、拖动、导出、命令面板、内存，对照 `tests/e2e/budgets.json`。仅负载平均值 ≤8 时评判预算；忙碌时最多等 15 分钟（`--quiet-wait`），再询问是否接受不判分结果，`--accept-busy` 自动接受；`--record` 以 `e2e` 来源记录性能历史。`release` 依次执行 full、soak、performance，见[发布](#releasing)。
+- **选项：** `--scenario <id>` / `--step <name>` 跑局部，`--focus` 允许需要画布手势或菜单的步骤前置应用，`--app <path>` 复用构建，`--scenario diagnostics.identifiers` 列出屏幕标识。使用 `--focus` 时不要操作 Mac，点击其他应用会使步骤失败；锁屏时不启动。
+- **覆盖契约：** `RedlampAutomationTests` 在单元测试和 CI 中要求每个动作、参数、左右面板、工具、蒙版种类、反馈功能都有场景，或在 `tests/e2e/exemptions.json` 有理由充分的豁免。无场景的新功能会使 PR 失败。已知失败见 `tests/e2e/known-issues.json`，报告会列出并标记恢复通过的项目。
 
-Releases are built and notarized on a Mac with the team's Developer ID Application certificate in the keychain. Notarization uses the notarytool keychain profile named by `REDLAMP_NOTARY_PROFILE` in `mise.toml`. It defaults to `driftstation-notarize`, since the credentials belong to the team's Apple ID rather than one app. On a Mac without that profile, create one with an [app-specific password](https://support.apple.com/102654), and override the name in `.mise.local.toml` if you pick another:
+<a id="releasing"></a>
+
+### 发布版本
+
+本节说明上游发布流程，需相应团队凭据。发布在钥匙串含 Developer ID Application 证书的 Mac 构建与公证。`mise.toml` 中 `REDLAMP_NOTARY_PROFILE` 指定 notarytool 配置，默认 `driftstation-notarize`，凭据属于团队 Apple ID 而非某个应用。没有配置时用[应用专用密码](https://support.apple.com/102654)创建；若使用其他名称，在 `.mise.local.toml` 覆盖：
 
 ```bash
 xcrun notarytool store-credentials driftstation-notarize --apple-id <apple-id> --team-id 3JP75Z3F98
 ```
 
-Updates are signed with an EdDSA key that only the release Mac holds, in its login keychain. Installed copies check every update against its public half, `SUPublicEDKey` in `apps/RedlampMac/Project.swift`. Create the key once with Sparkle's `generate_keys`, which `mise run generate` installs, and keep a backup in your password manager:
+更新使用仅保存在发布 Mac 登录钥匙串的 EdDSA 密钥签名，安装副本通过 `apps/RedlampMac/Project.swift` 的 `SUPublicEDKey` 公钥验证。用 `mise run generate` 安装的 Sparkle `generate_keys` 创建一次，将备份存入密码管理器：
 
 ```bash
 Tuist/.build/artifacts/sparkle/Sparkle/bin/generate_keys --account redlamp      # create it, or print its public half
 Tuist/.build/artifacts/sparkle/Sparkle/bin/generate_keys --account redlamp -x redlamp-sparkle.key   # export a backup, then delete the file
 ```
 
-Import the backup on another Mac with `-f`. If the key is ever lost, the next release has to carry a new public key, which Sparkle accepts only from an app signed by the same Developer ID team.
+第一行创建密钥或显示公钥，第二行导出备份，备份后删除该文件。其他 Mac 用 `-f` 导入。丢失密钥后须在下一版本附新公钥，Sparkle 只接受同一 Developer ID 团队签名应用中的更换。
 
-Versions follow semver, with the stage as a pre-release suffix until 1.0: `0.1.0-prealpha`, then `-alpha` and `-beta`. The build number is the count of commits on `main`, so it only goes up.
+版本遵循 semver，1.0 之前用 `-prealpha`、`-alpha`、`-beta` 后缀，如 `0.1.0-prealpha`；构建号为 main 提交数，单调增长。
 
-To release, push to `main` and run `mise run release`. If the version in `Version.xcconfig` has been released already, the task first bumps its patch number, `0.2.0-prealpha` to `0.2.1-prealpha`, and pushes that to `main` as a commit of its own, so pull before you push again. For a minor or major release, set `MARKETING_VERSION` yourself and push it before you run the task. It always builds `origin/main` in a clean worktree, so uncommitted or untracked work in your checkout never ships. It builds the app and CLI, puts the CLI in `Redlamp.app/Contents/Helpers`, and signs everything, Sparkle's helpers included. It then notarizes and staples through `mise run notarize`, and zips the app without the extended attributes the build gave its files: Finder puts them back when it unpacks a download, and Gatekeeper on macOS 26 then refuses to open the app. `scripts/check-release-zip.sh` stops the release if the zip holds any, or if plain `unzip` doesn't unpack it to an app whose signature verifies, with its ticket stapled. Updates and Homebrew take the zip. The site's download is a disk image, Redlamp.app beside a link to `/Applications`, since Sparkle won't update a copy opened from Downloads or from the image: `scripts/release-dmg.sh` copies the app into a read-write image, clears its extended attributes there (whatever runs the release tags each file it writes with `com.apple.provenance`, and an image keeps the tags), and converts it to a compressed image. Its window shows them over a picture, `scripts/dmg/background.tiff`, which `scripts/dmg/background.sh` renders from `background.html`, in a layout Finder made once: `scripts/dmg/layout.sh`, run in Terminal, has Finder arrange a scratch image's window and keeps its `.DS_Store` as `scripts/dmg/DS_Store`, which every image carries. The task signs, notarizes and staples the image, and `scripts/check-release-dmg.sh` stops the release if it holds anything else or another window, if anything in the app carries an extended attribute, or if a signature or ticket is missing. Both scripts mount the image, which the agent's sandbox refuses; `SKIP_DMG="<why>"` leaves the image out, and the download button then offers the zip. The task then tags `v<version>` and publishes `Redlamp-<version>.zip` and `Redlamp-<version>.dmg` as the latest GitHub release, with `appcast.xml` beside them. That's the update feed: installed copies check `https://redlamp.app/appcast.xml`, which the site redirects to the latest release's `appcast.xml`, and the release fails if the feed doesn't offer the new build. The update window and the GitHub release show the same notes: the release's highlights from `docs/releases/<version>.md` when there is one, then the subjects of the commits since the previous release. GitHub refuses a release whose notes pass 125,000 characters, so when the subjects would take them past that, as 0.3.0's 1,020 commits did, a link to the comparison of the two releases takes their place (`scripts/release-notes.sh`, which a dry run runs too). The **Update cask** workflow then points `Casks/redlamp.rb` at the new release, so `brew upgrade` finds it, and the download button on [redlamp.app](https://redlamp.app) links to its disk image within the hour.
+发布时推送 main 后运行 `mise run release`。若 `Version.xcconfig` 版本已发布，任务自动升补丁版本、单独提交并推送 main，随后再次推送前先拉取。次/主版本需先自行改 `MARKETING_VERSION` 并推送。始终在干净 worktree 构建 `origin/main`，不带入未提交和未跟踪文件；构建应用和 CLI，将 CLI 放入 `Redlamp.app/Contents/Helpers`，签名所有内容（含 Sparkle 辅助程序），然后通过 `mise run notarize` 公证并附票据。
 
-A release needs a passing run of the [regression suite](#regression-suite) for its commit, made before it's approved with the scenarios that need the app in front allowed to take focus: `mise run e2e -- --tier release --focus` (the full and soak tiers on the optimised test build, then the performance tier) in the checkout the release runs from, at that commit with nothing uncommitted, while the Mac is left alone. `mise run release-checks` runs it, then every test suite, on the build Mac (`scripts/build-mac.py`), and brings its report back into that checkout's `build/e2e`; when the build Mac doesn't answer, both run on the Mac it was started on. The release doesn't run the suite itself: before building, it looks in `build/e2e` for that run's passing report (for the commit, or for the one before a version bump that changes nothing else) and stops if there isn't one. `E2E_TIER` names another tier, as `smoke` for a quick rehearsal. After signing, it checks the app as a black box: its signature, that it carries none of the driver's code, that a copy of it opens photos, stays up and quits cleanly with no crash report, that its bundled CLI renders, and that Sparkle updates an older copy to it (`scripts/test-update.sh --auto`). A failure stops the release; `SKIP_E2E="<why>"` skips both, saying why. A dry run rehearses all of it, and says when the report is missing rather than stopping.
+zip 去除构建产生的扩展属性，否则 Finder 解压后恢复这些属性会让 macOS 26 Gatekeeper 拒绝应用。`scripts/check-release-zip.sh` 检查无扩展属性，且普通 `unzip` 解出的应用签名和票据有效。更新和 Homebrew 使用 zip，官网下载提供磁盘映像，内含应用与 `/Applications` 链接。`scripts/release-dmg.sh` 复制到读写映像，清除 `com.apple.provenance` 等扩展属性，再压缩、签名、公证、附票据。背景由 `scripts/dmg/background.sh` 从 `background.html` 生成 `background.tiff`；布局由终端运行 `scripts/dmg/layout.sh`，经 Finder 排列后保留 `scripts/dmg/DS_Store`，供后续映像复用。`scripts/check-release-dmg.sh` 检查多余内容、窗口、扩展属性、签名和票据。两脚本需挂载映像，agent 沙盒拒绝时可通过 `SKIP_DMG="<why>"` 记录原因并跳过，下载按钮改为 zip。
 
-The disk image must not hold the `com.apple.provenance` attribute that macOS gives every file written by a process started from a tagged binary, as Homebrew's `mise` is: Gatekeeper refuses an app dragged from such an image (#333). So before building, the task refuses to make the disk image while what it writes is tagged, and prints the line that replaces `mise`'s binary with a fresh copy without attributes (removing the attribute alone isn't enough: macOS keeps tracking the file), needed again after each Homebrew update of it.
+任务打 `v<version>` 标签，发布 `Redlamp-<version>.zip`、`.dmg` 与 `appcast.xml`。安装副本从 `https://redlamp.app/appcast.xml` 获取重定向至最新 release 的更新源，源中没有新构建则发布失败。更新窗口与 GitHub release 使用同一说明：存在 `docs/releases/<version>.md` 时先列其要点，再列上次发布以来提交标题；超过 GitHub 的 125,000 字符上限时，以版本比较链接替代标题列表（如 0.3.0 的 1,020 次提交），由 `scripts/release-notes.sh` 处理，演练也运行。随后 Update cask 工作流更新 `Casks/redlamp.rb`，Homebrew 可升级，官网约一小时内指向新映像。
 
-To try a change to releasing or updating before it's on `main`, `REF=HEAD DRY_RUN=1 mise run release` builds your latest local commit. `scripts/test-update.sh` then updates an old copy of that build to it, from a feed on 127.0.0.1 and under a bundle ID of its own: choose **Check for Updates…** in the copy it opens, or pass `--auto` to let Sparkle install the update when the app quits.
+批准发布前，该提交必须在无未提交改动的发布检出中通过 `mise run e2e -- --tier release --focus`，允许必要场景前置，并保持 Mac 无人操作。`mise run release-checks` 先跑该回归再跑全部套件，优先使用构建 Mac（`scripts/build-mac.py`），取回报告到本机 `build/e2e`；构建 Mac 无响应才本机执行。发布任务不会自行跑完整套件，构建前查找当前提交（或仅版本号变化前一提交）的通过报告，没有则停止。`E2E_TIER` 可指定其他档位，如演练用 smoke。
 
-## Component harness
+签名后再黑盒检查：签名、不含自动化驱动代码、应用副本打开照片并正常退出且无崩溃、内置 CLI 渲染、Sparkle 更新旧副本（`scripts/test-update.sh --auto`）。失败阻止发布；`SKIP_E2E="<why>"` 带原因跳过报告要求及黑盒检查。演练完整走流程，缺报告时提示而非停止。
 
-`mise run harness` opens **Redlamp Harness**, a development app for building and reviewing Redlamp's UI in isolation, in the spirit of a design-system workbench. It links the real frameworks and hosts the real editor, with a sample photo copied to a temporary folder so reviews never write sidecars. Scenes are listed on the left by section. The stage in the middle can sit on the panel background, the canvas grey or black (top right), and the theme, dark or light appearance and tint are under the scene list, so every scene can be checked in every theme.
+磁盘映像不能带 `com.apple.provenance`：由有此标记的二进制（如 Homebrew 的 mise）启动的进程会给新文件加标记，使从映像拖出的应用被 Gatekeeper 拒绝（#333）。任务发现写入仍带标记时拒绝生成映像，并打印用无属性的新副本替换 mise 二进制的命令；只删属性不够，Homebrew 每次更新后可能需重做。
 
-| Section | Scenes | What they're for |
+main 之前测试发布或更新流程可用 `REF=HEAD DRY_RUN=1 mise run release` 构建最新本地提交，再用 `scripts/test-update.sh` 从 127.0.0.1 的独立 bundle ID 更新源升级旧副本；在打开的副本选择 Check for Updates…，或 `--auto` 让 Sparkle 在应用退出时安装。
+
+<a id="component-harness"></a>
+
+## 组件测试应用
+
+`mise run harness` 打开 **Redlamp Harness**，像设计系统工作台一样隔离开发和审阅真实 UI。它链接真实框架、承载编辑器，将样本复制到临时目录，避免审阅写入原样本 sidecar。左侧按类别列场景，中间舞台可切面板底色、画布灰、黑色（右上），场景列表下可切主题、深浅外观和色调强度。
+
+| 分区 | 场景 | 用途 |
 | --- | --- | --- |
-| **Foundations** | Tokens, Theme gallery | The palette, the type ramp (SwiftUI and AppKit side by side) and metrics; every theme at once |
-| **Controls** | Slider row, Panel chrome | Each component in every state worth reviewing, with a note on what would be wrong with it |
-| **Panels** | Basic, History, Folders | Panels wired to the live editor. History plays every kind of step, then opens the photo again so an earlier session shows, at the sidebar's normal and narrowest widths. Folders shows the Folders panel and the AppKit filmstrip on a folder of real photos (`--folders-root`, the fixtures by default) |
-| **Parity** | Slider rows, Basic, Tone Curve, Histogram, Color Mixer, Color Grading, Detail, Effects, Lens Corrections, Transform, Calibration, Masks, Inspector column, Navigator, the sidebar lists | A SwiftUI original and its AppKit port at the same width: side by side, as a difference blend (identical pixels are black), as an onion skin, or flickering. The inspector has knobs for drawing constants and a **Copy values** button |
-| **Performance** | Basic panel drag | Drags a slider at 120 events a second through each implementation and reports how busy the main thread got |
-| **Recipes** | Recipe Lab | Every recipe, Base Look and imported LUT on the look-development set and a lint chart (see below) |
-| **Command Palette** | Live, States | Live: the palette over the sample photo on the real editor, with its state, a log of every key and what it did, a checklist that ticks each interaction as it's tried, conditions (photo, clipboard, Masking tool, transparency, its own theme, tip), timing knobs and a Play walkthrough. States: every state as a still specimen |
-| **Export** | Live, States | Live: the real Export dialog on the harness window, exporting the sample photo to a temporary folder, and Export with Previous. States: the dialog for each format, size mode and problem |
+| Foundations | Tokens、Theme gallery | 颜色、SwiftUI / AppKit 并排字体、尺寸、全部主题 |
+| Controls | Slider row、Panel chrome | 各组件关键状态及问题说明 |
+| Panels | Basic、History、Folders | 连接真实编辑器；History 展示全部步骤、重开后的旧会话、正常/最窄宽度；Folders 用真实目录（`--folders-root`，默认样本）展示面板与胶片条 |
+| Parity | Slider rows、Basic、Tone Curve、Histogram、Color Mixer、Color Grading、Detail、Effects、Lens Corrections、Transform、Calibration、Masks、Inspector column、Navigator、侧栏列表 | 同宽 SwiftUI 原版与 AppKit 版并排、差值混合（相同像素黑色）、洋葱皮或闪烁比较；检查器可调绘制常量并 Copy values |
+| Performance | Basic panel drag | 各实现每秒 120 事件拖动，报告主线程占用 |
+| Recipes | Recipe Lab | 开发数据集与检查图上的全部配方、基础外观和 LUT |
+| Command Palette | Live、States | 真实编辑器上的命令面板、状态/按键日志、交互清单、照片/剪贴板/工具/透明度/主题/提示条件、时间控制与自动演示；States 展示静态状态 |
+| Export | Live、States | 真实导出对话框输出到临时目录、重复上次导出；States 展示各种格式、尺寸模式和错误 |
 
-![Tokens in the harness: the palette, type ramp and metrics](docs/images/harness-tokens.png)
+![测试应用中的颜色、字体和尺寸](docs/images/harness-tokens.png)
 
-![The harness comparing the SwiftUI Basic panel with its AppKit port](docs/images/harness-parity.png)
+![SwiftUI Basic 面板与 AppKit 版对比](docs/images/harness-parity.png)
 
-Against their SwiftUI originals, the AppKit ports score a mean difference of 0.05 (Tone Curve) to 0.12 (Basic) grey levels, with at least 99.97% of pixels within 24 levels; the rest is anti-aliasing on the slider thumbs.
+AppKit 与 SwiftUI 的平均灰阶差为 0.05（Tone Curve）至 0.12（Basic），至少 99.97% 像素差异在 24 灰阶以内，其余来自滑块圆点抗锯齿。
 
-**The Recipe Lab** (screenshots [above](#the-recipe-lab)) has four tabs:
-- **Compare:** the selected item against the original with a draggable split, before and after, A against B, flickering between them, or one recipe across the whole set. Double-click a comparison to hide the gallery.
-- **Inspect:** included settings with their keys, the camera card, Base Look table statistics, and lint with each check's measurements.
-- **Create:** a new recipe from the real Develop panels ("Edit in Develop", then "Capture"), a camera card, or an imported `.cube`, `.3dl` or HaldCLUT (a camera log LUT too, with its input space chosen on import), saved to My Recipes.
-- **Runs:** the agent studio's runs. Approve briefs next to their references, open candidates in Compare, judge pairs large on any photo, and pick finals or add them to My Recipes.
+**Recipe Lab**（[截图](#the-recipe-lab)）有四个标签页：
 
-**Launch options,** for reviews and scripted screenshots: `--scene <id>`, `--background panel|canvas|black`, `--parity-mode`, `--theme <id>`, `--appearance dark|light`, `--tint <0…1>`, `--stage-only` (no sidebar or inspector), `--window <width>x<height>` (in points, on a Retina screen when one is connected), `--history-height <points>` for the History scene's lists, `--folders-root <path>` for the Folders scene, and for the Lab `--lab-tab`, `--lab-select <recipe id>`, `--lab-compare <recipe id>`, `--lab-mode split|beforeAfter|sideBySide|flicker|acrossSet`, `--lab-image <camera>`, `--lab-run <run>` and `--lab-hide-gallery`. `--probe` measures SwiftUI and AppKit elements one by one and writes the sizes to `/tmp/redlamp-probe.txt`. `scripts/harness-capture.sh <scene> <png> [mode] [options…]` screenshots a scene; `scripts/theme-sweep.sh` captures scenes in every theme.
+- **Compare：** 可拖分割线、前后、A/B、闪烁，或一个配方遍历数据集；双击比较图隐藏图库。
+- **Inspect：** 设置与键名、相机卡、基础外观表统计、各检查测量。
+- **Create：** 从真实显影面板（Edit in Develop 后 Capture）、相机卡或导入 `.cube` / `.3dl` / HaldCLUT 创建配方，相机 Log 可指定输入空间，保存到 My Recipes。
+- **Runs：** 对照参考批准简报、比较候选、大图配对判断、选择最终结果或加入 My Recipes。
 
-To add a component, write a scene in `apps/RedlampHarness/Sources/Scenes/` and register it in `BuiltInScenes.swift`.
+**启动选项：** `--scene <id>`、`--background panel|canvas|black`、`--parity-mode`、`--theme <id>`、`--appearance dark|light`、`--tint <0…1>`、`--stage-only`（无侧栏/检查器）、`--window <width>x<height>`（pt，有 Retina 屏时用 Retina）、`--history-height <points>`、`--folders-root <path>`。Lab 有 `--lab-tab`、`--lab-select <recipe id>`、`--lab-compare <recipe id>`、`--lab-mode split|beforeAfter|sideBySide|flicker|acrossSet`、`--lab-image <camera>`、`--lab-run <run>`、`--lab-hide-gallery`。`--probe` 逐元素测 SwiftUI / AppKit 尺寸写 `/tmp/redlamp-probe.txt`；`scripts/harness-capture.sh <scene> <png> [mode] [options…]` 截场景，`scripts/theme-sweep.sh` 遍历所有主题截图。
 
-## Using Redlamp
+新增组件时，在 `apps/RedlampHarness/Sources/Scenes/` 编写场景并在 `BuiltInScenes.swift` 注册。
 
-### Supported files
+<a id="using-redlamp"></a>
 
-- **Raw:** through LibRaw 0.22, built from Redlamp's fork ([redlamp-libraw](https://github.com/pdcgomes/redlamp-libraw), CAM-30), covering most cameras from Canon, Nikon, Sony, Fujifilm (X-Trans and GFX), Panasonic, OM System and Olympus, Pentax and Ricoh, Leica, Hasselblad (3FR and FFF), Phase One (IIQ), Sigma (the fp and fp L; not Foveon X3F files), Samsung and DJI, and DNG, including Apple ProRAW. Uncompressed, compressed and lossless compressed formats are supported, and Nikon's High Efficiency NEFs (HE and HE\*) from the six bodies that write them, through a decoder the fork carries and checks on 28 CC0 samples. Bodies LibRaw 0.22 doesn't list need a LibRaw update. A camera is verified once a CC0 sample file is in the decode regression suite (`tests/decode/cameras.json`), which checks layout, crop, black and white levels, white balance, color matrix, orientation and the sensor data on every test run, and compares its colours at the default edit with a recorded reference. 35 cameras are verified (the Nikon Z5 II and Z50 II without a colour matrix yet, CAM-21): medium format from Hasselblad (the X2D 100C in 3FR and FFF, the X1D II 50C) and Phase One (the IQ4 150MP), and one or more bodies from Fujifilm (the GFX100 II among them), Canon, Nikon, Sony, Panasonic, OM System, Pentax, Ricoh, Leica, Sigma, Samsung, DJI, Apple and Google, listed with their samples in `tests/decode/samples.json` (`mise run fixtures` downloads them). [Cameras](docs/cameras.md) (also at [redlamp.app/cameras](https://redlamp.app/cameras)) lists every camera LibRaw reads and which ones Redlamp's tests verify; `scripts/camera-list.py --apply` regenerates it when a sample is added or LibRaw is updated.
-- **Bitmap:** JPEG, HEIC, TIFF, and PNG.
+## 使用 Redlamp
 
-### Keyboard shortcuts
+### 支持的文件
 
-Redlamp follows Lightroom Classic's Develop-module shortcuts. Press **⌘/** in the app for the complete, always-current list (generated from the same registry the app uses). Shortcuts for tools that arrive later are already reserved and shown dimmed, with the phase they arrive in.
+- **RAW：** 使用 Redlamp 分支的 LibRaw 0.22（[redlamp-libraw](https://github.com/pdcgomes/redlamp-libraw)，CAM-30），覆盖多数 Canon、Nikon、Sony、Fujifilm（X-Trans / GFX）、Panasonic、OM System / Olympus、Pentax / Ricoh、Leica、Hasselblad（3FR / FFF）、Phase One（IIQ）、Sigma（fp / fp L，不含 Foveon X3F）、Samsung、DJI 及 DNG（含 Apple ProRAW）。支持未压缩、压缩、无损压缩，及上述六款 Nikon 机身的 HE / HE\* NEF，由分支解码器在 28 个 CC0 样本上验证。LibRaw 0.22 未列出的机型需更新 LibRaw。
+  CC0 样本进入 `tests/decode/cameras.json` 解码回归后才标为已验证，每次检查布局、裁剪、黑白电平、白平衡、颜色矩阵、方向和传感器数据，并将默认渲染颜色与参考比较。已验证 35 款（Nikon Z5 II / Z50 II 尚无颜色矩阵，CAM-21），包括 Hasselblad X2D 100C（3FR / FFF）、X1D II 50C、Phase One IQ4 150MP、富士 GFX100 II 及其他主要品牌。样本见 `tests/decode/samples.json`，`mise run fixtures` 下载。[相机列表](docs/cameras.md)及[官网](https://redlamp.app/cameras)列出可读与已验证机型，添加样本或更新 LibRaw 后由 `scripts/camera-list.py --apply` 重生成。
+- **位图：** JPEG、HEIC、TIFF、PNG。
 
-| Area | Keys |
+<a id="keyboard-shortcuts"></a>
+
+### 键盘快捷键
+
+沿用 Lightroom Classic 显影模块快捷键。应用内按 **⌘/** 查看由同一注册表生成、始终与应用一致的完整列表；未到阶段的工具已预留快捷键，灰显并标注阶段。
+
+| 区域 | 按键 |
 | --- | --- |
-| **View** | `\` before/after · `Z` or `Space` toggle Fit/100% · scroll or pinch to zoom, in every tool · hold `Space` and drag to move the photo in a tool · `⌘=` / `⌘-` zoom in/out · `J` clipping · `⌥J` sensor clipping · `⇧L` colour-assessment view · `I` cycle info overlay · `L` cycle Lights Out · `F` full-screen preview · `T` / `F5` toolbar · `Y`, `⌥Y`, `⇧Y` side-by-side before/after *(Phase 2)* |
-| **Panels** | `Tab` hide side panels · `⇧Tab` hide all · `F6` filmstrip · `F7` left panel · `F8` right panel · `⌘1`–`⌘9` open or close Basic, Tone Curve, Color Mixer, Color Grading, Detail, Lens Corrections, Transform, Effects, Calibration |
-| **Navigation** | `←` `→` or `⌘←` `⌘→` previous/next photo |
-| **Library** | `⌥⌘1` / `⌥⌘2` Library and Develop · `⌥⌘↑` the previous module · `G` grid · `E` loupe · `C` Compare (`←` `→` the candidate, `↑` make select, `↓` swap) · `N` Survey · `=` / `-` thumbnail size · `J` cycle the grid's cell style · `\` filter bar · `⌘L` turn filters off and on · `⌘R` show the selection in Finder · `S` open or close a stack · `⌘G` group into a stack · `⇧⌘G` take a stack apart · `⇧S` the stack's top · `⇧[` / `⇧]` move a photo up or down its open stack |
-| **Develop** | `,` `.` select previous/next setting · `-` `=` decrease/increase it (`⇧` for larger steps) · `V` black & white · `W` white-balance selector · `⌘U` auto settings · `⇧⌘U` auto white balance · `⇧⌘C` / `⇧⌘V` copy/paste settings · `⌥⌘V` paste from previous · `⇧⌘R` reset all · `⌘N` new snapshot · `⌘Z` / `⇧⌘Z` undo/redo · hold `⌥` to turn group titles into "Reset …" |
-| **Tools** | `D` Edit · `⇧W` Masking · `M` linear gradient · `⇧M` radial gradient · `K` brush · `⇧J` color range · `⇧Q` luminance range · `⇧Z` depth range · `R` crop, `A` crop aspect lock, `⌘[` / `⌘]` rotate left and right · `Q` healing, `[` `]` or `⌘`-scroll size its brush (`⇧` feather), `H` hides and shows its spots, `⌫` deletes the selected spot |
-| **Masking** | `O` show/hide overlay · `⇧O` cycle overlay color · `H` show/hide pins · `⌫` delete selected mask · `Esc` finish drawing or leave the tool · brushing: `[` `]` or `⌘`-scroll size (`⇧` feather), hold `⌥` to erase · Objects: drag a box or brush (the panel chooses), `⌥`-click or `⌥`-brush to take away |
-| **Rating & flags** | `0`–`5` star rating · `[` `]` decrease/increase rating · `P` pick · `X` reject · `U` unflag · `6`–`9` red, yellow, green, blue label · `B` mark · add `⇧` to any of these to also move to the next photo (in Library, `⇧[` and `⇧]` move a photo in its stack instead) · in Library they reach every selected photo; Purple, No Label and Auto Advance are in the Photo menu, Auto Advance kept for each view: on in the loupe, off in the grid until you turn it on |
-| **File** | `⌘O` open folder · `⇧⌘E` export · `⌥⇧⌘E` export with previous · `⌘/` keyboard shortcuts · `⇧⌘L` Film Looks window · `⌘K` command palette (`⌘F` for sliders only) · `⌘Q` quit, asking first (Settings › Shortcuts turns the question off) |
+| **查看** | `\` 前后对比；`Z` / `Space` 切 Fit / 100%；各工具中滚轮或捏合缩放；按住空格拖动平移；`⌘=` / `⌘-` 放大/缩小；`J` 剪切；`⌥J` 传感器剪切；`⇧L` 色彩评估；`I` 信息；`L` 熄灯；`F` 全屏预览；`T` / `F5` 工具栏；`Y`、`⌥Y`、`⇧Y` 前后并排布局（阶段 2） |
+| **面板** | `Tab` 隐藏侧栏；`⇧Tab` 全部隐藏；`F6` 胶片条；`F7` 左栏；`F8` 右栏；`⌘1`–`⌘9` 切 Basic、Tone Curve、Color Mixer、Color Grading、Detail、Lens Corrections、Transform、Effects、Calibration |
+| **导航** | `←` / `→` 或 `⌘←` / `⌘→` 上一张/下一张 |
+| **图库** | `⌥⌘1` / `⌥⌘2` 图库/显影；`⌥⌘↑` 上个模块；`G` 网格；`E` 放大；`C` 比较（左右换候选，上键设选定，下键交换）；`N` 筛选；`=` / `-` 缩略图大小；`J` 单元格样式；`\` 筛选栏；`⌘L` 筛选开关；`⌘R` Finder 显示选择；`S` 展开/折叠堆叠；`⌘G` 堆叠；`⇧⌘G` 解散；`⇧S` 堆顶；`⇧[` / `⇧]` 在展开堆叠中移动照片 |
+| **显影** | `,` / `.` 上/下个设置；`-` / `=` 减少/增加（Shift 大步）；`V` 黑白；`W` 白平衡吸管；`⌘U` 自动；`⇧⌘U` 自动白平衡；`⇧⌘C` / `⇧⌘V` 复制/粘贴；`⌥⌘V` 上一张设置；`⇧⌘R` 全重置；`⌘N` 快照；`⌘Z` / `⇧⌘Z` 撤销/重做；按住 Option 将组标题变为 Reset… |
+| **工具** | `D` 编辑；`⇧W` 蒙版；`M` 线性渐变；`⇧M` 径向；`K` 画笔；`⇧J` 颜色范围；`⇧Q` 明亮度范围；`⇧Z` 深度范围；`R` 裁剪；`A` 锁裁剪比例；`⌘[` / `⌘]` 左/右旋转；`Q` 修复；`[` / `]` 或 ⌘-滚动调画笔大小（Shift 羽化）；`H` 隐藏/显示修复点；`⌫` 删除选中修复点 |
+| **蒙版** | `O` 叠加；`⇧O` 叠加颜色；`H` 图钉；`⌫` 删除选中蒙版；`Esc` 完成绘制/离开工具；画笔用 `[` / `]` 或 ⌘-滚动调大小（Shift 羽化），Option 擦除；物体按面板选项框选/涂画，Option-点击/涂画减去 |
+| **评分与旗标** | `0`–`5` 星级；`[` / `]` 减/增星；`P` 选中；`X` 拒绝；`U` 取消旗标；`6`–`9` 红/黄/绿/蓝标签；`B` 标记；加 Shift 同时前进下一张（图库 `⇧[` / `⇧]` 用于堆叠排序）。图库作用于全部选择；紫色、无标签、Auto Advance 在 Photo 菜单，自动前进按视图记忆，放大默认开、网格默认关 |
+| **文件** | `⌘O` 打开文件夹；`⇧⌘E` 导出；`⌥⇧⌘E` 重复上次导出；`⌘/` 快捷键参考；`⇧⌘L` Film Looks；`⌘K` 命令面板（`⌘F` 仅滑块）；`⌘Q` 确认后退出，可在 Settings › Shortcuts 关闭确认 |
 
-Ratings, flags and color labels are saved in the photo's sidecar and shown on the filmstrip.
+评分、旗标、颜色标签保存在照片 sidecar 并显示于胶片条。
 
-**Slider gestures:**
-- Double-click a label or thumb to reset it.
-- Shift-drag for fine control.
-- Option-drag Exposure, Highlights, Shadows, Whites, or Blacks to preview clipping.
-- Click a value to type a new one, and use the arrow keys to step it (Shift steps by ten).
-- Drag a value left or right to scrub it, Shift for fine control; a drag is one history step.
+**滑块操作：**
 
-### Where edits are stored
+- 双击标签或滑块圆点重置。
+- Shift-拖动微调。
+- Option-拖动曝光、高光、阴影、白色、黑色查看剪切。
+- 点击数值输入，方向键步进，Shift 十倍步长。
+- 左右拖动数值调整，Shift 微调，一次拖动记一步历史。
 
-Edits are saved next to the photo, in `IMG_1234.ARW.redlamp`. It is a package (Finder shows it as one file): `edit.json` holds the edit recipe and any snapshots, and `masks/` holds the bitmaps of AI masks as 8-bit PNGs named by their SHA-256, which the JSON refers to. Brush strokes and range masks are part of the JSON. Only values that differ from the defaults are stored, so sidecars stay small. `history/` holds one file per editing session: its first step's edit, then each later step as a [JSON Patch](https://www.rfc-editor.org/rfc/rfc6902) from the one before, so a slider step stores one value. Resetting a photo completely deletes its sidecar, unless it still holds history. Filmstrip thumbnails are cached apart from the photos, in `~/Library/Caches/app.redlamp/Thumbnails`, one file per folder. The sidecar format is published, with a JSON Schema ([format](docs/recipes/sidecar-format.md)).
+<a id="where-edits-are-stored"></a>
 
-Sidecars carry two version numbers:
-- The **format version** describes the file's syntax. Older formats are migrated silently when read.
-- The **process version** records the rendering behavior the edit was made with, like Lightroom's process versions. An edit keeps rendering the way it did when it was made; moving it to a newer process is always an explicit choice. Process 2 (October 2026) sizes grain to the frame and makes it strongest in the shadows, as film's is. Process 3 shows a JPEG, HEIC, PNG or TIFF as the file at default settings, and gives halation's extra glow only to small lights. Process 4 corrects a DNG's colour with its embedded camera profile's HueSatMap, as Lightroom does. Process 5 applies the lens correction the file carries (DNG warp and vignetting opcodes, Sony's built-in profile), with Enable Profile Corrections in the Lens Corrections panel, and process 6 Fujifilm's too. Process 7 makes Highlights and Shadows edge-aware, process 8 makes Dehaze's haze map follow the photo's edges, process 9 makes Clarity edge-aware, and process 10 works out Highlights and Shadows, Clarity, Dehaze and glow from the photo as its Remove, Heal and Clone spots leave it, so a removed object leaves no trace, and process 11 puts Texture, Clarity and sharpening on one decomposition of the noise-reduced photo. Process 12 fills a Remove spot only from what the edit keeps, never from its other Remove spots or the spots after it, so removing several things at once doesn't copy one into another. Process 13 refines coarse AI masks' edges (iPhone mattes, face parts) at the size the photo is drawn at, guided by the photo's own edges, so they stay sharp at full size, and makes a mask's Whites and Blacks move the end points as the global sliders do. Process 14 applies a Sky mask's edit to the sky's share of each pixel along its edge, so a darkened sky leaves no light rim along twigs, and keeps an AI mask's stray hairs when its Feather or Edge is moved. Process 15 rebuilds highlights the camera clipped in one or two colours with the colour around them, and fades areas clipped in every colour to neutral, so a sky clipped in green and blue no longer turns lilac when Highlights or Exposure pull it below white. Process 16 keeps a raw's values below black through the demosaic and noise reduction, so the deepest shadows at very high ISO no longer turn magenta or lift, opens each camera's raws about as bright as its own JPEGs, and applies the distortion correction that Panasonic's and OM System's raws carry, as it does Sony's and Fujifilm's. Process 17 corrects a raw whose file carries no lens correction with a profile of its lens made on another body, scaled to its sensor, or with one from Camera Raw's lens profile folders where Lightroom Classic or Camera Raw installed them. Process 18 makes negative Dehaze add haze where the photo's haze map finds it, and balances Sony's YCbCr ARWs and Nikon's sRAW NEFs, which the camera has already white-balanced, only once, so they no longer open pink. Process 19 opens a Fujifilm raw shot at DR200 or DR400 as bright as at DR100, and develops the Fujifilm X-E5's raws with a colour matrix. Process 20 opens the sRAW and mRAW files of 15 Canon bodies as bright as the same camera's full raws. Process 21 lets Saturation, Vibrance, the Color Mixer and Point Color raise the saturation of bright colours that are already brighter than the output can show at their saturation, as they raise darker ones', so a bright yellow or red comes out more saturated and a little darker instead of staying pale. Edits made before each keep the behaviour they were made with.
+### 编辑存储位置
 
-Settings a newer Redlamp wrote, but this version doesn't know, are kept and written back unchanged, at every level of the edit. A sidecar that a save would change in any other way opens read-only, as does one written with a newer format or process version and one that can't be read; none of them is ever overwritten or deleted, and the photo says why it can't be edited. One that can't be read for now, such as an iCloud file not yet downloaded, is read again until it can be, and nothing else that writes edits (a rating, Sync or Paste) writes over it meanwhile. A damaged one, whose edit file is cut short or isn't JSON, can be started over: the damaged file stays in the sidecar, renamed, and the photo opens with a new edit. Conflicting iCloud copies are merged only when every one of them can be. Sidecars are only rewritten when their content changes. Saves are written one at a time, in order, at most 2 seconds after an edit (or when a drag pauses); quitting saves first. If a save fails, the photo says so, with Retry, and Redlamp keeps trying; a failed edit is kept and retried when the photo is opened again, and quitting with edits that still can't be saved asks first. When another app or Mac saved the open photo's sidecar meanwhile, Redlamp merges the two edits, keeping each side's changes, and keeps the other edit as a snapshot where both changed the same setting. An interrupted save or delete leaves nothing half-written behind. An export, from the app or the `redlamp` CLI, never replaces a photo: not its source, not a raw file, and not an image Redlamp didn't export. Format 2 renamed `profile` to `baseLook`; format-1 sidecars still read. Format 3 added brush, range and AI mask components and made sidecars packages; a single-file sidecar is read as it is and becomes a package on its next save.
+编辑保存在照片旁的 `IMG_1234.ARW.redlamp` 包（Finder 显示为单个文件）。`edit.json` 保存配方与快照，`masks/` 保存以 SHA-256 命名的 8 位 PNG AI 蒙版，JSON 引用它们；画笔笔画和范围蒙版直接存 JSON。仅保存偏离默认的值。`history/` 每次会话一个文件，先保存第一步完整编辑，之后用相对前一步的 [JSON Patch](https://www.rfc-editor.org/rfc/rfc6902)，滑块一步只存一个值。完全重置时删除 sidecar，除非仍有历史。缩略图单独缓存于 `~/Library/Caches/app.redlamp/Thumbnails`，每文件夹一个文件。格式及 JSON Schema 见[文档](docs/recipes/sidecar-format.md)。
 
-### Where recipes are stored
+Sidecar 有两种版本号：
 
-Recipes are single `.redrecipe` JSON files ([format](docs/recipes/recipe-format.md)). Yours are in `~/Library/Application Support/Redlamp/Recipes/`, installed ones in `Recipes/Installed/`, and every Base Look ever installed in `Looks/`, by content. Applying a recipe writes its resolved values into the photo's edit, and a look table is pinned by its SHA-256, so moving a recipe to the Trash or updating it never changes a photo already edited with it. **Move to Trash** moves every version of the recipe's file to the Trash; its looks stay in `Looks/` for the photos that use them, and those no other recipe uses are recorded in `Recipes/unlisted-looks.json`, so no list shows them again, as are looks removed from Base Looks. The built-in folders you hide are kept in `Recipes/hidden-folders.json`. If a pinned look is missing, the photo shows without it and says so. Recipe files are data, never code, and every value is checked when a file is read.
+- **格式版本（format）：** 描述文件语法，读取旧版时自动迁移。
+- **处理版本（process）：** 描述创建编辑时的渲染行为。已有编辑保持原效果，升级始终由用户主动选择。各版本变化如下，旧编辑仍保留创建时行为。
 
-## Architecture
+| 处理版本 | 渲染变化 |
+| --- | --- |
+| 2（2026 年 10 月） | 颗粒按画幅缩放，阴影最明显 |
+| 3 | JPEG / HEIC / PNG / TIFF 默认设置还原文件自身；光晕额外发光仅作用于小光源 |
+| 4 | DNG 应用内嵌相机 HueSatMap |
+| 5 | 应用 DNG 畸变/暗角 opcode、Sony 内嵌镜头校正，可由 Enable Profile Corrections 控制 |
+| 6 | 增加富士内嵌镜头校正 |
+| 7 | 高光/阴影识别边缘 |
+| 8 | 去朦胧雾图跟随图像边缘 |
+| 9 | 清晰度识别边缘 |
+| 10 | 在移除/修复/仿制之后的图像上计算高光、阴影、清晰度、去朦胧和发光，去掉对象不留分析痕迹 |
+| 11 | 纹理、清晰度、锐化共用降噪图像分解 |
+| 12 | 移除仅从编辑保留区域取样，不从其他移除点或之后的修复点取样，避免多物体互相复制 |
+| 13 | 按显示尺寸引导细化粗 AI 蒙版，局部 Whites / Blacks 像全局一样移动端点 |
+| 14 | 天空边缘只调整像素中的天空份额，避免细枝亮边；Feather / Edge 保留散发 |
+| 15 | 用周边颜色重建一/二通道饱和高光，全部饱和时转中性，避免过曝天空拉回后变紫 |
+| 16 | 去马赛克和降噪保留黑电平以下 RAW 值，防高 ISO 深阴影偏紫/抬亮；各相机 RAW 初始亮度接近 JPEG；应用 Panasonic / OM System 内嵌畸变 |
+| 17 | 无内嵌校正时读取可按传感器缩放的其他机身镜头配置，或原位读取 Lightroom / Camera Raw 的配置 |
+| 18 | 负去朦胧按雾图加雾；Sony YCbCr ARW / Nikon sRAW NEF 已机内白平衡，仅处理一次，避免偏粉 |
+| 19 | 富士 DR200 / DR400 RAW 与 DR100 等亮，X-E5 使用颜色矩阵 |
+| 20 | 15 款 Canon 的 sRAW / mRAW 亮度与全 RAW 一致 |
+| 21 | 饱和度、自然饱和度、混色器、点颜色能增强超出输出可表现范围的明亮颜色，让亮黄/红更饱和、略暗，而非保持苍白 |
 
-The rendering engine and the UI are completely separate. The UI talks to the engine only through `RedlampEngineAPI`, a small, message-based, value-type API. Rendered frames come back as IOSurfaces, so pixels are never copied across the boundary.
+新版写入而本版不认识的设置会在编辑的各层原样保留并写回。如果保存会以其他方式改变 sidecar，或格式/处理版本更新、文件不可读，则以只读打开，绝不覆盖删除，并说明原因。iCloud 尚未下载等暂时不可读文件持续重试，此时评分、同步、粘贴也不会覆盖。截断或非 JSON 的损坏文件可重新开始，旧文件在包内改名保留，再创建新编辑；iCloud 冲突副本仅在全部可合并时合并。
+
+内容变化才重写 sidecar，保存按顺序单次执行，编辑后最多 2 秒或拖动暂停时保存，退出先保存。失败显示 Retry 并持续重试，重开照片也会恢复未保存编辑；仍有保存失败时退出需确认。另一应用或 Mac 同时修改时合并双方变化，同一设置冲突则保留另一份为快照。中断保存/删除不留半写入文件。应用和 CLI 导出绝不替换原照片、RAW 或非 Redlamp 导出的图像。格式 2 将 `profile` 改名 `baseLook`，仍读格式 1；格式 3 增加画笔、范围、AI 蒙版及包结构，旧单文件可读，下次保存转为包。
+
+### 配方存储位置
+
+配方是单个 `.redrecipe` JSON 文件，见[格式](docs/recipes/recipe-format.md)。个人配方在 `~/Library/Application Support/Redlamp/Recipes/`，安装配方在其下 `Installed/`，安装过的基础外观按内容存于同级 `Looks/`。应用配方时将解析后的值写入照片编辑，外观表用 SHA-256 固定，因此删除/更新配方不改变旧照片。
+
+Move to Trash 将配方所有版本移到废纸篓，外观仍留在 `Looks/` 为旧照片渲染；其他配方不再使用的外观记入 `Recipes/unlisted-looks.json`，不再列出，从 Base Looks 移除的外观同理。隐藏内置文件夹记入 `Recipes/hidden-folders.json`。固定外观缺失时，照片不应用它并提示。配方始终是数据而非代码，读取时验证所有值。
+
+<a id="architecture"></a>
+
+## 架构
+
+渲染引擎与 UI 完全分离，只通过 `RedlampEngineAPI` 的小型、消息式值类型 API 通信。渲染帧以 IOSurface 返回，边界之间不复制像素。
 
 ```mermaid
 flowchart LR
-    subgraph ui [UI - macOS; iPad and iPhone in Phase 5]
-        Views["AppKit panels + RedlampDesign"] --> Model["EditorModel"]
-        Canvas["Metal canvas"]
+    subgraph ui [界面 - macOS；iPad 和 iPhone 属于阶段 5]
+        Views["AppKit 面板 + RedlampDesign"] --> Model["EditorModel"]
+        Canvas["Metal 画布"]
     end
-    subgraph api [RedlampEngineAPI - value types only]
+    subgraph api [RedlampEngineAPI - 仅值类型]
         Req["RenderRequest / EditRecipe"]
-        Frame["RenderedFrame: IOSurface + histogram"]
+        Frame["RenderedFrame：IOSurface + 直方图"]
     end
-    subgraph engine [Engine - platform-neutral, no UI imports]
-        Sched["Latest-wins render loop"] --> Kernels["Fused Metal develop kernel"]
-        Pyramid["Demosaiced mip pyramid"] --> Kernels
-        Pyramid --> Detail["Detail stage: denoise, sharpen, local contrast (cached)"] --> Kernels
-        Decode["LibRaw / ImageIO decode"] --> Pyramid
+    subgraph engine [引擎 - 平台无关，不导入 UI]
+        Sched["最新请求优先的渲染循环"] --> Kernels["融合 Metal 显影内核"]
+        Pyramid["去马赛克 mip 金字塔"] --> Kernels
+        Pyramid --> Detail["缓存细节阶段：降噪、锐化、局部对比"] --> Kernels
+        Decode["LibRaw / ImageIO 解码"] --> Pyramid
     end
     Model --> Req --> Sched
     Kernels --> Frame --> Canvas
 ```
 
-**The pipeline:**
-1. LibRaw unpacks the sensor data.
-2. The GPU applies black and white levels and the as-shot white balance, repairs hot pixels, and rebuilds clipped highlights.
-3. The image is demosaiced and cached as a mip pyramid. Its noise level is read from the file or measured from the raw data.
-4. When noise reduction is on, a spatial stage denoises the pyramid texels behind the rendered region: an à-trous wavelet decomposition in a noise-stabilized opponent space, with each scale's detail shrunk where it is indistinguishable from noise. Sharpening follows: a fixed-strength copy of the same denoiser gives a clean luminance, whose log detail (an unsharp mask mixed with four Richardson–Lucy iterations by the Detail slider) scales the untouched RGB, so noise isn't sharpened; that analysis is cached per region and Radius. Then Texture and Clarity, as gains on bands of log luminance between pyramid levels. The result is cached per region, pyramid level and settings.
-5. The fused develop kernel first evaluates every mask's coverage for the pixel, and each mask's sliders join their global counterparts at the same step. On scene-referred linear light it applies Dehaze, the white-balance ratio, the camera matrix to linear Rec.2020, exposure, halation and bloom, and tone (Contrast, Highlights and Shadows) as luminance gains in log space. A hue-preserving tone curve then rolls highlights off smoothly to white at +4 EV above middle grey, with Whites and Blacks as its end points (a scene-referred Base Look takes its place), and the values become display-referred. On those it applies a display-referred Base Look's table, OKLCh color work (vibrance, saturation, mixer, grading), the tone-curve lookup, vignette and grain, all still in Rec.2020 primaries, and finally a hue-preserving fit into the output gamut (sRGB or Display P3) and the output encoding. Whether the color work should move before the tone curve is an open question, to be settled by an A/B test (TON-31).
+**处理管线：**
 
-**Packages** (`packages/`; `Tuist/ProjectDescriptionHelpers/Module.swift` is the single source of truth for which package may depend on which):
+1. LibRaw 解包传感器数据。
+2. GPU 应用黑白电平与拍摄白平衡，修热像素、重建饱和高光。
+3. 去马赛克并缓存 mip 金字塔，从文件读取或从 RAW 实测噪声。
+4. 开启降噪时，对渲染区域背后的金字塔纹素进行空间处理：在噪声稳定化的对立色空间做 à-trous 小波分解，各尺度中不可区分于噪声的细节被收缩。锐化用固定强度降噪副本获取干净明亮度，以对数细节（反差锐化与四次 Richardson–Lucy 按 Detail 混合）缩放未修改 RGB，避免锐化噪声；按区域/Radius 缓存分析。随后纹理/清晰度增强金字塔层间对数明亮度频段，结果按区域、金字塔级别、设置缓存。
+5. 融合显影内核先计算每像素蒙版覆盖，各局部滑块与全局对应项在同一阶段参与。在线性场景光中依次应用去朦胧、白平衡比、相机矩阵转线性 Rec.2020、曝光、光晕、柔光，以及对数空间明亮度增益形式的对比/高光/阴影。保色相色调曲线将中灰以上 +4 EV 的高光平滑滚向白色，以 Whites / Blacks 为端点（场景参照基础外观替代曲线），转为显示参照。之后应用显示参照基础外观表、OKLCh 颜色处理（自然饱和度、饱和度、混色器、分级）、色调曲线查找、暗角、颗粒，仍保持 Rec.2020 原色，最后保色相地映射到 sRGB / Display P3 输出色域并编码。颜色处理是否应移到色调曲线前仍待 A/B 决定（TON-31）。
 
-| Package | Role |
+**模块**位于 `packages/`，依赖关系以 `Tuist/ProjectDescriptionHelpers/Module.swift` 为唯一来源：
+
+| 模块 | 职责 |
 | --- | --- |
-| `RedlampEngineAPI` | Public contract: `EditRecipe`, parameter schema, render requests and frames, `EditingEngine` |
-| `RedlampKernels` | Metal shaders (demosaic, develop, histogram) and their parameter layouts |
-| `RedlampColor` | Color spaces, color-temperature math (Robertson), camera color model, OKLab |
-| `RedlampServices` | Decoding (LibRaw, ImageIO) and thumbnails |
-| `RedlampDocument` | Sidecars, snapshots, library scanning, export writers |
-| `RedlampRecipes` | Recipes and Base Looks: the `.redrecipe` format and validator, the library and look store, camera recipe cards, `.cube`, `.3dl` and HaldCLUT import with camera log input spaces, lint, style fingerprints and the fitter, and the agent studio's run format. Platform-neutral and UI-free, so the apps, the CLI and a future companion app share it |
-| `RedlampEngine` | Sessions, the GPU pyramid, render loop, analysis (auto WB, auto tone, eyedropper) |
-| `RedlampCanvas` | Metal canvas that samples frame IOSurfaces directly, presented from its own display-link thread; zoom and pan |
-| `RedlampDesign` | Design tokens (colors, type, metrics) for SwiftUI and AppKit, and the AppKit panel components: slider rows, panel sections, control rows |
-| `RedlampUI` | Develop panels, sidebar, filmstrip, `EditorModel` |
+| `RedlampEngineAPI` | 公共契约：`EditRecipe`、参数 schema、渲染请求/帧、`EditingEngine` |
+| `RedlampKernels` | 去马赛克、显影、直方图 Metal 着色器及参数布局 |
+| `RedlampColor` | 色彩空间、Robertson 色温、相机颜色模型、OKLab |
+| `RedlampServices` | LibRaw / ImageIO 解码与缩略图 |
+| `RedlampDocument` | Sidecar、快照、图库扫描、导出写入 |
+| `RedlampRecipes` | 配方/基础外观格式与验证、库与存储、相机配方卡、含 Log 空间的 LUT 导入、检查、风格指纹/拟合器、Agent 工作记录；平台无关无 UI，由应用、CLI、未来配套应用共享 |
+| `RedlampEngine` | 会话、GPU 金字塔、渲染循环、自动白平衡/色调/吸管分析 |
+| `RedlampCanvas` | 直接采样 IOSurface 的 Metal 画布，独立显示同步线程，缩放平移 |
+| `RedlampDesign` | SwiftUI / AppKit 共用颜色、字体、尺寸及 AppKit 滑块行、面板、控件行 |
+| `RedlampUI` | 显影面板、侧栏、胶片条、`EditorModel` |
 
-**Apps** (`apps/`): `RedlampMac`, the macOS app and composition root; `RedlampCLI`, the headless `redlamp` tool; and `RedlampHarness`, the UI component harness (see [Component harness](#component-harness)).
+**应用**位于 `apps/`：`RedlampMac` 是 macOS 应用和组合入口，`RedlampCLI` 是无界面工具，`RedlampHarness` 是[组件测试应用](#component-harness)。
 
-**The panels are AppKit, drawn to match SwiftUI pixel for pixel.** SwiftUI re-walks its whole view tree on every change, however small, so dragging one slider in a window full of panels kept the main thread busy. The Develop panels are built from `RedlampDesign`'s AppKit components instead: each control observes only the values it shows (a small `Tracker` over Swift Observation) and redraws only itself. Native controls such as menus and segmented pickers stay SwiftUI, each hosted on its own. The SwiftUI originals are kept as the reference the ports are checked against (`--swiftui-panels` runs the app with them).
+**AppKit 面板以 SwiftUI 为像素参考。** SwiftUI 在每次小变化时重新遍历视图树，导致满面板窗口拖动一个滑块也占满主线程。AppKit 组件通过基于 Swift Observation 的小型 Tracker 只观察自身值、只重绘自身。菜单和分段选择等原生控件仍由各自独立承载的 SwiftUI 提供。保留 SwiftUI 原版用于对比，`--swiftui-panels` 可切回。
 
-**Engineering principles:**
-- **Swift for everything on the CPU side, Metal for every pixel.** C and C++ appear only in vendored libraries.
-- **Swift 6 language mode**, with warnings treated as errors, on arm64 only.
-- **CI-enforced boundaries.** `scripts/check-engine-purity.sh` fails the build if an engine package imports a UI framework, or if a UI package imports engine internals.
-- **The parameter schema is shared.** Slider names, ranges, defaults, and whether a parameter renders yet are defined once, in `RedlampEngineAPI`, and both the engine and the UI read them.
+**工程原则：**
 
-### Reporting bugs and feedback
+- CPU 侧使用 Swift，像素处理使用 Metal；C/C++ 仅存在于随项目管理的第三方库。
+- Swift 6 语言模式，警告视为错误，仅 arm64。
+- CI 用 `scripts/check-engine-purity.sh` 强制边界：引擎不得导入 UI 框架，UI 不得导入引擎内部。
+- 参数 schema 共用：名称、范围、默认值、是否已参与渲染在 `RedlampEngineAPI` 定义一次，引擎和 UI 共同读取。
 
-Report a Bug or Send Feedback (the toolbar's Feedback button, or Help › Report a Bug or Send Feedback…) files an issue in [Redlamp's GitHub issues](https://github.com/pdcgomes/redlamp/issues), which are public. It goes through redlamp.app, which files it as the Redlamp Feedback bot, so you don't need a GitHub account. The first time, a short note asks you to keep reports friendly; Preview the Report shows exactly what will be posted.
+<a id="reporting-bugs-and-feedback"></a>
 
-You choose the area (Develop › Noise Reduction, Masking › Objects, Export › Formats and Quality, and so on through every part of the app; the list is in [docs/feedback/areas.json](docs/feedback/areas.json)), and the sheet suggests the one you were using. Each of these goes with your words unless you turn it off: the Redlamp version and the Mac (model, chip, memory, GPU, displays, macOS); the open photo's format, camera, lens, exposure, size and the kind of disk it's on; its edit (the settings you changed, masks and how they were made, the recipe) and this session's history; what you did in the last 15 minutes (photos opened, tools, panels, actions, edits, messages, exports, slow renders); and Redlamp's own log. A `diagnostics.json` beside the issue holds the same in full, with the edit in the sidecar format, so it can be tried on another photo from the same camera.
+### 报告问题与反馈
 
-Paths, folder names, location and serial numbers are never included, and neither is the photo: photos are named Photo A, Photo B unless you choose to include file names, and a screenshot of Redlamp's window is sent only if you tick it. Images you add lose their metadata first. Screenshots and `diagnostics.json` are stored in the public [redlamp-feedback](https://github.com/pdcgomes/redlamp-feedback) repository. To show a video, add it to the issue on GitHub once it's sent.
+工具栏 Feedback 或 **Help › Report a Bug or Send Feedback…**通过 redlamp.app 的 Redlamp Feedback bot 创建公开 [GitHub issue](https://github.com/pdcgomes/redlamp/issues)，无需 GitHub 账户。首次提醒友善交流，**Preview the Report** 显示确切发布内容。
 
-Help › Your Reports lists the reports sent from this Mac (kept in `~/Library/Application Support/Redlamp/Feedback`), each opening on GitHub, where anyone can read it and its replies. Once you've sent one, Redlamp asks redlamp.app every few hours how your reports are doing, and the Feedback button counts replies and changes; turn this off in Your Reports. A report that can't be sent waits there and goes when redlamp.app can be reached, or can be saved as files or filed on GitHub's own page instead. Debug builds send dry runs (see [web/README.md](web/README.md) to try the relay locally).
+选择区域，如 Develop › Noise Reduction、Masking › Objects、Export › Formats and Quality（完整列表见 [docs/feedback/areas.json](docs/feedback/areas.json)），默认推荐最近使用区域。除非关闭，报告随附：Redlamp 版本与 Mac 型号/芯片/内存/GPU/显示器/macOS；当前照片格式/相机/镜头/曝光/尺寸/磁盘类型；编辑设置、蒙版及生成方式、配方、本次历史；最近 15 分钟打开照片、工具、面板、动作、编辑、消息、导出、慢渲染；Redlamp 日志。`diagnostics.json` 保存完整内容，编辑采用 sidecar 格式，便于在同机型照片复现。
 
-## Contributing
+不包含路径、文件夹名、位置、序列号或原照片。照片默认称 Photo A、Photo B，可主动包含文件名；只有勾选才发送 Redlamp 窗口截图，添加图片先移除元数据。截图与 `diagnostics.json` 存在公开 [redlamp-feedback](https://github.com/pdcgomes/redlamp-feedback) 仓库。视频可发送后在 GitHub issue 添加。
 
-Redlamp is at an early stage and moving quickly. Issues and discussion are very welcome: Report a Bug or Send Feedback in the app files an issue for you, with the details that help. To ask a question or follow along, join the [Redlamp Discord](https://discord.gg/4VZpxpgRCA).
+**Help › Your Reports** 列出本机报告（存于 `~/Library/Application Support/Redlamp/Feedback`），可在 GitHub 查看公开回复。发送后每隔几小时向 redlamp.app 查询状态，Feedback 按钮显示回复/变化数量，可在 Your Reports 关闭。无法发送时排队重试，也可保存文件或转 GitHub 页面提交。Debug 构建发送演练报告，本地中继测试见 [web/README.md](web/README.md)。
 
-- **Clean-room policy.** No GPL or LGPL code or data. Algorithms are implemented from published papers and specifications. Reading GPL projects such as darktable and RawTherapee to understand an idea is fine, but never port, translate or paraphrase their code, and never copy their data (profiles, tables, presets).
-- **Third-party components:** LibRaw is used under its CDDL-1.0 option, and two files ported from it, Markesteijn's X-Trans demosaic (`DemosaicXTrans.metal`, `XTransDemosaic.swift`), are CDDL-1.0 too (`LICENSES/CDDL-1.0.txt`). libjxl (BSD-3-Clause, with Google's patent grant) writes JPEG XL exports, built with Highway (used under its BSD-3-Clause option), Brotli (MIT) and skcms (BSD-3-Clause); their licences are in `LICENSES/`. MLX Swift (MIT), with the parts it bundles (MLX, MLX C, metal-cpp, {fmt}, JSON for Modern C++ and PocketFFT), and Swift Numerics (Apache-2.0) run generative fill's models on the Mac. The app lists every component's licence, each model's licence and the trademark notices in Help › Acknowledgements. Planned additions are lcms2 (MIT) and the lensfun database (CC-BY-SA, data only).
-- **Conventions:**
-  - Run `mise run setup` once, so commits are linted and pushes to main are tested, and `mise run lint` and `mise run test` before sending changes.
-  - Keep engine code free of UI imports.
-  - New parameters go into the schema in `RedlampEngineAPI/Sources/ParameterSpec.swift`.
-- **Working with agents:** most of Redlamp is written by AI agents, and every change meets the same checks whoever writes it. [docs/working-with-agents.md](docs/working-with-agents.md) sets out the bar, what agent work costs and the habits that keep it within a budget, and [docs/rooms.md](docs/rooms.md) describes the rooms that releases, reports, the blog, press outreach and support are run from.
-- **Fixtures:** `mise run fixtures` downloads CC0 samples. Please don't commit RAW files.
+<a id="contributing"></a>
 
-## Support Redlamp
+## 参与贡献
 
-Redlamp is free, with no subscription and no cloud. If you'd like to support its development, you can do so on [Ko-fi](https://ko-fi.com/pdcgomes).
+Redlamp 仍在早期，更新较快。欢迎问题与讨论，应用内反馈会带上排查所需信息；提问或关注进展可加入 [Discord](https://discord.gg/4VZpxpgRCA)。
 
-## License and acknowledgements
+- **独立实现政策：** 不使用 GPL / LGPL 代码或数据。按公开论文、规范实现；可阅读 darktable、RawTherapee 理解思想，但不移植、翻译、改写其代码，也不复制配置文件、表格、预设数据。
+- **第三方组件：** LibRaw 采用 CDDL-1.0 选项，移植的 Markesteijn X-Trans 文件 `DemosaicXTrans.metal`、`XTransDemosaic.swift` 也按 CDDL-1.0（`LICENSES/CDDL-1.0.txt`）。libjxl 用 BSD-3-Clause（含 Google 专利授权），与 Highway（BSD 选项）、Brotli（MIT）、skcms（BSD）共同导出 JPEG XL。MLX Swift（MIT）及 MLX、MLX C、metal-cpp、{fmt}、JSON for Modern C++、PocketFFT，和 Swift Numerics（Apache-2.0）负责设备端生成式模型。许可证在 `LICENSES/`，Help › Acknowledgements 列组件、模型许可及商标。未来计划 lcms2（MIT）和 lensfun 数据库（CC-BY-SA，仅数据）。
+- **代码约定：** 每次克隆先 `mise run setup`；提交改动前 `mise run lint`、`mise run test`；引擎不导入 UI；新参数加入 `RedlampEngineAPI/Sources/ParameterSpec.swift`。
+- **与 Agent 协作：** 大部分代码由 AI agent 编写，所有贡献接受同样检查。[协作说明](docs/working-with-agents.md)描述质量、成本和预算习惯，[工作室说明](docs/rooms.md)介绍发布、反馈、博客、媒体与支持工作方式。
+- **测试样本：** `mise run fixtures` 下载 CC0 文件，请勿提交 RAW 文件。
 
-Redlamp is licensed under the **Mozilla Public License 2.0**; see [LICENSE](LICENSE).
+<a id="support-redlamp"></a>
 
-Redlamp builds on the work of others:
-- [LibRaw](https://www.libraw.org) for RAW unpacking (CDDL-1.0)
-- [libjxl](https://github.com/libjxl/libjxl), JPEG XL's reference library, for JPEG XL export (BSD-3-Clause), with [Highway](https://github.com/google/highway) (BSD-3-Clause), [Brotli](https://github.com/google/brotli) (MIT) and [skcms](https://skia.googlesource.com/skcms) (BSD-3-Clause)
-- [raw.pixls.us](https://raw.pixls.us) for CC0 sample files
-- Björn Ottosson's [OKLab](https://bottosson.github.io/posts/oklab/) color space
-- Robertson's method for correlated color temperature
-- The Malvar–He–Cutler demosaicing paper, and Menon, Andriani and Calvagno's directional-filtering demosaic (2007)
-- Zhang and Brainard's estimation of saturated pixel values (2004), for highlight reconstruction
-- He, Sun and Tang's dark channel prior (2009), for Dehaze, and Liu, Tanaka and Okutomi's patch-based noise level estimation (2013)
-- He, Sun and Tang's guided filter (2010) and He and Sun's fast guided filter (2015), for mask edges, edge-aware Highlights and Shadows, and Dehaze's haze map, with Vincent's grayscale reconstruction (1993)
-- The à-trous wavelet and generalized Anscombe transform literature, for noise reduction
-- Krzysztof Narkowicz's filmic curve fit
+## 支持 Redlamp
 
-Redlamp is not affiliated with Adobe. Lightroom is a trademark of Adobe Inc. and is referenced only to describe familiar workflows.
+Redlamp 免费，无订阅，无需云服务。可以通过 [Ko-fi](https://ko-fi.com/pdcgomes) 支持上游开发。
+
+<a id="license-and-acknowledgements"></a>
+
+## 许可证与致谢
+
+Redlamp 采用 **Mozilla Public License 2.0**，见 [LICENSE](LICENSE)。
+
+项目基于以下工作：
+
+- [LibRaw](https://www.libraw.org)：RAW 解包（CDDL-1.0）。
+- [libjxl](https://github.com/libjxl/libjxl)：JPEG XL 参考库与导出（BSD-3-Clause），以及 [Highway](https://github.com/google/highway)（BSD-3-Clause）、[Brotli](https://github.com/google/brotli)（MIT）、[skcms](https://skia.googlesource.com/skcms)（BSD-3-Clause）。
+- [raw.pixls.us](https://raw.pixls.us)：CC0 测试样本。
+- Björn Ottosson 的 [OKLab](https://bottosson.github.io/posts/oklab/) 色彩空间。
+- Robertson 相关色温方法。
+- Malvar–He–Cutler 去马赛克论文，以及 Menon、Andriani、Calvagno 的方向滤波去马赛克（2007）。
+- Zhang、Brainard 的饱和像素估计（2004），用于高光重建。
+- He、Sun、Tang 暗通道先验（2009），用于去朦胧；Liu、Tanaka、Okutomi 基于图块的噪声估计（2013）。
+- He、Sun、Tang 引导滤波（2010）与 He、Sun 快速引导滤波（2015），用于蒙版边缘、高光/阴影和雾图，以及 Vincent 灰度重建（1993）。
+- à-trous 小波与广义 Anscombe 变换相关降噪文献。
+- Krzysztof Narkowicz 的电影感曲线拟合。
+
+Redlamp 与 Adobe 无关联。Lightroom 是 Adobe Inc. 的商标，仅用于描述熟悉的工作流程。
