@@ -12,10 +12,18 @@ struct LightroomImportProgressView: View {
         if let run = screen.run {
             HStack(alignment: .top, spacing: 10) {
                 progress
-                LightroomSection("Photos a second") {
+                LightroomSection(String(
+                    localized: "Photos a second",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )) {
                     ThroughputChart(bins: run.throughput)
                         .accessibilityElement(children: .ignore)
-                        .accessibilityLabel("Photos a second")
+                        .accessibilityLabel(String(
+                            localized: "Photos a second",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                         .accessibilityValue(screen.throughputAccessibilityValue)
                     Text(screen.throughputCaption)
                         .font(Typography.caption.font)
@@ -28,11 +36,24 @@ struct LightroomImportProgressView: View {
             }
             .fixedSize(horizontal: false, vertical: true)
             if let lines = screen.doneNowNext {
-                LightroomSection("Done · now · next") {
+                LightroomSection(String(
+                    localized: "Done · now · next",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )) {
                     HStack(alignment: .top, spacing: 10) {
-                        column("Done", lines.done)
-                        column("Now", lines.now)
-                        column("Next", lines.next)
+                        column(
+                            String(localized: "Done", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                            lines.done,
+                        )
+                        column(
+                            String(localized: "Now", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                            lines.now,
+                        )
+                        column(
+                            String(localized: "Next", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                            lines.next,
+                        )
                     }
                 }
                 .fixedSize(horizontal: false, vertical: true)
@@ -110,7 +131,7 @@ struct LightroomImportProgressView: View {
     }
 
     private func folders(_ run: LightroomImportScreen.Run) -> some View {
-        LightroomSection("Folders") {
+        LightroomSection(String(localized: "Folders", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
             Grid(alignment: .leading, horizontalSpacing: 10, verticalSpacing: 5) {
                 ForEach(run.roots) { root in
                     GridRow {

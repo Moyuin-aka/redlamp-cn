@@ -15,15 +15,26 @@ struct PanelRows {
         label: String? = nil,
         enabled: @escaping @MainActor () -> Bool = { true },
     ) -> SliderRowView {
-        SliderRowView(parameter: parameter, label: label, editor: model, enabled: enabled)
+        SliderRowView(parameter: parameter, label: label.map(developText), editor: model, enabled: enabled)
     }
 
     func sliders(_ parameters: [ParameterID]) -> [NSView] {
         parameters.map { slider($0) }
     }
 
-    func header(_ title: String, _ parameters: [ParameterID], accessory: NSView? = nil) -> SubsectionHeaderView {
-        SubsectionHeaderView(title: title, parameters: parameters, editor: model, accessory: accessory)
+    func header(
+        _ title: String,
+        _ parameters: [ParameterID],
+        localizesTitle: Bool = true,
+        accessory: NSView? = nil,
+    ) -> SubsectionHeaderView {
+        SubsectionHeaderView(
+            title: title,
+            parameters: parameters,
+            editor: model,
+            localizesTitle: localizesTitle,
+            accessory: accessory,
+        )
     }
 
     func gap(_ height: CGFloat = Metrics.groupGap) -> GapView {

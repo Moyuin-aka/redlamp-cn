@@ -632,18 +632,33 @@ public extension LibraryFilters {
     var offers: [FilterOffer] {
         var offers: [FilterOffer] = []
         if let suggestion {
-            let photos = Self.photos(suggestion.count)
+            let photos = RedlampLocalization.libraryCount(suggestion.count, "photo")
             offers.append(FilterOffer(
-                kind: .suggestion, title: "Did you mean \(suggestion.name)? \(photos)",
-                help: "No photo matches every term of the filter; with \(suggestion.term) in place of "
-                    + "\(LibraryQuery(suggestion.rule).description) it finds \(photos)",
+                kind: .suggestion, title: String(
+                    localized: "Did you mean \(suggestion.name)? \(photos)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                help: String(
+                    localized: "No photo matches every term of the filter; with \(suggestion.term) in place of \(LibraryQuery(suggestion.rule).description) it finds \(photos)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
             ))
         }
         if let removal {
-            let photos = Self.photos(removal.count)
+            let photos = RedlampLocalization.libraryCount(removal.count, "photo")
             offers.append(FilterOffer(
-                kind: .removal, title: "Remove \(removal.term): \(photos)",
-                help: "No photo matches every term of the filter; without \(removal.term) it finds \(photos)",
+                kind: .removal, title: String(
+                    localized: "Remove \(removal.term): \(photos)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                help: String(
+                    localized: "No photo matches every term of the filter; without \(removal.term) it finds \(photos)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
             ))
         }
         return offers
@@ -702,26 +717,33 @@ public struct FilterCompletion: Sendable, Hashable {
         let title = switch completion.field {
         case .keyword, .collection: KeywordPath(completion.value)?.displayName ?? completion.value
         case .folder: URL(fileURLWithPath: completion.value).pathComponents.suffix(2).joined(separator: "/")
-        case .label: ColorLabel(rawValue: completion.value) == nil ? completion.value : completion.value.capitalized
-        case .trait: LibraryQuery.Trait(rawValue: completion.value)?.title ?? completion.value
+        case .label: ColorLabel(rawValue: completion.value) == nil ? completion.value : RedlampLocalization
+            .libraryTitle(completion.value.capitalized)
+        case .trait: LibraryQuery.Trait(rawValue: completion.value)
+            .map { RedlampLocalization.libraryTitle($0.title) } ?? completion.value
         case .orientation: PhotoOrientation(rawValue: completion.value)?.title ?? completion.value
-        case .source: LibraryQuery.Source(rawValue: completion.value)?.title ?? completion.value
+        case .source: LibraryQuery.Source(rawValue: completion.value)
+            .map { RedlampLocalization.libraryTitle($0.title) } ?? completion.value
         default: completion.value
         }
         let kind = switch completion.field {
-        case .keyword: "Keyword"
-        case .camera: "Camera"
-        case .lens: "Lens"
-        case .folder: "Folder"
-        case .label: ColorLabel(rawValue: completion.value) == nil ? "Custom Label" : "Label"
-        case .collection: "Collection"
-        case .trait: "Trait"
-        case .orientation: "Orientation"
-        case .source: "Source"
-        case .sublocation: "Sublocation"
-        case .city: "City"
-        case .state: "State or Province"
-        case .country: "Country"
+        case .keyword: String(localized: "Keyword", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .camera: String(localized: "Camera", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .lens: String(localized: "Lens", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .folder: String(localized: "Folder", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .label: ColorLabel(rawValue: completion.value) == nil ? String(
+                localized: "Custom Label",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "Label", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .collection: String(localized: "Collection", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .trait: String(localized: "Trait", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .orientation: String(localized: "Orientation", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .source: String(localized: "Source", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .sublocation: String(localized: "Sublocation", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .city: String(localized: "City", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .state: String(localized: "State or Province", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .country: String(localized: "Country", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         default: completion.field.rawValue
         }
         self.init(title: title, kind: kind, text: completion.term + " ", count: completion.count)
@@ -783,7 +805,11 @@ struct FilterTerm: Equatable {
         let typed = typed.lowercased()
         let names = LibraryQuery.Field.allCases.map(\.rawValue) + LibraryQuery.Field.aliases.keys.sorted()
         return names.filter { $0.hasPrefix(typed) && $0 != typed }.prefix(3).map { name in
-            FilterCompletion(title: name + ":", kind: "Field", text: name + ":")
+            FilterCompletion(
+                title: name + ":",
+                kind: String(localized: "Field", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                text: name + ":",
+            )
         }
     }
 

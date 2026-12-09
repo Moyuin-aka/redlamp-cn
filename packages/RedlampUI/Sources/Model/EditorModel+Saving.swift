@@ -31,11 +31,31 @@ extension EditorModel {
     /// The status line for a photo whose edits aren't saved as usual.
     public var notice: String? {
         switch readOnlyReason {
-        case .writtenByNewerVersion: "Edited in a newer version of Redlamp  ·  Changes won't be saved"
-        case .damaged: "This photo's edit file is damaged  ·  Changes won't be saved"
-        case .unreadable: "This photo's edit file can't be read  ·  Changes won't be saved"
-        case .lossy: "This edit has settings this version doesn't know  ·  Changes won't be saved"
-        case nil: hasUnmergedEdits ? "Edits from another Mac couldn't be merged here  ·  They're kept as they are" : nil
+        case .writtenByNewerVersion: String(
+                localized: "Edited in a newer version of Redlamp  ·  Changes won't be saved",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .damaged: String(
+                localized: "This photo's edit file is damaged  ·  Changes won't be saved",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .unreadable: String(
+                localized: "This photo's edit file can't be read  ·  Changes won't be saved",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .lossy: String(
+                localized: "This edit has settings this version doesn't know  ·  Changes won't be saved",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
+        case nil: hasUnmergedEdits ? String(
+                localized: "Edits from another Mac couldn't be merged here  ·  They're kept as they are",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : nil
         }
     }
 
@@ -185,7 +205,11 @@ extension EditorModel {
             ?? Self.reason(error)
         let saveError = SaveError(
             url: url,
-            message: "Edits to \(name) can't be saved: \(reason)",
+            message: String(
+                localized: "Edits to \(name) can't be saved: \(localizedDiagnosticReason(reason))",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ),
             canRetry: protection == nil,
         )
         self.saveError = saveError
@@ -264,7 +288,15 @@ extension EditorModel {
     func startOverFailed(_ url: URL, _ error: any Error) {
         let name = url.deletingPathExtension().lastPathComponent
         activity.record(.photo, "Couldn't start over on \(activity.alias(for: url)): \(Self.reason(error))")
-        saveError = SaveError(url: url, message: "\(name) can't start over: \(Self.reason(error))", canRetry: false)
+        saveError = SaveError(
+            url: url,
+            message: String(
+                localized: "\(name) can't start over: \(localizedDiagnosticReason(Self.reason(error)))",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ),
+            canRetry: false,
+        )
     }
 
     private static func reason(_ error: any Error) -> String {

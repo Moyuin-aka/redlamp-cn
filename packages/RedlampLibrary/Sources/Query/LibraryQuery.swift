@@ -391,10 +391,33 @@ public struct LibraryQueryError: Error, Sendable, Hashable, CustomStringConverti
     /// Offsets into the query's characters.
     public let range: Range<Int>
     public let message: String
+    public let presentation: Presentation?
 
-    public init(range: Range<Int>, message: String) {
+    public struct Presentation: Sendable, Hashable {
+        public let key: String
+        public let arguments: [String]
+        public let suggestion: String?
+
+        public init(key: String, arguments: [String] = [], suggestion: String? = nil) {
+            self.key = key
+            self.arguments = arguments
+            self.suggestion = suggestion
+        }
+    }
+
+    public init(range: Range<Int>, message: String, presentation: Presentation? = nil) {
         self.range = range
         self.message = message
+        self.presentation = presentation
+    }
+
+    public static func == (lhs: Self, rhs: Self) -> Bool {
+        lhs.range == rhs.range && lhs.message == rhs.message
+    }
+
+    public func hash(into hasher: inout Hasher) {
+        hasher.combine(range)
+        hasher.combine(message)
     }
 
     public var description: String {

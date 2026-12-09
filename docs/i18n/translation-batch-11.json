@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Auxiliary",
+    "key": "%@ AI masks couldn't be computed for their photos.",
+    "source": "%@ AI masks couldn't be computed for their photos."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ and %@",
+    "source": "%@ and %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ approximated",
+    "source": "%@ approximated"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ ignored",
+    "source": "%@ ignored"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ mapped",
+    "source": "%@ mapped"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos",
+    "source": "%@ photos"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos (%@ and %@ more)",
+    "source": "%@ photos (%@ and %@ more)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos couldn't be put back: the edit can't be read.",
+    "source": "%@ photos couldn't be put back: the edit can't be read."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: %@'s masks couldn't be made for them.",
+    "source": "%@ photos were left alone: %@'s masks couldn't be made for them."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: edited by a newer Redlamp, or the edit can't be read.",
+    "source": "%@ photos were left alone: edited by a newer Redlamp, or the edit can't be read."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: edited in Redlamp since the report.",
+    "source": "%@ photos were left alone: edited in Redlamp since the report."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: edited since Auto Sync changed them.",
+    "source": "%@ photos were left alone: edited since Auto Sync changed them."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: edited while the batch ran.",
+    "source": "%@ photos were left alone: edited while the batch ran."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: they have %@ masks already.",
+    "source": "%@ photos were left alone: they have %@ masks already."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ specks",
+    "source": "%@ specks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ wasn't saved to %@.",
+    "source": "%@ wasn't saved to %@."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ wasn't saved to %@: %@.",
+    "source": "%@ wasn't saved to %@: %@."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ with a Lightroom edit; %@ to convert",
+    "source": "%@ with a Lightroom edit; %@ to convert"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 AI mask couldn't be computed for its photo.",
+    "source": "1 AI mask couldn't be computed for its photo."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 AI mask couldn't be updated and kept its previous result.",
+    "source": "1 AI mask couldn't be updated and kept its previous result."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 Star",
+    "source": "1 Star"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo",
+    "source": "1 photo"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo couldn't be put back: the edit can't be read.",
+    "source": "1 photo couldn't be put back: the edit can't be read."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: %@'s masks couldn't be made for it.",
+    "source": "1 photo was left alone: %@'s masks couldn't be made for it."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: edited by a newer Redlamp, or the edit can't be read.",
+    "source": "1 photo was left alone: edited by a newer Redlamp, or the edit can't be read."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: edited in Redlamp since the report.",
+    "source": "1 photo was left alone: edited in Redlamp since the report."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: edited since Auto Sync changed them.",
+    "source": "1 photo was left alone: edited since Auto Sync changed them."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: edited while the batch ran.",
+    "source": "1 photo was left alone: edited while the batch ran."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: it has %@ masks already.",
+    "source": "1 photo was left alone: it has %@ masks already."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 speck",
+    "source": "1 speck"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "2 Stars",
+    "source": "2 Stars"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "3 Stars",
+    "source": "3 Stars"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "4 Stars",
+    "source": "4 Stars"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "5 Stars",
+    "source": "5 Stars"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A file couldn't be imported",
+    "source": "A file couldn't be imported"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Accept Proposals",
+    "source": "Accept Proposals"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Already edited in Redlamp, keeping their edit: %@",
+    "source": "Already edited in Redlamp, keeping their edit: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Approximated",
+    "source": "Approximated"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Blue Label",
+    "source": "Blue Label"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clear Rating",
+    "source": "Clear Rating"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Convert fully: %@",
+    "source": "Convert fully: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Converted before, not converted again: %@",
+    "source": "Converted before, not converted again: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Converted when opened, as their size can’t be read before: %@",
+    "source": "Converted when opened, as their size can’t be read before: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Crop, straighten, rotate and flip.",
+    "source": "Crop, straighten, rotate and flip."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "DOMAIN_MAX must exceed DOMAIN_MIN",
+    "source": "DOMAIN_MAX must exceed DOMAIN_MIN"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Debug build: sending is a dry run, and files nothing.",
+    "source": "Debug build: sending is a dry run, and files nothing."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Decrease Rating",
+    "source": "Decrease Rating"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Default rendering",
+    "source": "Default rendering"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Delete",
+    "source": "Delete"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Demosaic Artefacts",
+    "source": "Demosaic Artefacts"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Depth",
+    "source": "Depth"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Depth Map",
+    "source": "Depth Map"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Depth Range",
+    "source": "Depth Range"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Detail",
+    "source": "Detail"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Develop",
+    "source": "Develop"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Developing…",
+    "source": "Developing…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Display Colour and HDR",
+    "source": "Display Colour and HDR"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Done",
+    "source": "Done"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Downloadable Models",
+    "source": "Downloadable Models"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Downloading from iCloud",
+    "source": "Downloading from iCloud"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Downloading from iCloud, %@ of %@ MB",
+    "source": "Downloading from iCloud, %@ of %@ MB"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Downloading from iCloud, %@%%",
+    "source": "Downloading from iCloud, %@%%"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Downloading the model…",
+    "source": "Downloading the model…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Dry run: nothing was filed",
+    "source": "Dry run: nothing was filed"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Duplicate",
+    "source": "Duplicate"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Each edit is kept in a small file beside its photo. There's nothing to import, and nothing leaves your Mac.",
+    "source": "Each edit is kept in a small file beside its photo. There's nothing to import, and nothing leaves your Mac."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Earlier Sessions",
+    "source": "Earlier Sessions"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Edges",
+    "source": "Edges"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Edited in a newer version of Redlamp  ·  Changes won't be saved",
+    "source": "Edited in a newer version of Redlamp  ·  Changes won't be saved"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Edits Not Saved",
+    "source": "Edits Not Saved"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Edits from another Mac couldn't be merged here  ·  They're kept as they are",
+    "source": "Edits from another Mac couldn't be merged here  ·  They're kept as they are"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Edits to %@ can't be saved: %@",
+    "source": "Edits to %@ can't be saved: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Effects",
+    "source": "Effects"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Every time",
+    "source": "Every time"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Everything you know",
+    "source": "Everything you know"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Export",
+    "source": "Export"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Export Dialog",
+    "source": "Export Dialog"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Export Looks Different from the Editor",
+    "source": "Export Looks Different from the Editor"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Export Presets and Export with Previous",
+    "source": "Export Presets and Export with Previous"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Exported %@",
+    "source": "Exported %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Exporting %@…",
+    "source": "Exporting %@…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Exporting Several Photos",
+    "source": "Exporting Several Photos"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Exposure",
+    "source": "Exposure"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Favorites and Search",
+    "source": "Favorites and Search"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Favourites",
+    "source": "Favourites"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "File names (otherwise Photo A, Photo B)",
+    "source": "File names (otherwise Photo A, Photo B)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "File on GitHub Instead…",
+    "source": "File on GitHub Instead…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film Looks",
+    "source": "Film Looks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film Looks Window",
+    "source": "Film Looks Window"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film Styles",
+    "source": "Film Styles"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film stock tables are missing",
+    "source": "Film stock tables are missing"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Films and papers",
+    "source": "Films and papers"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Filmstrip and Selecting Photos",
+    "source": "Filmstrip and Selecting Photos"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Filter Bar and Sorting",
+    "source": "Filter Bar and Sorting"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Find Adjustment",
+    "source": "Find Adjustment"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Find and Remove All",
+    "source": "Find and Remove All"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Firmware Film Model",
+    "source": "Firmware Film Model"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Flag as Pick",
+    "source": "Flag as Pick"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Flag as Rejected",
+    "source": "Flag as Rejected"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Focus Stacking",
+    "source": "Focus Stacking"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Folders Panel",
+    "source": "Folders Panel"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Formats and Quality",
+    "source": "Formats and Quality"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Frame under cursor",
+    "source": "Frame under cursor"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Framing",
+    "source": "Framing"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Free and open source",
+    "source": "Free and open source"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Freezes",
+    "source": "Freezes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Fujifilm's LUTs",
+    "source": "Fujifilm's LUTs"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Fujifilm's own LUTs are recognised and set up for you: choose the unzipped folder you downloaded.",
+    "source": "Fujifilm's own LUTs are recognised and set up for you: choose the unzipped folder you downloaded."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo.",
+    "source": "Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "General Feedback",
+    "source": "General Feedback"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "General feedback, the website and docs, and the command-line tool.",
+    "source": "General feedback, the website and docs, and the command-line tool."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Generative Remove",
+    "source": "Generative Remove"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Get Them from Fujifilm…",
+    "source": "Get Them from Fujifilm…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "GitHub username",
+    "source": "GitHub username"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Give a sample on raw.pixls.us",
+    "source": "Give a sample on raw.pixls.us"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Grain",
+    "source": "Grain"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Green Label",
+    "source": "Green Label"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Grid",
+    "source": "Grid"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hair masks need a photo with its own hair matte, such as an iPhone portrait.",
+    "source": "Hair masks need a photo with its own hair matte, such as an iPhone portrait."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Halation",
+    "source": "Halation"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hardness",
+    "source": "Hardness"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hardness %@%%",
+    "source": "Hardness %@%%"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Haven't tried",
+    "source": "Haven't tried"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Heal",
+    "source": "Heal"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Healed %@ of dust in %@.",
+    "source": "Healed %@ of dust in %@."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Healed %@ specks of dust in %@ photos.",
+    "source": "Healed %@ specks of dust in %@ photos."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Healing",
+    "source": "Healing"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hearing back",
+    "source": "Hearing back"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Help › Your Reports lists it with its status, and links to it. You don't need a GitHub account to read it or its replies.",
+    "source": "Help › Your Reports lists it with its status, and links to it. You don't need a GitHub account to read it or its replies."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "High ISO (3200 or higher)",
+    "source": "High ISO (3200 or higher)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Highlights",
+    "source": "Highlights"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Highlights and Clipped Areas",
+    "source": "Highlights and Clipped Areas"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Histogram",
+    "source": "Histogram"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "History & Snapshots",
+    "source": "History & Snapshots"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "History Panel",
+    "source": "History Panel"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hot Pixels and Banding",
+    "source": "Hot Pixels and Banding"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hover to preview in the editor, click to apply, hold ⌥ to compare with the photo before.",
+    "source": "Hover to preview in the editor, click to apply, hold ⌥ to compare with the photo before."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "How could it work?",
+    "source": "How could it work?"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "How often?",
+    "source": "How often?"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "I read every report. It's how Redlamp gets better.",
+    "source": "I read every report. It's how Redlamp gets better."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Idea",
+    "source": "Idea"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Ignored",
+    "source": "Ignored"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Images lose their metadata, location included, before they're sent. To show a video, add it to the report on GitHub once it's sent.",
+    "source": "Images lose their metadata, location included, before they're sent. To show a video, add it to the report on GitHub once it's sent."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Import Photos",
+    "source": "Import Photos"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported %@ Lightroom presets",
+    "source": "Imported %@ Lightroom presets"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported %@ recipes",
+    "source": "Imported %@ recipes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported %@ recipes, %@ of them from Lightroom presets",
+    "source": "Imported %@ recipes, %@ of them from Lightroom presets"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported 1 Lightroom preset",
+    "source": "Imported 1 Lightroom preset"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported 1 recipe",
+    "source": "Imported 1 recipe"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Importing Presets and LUTs",
+    "source": "Importing Presets and LUTs"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In Use",
+    "source": "In Use"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In the Base Looks panel under %@",
+    "source": "In the Base Looks panel under %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In the Recipes panel under %@",
+    "source": "In the Recipes panel under %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In the Recipes panel under %@, and the Base Looks panel under %@",
+    "source": "In the Recipes panel under %@, and the Base Looks panel under %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In the darkroom, there's one light you can work by. It shows you everything, and harms nothing. Redlamp: a raw photo editor for the Mac.",
+    "source": "In the darkroom, there's one light you can work by. It shows you everything, and harms nothing. Redlamp: a raw photo editor for the Mac."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Include this screenshot of Redlamp's window",
+    "source": "Include this screenshot of Redlamp's window"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Included with your report",
+    "source": "Included with your report"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Increase Rating",
+    "source": "Increase Rating"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Info Overlay",
+    "source": "Info Overlay"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Insert Recent Steps",
+    "source": "Insert Recent Steps"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Installed",
+    "source": "Installed"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "It shows your photo and its file name, as they were when you opened this, and it will be public.",
+    "source": "It shows your photo and its file name, as they were when you opened this, and it will be public."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "It's early, and you can help",
+    "source": "It's early, and you can help"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog.",
+    "source": "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its edit, snapshots and history are removed. The photo and its other versions stay.",
+    "source": "Its edit, snapshots and history are removed. The photo and its other versions stay."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its licence comes with its files when it downloads.",
+    "source": "Its licence comes with its files when it downloads."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its licence, which came with its files:",
+    "source": "Its licence, which came with its files:"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its source code, as built",
+    "source": "Its source code, as built"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "JPEG, HEIC, TIFF and PNG",
+    "source": "JPEG, HEIC, TIFF and PNG"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Keep the report and send it the next time Redlamp can reach redlamp.app",
+    "source": "Keep the report and send it the next time Redlamp can reach redlamp.app"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Keeps it in Help › Your Reports for 30 days",
+    "source": "Keeps it in Help › Your Reports for 30 days"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Keyboard Shortcuts",
+    "source": "Keyboard Shortcuts"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Keywords and the Keyword List",
+    "source": "Keywords and the Keyword List"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Kind",
+    "source": "Kind"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Label “%@”",
+    "source": "Label “%@”"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Landscape",
+    "source": "Landscape"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Left alone, as their edit can’t be read: %@",
+    "source": "Left alone, as their edit can’t be read: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lens Corrections",
+    "source": "Lens Corrections"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Library",
+    "source": "Library"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Library Health",
+    "source": "Library Health"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Library Panel",
+    "source": "Library Panel"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Library and Develop Modules",
+    "source": "Library and Develop Modules"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Licence and Source Code",
+    "source": "Licence and Source Code"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom process version %@ predates Process 2012, whose sliders Redlamp maps",
+    "source": "Lightroom process version %@ predates Process 2012, whose sliders Redlamp maps"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lights Out and Full Screen",
+    "source": "Lights Out and Full Screen"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Linear Gradient",
+    "source": "Linear Gradient"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "List",
+    "source": "List"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Local Adjustments",
+    "source": "Local Adjustments"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Look tables are for",
+    "source": "Look tables are for"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Loupe",
+    "source": "Loupe"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Luminance Range",
+    "source": "Luminance Range"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Mapped",
+    "source": "Mapped"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Mark",
+    "source": "Mark"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Mark / Unmark",
+    "source": "Mark / Unmark"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Mask Presets",
+    "source": "Mask Presets"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Masking",
+    "source": "Masking"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Masks and local adjustments: AI masks, brushes, gradients and ranges.",
+    "source": "Masks and local adjustments: AI masks, brushes, gradients and ranges."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Measurements only: no pixels, file names, paths, GPS, serial numbers, owner fields or capture times. The contributor ID is random, kept on this Mac, and only counts contributors.",
+    "source": "Measurements only: no pixels, file names, paths, GPS, serial numbers, owner fields or capture times. The contributor ID is random, kept on this Mac, and only counts contributors."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Memory, Heat and Battery",
+    "source": "Memory, Heat and Battery"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Merge",
+    "source": "Merge"
+  }
+]

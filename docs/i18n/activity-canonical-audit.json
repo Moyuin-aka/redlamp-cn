@@ -1,0 +1,181 @@
+{
+  "baselineCommit": "b91611e149beef23fc1953ffaf83ba2aab4823af",
+  "calls": 104,
+  "files": [
+    {
+      "path": "packages/RedlampUI/Sources/Library/Stacks/EditorModel+Stacks.swift",
+      "calls": 1,
+      "unchanged": true,
+      "baseline": "c9e89b53bfed432db0ca2f566b589b104f8902f033d87dd4ba8a381df4b51528",
+      "current": "c9e89b53bfed432db0ca2f566b589b104f8902f033d87dd4ba8a381df4b51528"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Judging/LibraryJudging.swift",
+      "calls": 5,
+      "unchanged": true,
+      "baseline": "63f553cad6bf5b7f074114ca4129f9540d0c45096b887adee1dcec08453da00a",
+      "current": "63f553cad6bf5b7f074114ca4129f9540d0c45096b887adee1dcec08453da00a"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/MoveEdits/EditorModel+MoveEdits.swift",
+      "calls": 11,
+      "unchanged": true,
+      "baseline": "b06933e1f367a9488ffe855c2a1b93b0cc10b28544cbc30060b8414e41f486f7",
+      "current": "b06933e1f367a9488ffe855c2a1b93b0cc10b28544cbc30060b8414e41f486f7"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/EditorModel+Missing.swift",
+      "calls": 5,
+      "unchanged": true,
+      "baseline": "3ff56f702be340e01f00b79be123ec0a587393984e11d47e2e9f91b95260f17c",
+      "current": "3ff56f702be340e01f00b79be123ec0a587393984e11d47e2e9f91b95260f17c"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/EditorModel+HealthUndo.swift",
+      "calls": 4,
+      "unchanged": true,
+      "baseline": "d2536e7f64c080f385ee1ddd74fc6bd223125c58bcff120b81c829bdd240e875",
+      "current": "d2536e7f64c080f385ee1ddd74fc6bd223125c58bcff120b81c829bdd240e875"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/EditorModel+Health.swift",
+      "calls": 6,
+      "unchanged": true,
+      "baseline": "9b1a3a56dff0fbe685cde4320f936f6ae76279f7accd2cb090623f4a47cf1142",
+      "current": "9b1a3a56dff0fbe685cde4320f936f6ae76279f7accd2cb090623f4a47cf1142"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift",
+      "calls": 10,
+      "unchanged": true,
+      "baseline": "db830d202aa9088414c25ebccabb1f24a6fb49417b19e77b3ae9f046d400f012",
+      "current": "db830d202aa9088414c25ebccabb1f24a6fb49417b19e77b3ae9f046d400f012"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Versions/EditorModel+VersionNames.swift",
+      "calls": 4,
+      "unchanged": true,
+      "baseline": "d100bf9fa54b0809ac67bbf057193840377e181c4f5abe9d2e73d4a40885c344",
+      "current": "d100bf9fa54b0809ac67bbf057193840377e181c4f5abe9d2e73d4a40885c344"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/EditorModel+Trash.swift",
+      "calls": 1,
+      "unchanged": true,
+      "baseline": "6b88754eb1aa3c8aa177ec090fe030ff137cd88eb09104d041c73d1528a68ca2",
+      "current": "6b88754eb1aa3c8aa177ec090fe030ff137cd88eb09104d041c73d1528a68ca2"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/EditorModel+PutBackUndo.swift",
+      "calls": 5,
+      "unchanged": true,
+      "baseline": "4077cca29b5ffbc90356d727ab2b1b30b9e9c742deb7e238548562ba43a67c99",
+      "current": "4077cca29b5ffbc90356d727ab2b1b30b9e9c742deb7e238548562ba43a67c99"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/TrashMenu.swift",
+      "calls": 2,
+      "unchanged": true,
+      "baseline": "ced930268eb776e7b2fc98d613854d844067758d73615a5ed7de8fe78f361471",
+      "current": "ced930268eb776e7b2fc98d613854d844067758d73615a5ed7de8fe78f361471"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/EditorModel+MoveToTrash.swift",
+      "calls": 1,
+      "unchanged": true,
+      "baseline": "b53f53797301d7008d69f59bbeaf1d8e47fbbf6374e0fc9edf1343cc62bbe27e",
+      "current": "b53f53797301d7008d69f59bbeaf1d8e47fbbf6374e0fc9edf1343cc62bbe27e"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/SoftFrames/EditorModel+SoftFrames.swift",
+      "calls": 2,
+      "unchanged": true,
+      "baseline": "b120f48e87f56ff337828dc7bab8c28578d571ffd26f7adeb351d66f1a1fcd7e",
+      "current": "b120f48e87f56ff337828dc7bab8c28578d571ffd26f7adeb351d66f1a1fcd7e"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyModel.swift",
+      "calls": 6,
+      "unchanged": true,
+      "baseline": "11b8591caa99aad6f76614c67d8b1cf7ddde8b78ff7c9d9f2835011e57e80653",
+      "current": "11b8591caa99aad6f76614c67d8b1cf7ddde8b78ff7c9d9f2835011e57e80653"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift",
+      "calls": 4,
+      "unchanged": true,
+      "baseline": "f5bf40aba0da094a8a4f5f367ffcba5265554fcc0d8b8e33e7196af3c53fb61b",
+      "current": "f5bf40aba0da094a8a4f5f367ffcba5265554fcc0d8b8e33e7196af3c53fb61b"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosFollower.swift",
+      "calls": 3,
+      "unchanged": true,
+      "baseline": "f1125260bd071f34c4924ff46cad90bb59353417f64d698b8ca2c455fb13bd52",
+      "current": "f1125260bd071f34c4924ff46cad90bb59353417f64d698b8ca2c455fb13bd52"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosImportModel.swift",
+      "calls": 9,
+      "unchanged": true,
+      "baseline": "60f5f40cd00a2a4c0154c3a664a682e4a0357986346bd123e22b94dae9698458",
+      "current": "60f5f40cd00a2a4c0154c3a664a682e4a0357986346bd123e22b94dae9698458"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Compare/EditorModel+LibraryCompare.swift",
+      "calls": 1,
+      "unchanged": true,
+      "baseline": "40f3a282fc94ea28d7dd94ca7f632e3f58c49443de32035c3d53c5d2d5590fa2",
+      "current": "40f3a282fc94ea28d7dd94ca7f632e3f58c49443de32035c3d53c5d2d5590fa2"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift",
+      "calls": 9,
+      "unchanged": true,
+      "baseline": "5e2f8c517f828bb8a4ac6f7e1cf31e2c288762a438a4ababf160c948aed5ac40",
+      "current": "5e2f8c517f828bb8a4ac6f7e1cf31e2c288762a438a4ababf160c948aed5ac40"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/LibrarySources+ApplePhotos.swift",
+      "calls": 2,
+      "unchanged": true,
+      "baseline": "b21ae8a02edf7cd2765ab6b25b9ea4851a9a1a4ca622436b2f6e170fcf701150",
+      "current": "b21ae8a02edf7cd2765ab6b25b9ea4851a9a1a4ca622436b2f6e170fcf701150"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift",
+      "calls": 1,
+      "unchanged": true,
+      "baseline": "3c6e8b7384e6e64ff27d2b5a32bc022e3962575d6f1d3056c925b4acebae4f4d",
+      "current": "3c6e8b7384e6e64ff27d2b5a32bc022e3962575d6f1d3056c925b4acebae4f4d"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift",
+      "calls": 4,
+      "unchanged": true,
+      "baseline": "14230c46ee06017b6735129f53fa75a2e1edc469008ffc9e22fb3659930feeba",
+      "current": "14230c46ee06017b6735129f53fa75a2e1edc469008ffc9e22fb3659930feeba"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/EditorModel+LightroomUndo.swift",
+      "calls": 4,
+      "unchanged": true,
+      "baseline": "49949a0fc9f586a9359db208fed13d5ad7c0a461eac121e7aad68abbd327d9a5",
+      "current": "49949a0fc9f586a9359db208fed13d5ad7c0a461eac121e7aad68abbd327d9a5"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Export/ExportActions.swift",
+      "calls": 3,
+      "unchanged": true,
+      "baseline": "ab46103fac25c43b1d7eee879f28870ac8d0b8f7ce41b43512567af8932985f1",
+      "current": "ab46103fac25c43b1d7eee879f28870ac8d0b8f7ce41b43512567af8932985f1"
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Filmstrip/FilmstripMenu.swift",
+      "calls": 1,
+      "unchanged": true,
+      "baseline": "b775de237fde98db9bd0fd5ab212e073b93daa8645c3fb1ced80f0d092b8a49c",
+      "current": "b775de237fde98db9bd0fd5ab212e073b93daa8645c3fb1ced80f0d092b8a49c"
+    }
+  ]
+}

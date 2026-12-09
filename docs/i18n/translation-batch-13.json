@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Develop",
+    "key": "1 photo",
+    "source": "1 photo"
+  },
+  {
+    "table": "Develop",
+    "key": "1 step",
+    "source": "1 step"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ a second",
+    "source": "%@ a second"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ left",
+    "source": "%@ left"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@, a version of %@",
+    "source": "%@, a version of %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A photo can have up to %@ masks: delete one to make another.",
+    "source": "A photo can have up to %@ masks: delete one to make another."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A version",
+    "source": "A version"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Checks for updates and installs them.",
+    "source": "Checks for updates and installs them."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Colour profiles in libjxl.",
+    "source": "Colour profiles in libjxl."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Complex numbers for MLX Swift.",
+    "source": "Complex numbers for MLX Swift."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Compression in libjxl.",
+    "source": "Compression in libjxl."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Crop with aspect presets and overlays, straighten with the level tool, rotate and flip.",
+    "source": "Crop with aspect presets and overlays, straighten with the level tool, rotate and flip."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Depth Range masks for photos without an embedded depth map.",
+    "source": "Depth Range masks for photos without an embedded depth map."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Dismiss",
+    "source": "Dismiss"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Evaluation: Objects and Sky with Segment Anything 2.1 base+, for the mask bench (MSK-40), set by REDLAMP_SAM_MODEL=sam2.1-baseplus.",
+    "source": "Evaluation: Objects and Sky with Segment Anything 2.1 base+, for the mask bench (MSK-40), set by REDLAMP_SAM_MODEL=sam2.1-baseplus."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Evaluation: Objects and Sky with the largest Segment Anything 2.1, for the mask bench (MSK-40), set by REDLAMP_SAM_MODEL=sam2.1-large.",
+    "source": "Evaluation: Objects and Sky with the largest Segment Anything 2.1, for the mask bench (MSK-40), set by REDLAMP_SAM_MODEL=sam2.1-large."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Failed",
+    "source": "Failed"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Finding things named in words to remove: litter, signs, cables, cars, people, birds.",
+    "source": "Finding things named in words to remove: litter, signs, cables, cars, people, birds."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Generative Remove: fills areas too large for content-aware Remove, labelled as generated fill.",
+    "source": "Generative Remove: fills areas too large for content-aware Remove, labelled as generated fill."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Heal and Clone spots, each copying from the best source nearby.",
+    "source": "Heal and Clone spots, each copying from the best source nearby."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Highway is available under the Apache-2.0 or the BSD-3-Clause; Redlamp uses it under the BSD-3-Clause.",
+    "source": "Highway is available under the Apache-2.0 or the BSD-3-Clause; Redlamp uses it under the BSD-3-Clause."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its files come without a licence file. Its publisher releases it under the %@ licence, as the model's page says.",
+    "source": "Its files come without a licence file. Its publisher releases it under the %@ licence, as the model's page says."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its files come without a licence file. Its publisher releases it under the licence its page names, as the model's page says.",
+    "source": "Its files come without a licence file. Its publisher releases it under the licence its page names, as the model's page says."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Landscape masks (water, vegetation, mountains, architecture, natural and artificial ground) and the People parts Vision can't give: hair, facial hair, body skin and clothes.",
+    "source": "Landscape masks (water, vegetation, mountains, architecture, natural and artificial ground) and the People parts Vision can't give: hair, facial hair, body skin and clothes."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "LibRaw is available under the LGPL-2.1 or the CDDL-1.0; Redlamp uses it under the CDDL-1.0. Redlamp's copy is LibRaw with the changes its REDLAMP.md file lists. Its source code, as built into this app, is available from the link below, under the CDDL-1.0.",
+    "source": "LibRaw is available under the LGPL-2.1 or the CDDL-1.0; Redlamp uses it under the CDDL-1.0. Redlamp's copy is LibRaw with the changes its REDLAMP.md file lists. Its source code, as built into this app, is available from the link below, under the CDDL-1.0."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Linear and radial gradients, brush, color and luminance range, and AI subject, sky, background and people masks.",
+    "source": "Linear and radial gradients, brush, color and luminance range, and AI subject, sky, background and people masks."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Low Power Mode is on",
+    "source": "Low Power Mode is on"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "MLX Swift includes MLX and MLX C (MIT), metal-cpp (Apache-2.0), {fmt} (MIT), JSON for Modern C++ (MIT) and PocketFFT (BSD-3-Clause), each with its licence below.",
+    "source": "MLX Swift includes MLX and MLX C (MIT), metal-cpp (Apache-2.0), {fmt} (MIT), JSON for Modern C++ (MIT) and PocketFFT (BSD-3-Clause), each with its licence below."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not stated",
+    "source": "Not stated"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Nothing done in the last minute",
+    "source": "Nothing done in the last minute"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Nothing matches “%@”.",
+    "source": "Nothing matches “%@”."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Objects masks: click an object to select it, click again to add or remove parts. Sky masks too, with Depth Anything 3.",
+    "source": "Objects masks: click an object to select it, click again to add or remove parts. Sky masks too, with Depth Anything 3."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Passed",
+    "source": "Passed"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Paused",
+    "source": "Paused"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Phase 3",
+    "source": "Phase 3"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Reads raw files from cameras.",
+    "source": "Reads raw files from cameras."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Red Eye and Pet Eye correction.",
+    "source": "Red Eye and Pet Eye correction."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp is open source, under the Mozilla Public License 2.0 (MPL-2.0). You can get its source code, for this version and every other, from its repository on GitHub, and use, change and share it under the licence's terms, which follow.\n\nTwo files of Redlamp's source, its X-Trans demosaic (DemosaicXTrans.metal and XTransDemosaic.swift), are ported from LibRaw and are covered by the CDDL-1.0 instead; LibRaw's entry has that licence.",
+    "source": "Redlamp is open source, under the Mozilla Public License 2.0 (MPL-2.0). You can get its source code, for this version and every other, from its repository on GitHub, and use, change and share it under the licence's terms, which follow.\n\nTwo files of Redlamp's source, its X-Trans demosaic (DemosaicXTrans.metal and XTransDemosaic.swift), are ported from LibRaw and are covered by the CDDL-1.0 instead; LibRaw's entry has that licence."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Runs Generative Remove's model on this Mac.",
+    "source": "Runs Generative Remove's model on this Mac."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Skipped",
+    "source": "Skipped"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sky masks (with Segment Anything) and Depth Range masks, from one model.",
+    "source": "Sky masks (with Segment Anything) and Depth Range masks, from one model."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sparkle's licence includes those of bsdiff, sais-lite, Ed25519 and SUSignatureVerifier, which it uses.",
+    "source": "Sparkle's licence includes those of bsdiff, sais-lite, Ed25519 and SUSignatureVerifier, which it uses."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Stages",
+    "source": "Stages"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Stray hairs on the edges of Subject, Background and People masks.",
+    "source": "Stray hairs on the edges of Subject, Background and People masks."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The %@ licence",
+    "source": "The %@ licence"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The Mac is cooling down",
+    "source": "The Mac is cooling down"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The edges couldn't be refined: %@",
+    "source": "The edges couldn't be refined: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The editor's state and the messages on screen",
+    "source": "The editor's state and the messages on screen"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The framing differs",
+    "source": "The framing differs"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The model's page",
+    "source": "The model's page"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The photo, its edit and its history",
+    "source": "The photo, its edit and its history"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The relay would have filed this issue, labelled %@.",
+    "source": "The relay would have filed this issue, labelled %@."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The report couldn't be saved: %@",
+    "source": "The report couldn't be saved: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The report, as it will appear on GitHub",
+    "source": "The report, as it will appear on GitHub"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The spot couldn't be filled: %@",
+    "source": "The spot couldn't be filled: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Themes and Appearance",
+    "source": "Themes and Appearance"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "There are no Lightroom presets or Fujifilm LUTs in this folder",
+    "source": "There are no Lightroom presets or Fujifilm LUTs in this folder"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "They look the same",
+    "source": "They look the same"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This build doesn't bundle the film stock tables.",
+    "source": "This build doesn't bundle the film stock tables."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This build has no hosted model, and the folder doesn't hold the model's files.",
+    "source": "This build has no hosted model, and the folder doesn't hold the model's files."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This camera still needs",
+    "source": "This camera still needs"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This edit has settings this version doesn't know  ·  Changes won't be saved",
+    "source": "This edit has settings this version doesn't know  ·  Changes won't be saved"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This isn't a Lightroom develop preset",
+    "source": "This isn't a Lightroom develop preset"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This photo's edit file can't be read  ·  Changes won't be saved",
+    "source": "This photo's edit file can't be read  ·  Changes won't be saved"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This photo's edit file is damaged  ·  Changes won't be saved",
+    "source": "This photo's edit file is damaged  ·  Changes won't be saved"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Thumbnails",
+    "source": "Thumbnails"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Title",
+    "source": "Title"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "To add a video, open the report on GitHub and drag the video into a comment. That needs a GitHub account.",
+    "source": "To add a video, open the report on GitHub and drag the video into a comment. That needs a GitHub account."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Tone",
+    "source": "Tone"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Tone Curve",
+    "source": "Tone Curve"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Toolbar",
+    "source": "Toolbar"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Tracked as %@",
+    "source": "Tracked as %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Trademarks",
+    "source": "Trademarks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Trained on %@.",
+    "source": "Trained on %@."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Transform and Upright",
+    "source": "Transform and Upright"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Treatment",
+    "source": "Treatment"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Treatment and Base Looks",
+    "source": "Treatment and Base Looks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Try Again",
+    "source": "Try Again"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Try another word, or choose Something Else › Not Sure.",
+    "source": "Try another word, or choose Something Else › Not Sure."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Undo",
+    "source": "Undo"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Undo %@",
+    "source": "Undo %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Undo and Redo",
+    "source": "Undo and Redo"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Undo, the History panel, earlier sessions and snapshots.",
+    "source": "Undo, the History panel, earlier sessions and snapshots."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Unflag",
+    "source": "Unflag"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Unmark",
+    "source": "Unmark"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Unsupported Camera or Format",
+    "source": "Unsupported Camera or Format"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Up to %@",
+    "source": "Up to %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Update AI Masks",
+    "source": "Update AI Masks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Updates",
+    "source": "Updates"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Use %@",
+    "source": "Use %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Values that can’t be read",
+    "source": "Values that can’t be read"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Vector code in libjxl.",
+    "source": "Vector code in libjxl."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Version %@",
+    "source": "Version %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Version %@ (%@)",
+    "source": "Version %@ (%@)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Viewing",
+    "source": "Viewing"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Visualize Spots",
+    "source": "Visualize Spots"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Waiting to send",
+    "source": "Waiting to send"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Warm light (indoors, under 4000 K)",
+    "source": "Warm light (indoors, under 4000 K)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Warning",
+    "source": "Warning"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Website and Documentation",
+    "source": "Website and Documentation"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Weights: %@. Code: %@.",
+    "source": "Weights: %@. Code: %@."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Welcome to Redlamp",
+    "source": "Welcome to Redlamp"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What I did in the 15 minutes before it",
+    "source": "What I did in the 15 minutes before it"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What I did in the last 15 minutes, and the editor's state",
+    "source": "What I did in the last 15 minutes, and the editor's state"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What did you expect?",
+    "source": "What did you expect?"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What happened, with the threads' stacks",
+    "source": "What happened, with the threads' stacks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What happened?",
+    "source": "What happened?"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What went wrong, in a line",
+    "source": "What went wrong, in a line"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What were you doing?",
+    "source": "What were you doing?"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What would you like to do?",
+    "source": "What would you like to do?"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What you did comes from Redlamp's activity log: the tools, panels and edits you used, the messages Redlamp showed and the photos you opened, named Photo A, Photo B. The log stays on this Mac and leaves it only in a report you send. Settings › Privacy turns it off.",
+    "source": "What you did comes from Redlamp's activity log: the tools, panels and edits you used, the messages Redlamp showed and the photos you opened, named Photo A, Photo B. The log stays on this Mac and leaves it only in a report you send. Settings › Privacy turns it off."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What you'd like, in a line",
+    "source": "What you'd like, in a line"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What's New in Redlamp",
+    "source": "What's New in Redlamp"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What's New in Redlamp %@",
+    "source": "What's New in Redlamp %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What's Sent…",
+    "source": "What's Sent…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What's sent",
+    "source": "What's sent"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Where Edits and Metadata Are Kept",
+    "source": "Where Edits and Metadata Are Kept"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "White Balance",
+    "source": "White Balance"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "White level",
+    "source": "White level"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "With Redlamp’s look for an Adobe profile not on this Mac: %@",
+    "source": "With Redlamp’s look for an Adobe profile not on this Mac: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "With a GitHub account, you're mentioned in the report and notified of replies. Either way, Help › Your Reports lists what you've sent, with a link to each report.",
+    "source": "With a GitHub account, you're mentioned in the report and notified of replies. Either way, Help › Your Reports lists what you've sent, with a link to each report."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "With approximations: %@",
+    "source": "With approximations: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "With settings left out: %@",
+    "source": "With settings left out: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "With the Adobe profile Lightroom used, from this Mac: %@",
+    "source": "With the Adobe profile Lightroom used, from this Mac: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Without what happened, the report needs your own words.",
+    "source": "Without what happened, the report needs your own words."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Workspace",
+    "source": "Workspace"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Writes JPEG XL exports.",
+    "source": "Writes JPEG XL exports."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Yellow Label",
+    "source": "Yellow Label"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Yes, those too",
+    "source": "Yes, those too"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your Reports",
+    "source": "Your Reports"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your Reports…",
+    "source": "Your Reports…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your originals stay untouched",
+    "source": "Your originals stay untouched"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your photos stay on this Mac. Only measurements are sent, and only when you choose to, after you've seen exactly what they are.",
+    "source": "Your photos stay on this Mac. Only measurements are sent, and only when you choose to, after you've seen exactly what they are."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your question or message",
+    "source": "Your question or message"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your question, in a line",
+    "source": "Your question, in a line"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your unsent report is back as you left it.",
+    "source": "Your unsent report is back as you left it."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Zoom and Pan",
+    "source": "Zoom and Pan"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Zoom, Before / After, clipping, overlays and the display.",
+    "source": "Zoom, Before / After, clipping, overlays and the display."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a %@×%@ image isn't a HaldCLUT (it must be level³ square)",
+    "source": "a %@×%@ image isn't a HaldCLUT (it must be level³ square)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a Mesh line gives the mesh size and output bits, as in Mesh 4 12",
+    "source": "a Mesh line gives the mesh size and output bits, as in Mesh 4 12"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a newer version of Redlamp changed it since it opened",
+    "source": "a newer version of Redlamp changed it since it opened"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a newer version of Redlamp edited it",
+    "source": "a newer version of Redlamp edited it"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a row isn't three numbers",
+    "source": "a row isn't three numbers"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a row isn't three whole numbers",
+    "source": "a row isn't three whole numbers"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "about %@ h",
+    "source": "about %@ h"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "about %@ h %@ min",
+    "source": "about %@ h %@ min"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "about %@ minutes",
+    "source": "about %@ minutes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "about a minute",
+    "source": "about a minute"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "done",
+    "source": "done"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "expected %@ values, found %@",
+    "source": "expected %@ values, found %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "for %@",
+    "source": "for %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "generated.maskPrefix",
+    "source": "generated.maskPrefix"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "generated.versionPrefix",
+    "source": "generated.versionPrefix"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "iCloud Drive and External or Network Disks",
+    "source": "iCloud Drive and External or Network Disks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "it has settings this version doesn't know",
+    "source": "it has settings this version doesn't know"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "it now has settings this version doesn't know",
+    "source": "it now has settings this version doesn't know"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its edit can't be read",
+    "source": "its edit can't be read"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its edit file changed and can't be read",
+    "source": "its edit file changed and can't be read"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its edit file changed and is damaged",
+    "source": "its edit file changed and is damaged"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its edit file is damaged",
+    "source": "its edit file is damaged"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its folder can't be found",
+    "source": "its folder can't be found"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "kept until %@",
+    "source": "kept until %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "less than 1 a second",
+    "source": "less than 1 a second"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "less than a minute",
+    "source": "less than a minute"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "look tables must be 2 to 65 points per side, not %@",
+    "source": "look tables must be 2 to 65 points per side, not %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "no LUT_3D_SIZE or LUT_1D_SIZE line",
+    "source": "no LUT_3D_SIZE or LUT_1D_SIZE line"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "no line of input mesh points",
+    "source": "no line of input mesh points"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "not a .3dl file: %@",
+    "source": "not a .3dl file: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "not a .cube file: %@",
+    "source": "not a .cube file: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "permission denied",
+    "source": "permission denied"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.clamped-value",
+    "source": "recipe.issue.clamped-value"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.excluded-value",
+    "source": "recipe.issue.excluded-value"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.file-too-large",
+    "source": "recipe.issue.file-too-large"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.invalid-channel-curve",
+    "source": "recipe.issue.invalid-channel-curve"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.invalid-look-id",
+    "source": "recipe.issue.invalid-look-id"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.invalid-point-curve",
+    "source": "recipe.issue.invalid-point-curve"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.invalid-recipe-id",
+    "source": "recipe.issue.invalid-recipe-id"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.invalid-version",
+    "source": "recipe.issue.invalid-version"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.look-amount-not-number",
+    "source": "recipe.issue.look-amount-not-number"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.look-error",
+    "source": "recipe.issue.look-error"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.look-parameters-out-of-range",
+    "source": "recipe.issue.look-parameters-out-of-range"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.missing-look",
+    "source": "recipe.issue.missing-look"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.missing-name",
+    "source": "recipe.issue.missing-name"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.newer-format",
+    "source": "recipe.issue.newer-format"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.newer-rendering",
+    "source": "recipe.issue.newer-rendering"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.not-a-recipe",
+    "source": "recipe.issue.not-a-recipe"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.reserved-look-namespace",
+    "source": "recipe.issue.reserved-look-namespace"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.reserved-recipe-namespace",
+    "source": "recipe.issue.reserved-recipe-namespace"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.shortened-name",
+    "source": "recipe.issue.shortened-name"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.too-many-looks",
+    "source": "recipe.issue.too-many-looks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.trimmed-tags",
+    "source": "recipe.issue.trimmed-tags"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.unknown-fields",
+    "source": "recipe.issue.unknown-fields"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.unknown-includes",
+    "source": "recipe.issue.unknown-includes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.unknown-values",
+    "source": "recipe.issue.unknown-values"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.unsupported-look-space",
+    "source": "recipe.issue.unsupported-look-space"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.unsupported-value",
+    "source": "recipe.issue.unsupported-value"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.value-not-number",
+    "source": "recipe.issue.value-not-number"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "sRGB (most LUTs)",
+    "source": "sRGB (most LUTs)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "sent %@",
+    "source": "sent %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "stopped",
+    "source": "stopped"
+  }
+]

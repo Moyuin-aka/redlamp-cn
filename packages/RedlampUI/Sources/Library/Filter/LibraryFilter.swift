@@ -8,9 +8,9 @@ public enum FilterSection: String, CaseIterable, Sendable, Codable {
 
     public var title: String {
         switch self {
-        case .text: "Text"
-        case .attribute: "Attribute"
-        case .metadata: "Metadata"
+        case .text: String(localized: "Text", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .attribute: String(localized: "Attribute", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .metadata: String(localized: "Metadata", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 }
@@ -76,13 +76,13 @@ public enum LibrarySortField: String, CaseIterable, Sendable, Codable {
 
     public var title: String {
         switch self {
-        case .folder: "Folder Order"
-        case .captured: "Capture Time"
-        case .name: "File Name"
-        case .rating: "Rating"
-        case .edited: "Edit Time"
-        case .modified: "Modified Date"
-        case .size: "File Size"
+        case .folder: String(localized: "Folder Order", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .captured: String(localized: "Capture Time", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .name: String(localized: "File Name", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .rating: String(localized: "Rating", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .edited: String(localized: "Edit Time", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .modified: String(localized: "Modified Date", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .size: String(localized: "File Size", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 
@@ -171,6 +171,12 @@ public struct FilterPreset: Sendable, Hashable, Codable, Identifiable {
             LibraryFilter(sections: [.metadata], columns: [.folder, .date, .keyword, .camera]),
         ),
     ].map { FilterPreset(name: $0.0, filter: $0.1, isBuiltIn: true) }
+
+    public var localizedName: String {
+        guard isBuiltIn, let builtIn = Self.builtIn.first(where: { $0.id == id }),
+              builtIn.name == name else { return name }
+        return RedlampLocalization.libraryTitle(builtIn.name)
+    }
 
     /// Whether choosing it gives `filter`: the same query, sections and columns, on or off alike.
     func matches(_ filter: LibraryFilter) -> Bool {

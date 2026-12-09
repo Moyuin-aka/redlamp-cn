@@ -15,16 +15,22 @@ import SwiftUI
 
     public var body: some View {
         PanelSection(panel: .toneCurve) {
-            ControlRow(label: "Curve") {
-                ChoiceMenu("Curve", selection: $mode)
-                    .controlSize(.small)
+            ControlRow(label: String(localized: "Curve", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                ChoiceMenu(
+                    String(localized: "Curve", table: "Develop", bundle: RedlampLocalization.bundle),
+                    selection: $mode,
+                )
+                .controlSize(.small)
             }
             .padding(.bottom, 6)
 
             if mode == .point {
-                ControlRow(label: "Channel") {
-                    ChoiceMenu("Channel", selection: $channel)
-                        .controlSize(.small)
+                ControlRow(label: String(localized: "Channel", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    ChoiceMenu(
+                        String(localized: "Channel", table: "Develop", bundle: RedlampLocalization.bundle),
+                        selection: $channel,
+                    )
+                    .controlSize(.small)
                 }
                 .padding(.bottom, 6)
             }
@@ -448,7 +454,11 @@ struct SplitHandles: View {
                             },
                     )
                     .onTapGesture(count: 2) { model.reset(parameter) }
-                    .help("\(parameter.spec.label): drag to move, double-click to reset")
+                    .help(String(
+                        localized: "\(developText(parameter.spec.label)): drag to move, double-click to reset",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
             }
         }
     }
@@ -462,9 +472,11 @@ struct PointCurvePresets: View {
 
     var body: some View {
         HStack {
-            Menu("Curve Presets") {
-                Button("Linear") { model.resetPointCurve(channel) }
-                Button("Medium Contrast") {
+            Menu(String(localized: "Curve Presets", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                Button(String(localized: "Linear", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    model.resetPointCurve(channel)
+                }
+                Button(String(localized: "Medium Contrast", table: "Develop", bundle: RedlampLocalization.bundle)) {
                     model.setPointCurve([
                         .init(x: 0, y: 0),
                         .init(x: 0.25, y: 0.21),
@@ -472,7 +484,7 @@ struct PointCurvePresets: View {
                         .init(x: 1, y: 1),
                     ], channel: channel)
                 }
-                Button("Strong Contrast") {
+                Button(String(localized: "Strong Contrast", table: "Develop", bundle: RedlampLocalization.bundle)) {
                     model.setPointCurve([
                         .init(x: 0, y: 0),
                         .init(x: 0.25, y: 0.17),
@@ -480,7 +492,7 @@ struct PointCurvePresets: View {
                         .init(x: 1, y: 1),
                     ], channel: channel)
                 }
-                Button("Matte Fade") {
+                Button(String(localized: "Matte Fade", table: "Develop", bundle: RedlampLocalization.bundle)) {
                     model.setPointCurve(
                         [.init(x: 0, y: 0.08), .init(x: 0.3, y: 0.28), .init(x: 1, y: 0.96)], channel: channel,
                     )
@@ -489,9 +501,13 @@ struct PointCurvePresets: View {
             .controlSize(.small)
             .fixedSize()
             Spacer()
-            Text("Click to add · double-click a point to remove")
-                .font(Theme.captionFont)
-                .foregroundStyle(Theme.tertiaryLabel)
+            Text(String(
+                localized: "Click to add · double-click a point to remove",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .font(Theme.captionFont)
+            .foregroundStyle(Theme.tertiaryLabel)
         }
     }
 }

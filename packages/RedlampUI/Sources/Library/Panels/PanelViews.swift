@@ -280,7 +280,11 @@ final class PanelSheet: NSObject, NSWindowDelegate {
         guard let parent = EditorWindowController.frontWindow, !model.isModalDialogOpen else { return false }
         self.done = done
         let content = NSView()
-        let cancel = NSButton(title: "Cancel", target: self, action: #selector(cancel))
+        let cancel = NSButton(
+            title: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            target: self,
+            action: #selector(cancel),
+        )
         cancel.keyEquivalent = "\u{1B}"
         cancel.setAccessibilityIdentifier("panelSheet.cancel")
         let ok = NSButton(title: button, target: self, action: #selector(confirm))

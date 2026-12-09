@@ -37,7 +37,8 @@ extension LibraryPanels {
         }
         return make(
             [.keywords(removing ? .remove(keywords, from: ids) : .add(keywords, to: ids))],
-            title: Self.title(removing ? "Remove" : "Add", keywords, ids.count, from: removing), overlay: overlay,
+            title: Self.title(removing ? "Remove" : "Add", keywords, ids.count, from: removing),
+            displayTitle: Self.localizedTitle(keywords, ids.count, from: removing), overlay: overlay,
             photos: photos,
         )
     }

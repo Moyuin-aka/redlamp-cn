@@ -1,0 +1,1589 @@
+[
+  {
+    "table": "LibraryUI",
+    "key": "Reading the raw",
+    "source": "Reading the raw",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Judging/RawHistogramView.swift:73"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No sensor data: not a raw file",
+    "source": "No sensor data: not a raw file",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Judging/RawHistogramView.swift:74"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The raw couldn't be read",
+    "source": "The raw couldn't be read",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Judging/RawHistogramView.swift:75"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Clipped on the sensor: %@ of photosites; red %@, green %@, blue %@, all three %@ of the photo",
+    "source": "Clipped on the sensor: %@ of photosites; red %@, green %@, blue %@, all three %@ of the photo",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Judging/RawHistogramView.swift:86"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Clipped on the sensor: red %@, green %@, blue %@, all three %@ of the photo",
+    "source": "Clipped on the sensor: red %@, green %@, blue %@, all three %@ of the photo",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Judging/RawHistogramView.swift:88"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Clipped on the sensor",
+    "source": "Clipped on the sensor",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Judging/RawHistogramView.swift:120"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Pick",
+    "source": "Pick",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/PhotoPanelView.swift:82"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Yes",
+    "source": "Yes",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/PhotoPanelView.swift:84",
+      "packages/RedlampUI/Sources/Library/Panels/PhotoPanelView.swift:85"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No",
+    "source": "No",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/PhotoPanelView.swift:84",
+      "packages/RedlampUI/Sources/Library/Panels/PhotoPanelView.swift:85"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On %@ of %@ photos",
+    "source": "On %@ of %@ photos",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingViews.swift:147"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On every photo selected",
+    "source": "On every photo selected",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingViews.swift:147"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove “%@”",
+    "source": "Remove “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingViews.swift:149"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "synonym of %@",
+    "source": "synonym of %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingViews.swift:354"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keyword Set",
+    "source": "Keyword Set",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingPanelView.swift:85"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "and %@ more, in the Keyword List",
+    "source": "and %@ more, in the Keyword List",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingPanelView.swift:138"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photo selected",
+    "source": "No photo selected",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingPanelView.swift:151",
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingPanelView.swift:155"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keywords need the folder in the library",
+    "source": "Keywords need the folder in the library",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingPanelView.swift:151"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On 1 of %@ selected photos",
+    "source": "On 1 of %@ selected photos",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingPanelView.swift:156"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On the active photo",
+    "source": "On the active photo",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingPanelView.swift:156"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On %@ selected photos",
+    "source": "On %@ selected photos",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/KeywordingPanelView.swift:157"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Preset",
+    "source": "Preset",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:50",
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:106"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy Name",
+    "source": "Copy Name",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:50"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "State",
+    "source": "State",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:95"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ISO Code",
+    "source": "ISO Code",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:97"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Mixed",
+    "source": "Mixed",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:148"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ to %@",
+    "source": "%@ to %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:164"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shift every photo by",
+    "source": "Shift every photo by",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:281"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set the active photo to, shifting the others alike",
+    "source": "Set the active photo to, shifting the others alike",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:285"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set the camera's time zone of every photo to",
+    "source": "Set the camera's time zone of every photo to",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:291"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Becomes: %@",
+    "source": "Becomes: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:486"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No codes yet",
+    "source": "No codes yet",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:493"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "1 code",
+    "source": "1 code",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:493"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ codes",
+    "source": "%@ codes",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:493"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@; lines %@ are not valid: a code, a tab and its text, each code once.",
+    "source": "%@; lines %@ are not valid: a code, a tab and its text, each code once.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:496"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a file of code replacements: a code, a tab and its text on each line",
+    "source": "Choose a file of code replacements: a code, a tab and its text on each line",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:505"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The active photo's file records no zone.",
+    "source": "The active photo's file records no zone.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:556"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The active photo's camera: %@, as its file records.",
+    "source": "The active photo's camera: %@, as its file records.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:558"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The active photo's camera: %@, given in Redlamp; its file records %@.",
+    "source": "The active photo's camera: %@, given in Redlamp; its file records %@.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:560"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The active photo's camera: %@, given in Redlamp; its file records none.",
+    "source": "The active photo's camera: %@, given in Redlamp; its file records none.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:562"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Replace",
+    "source": "Replace",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:579"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Append",
+    "source": "Append",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:579"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Prefix",
+    "source": "Prefix",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:579"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Export the keyword list as Lightroom Classic's keyword-list file",
+    "source": "Export the keyword list as Lightroom Classic's keyword-list file",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:699"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a keyword-list file, as Lightroom Classic exports them",
+    "source": "Choose a keyword-list file, as Lightroom Classic exports them",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:700"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %@",
+    "source": "Rename %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:77"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw and JPEG pairs, sidecars and other apps' .xmp keep their names together. Each photo's name before Redlamp first renamed it stays in its sidecar, for {original}.",
+    "source": "Raw and JPEG pairs, sidecars and other apps' .xmp keep their names together. Each photo's name before Redlamp first renamed it stays in its sidecar, for {original}.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:79"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Extensions As They Are",
+    "source": "Extensions As They Are",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:97"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Extensions in Small Letters",
+    "source": "Extensions in Small Letters",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:98"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Extensions in Capitals",
+    "source": "Extensions in Capitals",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:99"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Template",
+    "source": "Template",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:107"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Start Numbers At",
+    "source": "Start Numbers At",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:110"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Extensions",
+    "source": "Extensions",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:111"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Name Now",
+    "source": "Name Now",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:131"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New Name",
+    "source": "New Name",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:132"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Notes",
+    "source": "Notes",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:133"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New Names",
+    "source": "New Names",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:190"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopping after the photo in hand…",
+    "source": "Stopping after the photo in hand…",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:251",
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:337"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Renaming: %@ of %@ steps",
+    "source": "Renaming: %@ of %@ steps",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:252"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Renaming…",
+    "source": "Renaming…",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:252",
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:346"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ Name",
+    "source": "%@ Name",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:292",
+      "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift:295",
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:288"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A raw's JPEG, and photos that aren't raws, stay where they are.",
+    "source": "A raw's JPEG, and photos that aren't raws, stay where they are.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:95"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Destination",
+    "source": "Destination",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:119"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Names",
+    "source": "Names",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:121"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Example",
+    "source": "Example",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:122"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Backup",
+    "source": "Backup",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:123"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Files",
+    "source": "Files",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:124"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Metadata Preset",
+    "source": "Metadata Preset",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:126"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Card",
+    "source": "Card",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:129"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets are made in Library's Metadata panel.",
+    "source": "Presets are made in Library's Metadata panel.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:261"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Only the keywords above are added.",
+    "source": "Only the keywords above are added.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:261"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ (Append)",
+    "source": "%@ (Append)",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:271"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ (Prefix)",
+    "source": "%@ (Prefix)",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:272"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Fills in nothing.",
+    "source": "Fills in nothing.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:275"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Fills in %@.",
+    "source": "Fills in %@.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:277"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Give it a name.",
+    "source": "Give it a name.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:18"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” is in the collection list already.",
+    "source": "“%@” is in the collection list already.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:20"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove This Rule",
+    "source": "Remove This Rule",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/SmartCollectionSheet.swift:198"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add a Rule After This One",
+    "source": "Add a Rule After This One",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/SmartCollectionSheet.swift:205"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add a rule.",
+    "source": "Add a rule.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/SmartCollectionSheet.swift:265",
+      "packages/RedlampUI/Sources/Library/Collections/SmartCollectionSheet.swift:344"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photos match these rules",
+    "source": "No photos match these rules",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/SmartCollectionSheet.swift:319"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "1 photo matches these rules",
+    "source": "1 photo matches these rules",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/SmartCollectionSheet.swift:320"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos match these rules",
+    "source": "%@ photos match these rules",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/SmartCollectionSheet.swift:321"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Top Level",
+    "source": "Top Level",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/CollectionSheets.swift:119"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "all",
+    "source": "all",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "any",
+    "source": "any",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Camera's Names",
+    "source": "Camera's Names",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Red",
+    "source": "Red",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Yellow",
+    "source": "Yellow",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Green",
+    "source": "Green",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Blue",
+    "source": "Blue",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Purple",
+    "source": "Purple",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "hours",
+    "source": "hours",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "minutes",
+    "source": "minutes",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "seconds",
+    "source": "seconds",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Bitmap",
+    "source": "Bitmap",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Focus stack",
+    "source": "Focus stack",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Small raw",
+    "source": "Small raw",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Linear DNG",
+    "source": "Linear DNG",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Linear RGB",
+    "source": "Linear RGB",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stack %@",
+    "source": "Stack %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Stacks/EditorModel+Stacks.swift:33"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unstack %@",
+    "source": "Unstack %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Stacks/EditorModel+Stacks.swift:50"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ to the Top of Its Stack",
+    "source": "Move %@ to the Top of Its Stack",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Stacks/EditorModel+Stacks.swift:62"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@ from Stack",
+    "source": "Remove %@ from Stack",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Stacks/EditorModel+StackOrder.swift:70"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Split Stack",
+    "source": "Split Stack",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Stacks/EditorModel+StackOrder.swift:85"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ Up in Stack",
+    "source": "Move %@ Up in Stack",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Stacks/EditorModel+StackOrder.swift:104"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ Down in Stack",
+    "source": "Move %@ Down in Stack",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Stacks/EditorModel+StackOrder.swift:105"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %@ in Stack",
+    "source": "Move %@ in Stack",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Stacks/EditorModel+StackOrder.swift:123"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit…",
+    "source": "Edit…",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:40"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Import File…",
+    "source": "Import File…",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift:256"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose the keyword set “%@”",
+    "source": "Choose the keyword set “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:118"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit “%@”",
+    "source": "Edit “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:139",
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:66"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Merge “%@” into “%@”",
+    "source": "Merge “%@” into “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:149"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Delete “%@”",
+    "source": "Delete “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:156",
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:117"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Purge Unused Keywords",
+    "source": "Purge Unused Keywords",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:174"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a keyword list: %@",
+    "source": "%@ isn't a keyword list: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:203"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The keywords weren't exported: %@",
+    "source": "The keywords weren't exported: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:219"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set %@ of %@",
+    "source": "Set %@ of %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:250"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Apply “%@” to %@",
+    "source": "Apply “%@” to %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:262"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The code replacements weren't kept",
+    "source": "The code replacements weren't kept",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:274"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shift the capture time of %@ by %@",
+    "source": "Shift the capture time of %@ by %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:302"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set the capture time of %@ to %@",
+    "source": "Set the capture time of %@ to %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:314"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set the camera's zone of %@ to %@",
+    "source": "Set the camera's zone of %@ to %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:328"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Give %@ the zones their files record",
+    "source": "Give %@ the zones their files record",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:329"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo %@",
+    "source": "Undo %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:460",
+      "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift:191"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redo %@",
+    "source": "Redo %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:462",
+      "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift:234"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ wasn't made: %@",
+    "source": "%@ wasn't made: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:498",
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:562"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld keywords",
+    "source": "%lld keywords",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:570"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Create %@",
+    "source": "Create %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:572"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@ from %@",
+    "source": "Remove %@ from %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:575"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add %@ to %@",
+    "source": "Add %@ to %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:576"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a photo",
+    "source": "a photo",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:580"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos",
+    "source": "%@ photos",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift:581"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing moved: %@.",
+    "source": "Nothing moved: %@.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+Trash.swift:93",
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+Trash.swift:101"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing moved: Redlamp is finishing the file operations a forced quit cut short. Try again in a moment.",
+    "source": "Nothing moved: Redlamp is finishing the file operations a forced quit cut short. Try again in a moment.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+Trash.swift:95"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn't be moved (%@), so everything was put back as it was.",
+    "source": "%@ couldn't be moved (%@), so everything was put back as it was.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+Trash.swift:97"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn't be moved (%@). The next launch finishes or rolls back what was done.",
+    "source": "%@ couldn't be moved (%@). The next launch finishes or rolls back what was done.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+Trash.swift:99"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moving to the Trash",
+    "source": "Moving to the Trash",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+MoveToTrash.swift:103"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moved %@ to the Trash",
+    "source": "Moved %@ to the Trash",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+MoveToTrash.swift:139"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moved %lld Photos to the Trash",
+    "source": "Moved %lld Photos to the Trash",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+MoveToTrash.swift:141"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ and %@",
+    "source": "%@ and %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+MoveToTrash.swift:145",
+      "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift:602",
+      "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift:276"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Removed %lld Versions",
+    "source": "Removed %lld Versions",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+MoveToTrash.swift:163"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "removed %lld Versions",
+    "source": "removed %lld Versions",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+MoveToTrash.swift:164"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Removed version “%@” of %@",
+    "source": "Removed version “%@” of %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+MoveToTrash.swift:167"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "removed version “%@” of %@",
+    "source": "removed version “%@” of %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+MoveToTrash.swift:168"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %lld",
+    "source": "Rename %lld",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift:591"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %lld to %@",
+    "source": "Move %lld to %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift:593"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy %lld to %@",
+    "source": "Copy %lld to %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift:595"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %lld to the Trash",
+    "source": "Move %lld to the Trash",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift:597",
+      "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift:601"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@",
+    "source": "Remove %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Health/EditorModel+Missing.swift:76",
+      "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift:599"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New collection set “%@”",
+    "source": "New collection set “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:39"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New collection “%@”",
+    "source": "New collection “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:40"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New smart collection “%@”",
+    "source": "New smart collection “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:65"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename “%@” to “%@”",
+    "source": "Rename “%@” to “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:82"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move “%@” to “%@”",
+    "source": "Move “%@” to “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:91"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Make “%@” the target",
+    "source": "Make “%@” the target",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:132"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Make Marked the target",
+    "source": "Make Marked the target",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:132"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add %@ to “%@”",
+    "source": "Add %@ to “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:165"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@ from “%@”",
+    "source": "Remove %@ from “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift:206"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Relink %@",
+    "source": "Relink %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Health/EditorModel+Missing.swift:145"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move 1 duplicate to the Trash",
+    "source": "Move 1 duplicate to the Trash",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Health/EditorModel+Health.swift:216"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %lld duplicates to the Trash",
+    "source": "Move %lld duplicates to the Trash",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Health/EditorModel+Health.swift:217"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move 1 half of raw and JPEG pairs to the Trash",
+    "source": "Move 1 half of raw and JPEG pairs to the Trash",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Health/EditorModel+Health.swift:220"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %lld halves of raw and JPEG pairs to the Trash",
+    "source": "Move %lld halves of raw and JPEG pairs to the Trash",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Health/EditorModel+Health.swift:221"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move 1 damaged file to the Trash",
+    "source": "Move 1 damaged file to the Trash",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Health/EditorModel+Health.swift:224"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Move %lld damaged files to the Trash",
+    "source": "Move %lld damaged files to the Trash",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Health/EditorModel+Health.swift:225"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename 1 photo to its format's extension",
+    "source": "Rename 1 photo to its format's extension",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Health/EditorModel+Health.swift:229"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename %lld photos to their formats' extensions",
+    "source": "Rename %lld photos to their formats' extensions",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Health/EditorModel+Health.swift:230"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename version “%@” as “%@”",
+    "source": "Rename version “%@” as “%@”",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Versions/EditorModel+VersionNames.swift:198"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Put back %@",
+    "source": "Put back %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Trash/EditorModel+PutBackUndo.swift:59"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@ from the library",
+    "source": "Remove %@ from the library",
+    "context": [
+      "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:119"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ stopped partway",
+    "source": "%@ stopped partway",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/LibraryService+Files.swift:25"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is no longer where it was left",
+    "source": "%@ is no longer where it was left",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/LibraryService+Files.swift:149"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld files are no longer where they were left (%@%@)",
+    "source": "%lld files are no longer where they were left (%@%@)",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Rename/LibraryService+Files.swift:150"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Import from Lightroom Classic of %@",
+    "source": "Import from Lightroom Classic of %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/Migration/EditorModel+LightroomUndo.swift:180"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redo %@%@",
+    "source": "Redo %@%@",
+    "context": [
+      "packages/RedlampUI/Sources/Modules/UndoNotice.swift:45"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo %@%@",
+    "source": "Undo %@%@",
+    "context": [
+      "packages/RedlampUI/Sources/Modules/UndoNotice.swift:46"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is already there",
+    "source": "%@ is already there",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:67"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't there any more",
+    "source": "%@ isn't there any more",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:69"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ has changed since the batch was planned",
+    "source": "%@ has changed since the batch was planned",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:71"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ has no folder to go in",
+    "source": "%@ has no folder to go in",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:73"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", and %lld more",
+    "source": ", and %lld more",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:84"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing was moved: %@%@",
+    "source": "Nothing was moved: %@%@",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:85"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A rename, move or copy a forced quit cut short is still being finished",
+    "source": "A rename, move or copy a forced quit cut short is still being finished",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:87"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The journal no longer has it, so it can't be undone",
+    "source": "The journal no longer has it, so it can't be undone",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:89"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A newer Redlamp wrote it in the journal, so this one can't undo it",
+    "source": "A newer Redlamp wrote it in the journal, so this one can't undo it",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:91"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing it did is left to undo",
+    "source": "Nothing it did is left to undo",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:93"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't in the library's folders",
+    "source": "%@ isn't in the library's folders",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:95"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't go inside itself",
+    "source": "%@ can't go inside itself",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:97"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is a folder added to the library",
+    "source": "%@ is a folder added to the library",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:99"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@; everything it had done was put back",
+    "source": "%@: %@; everything it had done was put back",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:101"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@; it couldn't be put back, and waits in the journal for the next launch",
+    "source": "%@: %@; it couldn't be put back, and waits in the journal for the next launch",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:103"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Focus stack of %lld, %@",
+    "source": "Focus stack of %lld, %@",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:115"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, 1 frame couldn't be read",
+    "source": "%@, 1 frame couldn't be read",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:118"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, %lld frames couldn't be read",
+    "source": "%@, %lld frames couldn't be read",
+    "context": [
+      "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift:119"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The photos couldn’t be counted: %@",
+    "source": "The photos couldn’t be counted: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyModel.swift:127"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The copy stopped: %@",
+    "source": "The copy stopped: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyModel.swift:230"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo Copy stopped: %@",
+    "source": "Undo Copy stopped: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyModel.swift:277"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos' albums couldn't be read: %@",
+    "source": "Photos' albums couldn't be read: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosImportModel.swift:219"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Albums can be added once the library has opened.",
+    "source": "Albums can be added once the library has opened.",
+    "context": [
+      "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosImportModel.swift:332"
+    ]
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The albums couldn't be counted: %@",
+    "source": "The albums couldn't be counted: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosImportModel.swift:383"
+    ]
+  }
+]

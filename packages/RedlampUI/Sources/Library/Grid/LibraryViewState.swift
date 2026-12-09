@@ -23,9 +23,9 @@ public enum GridCellStyle: String, CaseIterable, Sendable, Codable {
 
     public var title: String {
         switch self {
-        case .compact: "Compact"
-        case .expanded: "Expanded"
-        case .none: "Thumbnails Only"
+        case .compact: String(localized: "Compact", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .expanded: String(localized: "Expanded", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .none: String(localized: "Thumbnails Only", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 }
@@ -53,7 +53,7 @@ public enum LoupeZoom: String, Sendable {
 
     public var title: String {
         switch self {
-        case .fit: "Fit"
+        case .fit: String(localized: "Fit", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case .actual: "1:1"
         }
     }

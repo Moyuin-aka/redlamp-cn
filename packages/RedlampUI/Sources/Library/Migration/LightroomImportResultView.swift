@@ -20,7 +20,11 @@ struct LightroomImportResultView: View {
             if screen.phase == .undoing, let undoing = screen.result?.undoing {
                 PartsBar(fraction: undoing.fraction, height: 8)
                     .accessibilityElement(children: .ignore)
-                    .accessibilityLabel("Taking back the import")
+                    .accessibilityLabel(String(
+                        localized: "Taking back the import",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                     .accessibilityValue(
                         "\(ProgressText.count(undoing.done)) of \(ProgressText.count(undoing.total, "photo"))",
                     )
@@ -44,8 +48,17 @@ struct LightroomImportResultView: View {
                         if line.kind == .unwritten, let reason = line.reason {
                             let place = screen.resultLines.filter { $0.kind == .unwritten }.firstIndex(of: line) ?? 0
                             LightroomButton(
-                                title: "Show", identifier: "lightroom.show.\(place)",
-                                help: "Shows these photos in the Finder",
+                                title: String(
+                                    localized: "Show",
+                                    table: "LibraryUI",
+                                    bundle: RedlampLocalization.bundle,
+                                ),
+                                identifier: "lightroom.show.\(place)",
+                                help: String(
+                                    localized: "Shows these photos in the Finder",
+                                    table: "LibraryUI",
+                                    bundle: RedlampLocalization.bundle,
+                                ),
                             ) { actions.showUnwritten(reason) }
                                 .fixedSize()
                         }

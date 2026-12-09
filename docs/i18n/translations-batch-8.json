@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Export",
+    "key": "As Edited",
+    "translation": "按编辑结果"
+  },
+  {
+    "table": "Export",
+    "key": "It isn't there any more: it was moved, renamed or deleted while it waited.",
+    "translation": "文件已不存在：在等待导出期间，它被移动、重命名或删除。"
+  },
+  {
+    "table": "Export",
+    "key": "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog.",
+    "translation": "照片保留在 Apple 照片中，因此无法导出到原片旁边。请在“导出”对话框中选择导出文件夹。"
+  },
+  {
+    "table": "Export",
+    "key": "Its edit couldn't be read.",
+    "translation": "无法读取此照片的编辑。"
+  },
+  {
+    "table": "Export",
+    "key": "Its edit couldn't be read: a newer Redlamp may have written it.",
+    "translation": "无法读取此照片的编辑：可能由较新版本的 Redlamp 写入。"
+  },
+  {
+    "table": "Export",
+    "key": "Its edit is damaged. Open it in Develop, where Start Over sets the edit aside.",
+    "translation": "此照片的编辑已损坏。请在“显影”中打开；“重新开始”会将现有编辑移到一旁。"
+  },
+  {
+    "table": "Export",
+    "key": "Its masks changed while it waited. Export it again.",
+    "translation": "等待期间，照片的蒙版发生了变化。请重新导出。"
+  },
+  {
+    "table": "Export",
+    "key": "Its version was removed.",
+    "translation": "此版本已被移除。"
+  },
+  {
+    "table": "Export",
+    "key": "Redlamp couldn't start its export engine.",
+    "translation": "Redlamp 无法启动导出引擎。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Aperture",
+    "translation": "Aperture"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Apple Photos Album",
+    "translation": "Apple 照片相簿"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Camera",
+    "translation": "相机"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Camera / Year-Month-Day",
+    "translation": "相机 / 年-月-日"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Capitals",
+    "translation": "大写字母"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Caption",
+    "translation": "说明"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Capture Time to the Millisecond",
+    "translation": "精确到毫秒的拍摄时间"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Characters 1 to 4",
+    "translation": "字符 1 到 4"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "City",
+    "translation": "城市"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copyright",
+    "translation": "版权"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counter",
+    "translation": "计数器"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Country",
+    "translation": "国家/地区"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Creator",
+    "translation": "创作者"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom",
+    "translation": "自定义"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Name",
+    "translation": "自定义名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Name (x of y)",
+    "translation": "自定义名称（x / y）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Name - Original File Number",
+    "translation": "自定义名称 - 原始文件编号"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Name - Sequence",
+    "translation": "自定义名称 - 序号"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Date - Filename",
+    "translation": "日期 - 文件名"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Date - Folder - Sequence",
+    "translation": "日期 - 文件夹 - 序号"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Date Modified",
+    "translation": "修改日期"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Date Taken",
+    "translation": "拍摄日期"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Dates",
+    "translation": "日期"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Delete Preset",
+    "translation": "删除预设"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Extension",
+    "translation": "扩展名"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "File",
+    "translation": "文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Filename",
+    "translation": "文件名"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Filename - Sequence",
+    "translation": "文件名 - 序号"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Filename with Suffix",
+    "translation": "带后缀的文件名"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Focal Length",
+    "translation": "焦距"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Folder Name",
+    "translation": "文件夹名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Height",
+    "translation": "高度"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ISO",
+    "translation": "ISO"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Into One Folder",
+    "translation": "放入同一文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lens",
+    "translation": "镜头"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Make",
+    "translation": "制造商"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Model",
+    "translation": "型号"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Modifiers",
+    "translation": "修饰符"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moved: in the library, %@",
+    "translation": "已移动：在照片库中，%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moves the copies the import made to the Trash, takes its photos out of the library and removes the folders it made",
+    "translation": "将导入创建的副本移到废纸篓、从照片库中移除相关照片，并删除导入创建的文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moves the copies to the Trash, and lists the photos kept in Apple Photos again",
+    "translation": "将副本移到废纸篓，并重新列出保留在 Apple 照片中的照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moves the import's copies to the Trash and takes them out of the library",
+    "translation": "将导入的副本移到废纸篓，并从照片库中移除"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moving",
+    "translation": "正在移动"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moving keeps new edits and metadata %@.",
+    "translation": "移动会保留新编辑和元数据%@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moving the copies to the Trash: %lld of %@ taken back.",
+    "translation": "正在将副本移到废纸篓：已还原 %lld 张，共 %@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Name",
+    "translation": "名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Name:",
+    "translation": "名称："
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New Collection",
+    "translation": "新建收藏集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New Collection Set",
+    "translation": "新建收藏集组"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New Filter Preset",
+    "translation": "新建筛选预设"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New Label:",
+    "translation": "新标签："
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New Preset from These Fields…",
+    "translation": "根据这些字段新建预设…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "New Smart Collection",
+    "translation": "新建智能收藏集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No albums chosen.",
+    "translation": "未选择相簿。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No catalog chosen",
+    "translation": "未选择目录"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No edits to bring",
+    "translation": "没有可导入的编辑"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No longer in Apple Photos: %@",
+    "translation": "已不在 Apple 照片中：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photo has a custom label yet.",
+    "translation": "尚无照片使用自定义标签。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photo has edits or metadata %@.",
+    "translation": "%@：没有照片包含编辑或元数据。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No ratings, labels, keywords or collections for the photos the library has.",
+    "translation": "照片库中的照片没有评级、标签、关键词或收藏集。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "None",
+    "translation": "无"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "None in Photos",
+    "translation": "“照片”中没有"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "None of %@ has a Lightroom edit in its XMP.",
+    "translation": "%@ 的 XMP 中均无 Lightroom 编辑。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not chosen yet: Copy asks for it",
+    "translation": "尚未选择：“复制”时会询问"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not chosen yet: Import asks for it",
+    "translation": "尚未选择：“导入”时会询问"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not chosen yet: Review asks for it",
+    "translation": "尚未选择：“审核”时会询问"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not copied",
+    "translation": "未复制"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not safe to erase: %@ of %@ photos verified",
+    "translation": "不宜擦除：已验证 %@ 张照片，共 %@ 张"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not safe to erase: %lld of %lld photos verified",
+    "translation": "不宜擦除：已验证 %lld 张照片，共 %lld 张"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not where Lightroom had it",
+    "translation": "位置与 Lightroom 中的不同"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing in the catalog would change the library.",
+    "translation": "目录中的内容不会更改照片库。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing is copied until you import.",
+    "translation": "点按“导入”之前不会复制任何内容。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing is copied.",
+    "translation": "没有复制任何内容。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing new to import",
+    "translation": "没有新内容可导入"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing of Lightroom’s is written: the photos and their XMP stay as they are.",
+    "translation": "不会写入任何 Lightroom 数据：照片和 XMP 均保持原样。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing was moved: %@. The edits and metadata stay %@.",
+    "translation": "没有移动任何内容：%@。编辑和元数据仍保留在 %@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing: everything the catalog holds comes across.",
+    "translation": "没有排除项：目录中的所有内容都会导入。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Numbers",
+    "translation": "数字"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "OK",
+    "translation": "好"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Of %@:",
+    "translation": "%@ 的内容："
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Off",
+    "translation": "关闭"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On a disk that isn't connected",
+    "translation": "位于未连接的磁盘上"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Only This One",
+    "translation": "仅此一项"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Open Group",
+    "translation": "展开组"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Open System Settings",
+    "translation": "打开“系统设置”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Open in Develop (%@)",
+    "translation": "在“显影”中打开（%@）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Original File Name",
+    "translation": "原始文件名"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Original Number Suffix",
+    "translation": "原始编号后缀"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Originals that aren’t on this Mac are downloaded from iCloud first",
+    "translation": "不在此 Mac 上的原片会先从 iCloud 下载"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Other names, separated by commas",
+    "translation": "其他名称，以逗号分隔"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Painter",
+    "translation": "喷涂工具"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Part %lld: %@",
+    "translation": "第 %lld 部分：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Part %lld: %@ of %@",
+    "translation": "第 %lld 部分：%@ / %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Part 1: %@",
+    "translation": "第 1 部分：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Parts %lld to %lld: %@",
+    "translation": "第 %lld 至 %lld 部分：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Parts 1 to %lld: %@",
+    "translation": "第 1 至 %lld 部分：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Paused while the Mac cools down; the import carries on by itself.",
+    "translation": "暂停，等待 Mac 冷却；导入会自动继续。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Paused: Low Power Mode is on. Plug in or turn it off in System Settings › Battery, and the import carries on.",
+    "translation": "已暂停：“低电量模式”已开启。请接通电源，或前往“系统设置 › 电池”将其关闭，导入便会继续。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photo",
+    "translation": "照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos",
+    "translation": "照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos a second",
+    "translation": "每秒处理照片数"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos couldn’t give %@",
+    "translation": "“照片”无法提供 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos couldn’t give a photo: %@",
+    "translation": "“照片”无法提供照片：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos is as it was: nothing in it changed.",
+    "translation": "“照片”保持原样，未作任何更改。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos is only read: nothing in it changes. Undo Import takes the import back.",
+    "translation": "“照片”只会被读取，不会有任何更改。点按“撤销导入”可撤销此次导入。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos is restricted on this Mac",
+    "translation": "此 Mac 上对“照片”的访问受限"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos kept in Apple Photos, shown from Photos' own thumbnails",
+    "translation": "保留在 Apple 照片中，并使用“照片”自身的缩略图显示"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos matching",
+    "translation": "符合条件的照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos on %@, a spinning disk: Redlamp reads and writes one file at a time, in folder order, which is quickest for it.",
+    "translation": "%@ 上的照片位于旋转硬盘：Redlamp 按文件夹顺序逐个读取和写入文件，这是最快的处理方式。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos whose files went from their folders outside Redlamp, or that are no longer in Apple Photos, which no other list shows: Locate… finds a file again, and Remove from Library takes a photo out",
+    "translation": "照片文件已被移出 Redlamp 管理的文件夹，或已不在 Apple 照片中，且不会显示在其他列表中。“定位…”可重新找到文件，“从照片库中移除”可移除照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Photos’ Hidden album’s photos come too",
+    "translation": "“照片”中“已隐藏”相簿里的照片也会一并导入"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Picks, rejects",
+    "translation": "留用与排除"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Pin Filmstrip",
+    "translation": "固定胶片栏"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Places set only in Photos stay there: the copies keep the GPS their files hold",
+    "translation": "仅在“照片”中设置的地点会保留在那里；副本保留其文件中的 GPS 信息"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Places: %@ placed in Photos keep the GPS their files hold; a place set only in Photos stays there",
+    "translation": "地点：在“照片”中设定地点的 %@ 会保留文件中的 GPS 信息；仅在“照片”中设置的地点会留在那里"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Preset Name",
+    "translation": "预设名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Preset:",
+    "translation": "预设："
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets",
+    "translation": "预设"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Previous Import",
+    "translation": "上次导入"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Profiles",
+    "translation": "配置文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Proposals",
+    "translation": "建议"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Put Back %lld Photos",
+    "translation": "放回 %lld 张照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Put Back All of “%@”",
+    "translation": "放回“%@”中的全部照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Putting back",
+    "translation": "正在放回"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "RAW+JPEG pair",
+    "translation": "RAW+JPEG 配对"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "RAW+JPEG pairs",
+    "translation": "RAW+JPEG 配对"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rating",
+    "translation": "评级"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ratings",
+    "translation": "评级"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw Histogram",
+    "translation": "RAW 直方图"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw Histogram: what the sensor clipped in each channel",
+    "translation": "RAW 直方图：传感器在各颜色通道中的溢出情况"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw and JPEG Pairs",
+    "translation": "RAW 和 JPEG 配对"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw files only",
+    "translation": "仅 RAW 文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Read the catalog",
+    "translation": "读取目录"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading",
+    "translation": "正在读取"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading %@…",
+    "translation": "正在读取 %@…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading Photos",
+    "translation": "正在读取“照片”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading Photos’ albums…",
+    "translation": "正在读取“照片”中的相簿…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading albums",
+    "translation": "正在读取相簿"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading “%@”: its photos, folders, keywords and collections.",
+    "translation": "正在读取“%@”：其中的照片、文件夹、关键词和收藏集。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading…",
+    "translation": "正在读取…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp can read only some of your photos",
+    "translation": "Redlamp 只能读取部分照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp can't read it until you allow access",
+    "translation": "在你允许访问之前，Redlamp 无法读取"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp isn’t allowed to read Photos",
+    "translation": "Redlamp 无权读取“照片”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp on this Mac",
+    "translation": "此 Mac 上的 Redlamp"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp shows the photos in the albums you choose from Photos where they are, or copies them into a folder. It only reads your Photos library and never changes it.",
+    "translation": "Redlamp 会在原位置显示你从“照片”中选择的相簿里的照片，或将照片复制到文件夹。它只读取“照片”图库，绝不会更改其中内容。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reduced copies, not the originals: Photos keeps shared albums’ photos smaller.",
+    "translation": "仅为缩小副本，并非原片：“照片”会缩小共享相簿中的照片。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Regular Expression",
+    "translation": "正则表达式"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rejected",
+    "translation": "已排除"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Relink All",
+    "translation": "重新关联全部"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove",
+    "translation": "移除"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@ from the Survey",
+    "translation": "从多图对比中移除 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove Version…",
+    "translation": "移除版本…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove from Library",
+    "translation": "从照片库中移除"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove from Library…",
+    "translation": "从照片库中移除…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove “%@” from the library?",
+    "translation": "要从照片库中移除“%@”吗？"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename",
+    "translation": "重命名"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename Photos",
+    "translation": "重命名照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename Version…",
+    "translation": "重命名版本…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rename “%@”",
+    "translation": "重命名“%@”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Replace Text",
+    "translation": "替换文本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Resume",
+    "translation": "继续"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Review",
+    "translation": "审核"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Review counts what comes across before anything is copied. Photos is only read.",
+    "translation": "“审核”会在复制前统计要导入的内容。“照片”只会被读取。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Roll Back",
+    "translation": "回滚"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rolled back: the copies of %@ are in the Trash and out of the library.",
+    "translation": "已回滚：%@ 的副本已移到废纸篓并从照片库中移除。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rolled back: the import had no copies to take back.",
+    "translation": "已回滚：此次导入没有可还原的副本。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rolling back stopped with %@ of %@ taken back. Resume finishes rolling it back.",
+    "translation": "回滚已停止：已还原 %@ / %@。点按“继续”可完成回滚。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rolling back stopped with %lld of %@ taken back. Resume finishes rolling it back.",
+    "translation": "回滚已停止：已还原 %lld / %@。点按“继续”可完成回滚。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rolling back…",
+    "translation": "正在回滚…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Root folders",
+    "translation": "根文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Safe to erase: every photo copied from it is verified at every destination.",
+    "translation": "可以安全擦除：从此卡复制的每张照片都已在所有目标位置验证。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Save",
+    "translation": "保存"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Save as Preset…",
+    "translation": "另存为预设…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Save the Template as a Preset",
+    "translation": "将模板保存为预设"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Saving the open photo's edit first…",
+    "translation": "正在先保存当前照片的编辑…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Search All Photographs",
+    "translation": "搜索所有照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Search All Photographs for this filter",
+    "translation": "在所有照片中搜索此筛选条件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Sequence",
+    "translation": "序号"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set as target collection",
+    "translation": "设为目标收藏集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shared Albums",
+    "translation": "共享相簿"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shoot Name",
+    "translation": "拍摄名称"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shoot Name - Counter",
+    "translation": "拍摄名称 - 计数器"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shoot Name - Original File Number",
+    "translation": "拍摄名称 - 原始文件编号"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shoot Name - Sequence",
+    "translation": "拍摄名称 - 序号"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Show",
+    "translation": "显示"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Show Info Line",
+    "translation": "显示信息行"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Show Set-Aside Edits",
+    "translation": "显示移到一旁的编辑"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Show in Library",
+    "translation": "在照片库中显示"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Show in Library Health",
+    "translation": "在图库健康中显示"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Show its photos",
+    "translation": "显示其中的照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shows these photos in the Finder",
+    "translation": "在 Finder 中显示这些照片"
+  }
+]

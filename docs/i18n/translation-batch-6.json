@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Export",
+    "key": "%@ (edited)",
+    "source": "%@ (edited)"
+  },
+  {
+    "table": "Export",
+    "key": "%@ Name",
+    "source": "%@ Name"
+  },
+  {
+    "table": "Export",
+    "key": "%@ and %lld more",
+    "source": "%@ and %lld more"
+  },
+  {
+    "table": "Export",
+    "key": "%@ px (full size)",
+    "source": "%@ px (full size)"
+  },
+  {
+    "table": "Export",
+    "key": "%@, border included",
+    "source": "%@, border included"
+  },
+  {
+    "table": "Export",
+    "key": "%lld of the %lld files already exist.",
+    "source": "%lld of the %lld files already exist."
+  },
+  {
+    "table": "Export",
+    "key": "%lld of the %lld photos weren't exported.",
+    "source": "%lld of the %lld photos weren't exported."
+  },
+  {
+    "table": "Export",
+    "key": "%lld-bit",
+    "source": "%lld-bit"
+  },
+  {
+    "table": "Export",
+    "key": "1 of the %lld files already exists.",
+    "source": "1 of the %lld files already exists."
+  },
+  {
+    "table": "Export",
+    "key": "1 of the %lld photos wasn't exported.",
+    "source": "1 of the %lld photos wasn't exported."
+  },
+  {
+    "table": "Export",
+    "key": "Add a Number",
+    "source": "Add a Number"
+  },
+  {
+    "table": "Export",
+    "key": "All",
+    "source": "All"
+  },
+  {
+    "table": "Export",
+    "key": "All Except Location",
+    "source": "All Except Location"
+  },
+  {
+    "table": "Export",
+    "key": "And %@ more.",
+    "source": "And %@ more."
+  },
+  {
+    "table": "Export",
+    "key": "As Edited keeps each photo's own border; None leaves it out, for a lab or a client; a border from Recipes › Borders goes around every photo exported. Sizes include the border.",
+    "source": "As Edited keeps each photo's own border; None leaves it out, for a lab or a client; a border from Recipes › Borders goes around every photo exported. Sizes include the border."
+  },
+  {
+    "table": "Export",
+    "key": "Ask",
+    "source": "Ask"
+  },
+  {
+    "table": "Export",
+    "key": "Bit depth",
+    "source": "Bit depth"
+  },
+  {
+    "table": "Export",
+    "key": "Border",
+    "source": "Border"
+  },
+  {
+    "table": "Export",
+    "key": "Cancel",
+    "source": "Cancel"
+  },
+  {
+    "table": "Export",
+    "key": "Choose",
+    "source": "Choose"
+  },
+  {
+    "table": "Export",
+    "key": "Choose the folder exports go to.",
+    "source": "Choose the folder exports go to."
+  },
+  {
+    "table": "Export",
+    "key": "Choose…",
+    "source": "Choose…"
+  },
+  {
+    "table": "Export",
+    "key": "Color space",
+    "source": "Color space"
+  },
+  {
+    "table": "Export",
+    "key": "Compression",
+    "source": "Compression"
+  },
+  {
+    "table": "Export",
+    "key": "Custom",
+    "source": "Custom"
+  },
+  {
+    "table": "Export",
+    "key": "Custom Text",
+    "source": "Custom Text"
+  },
+  {
+    "table": "Export",
+    "key": "Delete “%@”",
+    "source": "Delete “%@”"
+  },
+  {
+    "table": "Export",
+    "key": "Email, under 500 KB",
+    "source": "Email, under 500 KB"
+  },
+  {
+    "table": "Export",
+    "key": "Enter a size above zero.",
+    "source": "Enter a size above zero."
+  },
+  {
+    "table": "Export",
+    "key": "Export",
+    "source": "Export"
+  },
+  {
+    "table": "Export",
+    "key": "Export %lld Photos",
+    "source": "Export %lld Photos"
+  },
+  {
+    "table": "Export",
+    "key": "Export cancelled: %lld of %lld photo exported",
+    "source": "Export cancelled: %lld of %lld photo exported"
+  },
+  {
+    "table": "Export",
+    "key": "Export cancelled: %lld of %lld photos exported",
+    "source": "Export cancelled: %lld of %lld photos exported"
+  },
+  {
+    "table": "Export",
+    "key": "Export to",
+    "source": "Export to"
+  },
+  {
+    "table": "Export",
+    "key": "Exported %lld of %lld photo",
+    "source": "Exported %lld of %lld photo"
+  },
+  {
+    "table": "Export",
+    "key": "Exported %lld of %lld photos",
+    "source": "Exported %lld of %lld photos"
+  },
+  {
+    "table": "Export",
+    "key": "Exported %lld photo",
+    "source": "Exported %lld photo"
+  },
+  {
+    "table": "Export",
+    "key": "Exported %lld photos",
+    "source": "Exported %lld photos"
+  },
+  {
+    "table": "Export",
+    "key": "Exported size",
+    "source": "Exported size"
+  },
+  {
+    "table": "Export",
+    "key": "Exports are developed at full resolution and reduced last, so sharpening and texture look the same at every size. They are never enlarged. Resolution only tells print layouts how large to place the photo.",
+    "source": "Exports are developed at full resolution and reduced last, so sharpening and texture look the same at every size. They are never enlarged. Resolution only tells print layouts how large to place the photo."
+  },
+  {
+    "table": "Export",
+    "key": "File",
+    "source": "File"
+  },
+  {
+    "table": "Export",
+    "key": "File name",
+    "source": "File name"
+  },
+  {
+    "table": "Export",
+    "key": "Format",
+    "source": "Format"
+  },
+  {
+    "table": "Export",
+    "key": "Full Size",
+    "source": "Full Size"
+  },
+  {
+    "table": "Export",
+    "key": "Full Size JPEG",
+    "source": "Full Size JPEG"
+  },
+  {
+    "table": "Export",
+    "key": "Height",
+    "source": "Height"
+  },
+  {
+    "table": "Export",
+    "key": "If the file exists",
+    "source": "If the file exists"
+  },
+  {
+    "table": "Export",
+    "key": "It's an earlier export. Replace it, keep both and number the new file, or skip its photo.",
+    "source": "It's an earlier export. Replace it, keep both and number the new file, or skip its photo."
+  },
+  {
+    "table": "Export",
+    "key": "It's in “%@”. Replace it, or keep both and number the new file.",
+    "source": "It's in “%@”. Replace it, or keep both and number the new file."
+  },
+  {
+    "table": "Export",
+    "key": "KB",
+    "source": "KB"
+  },
+  {
+    "table": "Export",
+    "key": "Keep Both",
+    "source": "Keep Both"
+  },
+  {
+    "table": "Export",
+    "key": "Limit",
+    "source": "Limit"
+  },
+  {
+    "table": "Export",
+    "key": "Limit file size to",
+    "source": "Limit file size to"
+  },
+  {
+    "table": "Export",
+    "key": "Location",
+    "source": "Location"
+  },
+  {
+    "table": "Export",
+    "key": "Long Edge",
+    "source": "Long Edge"
+  },
+  {
+    "table": "Export",
+    "key": "Long edge",
+    "source": "Long edge"
+  },
+  {
+    "table": "Export",
+    "key": "Lossless",
+    "source": "Lossless"
+  },
+  {
+    "table": "Export",
+    "key": "Lossless, for printing and further editing. LZW and ZIP shrink the file without losing anything.",
+    "source": "Lossless, for printing and further editing. LZW and ZIP shrink the file without losing anything."
+  },
+  {
+    "table": "Export",
+    "key": "Lossless: every pixel kept exactly, 8 or 16 bits, in smaller files than PNG. Read by macOS, Safari and Chrome.",
+    "source": "Lossless: every pixel kept exactly, 8 or 16 bits, in smaller files than PNG. Read by macOS, Safari and Chrome."
+  },
+  {
+    "table": "Export",
+    "key": "Lossless: every pixel kept exactly, in larger files.",
+    "source": "Lossless: every pixel kept exactly, in larger files."
+  },
+  {
+    "table": "Export",
+    "key": "Lossy",
+    "source": "Lossy"
+  },
+  {
+    "table": "Export",
+    "key": "Lossy and 8-bit: opens everywhere.",
+    "source": "Lossy and 8-bit: opens everywhere."
+  },
+  {
+    "table": "Export",
+    "key": "Lossy, 8 or 16 bits, in smaller files than JPEG at the same quality. Read by macOS, Safari and Chrome.",
+    "source": "Lossy, 8 or 16 bits, in smaller files than JPEG at the same quality. Read by macOS, Safari and Chrome."
+  },
+  {
+    "table": "Export",
+    "key": "Lossy, about half the size of a JPEG of the same quality. 10-bit avoids banding in skies.",
+    "source": "Lossy, about half the size of a JPEG of the same quality. 10-bit avoids banding in skies."
+  },
+  {
+    "table": "Export",
+    "key": "Lossy, smaller still than HEIC, and read by current browsers. 10-bit avoids banding in skies.",
+    "source": "Lossy, smaller still than HEIC, and read by current browsers. 10-bit avoids banding in skies."
+  },
+  {
+    "table": "Export",
+    "key": "Megapixels",
+    "source": "Megapixels"
+  },
+  {
+    "table": "Export",
+    "key": "Metadata",
+    "source": "Metadata"
+  },
+  {
+    "table": "Export",
+    "key": "Name",
+    "source": "Name"
+  },
+  {
+    "table": "Export",
+    "key": "None",
+    "source": "None"
+  },
+  {
+    "table": "Export",
+    "key": "OK",
+    "source": "OK"
+  },
+  {
+    "table": "Export",
+    "key": "Overwrite",
+    "source": "Overwrite"
+  },
+  {
+    "table": "Export",
+    "key": "Percentage",
+    "source": "Percentage"
+  },
+  {
+    "table": "Export",
+    "key": "Preset",
+    "source": "Preset"
+  },
+  {
+    "table": "Export",
+    "key": "Print, 16-bit TIFF",
+    "source": "Print, 16-bit TIFF"
+  },
+  {
+    "table": "Export",
+    "key": "Quality",
+    "source": "Quality"
+  },
+  {
+    "table": "Export",
+    "key": "Replace",
+    "source": "Replace"
+  },
+  {
+    "table": "Export",
+    "key": "Report This Problem…",
+    "source": "Report This Problem…"
+  },
+  {
+    "table": "Export",
+    "key": "Resize",
+    "source": "Resize"
+  },
+  {
+    "table": "Export",
+    "key": "Resolution",
+    "source": "Resolution"
+  },
+  {
+    "table": "Export",
+    "key": "Same Folder as Original",
+    "source": "Same Folder as Original"
+  },
+  {
+    "table": "Export",
+    "key": "Save",
+    "source": "Save"
+  },
+  {
+    "table": "Export",
+    "key": "Save Preset",
+    "source": "Save Preset"
+  },
+  {
+    "table": "Export",
+    "key": "Save as Preset…",
+    "source": "Save as Preset…"
+  },
+  {
+    "table": "Export",
+    "key": "Saves as",
+    "source": "Saves as"
+  },
+  {
+    "table": "Export",
+    "key": "Saving under the name of one of your presets replaces it.",
+    "source": "Saving under the name of one of your presets replaces it."
+  },
+  {
+    "table": "Export",
+    "key": "Short Edge",
+    "source": "Short Edge"
+  },
+  {
+    "table": "Export",
+    "key": "Short edge",
+    "source": "Short edge"
+  },
+  {
+    "table": "Export",
+    "key": "Show in Finder",
+    "source": "Show in Finder"
+  },
+  {
+    "table": "Export",
+    "key": "Show in Finder after export",
+    "source": "Show in Finder after export"
+  },
+  {
+    "table": "Export",
+    "key": "Size",
+    "source": "Size"
+  },
+  {
+    "table": "Export",
+    "key": "Skip",
+    "source": "Skip"
+  },
+  {
+    "table": "Export",
+    "key": "Start numbers at",
+    "source": "Start numbers at"
+  },
+  {
+    "table": "Export",
+    "key": "The folder “%@” isn't there any more.",
+    "source": "The folder “%@” isn't there any more."
+  },
+  {
+    "table": "Export",
+    "key": "They're earlier exports. Replace them, keep both and number the new files, or skip their photos.",
+    "source": "They're earlier exports. Replace them, keep both and number the new files, or skip their photos."
+  },
+  {
+    "table": "Export",
+    "key": "Type a name for the file.",
+    "source": "Type a name for the file."
+  },
+  {
+    "table": "Export",
+    "key": "Update “%@”",
+    "source": "Update “%@”"
+  },
+  {
+    "table": "Export",
+    "key": "Web, 2048 px",
+    "source": "Web, 2048 px"
+  },
+  {
+    "table": "Export",
+    "key": "Width",
+    "source": "Width"
+  },
+  {
+    "table": "Export",
+    "key": "Width & Height",
+    "source": "Width & Height"
+  },
+  {
+    "table": "Export",
+    "key": "“%@” already exists.",
+    "source": "“%@” already exists."
+  },
+  {
+    "table": "LibraryUI",
+    "key": " and ",
+    "source": " and "
+  },
+  {
+    "table": "LibraryUI",
+    "key": " in ",
+    "source": " in "
+  },
+  {
+    "table": "LibraryUI",
+    "key": " in %@",
+    "source": " in %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": " · %@ replace",
+    "source": " · %@ replace"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ %@ keywords",
+    "source": "%@ %@ keywords"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ added",
+    "source": "%@ added"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ approximated",
+    "source": "%@ approximated"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ chosen, about %@.",
+    "source": "%@ chosen, about %@."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ copied as %@%@, %@ in the library",
+    "source": "%@ copied as %@%@, %@ in the library"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn't be written: %@.",
+    "source": "%@ couldn't be written: %@."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ edited in Photos: each original, with Photos’ version stacked over it",
+    "source": "%@ edited in Photos: each original, with Photos’ version stacked over it"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ edited in Photos: each original, with Photos’ version stacked with it",
+    "source": "%@ edited in Photos: each original, with Photos’ version stacked with it"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ from %@",
+    "source": "%@ from %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ fully",
+    "source": "%@ fully"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ in collections",
+    "source": "%@ in collections"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ indexed",
+    "source": "%@ indexed"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ now",
+    "source": "%@ now"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@",
+    "source": "%@ of %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ found",
+    "source": "%@ of %@ found"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ photos indexed",
+    "source": "%@ of %@ photos indexed"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ on %@ own",
+    "source": "%@ on %@ own"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos indexed",
+    "source": "%@ photos indexed"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ picks and rejects",
+    "source": "%@ picks and rejects"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ so far",
+    "source": "%@ so far"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ that %@",
+    "source": "%@ that %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ waiting",
+    "source": "%@ waiting"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ was disconnected: connect it and Import Again brings the rest.",
+    "source": "%@ was disconnected: connect it and Import Again brings the rest."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ with settings left out%@",
+    "source": "%@ with settings left out%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ with their hierarchy and synonyms",
+    "source": "%@ with their hierarchy and synonyms"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, %@ and keywords on %@",
+    "source": "%@, %@ and keywords on %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, as %@ still",
+    "source": "%@, as %@ still"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, done",
+    "source": "%@, done"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, waiting",
+    "source": "%@, waiting"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@ shown or picked in Photos, stacked",
+    "source": "%@: %@ shown or picked in Photos, stacked"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@Import Again, or Undo Import.",
+    "source": "%@Import Again, or Undo Import."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld of %lld",
+    "source": "%lld of %lld"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld of %lld photos%@",
+    "source": "%lld of %lld photos%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld photos%@",
+    "source": "%lld photos%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ left",
+    "source": ", %@ left"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ replacing another value",
+    "source": ", %@ replacing another value"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ with settings left out",
+    "source": ", %@ with settings left out"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %lld of them DNG (ProRAW)",
+    "source": ", %lld of them DNG (ProRAW)"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", nothing done in the last minute",
+    "source": ", nothing done in the last minute"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", paused: %@",
+    "source": ", paused: %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", stopping after part %@ of %@",
+    "source": ", stopping after part %@ of %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", stopping after part %lld of %lld",
+    "source": ", stopping after part %lld of %lld"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", with subfolders",
+    "source": ", with subfolders"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "; paused for %@ of the last 10 minutes",
+    "source": "; paused for %@ of the last 10 minutes"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A filter hides some photos: \\ shows the filter bar in Library, ⌘L turns it off",
+    "source": "A filter hides some photos: \\ shows the filter bar in Library, ⌘L turns it off"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A profile or Screen Time on this Mac keeps apps from reading Photos, so Redlamp can’t add its albums.",
+    "source": "A profile or Screen Time on this Mac keeps apps from reading Photos, so Redlamp can’t add its albums."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access to Photos is limited for Redlamp: it can read only the photos chosen for it, and none of your albums.",
+    "source": "Access to Photos is limited for Redlamp: it can read only the photos chosen for it, and none of your albums."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access to Photos is limited: Redlamp can read only the photos chosen for it, as one album. Full Access for Redlamp in System Settings › Privacy & Security › Photos shows your albums.",
+    "source": "Access to Photos is limited: Redlamp can read only the photos chosen for it, as one album. Full Access for Redlamp in System Settings › Privacy & Security › Photos shows your albums."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add %@",
+    "source": "Add %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add %@ to a Collection",
+    "source": "Add %@ to a Collection"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Added first: %@",
+    "source": "Added first: %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "All",
+    "source": "All"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Allow Access…",
+    "source": "Allow Access…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "As text:",
+    "source": "As text:"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ascending",
+    "source": "Ascending"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "At a glance",
+    "source": "At a glance"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "By:",
+    "source": "By:"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Captions",
+    "source": "Captions"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Catalog read: %@",
+    "source": "Catalog read: %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Change",
+    "source": "Change"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a photo to see where it goes.",
+    "source": "Choose a photo to see where it goes."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose an album to see where its photos go.",
+    "source": "Choose an album to see where its photos go."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Close Group",
+    "source": "Close Group"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Code Replacements",
+    "source": "Code Replacements"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Collection:",
+    "source": "Collection:"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Colour labels",
+    "source": "Colour labels"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Column %lld",
+    "source": "Column %lld"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Connect %@ and ",
+    "source": "Connect %@ and "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copyrights",
+    "source": "Copyrights"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Couldn't read it",
+    "source": "Couldn't read it"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counted over the %@ the library has; the %@ in folders added first are read once they're indexed.",
+    "source": "Counted over the %@ the library has; the %@ in folders added first are read once they're indexed."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Create Keyword",
+    "source": "Create Keyword"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Creators",
+    "source": "Creators"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Labels",
+    "source": "Custom Labels"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Text",
+    "source": "Custom Text"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom labels",
+    "source": "Custom labels"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Did You Mean",
+    "source": "Did You Mean"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Done · now · next",
+    "source": "Done · now · next"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Downloading %lld originals from iCloud",
+    "source": "Downloading %lld originals from iCloud"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Downloading 1 original from iCloud",
+    "source": "Downloading 1 original from iCloud"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each copy stands in for its photo kept in Apple Photos, with its edits and metadata",
+    "source": "Each copy stands in for its photo kept in Apple Photos, with its edits and metadata"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each holds the photos its rules find in Photos, now and later.",
+    "source": "Each holds the photos its rules find in Photos, now and later."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Capture Time",
+    "source": "Edit Capture Time"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Code Replacements…",
+    "source": "Edit Code Replacements…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Keyword",
+    "source": "Edit Keyword"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Presets…",
+    "source": "Edit Presets…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Smart Collection",
+    "source": "Edit Smart Collection"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit Time",
+    "source": "Edit Time"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edited",
+    "source": "Edited"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edits",
+    "source": "Edits"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edits made since in Redlamp are kept.",
+    "source": "Edits made since in Redlamp are kept."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Eject %@",
+    "source": "Eject %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Eject cards after importing",
+    "source": "Eject cards after importing"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ends once the part being written is done",
+    "source": "Ends once the part being written is done"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ends once the photos being copied are done",
+    "source": "Ends once the photos being copied are done"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Every change to this photo repeats on the other selected photos (⌥⇧⌘A)",
+    "source": "Every change to this photo repeats on the other selected photos (⌥⇧⌘A)"
+  }
+]

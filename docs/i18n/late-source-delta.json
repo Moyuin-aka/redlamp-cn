@@ -1,0 +1,1691 @@
+[
+  {
+    "table": "Shell",
+    "key": "Original",
+    "english": "Original",
+    "source": "apps/RedlampMac/Sources/AppCommands.swift:159"
+  },
+  {
+    "table": "Palette",
+    "key": "type a value or a name",
+    "english": "type a value or a name",
+    "source": "packages/RedlampUI/Sources/CommandPalette/PaletteSliderBar.swift:76"
+  },
+  {
+    "table": "Palette",
+    "key": "Add %lld to It",
+    "english": "Add %lld to It",
+    "source": "packages/RedlampUI/Sources/CommandPalette/PaletteRowActions.swift:95"
+  },
+  {
+    "table": "Palette",
+    "key": "Add to %lld",
+    "english": "Add to %lld",
+    "source": "packages/RedlampUI/Sources/CommandPalette/PaletteRowActions.swift:96"
+  },
+  {
+    "table": "Palette",
+    "key": "exposure 0.7",
+    "english": "exposure 0.7",
+    "source": "packages/RedlampUI/Sources/CommandPalette/PaletteHints.swift:75",
+    "comment": "Working input example; retain one space before unchanged 0.7: 曝光 0.7."
+  },
+  {
+    "table": "Shell",
+    "key": "Quit Redlamp?",
+    "english": "Quit Redlamp?",
+    "source": "packages/RedlampUI/Sources/Shortcuts/QuitConfirmation.swift:46"
+  },
+  {
+    "table": "Shell",
+    "key": "Quit",
+    "english": "Quit",
+    "source": "packages/RedlampUI/Sources/Shortcuts/QuitConfirmation.swift:47"
+  },
+  {
+    "table": "Shell",
+    "key": "Cancel",
+    "english": "Cancel",
+    "source": "packages/RedlampUI/Sources/Shortcuts/QuitConfirmation.swift:48"
+  },
+  {
+    "table": "Shell",
+    "key": "Don't ask again",
+    "english": "Don't ask again",
+    "source": "packages/RedlampUI/Sources/Shortcuts/QuitConfirmation.swift:50"
+  },
+  {
+    "table": "Shell",
+    "key": "Redlamp's own keys, which are Lightroom Classic's.",
+    "english": "Redlamp's own keys, which are Lightroom Classic's.",
+    "source": "packages/RedlampUI/Sources/Shortcuts/KeymapPreset.swift:25"
+  },
+  {
+    "table": "Shell",
+    "key": "Stars on ⌃0 to ⌃5 as well as 0 to 5, labels on ⌘1 to ⌘5 and ⌘0, T for the mark, ⌘G to import, ⌘Y to copy, ⌘B to add to the target collection, ⌃⌘X to export and ⌘F for the filter bar. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "english": "Stars on ⌃0 to ⌃5 as well as 0 to 5, labels on ⌘1 to ⌘5 and ⌘0, T for the mark, ⌘G to import, ⌘Y to copy, ⌘B to add to the target collection, ⌃⌘X to export and ⌘F for the filter bar. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "source": "packages/RedlampUI/Sources/Shortcuts/KeymapPreset.swift:27"
+  },
+  {
+    "table": "Shell",
+    "key": "Stars on ⌘0 to ⌘5 and labels on ⌘6 to ⌘9 as well as the single keys, ⌥⌫ to reject, ⌘R to open in Develop, ⇧⌘R to rename, ⌘B for Survey, Space for full screen, ⌘= and ⌘- for the thumbnails and ⌘\\ for the grid's style. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "english": "Stars on ⌘0 to ⌘5 and labels on ⌘6 to ⌘9 as well as the single keys, ⌥⌫ to reject, ⌘R to open in Develop, ⇧⌘R to rename, ⌘B for Survey, Space for full screen, ⌘= and ⌘- for the thumbnails and ⌘\\ for the grid's style. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "source": "packages/RedlampUI/Sources/Shortcuts/KeymapPreset.swift:29"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Kept Now:",
+    "english": "Kept Now:",
+    "source": "packages/RedlampUI/Sources/Library/MoveEdits/MoveEditsSheet.swift:78"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moving To:",
+    "english": "Moving To:",
+    "source": "packages/RedlampUI/Sources/Library/MoveEdits/MoveEditsSheet.swift:79"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Close",
+    "english": "Close",
+    "source": "packages/RedlampUI/Sources/Library/MoveEdits/MoveEditsSheet.swift:194"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing to do: every photo the check found stays.",
+    "english": "Nothing to do: every photo the check found stays.",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthSheet.swift:162"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unreadable",
+    "english": "Unreadable",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Left Out",
+    "english": "Left Out",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:51"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "To Trash",
+    "english": "To Trash",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:55"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keep",
+    "english": "Keep",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:56"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Name Taken",
+    "english": "Name Taken",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:60"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Missing",
+    "english": "Missing",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Found",
+    "english": "Found",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:62"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: to the Trash",
+    "english": "%@: to the Trash",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:73"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: to the Trash, and %@ stays",
+    "english": "%@: to the Trash, and %@ stays",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:74"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: renamed %@",
+    "english": "%@: renamed %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:78"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "title",
+    "english": "title",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:86"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "flag",
+    "english": "flag",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:89"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "it has its own %@",
+    "english": "it has its own %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:96"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "it's rated, flagged or labelled",
+    "english": "it's rated, flagged or labelled",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:98"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: left out of the batch, as %@",
+    "english": "%@: left out of the batch, as %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:100"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: nothing is proposed, as its format's name is taken in its folder",
+    "english": "%@: nothing is proposed, as its format's name is taken in its folder",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:106"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: Locate… finds it again, and Remove from Library takes it out",
+    "english": "%@: Locate… finds it again, and Remove from Library takes it out",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:108"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: Remove from Library takes it out, and Photos isn't changed",
+    "english": "%@: Remove from Library takes it out, and Photos isn't changed",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:110"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: nothing is proposed, as it isn't damaged",
+    "english": "%@: nothing is proposed, as it isn't damaged",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:112"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "byte-identical to %@",
+    "english": "byte-identical to %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:119"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the only copy edited or rated",
+    "english": "the only copy edited or rated",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:123"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the oldest of the %@ edited or rated copies",
+    "english": "the oldest of the %@ edited or rated copies",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:126"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the oldest",
+    "english": "the oldest",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:127"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the shortest path of the oldest of the %@ edited or rated copies",
+    "english": "the shortest path of the oldest of the %@ edited or rated copies",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:130"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the shortest path of the oldest",
+    "english": "the shortest path of the oldest",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:131"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the copy kept: %@",
+    "english": "the copy kept: %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:133"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the %@ beside %@",
+    "english": "the %@ beside %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:144"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "can't be read",
+    "english": "can't be read",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:149"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "can't be read: %@",
+    "english": "can't be read: %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:150"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "empty",
+    "english": "empty",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:151"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "doesn't start as any image does",
+    "english": "doesn't start as any image does",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:152"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ends before its data does",
+    "english": "ends before its data does",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:153"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ends %@ before its data does",
+    "english": "ends %@ before its data does",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:156"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "gone from %@ since %@",
+    "english": "gone from %@ since %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:161"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "gone from %@",
+    "english": "gone from %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:163"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "no longer in Apple Photos since %@",
+    "english": "no longer in Apple Photos since %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:167"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "no longer in Apple Photos",
+    "english": "no longer in Apple Photos",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:169"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "named .%@, holds %@",
+    "english": "named .%@, holds %@",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:170"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Access",
+    "english": "No Access",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:185"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Empty",
+    "english": "Empty",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:186"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not an Image",
+    "english": "Not an Image",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:187"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ends Early",
+    "english": "Ends Early",
+    "source": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift:188"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moment, then Camera",
+    "english": "Moment, then Camera",
+    "source": "packages/RedlampUI/Sources/Library/Groups/EditorModel+Groups.swift:333"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photo · no pick yet",
+    "english": "%@ photo · no pick yet",
+    "source": "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:147"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos · no pick yet",
+    "english": "%@ photos · no pick yet",
+    "source": "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:148"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photo · %@ pick",
+    "english": "%@ photo · %@ pick",
+    "source": "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:152"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photo · %@ picks",
+    "english": "%@ photo · %@ picks",
+    "source": "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:153"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos · %@ pick",
+    "english": "%@ photos · %@ pick",
+    "source": "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:156"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos · %@ picks",
+    "english": "%@ photos · %@ picks",
+    "source": "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift:157"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” can't be renamed",
+    "english": "“%@” can't be renamed",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:77"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld photos can't be renamed",
+    "english": "%lld photos can't be renamed",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:78"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The other photo wasn't renamed either: select it alone to rename it.",
+    "english": "The other photo wasn't renamed either: select it alone to rename it.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:80"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The other %@ photos weren't renamed either: select them alone to rename them.",
+    "english": "The other %@ photos weren't renamed either: select them alone to rename them.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:81"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” can't be moved",
+    "english": "“%@” can't be moved",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:84"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld photos can't be moved",
+    "english": "%lld photos can't be moved",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:85"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The other photo wasn't moved either: select it alone to move it.",
+    "english": "The other photo wasn't moved either: select it alone to move it.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:87"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The other %@ photos weren't moved either: select them alone to move them.",
+    "english": "The other %@ photos weren't moved either: select them alone to move them.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:88"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” can't be moved to the Trash",
+    "english": "“%@” can't be moved to the Trash",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:114"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld photos can't be moved to the Trash",
+    "english": "%lld photos can't be moved to the Trash",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:115"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove from Library takes it out of Redlamp's lists and leaves Photos as it is.",
+    "english": "Remove from Library takes it out of Redlamp's lists and leaves Photos as it is.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:117"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove from Library takes them out of Redlamp's lists and leaves Photos as it is.",
+    "english": "Remove from Library takes them out of Redlamp's lists and leaves Photos as it is.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:118"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "This photo is in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.",
+    "english": "This photo is in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:163"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "They're in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.",
+    "english": "They're in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:164"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %lld photos from the library?",
+    "english": "Remove %lld photos from the library?",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:190"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "It leaves Redlamp's lists, with its edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding it again. Apple Photos isn't changed.",
+    "english": "It leaves Redlamp's lists, with its edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding it again. Apple Photos isn't changed.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:192"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "They leave Redlamp's lists, with their edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding them again. Apple Photos isn't changed.",
+    "english": "They leave Redlamp's lists, with their edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding them again. Apple Photos isn't changed.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift:193"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Albums from Apple Photos",
+    "english": "Add Albums from Apple Photos",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosWindowController.swift:17"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose where the backup copies go.",
+    "english": "Choose where the backup copies go.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyWindowController.swift:258"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose where the photos are copied to.",
+    "english": "Choose where the photos are copied to.",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyWindowController.swift:258"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld of %lld photos",
+    "english": "%lld of %lld photos",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosViews.swift:244"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy to Folder",
+    "english": "Copy to Folder",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyWindowController.swift:15"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unedited preview",
+    "english": "Unedited preview",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:230"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "compare.select",
+    "english": "Select",
+    "source": "packages/RedlampUI/Sources/Library/Compare/LibraryCompareView.swift:262",
+    "comment": "Compare reference/selected photo (选定照片), not pick flag/精选; English display remains Select."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Candidate",
+    "english": "Candidate",
+    "source": "packages/RedlampUI/Sources/Library/Compare/LibraryCompareView.swift:262"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rating Comparison",
+    "english": "Rating Comparison",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:16"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Originals",
+    "english": "Originals",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:21"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Versions, as virtual copies",
+    "english": "Versions, as virtual copies",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:23"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Damaged",
+    "english": "Damaged",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:29"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Damaged files, as Library Health lists them: those that can't be read, are empty or end early",
+    "english": "Damaged files, as Library Health lists them: those that can't be read, are empty or end early",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:30"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Only Moments without a Pick",
+    "english": "Only Moments without a Pick",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:33"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Picked",
+    "english": "Picked",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnRows.swift:66"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unflagged",
+    "english": "Unflagged",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnRows.swift:66"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "1 Star (again to clear)",
+    "english": "1 Star (again to clear)",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:48"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld Stars (again to clear)",
+    "english": "%lld Stars (again to clear)",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:49"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unedited",
+    "english": "Unedited",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:54"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Marked (B)",
+    "english": "Marked (B)",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:64"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Offline",
+    "english": "Offline",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On volumes not connected",
+    "english": "On volumes not connected",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:65"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit",
+    "english": "Edit",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:108"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Kind",
+    "english": "Kind",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:109"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Status",
+    "english": "Status",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift:110"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Label",
+    "english": "No Label",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnRows.swift:65"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ascending (%@)",
+    "english": "Ascending (%@)",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBarView.swift:214"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Descending (%@)",
+    "english": "Descending (%@)",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBarView.swift:215"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Search %@",
+    "english": "Search %@",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBarView.swift:247"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Search",
+    "english": "Search",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBarView.swift:247"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Search All %@",
+    "english": "Search All %@",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBarView.swift:274"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Filter",
+    "english": "Custom Filter",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBarView.swift:283"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Save Current Settings as New Preset…",
+    "english": "Save Current Settings as New Preset…",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBarView.swift:285"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Delete Preset “%@”…",
+    "english": "Delete Preset “%@”…",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBarView.swift:287"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Filters apply once the library has indexed this folder",
+    "english": "Filters apply once the library has indexed this folder",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBarView.swift:580"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Keywords",
+    "english": "No Keywords",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnRows.swift:42"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Collection",
+    "english": "No Collection",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnRows.swift:43"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Date",
+    "english": "No Date",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnRows.swift:44"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Custom Label",
+    "english": "No Custom Label",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnRows.swift:45"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Orientation",
+    "english": "No Orientation",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnRows.swift:46"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unknown",
+    "english": "Unknown",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnRows.swift:47"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unrated",
+    "english": "Unrated",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Did you mean %@? %lld",
+    "english": "Did you mean %@? %lld",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilters.swift:637"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photo matches every term of the filter; with %@ in place of %@ it finds %lld",
+    "english": "No photo matches every term of the filter; with %@ in place of %@ it finds %lld",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilters.swift:638"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@: %lld",
+    "english": "Remove %@: %lld",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilters.swift:644"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photo matches every term of the filter; without %@ it finds %lld",
+    "english": "No photo matches every term of the filter; without %@ it finds %lld",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilters.swift:645"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Field",
+    "english": "Field",
+    "source": "packages/RedlampUI/Sources/Library/Filter/LibraryFilters.swift:785"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Soft frames: the sharpest frame of each burst or moment at the camera's focus point, proposed until accepted",
+    "english": "Soft frames: the sharpest frame of each burst or moment at the camera's focus point, proposed until accepted",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterProposalsMenu.swift:52"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Clear the Filter",
+    "english": "Clear the Filter",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterSearchField.swift:20"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Attribute Row",
+    "english": "Attribute Row",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterSearchField.swift:23"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Metadata Columns",
+    "english": "Metadata Columns",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterSearchField.swift:26"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Column",
+    "english": "Add Column",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnsView.swift:156"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove This Column",
+    "english": "Remove This Column",
+    "source": "packages/RedlampUI/Sources/Library/Filter/FilterColumnsView.swift:159"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A rollback that was interrupted has to be finished first: Resume finishes it.",
+    "english": "A rollback that was interrupted has to be finished first: Resume finishes it.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:10"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "An import that was interrupted has to be resumed or rolled back first.",
+    "english": "An import that was interrupted has to be resumed or rolled back first.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:11"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "An import is running.",
+    "english": "An import is running.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:14"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "An import is being rolled back.",
+    "english": "An import is being rolled back.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:17"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The folder template has an error: %@",
+    "english": "The folder template has an error: %@",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:20"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The name template has an error: %@",
+    "english": "The name template has an error: %@",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:23"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The backup has to be somewhere other than the destination.",
+    "english": "The backup has to be somewhere other than the destination.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:27"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The destination is on %@, which is being imported from.",
+    "english": "The destination is on %@, which is being imported from.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:32"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Insert a card, or add a folder.",
+    "english": "Insert a card, or add a folder.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:35"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photos are chosen.",
+    "english": "No photos are chosen.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:35"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing was copied: every photo chosen is in the library or at the destination already.",
+    "english": "Nothing was copied: every photo chosen is in the library or at the destination already.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:78"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import was cancelled before anything was copied.",
+    "english": "The import was cancelled before anything was copied.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:105"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import couldn't start: %@",
+    "english": "The import couldn't start: %@",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:106"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import was cancelled: the photos copied so far are in place, the others are still where they were; Roll Back moves those copied to the Trash.",
+    "english": "The import was cancelled: the photos copied so far are in place, the others are still where they were; Roll Back moves those copied to the Trash.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:158"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of the interrupted import's photos weren't copied: their card or folder wasn't there, or changed.",
+    "english": "%@ of the interrupted import's photos weren't copied: their card or folder wasn't there, or changed.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:221"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The interrupted import couldn't be resumed: %@",
+    "english": "The interrupted import couldn't be resumed: %@",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:226"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import couldn't be rolled back: %@",
+    "english": "The import couldn't be rolled back: %@",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:278"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn't be ejected: %@",
+    "english": "%@ couldn't be ejected: %@",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift:320"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Source",
+    "english": "No Source",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportGridView.swift:154"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add a folder, or insert a card.",
+    "english": "Add a folder, or insert a card.",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportGridView.swift:158"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Already in the library",
+    "english": "Already in the library",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportGridView.swift:511"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Can't be read",
+    "english": "Can't be read",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportGridView.swift:514"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Folder…",
+    "english": "Add Folder…",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportSourcesView.swift:15"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Eject",
+    "english": "Eject",
+    "source": "packages/RedlampUI/Sources/Library/Import/ImportSourcesView.swift:175"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld, %@",
+    "english": "%lld, %@",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:14"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't be read",
+    "english": "%@ can't be read",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:16"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Taken on %@",
+    "english": "Taken on %@",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:20"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Taken over %@ days, from %@ to %@",
+    "english": "Taken over %@ days, from %@ to %@",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:21"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "; %@ without a capture time",
+    "english": "; %@ without a capture time",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:23"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No capture times",
+    "english": "No capture times",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:26"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Cameras",
+    "english": "Cameras",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:29"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "no camera",
+    "english": "no camera",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:29"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lenses",
+    "english": "Lenses",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:30"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "no lens",
+    "english": "no lens",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:30"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@%@",
+    "english": "%@: %@%@",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:34"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No pairs or stacks",
+    "english": "No pairs or stacks",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:47"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stacks: %@",
+    "english": "Stacks: %@",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:48"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The albums kept in it leave Redlamp's lists until Add Albums from Apple Photos… chooses them again, and their photos with them, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "english": "The albums kept in it leave Redlamp's lists until Add Albums from Apple Photos… chooses them again, and their photos with them, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "source": "packages/RedlampUI/Sources/Library/Collections/LibrarySources+ApplePhotos.swift:123"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Its photo leaves Redlamp's lists until Add Albums from Apple Photos… chooses the album again, unless another album you've kept holds it. Its edits stay on this Mac. Apple Photos isn't changed.",
+    "english": "Its photo leaves Redlamp's lists until Add Albums from Apple Photos… chooses the album again, unless another album you've kept holds it. Its edits stay on this Mac. Apple Photos isn't changed.",
+    "source": "packages/RedlampUI/Sources/Library/Collections/LibrarySources+ApplePhotos.swift:125"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Its %@ photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "english": "Its %@ photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "source": "packages/RedlampUI/Sources/Library/Collections/LibrarySources+ApplePhotos.swift:127"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Its photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "english": "Its photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "source": "packages/RedlampUI/Sources/Library/Collections/LibrarySources+ApplePhotos.swift:129"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Type the text to look for.",
+    "english": "Type the text to look for.",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SmartRules.swift:233"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Give %@ a value.",
+    "english": "Give %@ a value.",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SmartRules.swift:237"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@",
+    "english": "%@: %@",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SmartRules.swift:257"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a value of %@.",
+    "english": "%@ isn't a value of %@.",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SmartRules.swift:258"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Log",
+    "english": "Log",
+    "source": "packages/RedlampUI/Sources/Library/Migration/LightroomImportView.swift:270"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Report Text",
+    "english": "Report Text",
+    "source": "packages/RedlampUI/Sources/Library/Migration/LightroomImportView.swift:270"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ (click to open or close, ⌥-click for every group)",
+    "english": "%@ (click to open or close, ⌥-click for every group)",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:180"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "suggested for a focus stack",
+    "english": "suggested for a focus stack",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:190"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a stack of %lld, open",
+    "english": "a stack of %lld, open",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:197"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a stack of %lld, closed",
+    "english": "a stack of %lld, closed",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:197"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a pair, open",
+    "english": "a pair, open",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:201"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a pair, closed",
+    "english": "a pair, closed",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:201"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld files as one photo, open",
+    "english": "%lld files as one photo, open",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:203"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld files as one photo, closed",
+    "english": "%lld files as one photo, closed",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift:203"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ moment without a pick",
+    "english": "%@ of %@ moment without a pick",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryToolbar.swift:226"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ moments without a pick",
+    "english": "%@ of %@ moments without a pick",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryToolbar.swift:227"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: stopping after the photo in hand…",
+    "english": "%@: stopping after the photo in hand…",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryToolbar.swift:307"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ steps",
+    "english": "%@ of %@ steps",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryToolbar.swift:308"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: putting back, %@",
+    "english": "%@: putting back, %@",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryToolbar.swift:309"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keywords, or those of “%@”",
+    "english": "Keywords, or those of “%@”",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryToolbar.swift:333"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keywords to paint",
+    "english": "Keywords to paint",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryToolbar.swift:334"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld%% softer",
+    "english": "%lld%% softer",
+    "source": "packages/RedlampUI/Sources/Library/Grid/GridBadges.swift:74"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Soft",
+    "english": "Soft",
+    "source": "packages/RedlampUI/Sources/Library/Grid/GridBadges.swift:75"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Open in Loupe",
+    "english": "Open in Loupe",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridMenu.swift:20"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Open in Develop",
+    "english": "Open in Develop",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridMenu.swift:23"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Show in Photos",
+    "english": "Show in Photos",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridMenu.swift:27"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not a Focus Stack",
+    "english": "Not a Focus Stack",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridMenu.swift:156"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set Rating",
+    "english": "Set Rating",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridMenu.swift:242"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set Flag",
+    "english": "Set Flag",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridMenu.swift:243"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set Color Label",
+    "english": "Set Color Label",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryGridMenu.swift:244"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Original",
+    "english": "Original",
+    "source": "packages/RedlampUI/Sources/Filmstrip/FilmstripView.swift:310"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this ) has no ( before it",
+    "english": "this ) has no ( before it",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:60",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ needs a term after it",
+    "english": "%@ needs a term after it",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:63",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ needs a term before it",
+    "english": "%@ needs a term before it",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:70",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "- needs a term after it",
+    "english": "- needs a term after it",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:99",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this ( isn't closed",
+    "english": "this ( isn't closed",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:107",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "there's nothing between these parentheses",
+    "english": "there's nothing between these parentheses",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:111",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "there's nothing between these quotes",
+    "english": "there's nothing between these quotes",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:206",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a field's name is missing before %@",
+    "english": "a field's name is missing before %@",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:141",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a field",
+    "english": "%@ isn't a field",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:142",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't be compared with %@",
+    "english": "%@ can't be compared with %@",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:144",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a comparison takes one value",
+    "english": "a comparison takes one value",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:167",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a comparison takes one value, not a range",
+    "english": "a comparison takes one value, not a range",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:171",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ needs a value",
+    "english": "%@ needs a value",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:190",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a value is missing after this comma",
+    "english": "a value is missing after this comma",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:195",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a value is missing before this",
+    "english": "a value is missing before this",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:216",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "rating is a whole number from 0 to 5",
+    "english": "rating is a whole number from 0 to 5",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:333",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "iso is a number, or a range such as 100..800",
+    "english": "iso is a number, or a range such as 100..800",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:337",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "f is a number, or a range such as 1.4..2.8",
+    "english": "f is a number, or a range such as 1.4..2.8",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:339",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focal is millimetres, or a range such as 24..70",
+    "english": "focal is millimetres, or a range such as 24..70",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:341",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focal35 is millimetres in 35 mm terms, or a range such as 24..70",
+    "english": "focal35 is millimetres in 35 mm terms, or a range such as 24..70",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:345",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "widest is an f-number, or a range such as 1.2..2",
+    "english": "widest is an f-number, or a range such as 1.2..2",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:349",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "shutter is seconds, such as 1/250 or 2, or a range",
+    "english": "shutter is seconds, such as 1/250 or 2, or a range",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:353",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "megapixels is a number, such as 24, or a range such as 24..45",
+    "english": "megapixels is a number, such as 24, or a range such as 24..45",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:357",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "aspect is the long side over the short, such as 1.5 or 3:2, or a range",
+    "english": "aspect is the long side over the short, such as 1.5 or 3:2, or a range",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:363",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a number",
+    "english": "%@ isn't a number",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:368",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "is takes a trait: %@ or %@",
+    "english": "is takes a trait: %@ or %@",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:380",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "flag is pick, reject or none",
+    "english": "flag is pick, reject or none",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:389",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is yes or no",
+    "english": "%@ is yes or no",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:400",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "has is gps, keywords, caption, title, xmp, creator, copyright or location",
+    "english": "has is gps, keywords, caption, title, xmp, creator, copyright or location",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:413",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "orientation is landscape, portrait, square or none",
+    "english": "orientation is landscape, portrait, square or none",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:421",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "source is folders or photos",
+    "english": "source is folders or photos",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:426",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ext is raw, jpeg, heic, tiff, png or an extension such as cr3",
+    "english": "ext is raw, jpeg, heic, tiff, png or an extension such as cr3",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:435",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a range needs a start or an end",
+    "english": "a range needs a start or an end",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:532",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this range runs backwards: %@ is more than %@",
+    "english": "this range runs backwards: %@ is more than %@",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:467",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "dates are written 2024, 2024-06, 2024-06-01 or 2024-06-01T14:30, or today, yesterday or last:30d",
+    "english": "dates are written 2024, 2024-06, 2024-06-01 or 2024-06-01T14:30, or today, yesterday or last:30d",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:523",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "last: can't start or end a range",
+    "english": "last: can't start or end a range",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:537",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this range runs backwards: %@ is after %@",
+    "english": "this range runs backwards: %@ is after %@",
+    "source": "packages/RedlampLibrary/Sources/Query/LibraryQueryParser.swift:543",
+    "comment": "Parser prose only; preserve literal field/operator/value syntax and example tokens. Interpolated arguments remain raw user or grammar payload."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Filters Off",
+    "english": "Filters Off",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Default Columns",
+    "english": "Default Columns",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Flagged",
+    "english": "Flagged",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rated",
+    "english": "Rated",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw Files",
+    "english": "Raw Files",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Location Columns",
+    "english": "Location Columns",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw",
+    "english": "Raw",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "TIFF",
+    "english": "TIFF",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "PNG",
+    "english": "PNG",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "pick",
+    "english": "pick",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "picks",
+    "english": "picks",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "manual stack",
+    "english": "manual stack",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "manual stacks",
+    "english": "manual stacks",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "raw and JPEG pair",
+    "english": "raw and JPEG pair",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "raw and JPEG pairs",
+    "english": "raw and JPEG pairs",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focus-stack suggestion",
+    "english": "focus-stack suggestion",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focus-stack suggestions",
+    "english": "focus-stack suggestions",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "missing photo",
+    "english": "missing photo",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "missing photos",
+    "english": "missing photos",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Version",
+    "english": "Version",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Versions",
+    "english": "Versions",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Capture Date",
+    "english": "Capture Date",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Has",
+    "english": "Has",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Country Code",
+    "english": "Country Code",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Megapixels",
+    "english": "Megapixels",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Aspect Ratio",
+    "english": "Aspect Ratio",
+    "source": "guarded presentation lookup; docs/i18n/library-manual-lookups.json",
+    "comment": "Built-in label or unit, not a custom name or persisted value."
+  }
+]

@@ -1,0 +1,1402 @@
+[
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ moments without a pick",
+    "source": "%@ of %@ moments without a pick",
+    "context": [],
+    "translation": "无留用照片的时刻：%@ / %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: stopping after the photo in hand…",
+    "source": "%@: stopping after the photo in hand…",
+    "context": [],
+    "translation": "%@：当前照片处理完成后停止…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ steps",
+    "source": "%@ of %@ steps",
+    "context": [],
+    "translation": "%@ / %@ 步"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: putting back, %@",
+    "source": "%@: putting back, %@",
+    "context": [],
+    "translation": "%@：正在还原，%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keywords, or those of “%@”",
+    "source": "Keywords, or those of “%@”",
+    "context": [],
+    "translation": "关键词，或“%@”中的关键词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keywords to paint",
+    "source": "Keywords to paint",
+    "context": [],
+    "translation": "要喷涂的关键词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld%% softer",
+    "source": "%lld%% softer",
+    "context": [],
+    "translation": "柔和度降低 %lld%%"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Soft",
+    "source": "Soft",
+    "context": [],
+    "translation": "虚焦"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Open in Loupe",
+    "source": "Open in Loupe",
+    "context": [],
+    "translation": "在放大视图中打开"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Open in Develop",
+    "source": "Open in Develop",
+    "context": [],
+    "translation": "在显影中打开"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Show in Photos",
+    "source": "Show in Photos",
+    "context": [],
+    "translation": "在“照片”中显示"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not a Focus Stack",
+    "source": "Not a Focus Stack",
+    "context": [],
+    "translation": "不是景深堆栈"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set Rating",
+    "source": "Set Rating",
+    "context": [],
+    "translation": "设置评级"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set Flag",
+    "source": "Set Flag",
+    "context": [],
+    "translation": "设置旗标"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set Color Label",
+    "source": "Set Color Label",
+    "context": [],
+    "translation": "设置颜色标签"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Original",
+    "source": "Original",
+    "context": [],
+    "translation": "原片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this ) has no ( before it",
+    "source": "this ) has no ( before it",
+    "context": [],
+    "translation": "此处的 ) 前缺少 ("
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ needs a term after it",
+    "source": "%@ needs a term after it",
+    "context": [],
+    "translation": "%@ 后需要筛选词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ needs a term before it",
+    "source": "%@ needs a term before it",
+    "context": [],
+    "translation": "%@ 前需要筛选词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "- needs a term after it",
+    "source": "- needs a term after it",
+    "context": [],
+    "translation": "- 后需要筛选词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this ( isn't closed",
+    "source": "this ( isn't closed",
+    "context": [],
+    "translation": "此处的 ( 未闭合"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "there's nothing between these parentheses",
+    "source": "there's nothing between these parentheses",
+    "context": [],
+    "translation": "这对括号之间没有内容"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "there's nothing between these quotes",
+    "source": "there's nothing between these quotes",
+    "context": [],
+    "translation": "这对引号之间没有内容"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a field's name is missing before %@",
+    "source": "a field's name is missing before %@",
+    "context": [],
+    "translation": "%@ 前缺少字段名"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a field",
+    "source": "%@ isn't a field",
+    "context": [],
+    "translation": "%@ 不是字段"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't be compared with %@",
+    "source": "%@ can't be compared with %@",
+    "context": [],
+    "translation": "%@ 不能与 %@ 比较"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a comparison takes one value",
+    "source": "a comparison takes one value",
+    "context": [],
+    "translation": "比较条件需要一个值"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a comparison takes one value, not a range",
+    "source": "a comparison takes one value, not a range",
+    "context": [],
+    "translation": "比较条件需要单个值，不能使用范围"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ needs a value",
+    "source": "%@ needs a value",
+    "context": [],
+    "translation": "%@ 需要一个值"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a value is missing after this comma",
+    "source": "a value is missing after this comma",
+    "context": [],
+    "translation": "此逗号后缺少值"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a value is missing before this",
+    "source": "a value is missing before this",
+    "context": [],
+    "translation": "此处前面缺少值"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "rating is a whole number from 0 to 5",
+    "source": "rating is a whole number from 0 to 5",
+    "context": [],
+    "translation": "rating 必须是 0 到 5 的整数"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "iso is a number, or a range such as 100..800",
+    "source": "iso is a number, or a range such as 100..800",
+    "context": [],
+    "translation": "iso 应为数字或范围，例如 100..800"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "f is a number, or a range such as 1.4..2.8",
+    "source": "f is a number, or a range such as 1.4..2.8",
+    "context": [],
+    "translation": "f 应为数字或范围，例如 1.4..2.8"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focal is millimetres, or a range such as 24..70",
+    "source": "focal is millimetres, or a range such as 24..70",
+    "context": [],
+    "translation": "focal 应为毫米数或范围，例如 24..70"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focal35 is millimetres in 35 mm terms, or a range such as 24..70",
+    "source": "focal35 is millimetres in 35 mm terms, or a range such as 24..70",
+    "context": [],
+    "translation": "focal35 应为 35 mm 等效焦距或范围，例如 24..70"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "widest is an f-number, or a range such as 1.2..2",
+    "source": "widest is an f-number, or a range such as 1.2..2",
+    "context": [],
+    "translation": "widest 应为 f 值或范围，例如 1.2..2"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "shutter is seconds, such as 1/250 or 2, or a range",
+    "source": "shutter is seconds, such as 1/250 or 2, or a range",
+    "context": [],
+    "translation": "shutter 应为秒数，例如 1/250 或 2，也可以是范围"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "megapixels is a number, such as 24, or a range such as 24..45",
+    "source": "megapixels is a number, such as 24, or a range such as 24..45",
+    "context": [],
+    "translation": "megapixels 应为数字，例如 24，或范围，例如 24..45"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "aspect is the long side over the short, such as 1.5 or 3:2, or a range",
+    "source": "aspect is the long side over the short, such as 1.5 or 3:2, or a range",
+    "context": [],
+    "translation": "aspect 为长边与短边之比，例如 1.5 或 3:2，也可以是范围"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a number",
+    "source": "%@ isn't a number",
+    "context": [],
+    "translation": "%@ 不是数字"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "is takes a trait: %@ or %@",
+    "source": "is takes a trait: %@ or %@",
+    "context": [],
+    "translation": "is 后面需接特征：%@ 或 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "flag is pick, reject or none",
+    "source": "flag is pick, reject or none",
+    "context": [],
+    "translation": "flag 的值可以是 pick、reject 或 none"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is yes or no",
+    "source": "%@ is yes or no",
+    "context": [],
+    "translation": "%@ 的值应为 yes 或 no"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "has is gps, keywords, caption, title, xmp, creator, copyright or location",
+    "source": "has is gps, keywords, caption, title, xmp, creator, copyright or location",
+    "context": [],
+    "translation": "has 的值可以是 gps、keywords、caption、title、xmp、creator、copyright 或 location"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "orientation is landscape, portrait, square or none",
+    "source": "orientation is landscape, portrait, square or none",
+    "context": [],
+    "translation": "orientation 的值可以是 landscape、portrait、square 或 none"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "source is folders or photos",
+    "source": "source is folders or photos",
+    "context": [],
+    "translation": "source 的值可以是 folders 或 photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ext is raw, jpeg, heic, tiff, png or an extension such as cr3",
+    "source": "ext is raw, jpeg, heic, tiff, png or an extension such as cr3",
+    "context": [],
+    "translation": "ext 的值可以是 raw、jpeg、heic、tiff、png 或 cr3 这样的扩展名"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a range needs a start or an end",
+    "source": "a range needs a start or an end",
+    "context": [],
+    "translation": "范围必须包含起始值或结束值"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this range runs backwards: %@ is more than %@",
+    "source": "this range runs backwards: %@ is more than %@",
+    "context": [],
+    "translation": "此范围的顺序颠倒：%@ 大于 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "dates are written 2024, 2024-06, 2024-06-01 or 2024-06-01T14:30, or today, yesterday or last:30d",
+    "source": "dates are written 2024, 2024-06, 2024-06-01 or 2024-06-01T14:30, or today, yesterday or last:30d",
+    "context": [],
+    "translation": "日期可写为 2024、2024-06、2024-06-01 或 2024-06-01T14:30，也可写为 today、yesterday 或 last:30d"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "last: can't start or end a range",
+    "source": "last: can't start or end a range",
+    "context": [],
+    "translation": "last: 不能用作范围的起点或终点"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this range runs backwards: %@ is after %@",
+    "source": "this range runs backwards: %@ is after %@",
+    "context": [],
+    "translation": "此范围的顺序颠倒：%@ 晚于 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Filters Off",
+    "source": "Filters Off",
+    "context": [],
+    "translation": "关闭筛选"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Default Columns",
+    "source": "Default Columns",
+    "context": [],
+    "translation": "默认列"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Flagged",
+    "source": "Flagged",
+    "context": [],
+    "translation": "已标记"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rated",
+    "source": "Rated",
+    "context": [],
+    "translation": "已评级"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw Files",
+    "source": "Raw Files",
+    "context": [],
+    "translation": "RAW 文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Location Columns",
+    "source": "Location Columns",
+    "context": [],
+    "translation": "地点列"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw",
+    "source": "Raw",
+    "context": [],
+    "translation": "RAW"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "TIFF",
+    "source": "TIFF",
+    "context": [],
+    "translation": "TIFF"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "PNG",
+    "source": "PNG",
+    "context": [],
+    "translation": "PNG"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "pick",
+    "source": "pick",
+    "context": [],
+    "translation": "留用"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "picks",
+    "source": "picks",
+    "context": [],
+    "translation": "留用"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "manual stack",
+    "source": "manual stack",
+    "context": [],
+    "translation": "手动堆栈"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "manual stacks",
+    "source": "manual stacks",
+    "context": [],
+    "translation": "手动堆栈"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "raw and JPEG pair",
+    "source": "raw and JPEG pair",
+    "context": [],
+    "translation": "RAW/JPEG 配对"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "raw and JPEG pairs",
+    "source": "raw and JPEG pairs",
+    "context": [],
+    "translation": "RAW/JPEG 配对"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focus-stack suggestion",
+    "source": "focus-stack suggestion",
+    "context": [],
+    "translation": "景深堆栈建议"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focus-stack suggestions",
+    "source": "focus-stack suggestions",
+    "context": [],
+    "translation": "景深堆栈建议"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "missing photo",
+    "source": "missing photo",
+    "context": [],
+    "translation": "缺失照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "missing photos",
+    "source": "missing photos",
+    "context": [],
+    "translation": "缺失照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Version",
+    "source": "Version",
+    "context": [],
+    "translation": "版本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Versions",
+    "source": "Versions",
+    "context": [],
+    "translation": "版本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Capture Date",
+    "source": "Capture Date",
+    "context": [],
+    "translation": "拍摄日期"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Has",
+    "source": "Has",
+    "context": [],
+    "translation": "包含"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Country Code",
+    "source": "Country Code",
+    "context": [],
+    "translation": "国家/地区代码"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Megapixels",
+    "source": "Megapixels",
+    "context": [],
+    "translation": "百万像素"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Aspect Ratio",
+    "source": "Aspect Ratio",
+    "context": [],
+    "translation": "长宽比"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "not yet checked against Lightroom",
+    "source": "not yet checked against Lightroom",
+    "context": [],
+    "translation": "尚未与 Lightroom 对照检查"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Process 2003's and 2010's tone",
+    "source": "Process 2003's and 2010's tone",
+    "context": [],
+    "translation": "Process 2003 和 Process 2010 的色调"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lightroom features Redlamp doesn't have",
+    "source": "Lightroom features Redlamp doesn't have",
+    "context": [],
+    "translation": "Redlamp 尚不支持的 Lightroom 功能"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "values that can't be read",
+    "source": "values that can't be read",
+    "context": [],
+    "translation": "无法读取的数值"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "settings Redlamp doesn't know",
+    "source": "settings Redlamp doesn't know",
+    "context": [],
+    "translation": "Redlamp 不识别的设置"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lightroom features Redlamp doesn't have yet (OTH-01)",
+    "source": "Lightroom features Redlamp doesn't have yet (OTH-01)",
+    "context": [],
+    "translation": "Redlamp 尚不支持的 Lightroom 功能（OTH-01）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lightroom features Redlamp doesn't have yet (OTH-03)",
+    "source": "Lightroom features Redlamp doesn't have yet (OTH-03)",
+    "context": [],
+    "translation": "Redlamp 尚不支持的 Lightroom 功能（OTH-03）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lightroom features Redlamp doesn't have yet (TON-42)",
+    "source": "Lightroom features Redlamp doesn't have yet (TON-42)",
+    "context": [],
+    "translation": "Redlamp 尚不支持的 Lightroom 功能（TON-42）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the oldest of the %lld edited or rated copies",
+    "source": "the oldest of the %lld edited or rated copies",
+    "context": [],
+    "translation": "经过编辑或评级的 %lld 个副本中最旧的一份"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the shortest path of the oldest of the %lld edited or rated copies",
+    "source": "the shortest path of the oldest of the %lld edited or rated copies",
+    "context": [],
+    "translation": "经过编辑或评级的 %lld 个副本中路径最短的最旧副本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Looking…",
+    "source": "Looking…",
+    "context": [],
+    "translation": "正在查找…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No catalog found in Lightroom Classic's preferences or in Pictures › Lightroom",
+    "source": "No catalog found in Lightroom Classic's preferences or in Pictures › Lightroom",
+    "context": [],
+    "translation": "在 Lightroom Classic 偏好设置或“图片 › Lightroom”中找不到目录"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "changed %@",
+    "source": "changed %@",
+    "context": [],
+    "translation": "更改了 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The catalog Lightroom Classic last used",
+    "source": "The catalog Lightroom Classic last used",
+    "context": [],
+    "translation": "Lightroom Classic 上次使用的目录"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The newest catalog in Pictures › Lightroom",
+    "source": "The newest catalog in Pictures › Lightroom",
+    "context": [],
+    "translation": "“图片 › Lightroom”中最新的目录"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The catalog chosen",
+    "source": "The catalog chosen",
+    "context": [],
+    "translation": "所选目录"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@%@. It's read, never changed.",
+    "source": "%@: %@%@. It's read, never changed.",
+    "context": [],
+    "translation": "%@: %@%@。目录只会被读取，不会被修改。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photo in %@",
+    "source": "photo in %@",
+    "context": [],
+    "translation": "%@ 中的照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photos in %@",
+    "source": "photos in %@",
+    "context": [],
+    "translation": "%@ 中的照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading the catalog…",
+    "source": "Reading the catalog…",
+    "context": [],
+    "translation": "正在读取目录…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lightroom Classic has %@ open: quit Lightroom, or choose a copy of the catalog",
+    "source": "Lightroom Classic has %@ open: quit Lightroom, or choose a copy of the catalog",
+    "context": [],
+    "translation": "%@ 已在 Lightroom Classic 中打开：请退出 Lightroom，或选择目录副本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp can't read Camera Raw's Settings folder",
+    "source": "Redlamp can't read Camera Raw's Settings folder",
+    "context": [],
+    "translation": "Redlamp 无法读取 Camera Raw 的 Settings 文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No presets in Camera Raw's Settings folder",
+    "source": "No presets in Camera Raw's Settings folder",
+    "context": [],
+    "translation": "Camera Raw 的 Settings 文件夹中没有预设"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "preset in %@",
+    "source": "preset in %@",
+    "context": [],
+    "translation": "%@ 中的预设"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "presets in %@",
+    "source": "presets in %@",
+    "context": [],
+    "translation": "%@ 中的预设"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Camera Raw's Settings folder",
+    "source": "Camera Raw's Settings folder",
+    "context": [],
+    "translation": "Camera Raw 的 Settings 文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing the presets…",
+    "source": "Importing the presets…",
+    "context": [],
+    "translation": "正在导入预设…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@. %@",
+    "source": "%@. %@",
+    "context": [],
+    "translation": "%@。%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@.",
+    "source": "%@.",
+    "context": [],
+    "translation": "%@。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@; %@ couldn't be imported.",
+    "source": "%@; %@ couldn't be imported.",
+    "context": [],
+    "translation": "%@；%@ 无法导入。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No camera or lens profiles on this Mac",
+    "source": "No camera or lens profiles on this Mac",
+    "context": [],
+    "translation": "此 Mac 上没有相机或镜头配置文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Used on this Mac only",
+    "source": "Used on this Mac only",
+    "context": [],
+    "translation": "仅可在此 Mac 上使用"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp can't read %@",
+    "source": "Redlamp can't read %@",
+    "context": [],
+    "translation": "Redlamp 无法读取 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Adobe camera profiles on this Mac",
+    "source": "No Adobe camera profiles on this Mac",
+    "context": [],
+    "translation": "此 Mac 上没有 Adobe 相机配置文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "where Lightroom Classic and Camera Raw install them",
+    "source": "where Lightroom Classic and Camera Raw install them",
+    "context": [],
+    "translation": "Lightroom Classic 和 Camera Raw 安装它们的位置"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in your Camera Raw folder",
+    "source": "in your Camera Raw folder",
+    "context": [],
+    "translation": "在你的 Camera Raw 文件夹中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in the files and folders you chose",
+    "source": "in the files and folders you chose",
+    "context": [],
+    "translation": "在你选择的文件或文件夹中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp reads them where they are, on this Mac only, and lists each camera's in its photos' Base Look menu.",
+    "source": "Redlamp reads them where they are, on this Mac only, and lists each camera's in its photos' Base Look menu.",
+    "context": [],
+    "translation": "Redlamp 仅在此 Mac 上读取原位置的文件，并将每个相机的配置文件列在照片的基础外观菜单中。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No lens profiles on this Mac",
+    "source": "No lens profiles on this Mac",
+    "context": [],
+    "translation": "此 Mac 上没有镜头配置文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in Camera Raw's lens profiles",
+    "source": "in Camera Raw's lens profiles",
+    "context": [],
+    "translation": "在 Camera Raw 的镜头配置文件中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in your Camera Raw lens profiles",
+    "source": "in your Camera Raw lens profiles",
+    "context": [],
+    "translation": "在你的 Camera Raw 镜头配置文件中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in your Lens Profiles folder",
+    "source": "in your Lens Profiles folder",
+    "context": [],
+    "translation": "在你的 Lens Profiles 文件夹中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp reads them where they are, on this Mac only. Edits from process 17 on use those in Camera Raw's folders too.",
+    "source": "Redlamp reads them where they are, on this Mac only. Edits from process 17 on use those in Camera Raw's folders too.",
+    "context": [],
+    "translation": "Redlamp 仅在此 Mac 上读取原位置的文件。处理版本 17 及之后的编辑也会使用 Camera Raw 文件夹中的配置文件。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp reads them where they are, on this Mac only.",
+    "source": "Redlamp reads them where they are, on this Mac only.",
+    "context": [],
+    "translation": "Redlamp 仅在此 Mac 上读取原位置的文件。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ imported from “%@”",
+    "source": "%@ imported from “%@”",
+    "context": [],
+    "translation": "%@ 已从“%@”导入"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the keywords and collections of “%@” imported",
+    "source": "the keywords and collections of “%@” imported",
+    "context": [],
+    "translation": "已导入“%@”的关键词和收藏集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Catalog: %@, stopped before the end, %@",
+    "source": "Catalog: %@, stopped before the end, %@",
+    "context": [],
+    "translation": "目录：%@，未能读取完毕，%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Catalog: %@, %@",
+    "source": "Catalog: %@, %@",
+    "context": [],
+    "translation": "目录：%@，%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Recipes › %@",
+    "source": "Recipes › %@",
+    "context": [],
+    "translation": "配方 › %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Base Looks › %@",
+    "source": "Base Looks › %@",
+    "context": [],
+    "translation": "基础外观 › %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets: %@ imported, %@",
+    "source": "Presets: %@ imported, %@",
+    "context": [],
+    "translation": "预设：已导入 %@ 个，%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets: %@ imported into %@, %@",
+    "source": "Presets: %@ imported into %@, %@",
+    "context": [],
+    "translation": "预设：已将 %@ 个导入 %@，%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets: %@ imported",
+    "source": "Presets: %@ imported",
+    "context": [],
+    "translation": "预设：已导入 %@ 个"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets: %@ imported into %@",
+    "source": "Presets: %@ imported into %@",
+    "context": [],
+    "translation": "预设：已将 %@ 个导入 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a Lightroom Classic catalog, or a copy of one: it's read, never changed.",
+    "source": "Choose a Lightroom Classic catalog, or a copy of one: it's read, never changed.",
+    "context": [],
+    "translation": "选择 Lightroom Classic 目录或其副本：目录只会被读取，不会被修改。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing changes %@ in the library, adding %@ to Folders first. Lightroom’s value replaces the library’s where Lightroom has one.",
+    "source": "Importing changes %@ in the library, adding %@ to Folders first. Lightroom’s value replaces the library’s where Lightroom has one.",
+    "context": [],
+    "translation": "导入会更改照片库中的 %@，并先将 %@ 添加到“文件夹”。如果 Lightroom 有相应值，其值会替换照片库中的值。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing changes %@ in the library. Lightroom’s value replaces the library’s where Lightroom has one.",
+    "source": "Importing changes %@ in the library. Lightroom’s value replaces the library’s where Lightroom has one.",
+    "context": [],
+    "translation": "导入会更改照片库中的 %@。如果 Lightroom 有相应值，其值会替换照片库中的值。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Adding the catalog’s folders to Folders…",
+    "source": "Adding the catalog’s folders to Folders…",
+    "context": [],
+    "translation": "正在将目录中的文件夹添加到“文件夹”…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Adding the catalog’s folders: %@ of %@ photos indexed…",
+    "source": "Adding the catalog’s folders: %@ of %@ photos indexed…",
+    "context": [],
+    "translation": "正在添加目录中的文件夹：已为 %@ / %@ 张照片编制索引…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing…",
+    "source": "Importing…",
+    "context": [],
+    "translation": "正在导入…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopping after this part: %@ of %@ photos, part %lld of %lld",
+    "source": "Stopping after this part: %@ of %@ photos, part %lld of %lld",
+    "context": [],
+    "translation": "此部分完成后停止：%@ / %@ 张照片，第 %lld 部分，共 %lld 部分"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopping after this part: %@ of %@ photos",
+    "source": "Stopping after this part: %@ of %@ photos",
+    "context": [],
+    "translation": "此部分完成后停止：%@ / %@ 张照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing: %@ of %@ photos, part %lld of %lld",
+    "source": "Importing: %@ of %@ photos, part %lld of %lld",
+    "context": [],
+    "translation": "正在导入：%@ / %@ 张照片，第 %lld 部分，共 %lld 部分"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing: %@ of %@ photos",
+    "source": "Importing: %@ of %@ photos",
+    "context": [],
+    "translation": "正在导入：%@ / %@ 张照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Imported.",
+    "source": "Imported.",
+    "context": [],
+    "translation": "已导入。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Imported %@, stopped before the end; %@ couldn’t be written. Undo Import takes it back.",
+    "source": "Imported %@, stopped before the end; %@ couldn’t be written. Undo Import takes it back.",
+    "context": [],
+    "translation": "已导入 %@，未能完成；%@ 无法写入。可通过“撤销导入”还原。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Imported %@; %@ couldn’t be written. Undo Import takes it back.",
+    "source": "Imported %@; %@ couldn’t be written. Undo Import takes it back.",
+    "context": [],
+    "translation": "已导入 %@；%@ 无法写入。可通过“撤销导入”还原。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Imported %@, stopped before the end. Undo Import takes it back.",
+    "source": "Imported %@, stopped before the end. Undo Import takes it back.",
+    "context": [],
+    "translation": "已导入 %@，未能完成。可通过“撤销导入”还原。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Imported %@. Undo Import takes it back.",
+    "source": "Imported %@. Undo Import takes it back.",
+    "context": [],
+    "translation": "已导入 %@。可通过“撤销导入”还原。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import is taken back.",
+    "source": "The import is taken back.",
+    "context": [],
+    "translation": "导入已撤销。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Now",
+    "source": "Now",
+    "context": [],
+    "translation": "当前"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Next",
+    "source": "Next",
+    "context": [],
+    "translation": "接下来"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "And %lld more; why, for each, in Details",
+    "source": "And %lld more; why, for each, in Details",
+    "context": [],
+    "translation": "以及另外 %lld 项；原因见“详细信息”中的逐项说明"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Why, for each, in Details",
+    "source": "Why, for each, in Details",
+    "context": [],
+    "translation": "原因见“详细信息”中的逐项说明"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "root folder",
+    "source": "root folder",
+    "context": [],
+    "translation": "根文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "root folders",
+    "source": "root folders",
+    "context": [],
+    "translation": "根文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "camera profile",
+    "source": "camera profile",
+    "context": [],
+    "translation": "相机配置文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "camera profiles",
+    "source": "camera profiles",
+    "context": [],
+    "translation": "相机配置文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "lens profile",
+    "source": "lens profile",
+    "context": [],
+    "translation": "镜头配置文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "lens profiles",
+    "source": "lens profiles",
+    "context": [],
+    "translation": "镜头配置文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "There's no catalog at %@",
+    "source": "There's no catalog at %@",
+    "context": [],
+    "translation": "%@ 中没有目录"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a Lightroom Classic catalog",
+    "source": "%@ isn't a Lightroom Classic catalog",
+    "context": [],
+    "translation": "%@ 不是 Lightroom Classic 目录"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't be read: %@",
+    "source": "%@ can't be read: %@",
+    "context": [],
+    "translation": "无法读取 %@：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The library isn't open yet",
+    "source": "The library isn't open yet",
+    "context": [],
+    "translation": "照片库尚未打开"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Favorites",
+    "source": "Favorites",
+    "context": [],
+    "translation": "收藏夹"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "My Recipes",
+    "source": "My Recipes",
+    "context": [],
+    "translation": "我的配方"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In This Photo",
+    "source": "In This Photo",
+    "context": [],
+    "translation": "此照片中"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Adobe Raw",
+    "source": "Adobe Raw",
+    "context": [],
+    "translation": "Adobe RAW"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Camera Matching",
+    "source": "Camera Matching",
+    "context": [],
+    "translation": "相机匹配"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your Profiles",
+    "source": "Your Profiles",
+    "context": [],
+    "translation": "你的配置文件"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Creative",
+    "source": "Creative",
+    "context": [],
+    "translation": "创意"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film Stocks",
+    "source": "Film Stocks",
+    "context": [],
+    "translation": "胶片类型"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Firmware Model",
+    "source": "Firmware Model",
+    "context": [],
+    "translation": "固件模型"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Fujifilm LUTs",
+    "source": "Fujifilm LUTs",
+    "context": [],
+    "translation": "Fujifilm LUT"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported",
+    "source": "Imported",
+    "context": [],
+    "translation": "已导入"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Essentials",
+    "source": "Essentials",
+    "context": [],
+    "translation": "基础"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Portrait",
+    "source": "Portrait",
+    "context": [],
+    "translation": "人像"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color",
+    "source": "Color",
+    "context": [],
+    "translation": "颜色"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Borders",
+    "source": "Borders",
+    "context": [],
+    "translation": "边框"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Camera Recipes",
+    "source": "Camera Recipes",
+    "context": [],
+    "translation": "相机配方"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film-inspired",
+    "source": "Film-inspired",
+    "context": [],
+    "translation": "胶片灵感"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Mood",
+    "source": "Mood",
+    "context": [],
+    "translation": "氛围"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Night",
+    "source": "Night",
+    "context": [],
+    "translation": "夜景"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Street",
+    "source": "Street",
+    "context": [],
+    "translation": "街拍"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No image is open.",
+    "source": "No image is open.",
+    "context": [],
+    "translation": "没有打开的图像。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Another photo was opened before this one could be rendered.",
+    "source": "Another photo was opened before this one could be rendered.",
+    "context": [],
+    "translation": "此照片尚未完成渲染，另一张照片就已打开。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ is not a supported image.",
+    "source": "%@ is not a supported image.",
+    "context": [],
+    "translation": "%@ 不是支持的图像格式。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The image could not be decoded: %@",
+    "source": "The image could not be decoded: %@",
+    "context": [],
+    "translation": "无法解码图像：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "JPEG XL mosaic DNGs",
+    "source": "JPEG XL mosaic DNGs",
+    "context": [],
+    "translation": "JPEG XL 马赛克 DNG"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ aren't supported yet.",
+    "source": "%@ aren't supported yet.",
+    "context": [],
+    "translation": "目前尚不支持 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No Metal GPU is available.",
+    "source": "No Metal GPU is available.",
+    "context": [],
+    "translation": "没有可用的 Metal GPU。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Rendering failed: %@",
+    "source": "Rendering failed: %@",
+    "context": [],
+    "translation": "渲染失败：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This build has no generative model.",
+    "source": "This build has no generative model.",
+    "context": [],
+    "translation": "此版本没有生成式模型。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Generative fill's model isn't published yet.",
+    "source": "Generative fill's model isn't published yet.",
+    "context": [],
+    "translation": "生成式填充模型尚未发布。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "iCloud can't be reached: this photo's original isn't on this Mac",
+    "source": "iCloud can't be reached: this photo's original isn't on this Mac",
+    "context": [],
+    "translation": "无法连接 iCloud：此照片的原片不在此 Mac 上"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Apple Photos no longer has this photo",
+    "source": "Apple Photos no longer has this photo",
+    "context": [],
+    "translation": "Apple 照片中已没有此照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp isn't allowed to read Photos",
+    "source": "Redlamp isn't allowed to read Photos",
+    "context": [],
+    "translation": "Redlamp 无权读取“照片”"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.001",
+    "source": "Redlamp opened the file.",
+    "context": [],
+    "translation": "Redlamp 已打开文件。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.002",
+    "source": "Nikon's High Efficiency NEFs (HE and HE*) don't open yet: LibRaw 0.22 can't read them.",
+    "context": [],
+    "translation": "目前无法打开 Nikon 高效 NEF（HE 和 HE*）：LibRaw 0.22 无法读取这些文件。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.003",
+    "source": "JPEG XL mosaic DNGs don't open yet.",
+    "context": [],
+    "translation": "目前无法打开 JPEG XL 马赛克 DNG。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.004",
+    "source": "The camera has no colour matrix, so its colours can't be right.",
+    "context": [],
+    "translation": "相机没有颜色矩阵，因此色彩结果可能不准确。"
+  }
+]

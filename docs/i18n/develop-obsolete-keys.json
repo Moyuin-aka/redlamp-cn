@@ -1,0 +1,21 @@
+[
+  "%@ photo%@",
+  "%@ step%@",
+  ", with its colour fringe correction",
+  "Copy into a Folder chosen.",
+  "Distortion and vignetting corrections from %@",
+  "Profile, film, simulation and LUT list a whole kind.",
+  "Search Base Looks by name, maker or kind: kodak, slide, black and white. ",
+  "Sky masks are better with %@, ",
+  "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. ",
+  "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks ",
+  "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them ",
+  "The photos weren't %@ to %@",
+  "and Redlamp keeps its changes to them on this Mac",
+  "branches, wires and buildings cut off. Without %@, Sky is estimated from the ",
+  "can't be used on this photo",
+  "photo's colours. %@ on this Mac; your photos are never uploaded. You can ",
+  "remove %@ in Settings › Models.",
+  "them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with ",
+  "where they were, with their edits; emptying the Trash removes them for good."
+]

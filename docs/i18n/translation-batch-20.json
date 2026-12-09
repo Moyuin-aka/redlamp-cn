@@ -1,0 +1,1202 @@
+[
+  {
+    "table": "Design",
+    "key": "Shift",
+    "source": "Shift",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Uniformity",
+    "source": "Uniformity",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Range",
+    "source": "Range",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Base Look",
+    "source": "Base Look",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Basic Tone",
+    "source": "Basic Tone",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Camera Recipe Settings",
+    "source": "Camera Recipe Settings",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Crop",
+    "source": "Crop",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Crop and Straighten",
+    "source": "Crop and Straighten",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Dust and Scratches",
+    "source": "Dust and Scratches",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Halation and Bloom",
+    "source": "Halation and Bloom",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Heal and Clone",
+    "source": "Heal and Clone",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Manual Distortion and Vignetting",
+    "source": "Manual Distortion and Vignetting",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Parametric Curve",
+    "source": "Parametric Curve",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Point Curve",
+    "source": "Point Curve",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Process Version",
+    "source": "Process Version",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Profile Corrections",
+    "source": "Profile Corrections",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Remove",
+    "source": "Remove",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Rotate and Flip",
+    "source": "Rotate and Flip",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Treatment",
+    "source": "Treatment",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Treatment and Base Look",
+    "source": "Treatment and Base Look",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Upright and Transform",
+    "source": "Upright and Transform",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "Vignette",
+    "source": "Vignette",
+    "context": []
+  },
+  {
+    "table": "Design",
+    "key": "White Balance",
+    "source": "White Balance",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Kept Now:",
+    "source": "Kept Now:",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moving To:",
+    "source": "Moving To:",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Close",
+    "source": "Close",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing to do: every photo the check found stays.",
+    "source": "Nothing to do: every photo the check found stays.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unreadable",
+    "source": "Unreadable",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Left Out",
+    "source": "Left Out",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "To Trash",
+    "source": "To Trash",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keep",
+    "source": "Keep",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Name Taken",
+    "source": "Name Taken",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Missing",
+    "source": "Missing",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Found",
+    "source": "Found",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: to the Trash",
+    "source": "%@: to the Trash",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: to the Trash, and %@ stays",
+    "source": "%@: to the Trash, and %@ stays",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: renamed %@",
+    "source": "%@: renamed %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "title",
+    "source": "title",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "flag",
+    "source": "flag",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "it has its own %@",
+    "source": "it has its own %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "it's rated, flagged or labelled",
+    "source": "it's rated, flagged or labelled",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: left out of the batch, as %@",
+    "source": "%@: left out of the batch, as %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: nothing is proposed, as its format's name is taken in its folder",
+    "source": "%@: nothing is proposed, as its format's name is taken in its folder",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: Locate… finds it again, and Remove from Library takes it out",
+    "source": "%@: Locate… finds it again, and Remove from Library takes it out",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: Remove from Library takes it out, and Photos isn't changed",
+    "source": "%@: Remove from Library takes it out, and Photos isn't changed",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: nothing is proposed, as it isn't damaged",
+    "source": "%@: nothing is proposed, as it isn't damaged",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "byte-identical to %@",
+    "source": "byte-identical to %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the only copy edited or rated",
+    "source": "the only copy edited or rated",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the oldest of the %@ edited or rated copies",
+    "source": "the oldest of the %@ edited or rated copies",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the oldest",
+    "source": "the oldest",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the shortest path of the oldest of the %@ edited or rated copies",
+    "source": "the shortest path of the oldest of the %@ edited or rated copies",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the shortest path of the oldest",
+    "source": "the shortest path of the oldest",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the copy kept: %@",
+    "source": "the copy kept: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the %@ beside %@",
+    "source": "the %@ beside %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "can't be read",
+    "source": "can't be read",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "can't be read: %@",
+    "source": "can't be read: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "empty",
+    "source": "empty",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "doesn't start as any image does",
+    "source": "doesn't start as any image does",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ends before its data does",
+    "source": "ends before its data does",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ends %@ before its data does",
+    "source": "ends %@ before its data does",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "gone from %@ since %@",
+    "source": "gone from %@ since %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "gone from %@",
+    "source": "gone from %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "no longer in Apple Photos since %@",
+    "source": "no longer in Apple Photos since %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "no longer in Apple Photos",
+    "source": "no longer in Apple Photos",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "named .%@, holds %@",
+    "source": "named .%@, holds %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Access",
+    "source": "No Access",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Empty",
+    "source": "Empty",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not an Image",
+    "source": "Not an Image",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ends Early",
+    "source": "Ends Early",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Moment, then Camera",
+    "source": "Moment, then Camera",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photo · no pick yet",
+    "source": "%@ photo · no pick yet",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos · no pick yet",
+    "source": "%@ photos · no pick yet",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photo · %@ pick",
+    "source": "%@ photo · %@ pick",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photo · %@ picks",
+    "source": "%@ photo · %@ picks",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos · %@ pick",
+    "source": "%@ photos · %@ pick",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ photos · %@ picks",
+    "source": "%@ photos · %@ picks",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” can't be renamed",
+    "source": "“%@” can't be renamed",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld photos can't be renamed",
+    "source": "%lld photos can't be renamed",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The other photo wasn't renamed either: select it alone to rename it.",
+    "source": "The other photo wasn't renamed either: select it alone to rename it.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The other %@ photos weren't renamed either: select them alone to rename them.",
+    "source": "The other %@ photos weren't renamed either: select them alone to rename them.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” can't be moved",
+    "source": "“%@” can't be moved",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld photos can't be moved",
+    "source": "%lld photos can't be moved",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The other photo wasn't moved either: select it alone to move it.",
+    "source": "The other photo wasn't moved either: select it alone to move it.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The other %@ photos weren't moved either: select them alone to move them.",
+    "source": "The other %@ photos weren't moved either: select them alone to move them.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” can't be moved to the Trash",
+    "source": "“%@” can't be moved to the Trash",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld photos can't be moved to the Trash",
+    "source": "%lld photos can't be moved to the Trash",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove from Library takes it out of Redlamp's lists and leaves Photos as it is.",
+    "source": "Remove from Library takes it out of Redlamp's lists and leaves Photos as it is.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove from Library takes them out of Redlamp's lists and leaves Photos as it is.",
+    "source": "Remove from Library takes them out of Redlamp's lists and leaves Photos as it is.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "This photo is in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.",
+    "source": "This photo is in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "They're in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.",
+    "source": "They're in Apple Photos. Redlamp doesn't move, rename or delete photos in Photos.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %lld photos from the library?",
+    "source": "Remove %lld photos from the library?",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "It leaves Redlamp's lists, with its edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding it again. Apple Photos isn't changed.",
+    "source": "It leaves Redlamp's lists, with its edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding it again. Apple Photos isn't changed.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "They leave Redlamp's lists, with their edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding them again. Apple Photos isn't changed.",
+    "source": "They leave Redlamp's lists, with their edits kept on this Mac, until Add Albums from Apple Photos… chooses an album holding them again. Apple Photos isn't changed.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Albums from Apple Photos",
+    "source": "Add Albums from Apple Photos",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose where the backup copies go.",
+    "source": "Choose where the backup copies go.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose where the photos are copied to.",
+    "source": "Choose where the photos are copied to.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld of %lld photos",
+    "source": "%lld of %lld photos",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy to Folder",
+    "source": "Copy to Folder",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unedited preview",
+    "source": "Unedited preview",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rating Comparison",
+    "source": "Rating Comparison",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Originals",
+    "source": "Originals",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Versions, as virtual copies",
+    "source": "Versions, as virtual copies",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Damaged",
+    "source": "Damaged",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Damaged files, as Library Health lists them: those that can't be read, are empty or end early",
+    "source": "Damaged files, as Library Health lists them: those that can't be read, are empty or end early",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Only Moments without a Pick",
+    "source": "Only Moments without a Pick",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Picked",
+    "source": "Picked",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unflagged",
+    "source": "Unflagged",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "1 Star (again to clear)",
+    "source": "1 Star (again to clear)",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld Stars (again to clear)",
+    "source": "%lld Stars (again to clear)",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unedited",
+    "source": "Unedited",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Marked (B)",
+    "source": "Marked (B)",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Offline",
+    "source": "Offline",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "On volumes not connected",
+    "source": "On volumes not connected",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Edit",
+    "source": "Edit",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Kind",
+    "source": "Kind",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Status",
+    "source": "Status",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Label",
+    "source": "No Label",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Ascending (%@)",
+    "source": "Ascending (%@)",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Descending (%@)",
+    "source": "Descending (%@)",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Search %@",
+    "source": "Search %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Search",
+    "source": "Search",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Search All %@",
+    "source": "Search All %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Filter",
+    "source": "Custom Filter",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Save Current Settings as New Preset…",
+    "source": "Save Current Settings as New Preset…",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Delete Preset “%@”…",
+    "source": "Delete Preset “%@”…",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Filters apply once the library has indexed this folder",
+    "source": "Filters apply once the library has indexed this folder",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Keywords",
+    "source": "No Keywords",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Collection",
+    "source": "No Collection",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Date",
+    "source": "No Date",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Custom Label",
+    "source": "No Custom Label",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Orientation",
+    "source": "No Orientation",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unknown",
+    "source": "Unknown",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unrated",
+    "source": "Unrated",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Did you mean %@? %lld",
+    "source": "Did you mean %@? %lld",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photo matches every term of the filter; with %@ in place of %@ it finds %lld",
+    "source": "No photo matches every term of the filter; with %@ in place of %@ it finds %lld",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove %@: %lld",
+    "source": "Remove %@: %lld",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photo matches every term of the filter; without %@ it finds %lld",
+    "source": "No photo matches every term of the filter; without %@ it finds %lld",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Field",
+    "source": "Field",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Soft frames: the sharpest frame of each burst or moment at the camera's focus point, proposed until accepted",
+    "source": "Soft frames: the sharpest frame of each burst or moment at the camera's focus point, proposed until accepted",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Clear the Filter",
+    "source": "Clear the Filter",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Attribute Row",
+    "source": "Attribute Row",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Metadata Columns",
+    "source": "Metadata Columns",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Column",
+    "source": "Add Column",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Remove This Column",
+    "source": "Remove This Column",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A rollback that was interrupted has to be finished first: Resume finishes it.",
+    "source": "A rollback that was interrupted has to be finished first: Resume finishes it.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "An import that was interrupted has to be resumed or rolled back first.",
+    "source": "An import that was interrupted has to be resumed or rolled back first.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "An import is running.",
+    "source": "An import is running.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "An import is being rolled back.",
+    "source": "An import is being rolled back.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The folder template has an error: %@",
+    "source": "The folder template has an error: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The name template has an error: %@",
+    "source": "The name template has an error: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The backup has to be somewhere other than the destination.",
+    "source": "The backup has to be somewhere other than the destination.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The destination is on %@, which is being imported from.",
+    "source": "The destination is on %@, which is being imported from.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Insert a card, or add a folder.",
+    "source": "Insert a card, or add a folder.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No photos are chosen.",
+    "source": "No photos are chosen.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Nothing was copied: every photo chosen is in the library or at the destination already.",
+    "source": "Nothing was copied: every photo chosen is in the library or at the destination already.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import was cancelled before anything was copied.",
+    "source": "The import was cancelled before anything was copied.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import couldn't start: %@",
+    "source": "The import couldn't start: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import was cancelled: the photos copied so far are in place, the others are still where they were; Roll Back moves those copied to the Trash.",
+    "source": "The import was cancelled: the photos copied so far are in place, the others are still where they were; Roll Back moves those copied to the Trash.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of the interrupted import's photos weren't copied: their card or folder wasn't there, or changed.",
+    "source": "%@ of the interrupted import's photos weren't copied: their card or folder wasn't there, or changed.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The interrupted import couldn't be resumed: %@",
+    "source": "The interrupted import couldn't be resumed: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import couldn't be rolled back: %@",
+    "source": "The import couldn't be rolled back: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn't be ejected: %@",
+    "source": "%@ couldn't be ejected: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Source",
+    "source": "No Source",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add a folder, or insert a card.",
+    "source": "Add a folder, or insert a card.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Already in the library",
+    "source": "Already in the library",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Can't be read",
+    "source": "Can't be read",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Folder…",
+    "source": "Add Folder…",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Eject",
+    "source": "Eject",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld, %@",
+    "source": "%lld, %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't be read",
+    "source": "%@ can't be read",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Taken on %@",
+    "source": "Taken on %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Taken over %@ days, from %@ to %@",
+    "source": "Taken over %@ days, from %@ to %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "; %@ without a capture time",
+    "source": "; %@ without a capture time",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No capture times",
+    "source": "No capture times",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Cameras",
+    "source": "Cameras",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "no camera",
+    "source": "no camera",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lenses",
+    "source": "Lenses",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "no lens",
+    "source": "no lens",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@%@",
+    "source": "%@: %@%@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No pairs or stacks",
+    "source": "No pairs or stacks",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stacks: %@",
+    "source": "Stacks: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The albums kept in it leave Redlamp's lists until Add Albums from Apple Photos… chooses them again, and their photos with them, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "source": "The albums kept in it leave Redlamp's lists until Add Albums from Apple Photos… chooses them again, and their photos with them, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Its photo leaves Redlamp's lists until Add Albums from Apple Photos… chooses the album again, unless another album you've kept holds it. Its edits stay on this Mac. Apple Photos isn't changed.",
+    "source": "Its photo leaves Redlamp's lists until Add Albums from Apple Photos… chooses the album again, unless another album you've kept holds it. Its edits stay on this Mac. Apple Photos isn't changed.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Its %@ photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "source": "Its %@ photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Its photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "source": "Its photos leave Redlamp's lists until Add Albums from Apple Photos… chooses it again, but for those another album you've kept holds. Their edits stay on this Mac. Apple Photos isn't changed.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Type the text to look for.",
+    "source": "Type the text to look for.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Give %@ a value.",
+    "source": "Give %@ a value.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@",
+    "source": "%@: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a value of %@.",
+    "source": "%@ isn't a value of %@.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Log",
+    "source": "Log",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Report Text",
+    "source": "Report Text",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ (click to open or close, ⌥-click for every group)",
+    "source": "%@ (click to open or close, ⌥-click for every group)",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "suggested for a focus stack",
+    "source": "suggested for a focus stack",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a stack of %lld, open",
+    "source": "a stack of %lld, open",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a stack of %lld, closed",
+    "source": "a stack of %lld, closed",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a pair, open",
+    "source": "a pair, open",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a pair, closed",
+    "source": "a pair, closed",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld files as one photo, open",
+    "source": "%lld files as one photo, open",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld files as one photo, closed",
+    "source": "%lld files as one photo, closed",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ moment without a pick",
+    "source": "%@ of %@ moment without a pick",
+    "context": []
+  }
+]

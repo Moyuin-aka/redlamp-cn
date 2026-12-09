@@ -1,5 +1,6 @@
 import AppKit
 import RedlampCanvas
+import RedlampDesign
 import SwiftUI
 
 /// Panel widths and spacing.

@@ -7,32 +7,64 @@ extension ImportWindowModel {
     var importBlocker: String? {
         if let entry = interrupted.first {
             return entry.state == .rollingBack
-                ? "A rollback that was interrupted has to be finished first: Resume finishes it."
-                : "An import that was interrupted has to be resumed or rolled back first."
+                ? String(
+                    localized: "A rollback that was interrupted has to be finished first: Resume finishes it.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "An import that was interrupted has to be resumed or rolled back first.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
         }
         if phase == .planning || phase == .copying {
-            return "An import is running."
+            return String(localized: "An import is running.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         if phase == .rollingBack {
-            return "An import is being rolled back."
+            return String(
+                localized: "An import is being rolled back.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if let folderError {
-            return "The folder template has an error: \(folderError)"
+            return String(
+                localized: "The folder template has an error: \(folderError)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if let namesError {
-            return "The name template has an error: \(namesError)"
+            return String(
+                localized: "The name template has an error: \(namesError)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let destination = LibraryService.path(settings.destination)
         if hasDestination, let backup = settings.backup.map(LibraryService.path), backup == destination {
-            return "The backup has to be somewhere other than the destination."
+            return String(
+                localized: "The backup has to be somewhere other than the destination.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if hasDestination, let source = sources.first(where: { source in
             source.isIncluded && Self.isWithin(destination, LibraryService.path(source.source.url))
         }) {
-            return "The destination is on \(source.source.name), which is being imported from."
+            return String(
+                localized: "The destination is on \(source.source.name), which is being imported from.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if chosen.photos == 0 {
-            return sources.isEmpty ? "Insert a card, or add a folder." : "No photos are chosen."
+            return sources.isEmpty ? String(
+                localized: "Insert a card, or add a folder.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "No photos are chosen.", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
         return nil
     }
@@ -75,6 +107,11 @@ extension ImportWindowModel {
                 guard !plan.items.isEmpty else {
                     phase = .finished
                     failure = "Nothing was copied: every photo chosen is in the library or at the destination already."
+                    presentationFailure = String(
+                        localized: "Nothing was copied: every photo chosen is in the library or at the destination already.",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
                     notify(.status)
                     return
                 }
@@ -82,7 +119,7 @@ extension ImportWindowModel {
                 notify(.status)
                 let latest = ImportLatest<ImportProgress>()
                 let interval = Self.progressInterval
-                let outcome = try await importer.run(plan) { progress in
+                let outcome = try await importer.run(plan) { [self] progress in
                     guard latest.set(progress) else { return }
                     Task { @MainActor [weak self] in
                         try? await Task.sleep(for: interval)
@@ -100,6 +137,17 @@ extension ImportWindowModel {
                 phase = .finished
                 failure = error is CancellationError ? "The import was cancelled before anything was copied."
                     : "The import couldn't start: \(String(describing: error))"
+                presentationFailure = error is CancellationError
+                    ? String(
+                        localized: "The import was cancelled before anything was copied.",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
+                    : String(
+                        localized: "The import couldn't start: \(String(describing: error))",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
                 notify(.status)
             }
             self?.importing = nil
@@ -149,6 +197,13 @@ extension ImportWindowModel {
         failure = outcome.state == .stopped
             ? "The import was cancelled: the photos copied so far are in place, the others are still where they were; "
             + "Roll Back moves those copied to the Trash."
+            : nil
+        presentationFailure = outcome.state == .stopped
+            ? String(
+                localized: "The import was cancelled: the photos copied so far are in place, the others are still where they were; Roll Back moves those copied to the Trash.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             : nil
         notify(.status)
         notify(.sources)
@@ -210,10 +265,21 @@ extension ImportWindowModel {
                     failure = verified == photos ? nil
                         : "\(photos - verified) of the interrupted import's photos weren't copied: their card or "
                         + "folder wasn't there, or changed."
+                    presentationFailure = verified == photos ? nil
+                        : String(
+                            localized: "\(String(photos - verified)) of the interrupted import's photos weren't copied: their card or folder wasn't there, or changed.",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        )
                 }
             } catch {
                 phase = .finished
                 failure = "The interrupted import couldn't be resumed: \(String(describing: error))"
+                presentationFailure = String(
+                    localized: "The interrupted import couldn't be resumed: \(String(describing: error))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
             notify(.status)
             importing = nil
@@ -265,6 +331,11 @@ extension ImportWindowModel {
                 interrupted = await (try? importer.unfinishedEntries()) ?? []
                 phase = .finished
                 failure = "The import couldn't be rolled back: \(String(describing: error))"
+                presentationFailure = String(
+                    localized: "The import couldn't be rolled back: \(String(describing: error))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
             notify(.status)
             notify(.sources)
@@ -306,6 +377,11 @@ extension ImportWindowModel {
             }
         } catch {
             failure = "\(card.name) couldn't be ejected: \(error.localizedDescription)"
+            presentationFailure = String(
+                localized: "\(card.name) couldn't be ejected: \(error.localizedDescription)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         notify(.sources)
         notify(.status)

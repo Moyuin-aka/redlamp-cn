@@ -355,6 +355,7 @@ public final class RecipeLibrary {
                 summary.items[index].outcome = .imported(installed)
             } catch {
                 summary.items[index].outcome = .failed(Self.reason(error))
+                summary.items[index].error = error
             }
         }
         reload()
@@ -445,7 +446,7 @@ public final class RecipeLibrary {
                         outcome: .imported(read(importing: file, tableSpace: tableSpace, reading: files)),
                     ))
                 } catch {
-                    items.append(.init(file: file, outcome: .failed(reason(error))))
+                    items.append(.init(file: file, outcome: .failed(reason(error)), error: error))
                 }
             }
         }
@@ -631,10 +632,13 @@ public struct RecipeImportSummary: Sendable {
     public struct Item: Sendable {
         public var file: URL
         public var outcome: Outcome
+        /// Original failure for UI presentation; not written into recipes or canonical reports.
+        public var error: (any Error)?
 
-        public init(file: URL, outcome: Outcome) {
+        public init(file: URL, outcome: Outcome, error: (any Error)? = nil) {
             self.file = file
             self.outcome = outcome
+            self.error = error
         }
     }
 

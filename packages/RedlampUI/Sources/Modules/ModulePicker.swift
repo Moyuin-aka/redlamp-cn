@@ -40,7 +40,7 @@ final class ModulePickerView: NSView {
         }
         setAccessibilityElement(true)
         setAccessibilityRole(.group)
-        setAccessibilityLabel("Module")
+        setAccessibilityLabel(String(localized: "Module", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         setFrameSize(fittingSize)
     }
 
@@ -179,9 +179,13 @@ final class ModulePickerSlot: NSView {
 enum ModulePicker {
     static func item(_ identifier: NSToolbarItem.Identifier, model: EditorModel) -> NSToolbarItem {
         let item = NSToolbarItem(itemIdentifier: identifier)
-        item.label = "Module"
+        item.label = String(localized: "Module", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         let picker = ModulePickerView(model: model)
-        picker.toolTip = "Library (⌥⌘1) or Develop (⌥⌘2)"
+        picker.toolTip = String(
+            localized: "Library (⌥⌘1) or Develop (⌥⌘2)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         item.view = ModulePickerSlot(picker: picker)
         item.isBordered = false
         return item

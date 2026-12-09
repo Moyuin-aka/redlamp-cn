@@ -191,7 +191,7 @@ final class GridThumbnails {
         waiting[key] = [id: completion]
         lanes[key] = lane
         let (packs, decode, space, generation) = (packs, decode, colorSpace, generation)
-        scheduler.submit(lane, key: Self.job(key)) {
+        scheduler.submit(lane, key: Self.job(key)) { [self] in
             let loaded = Self.load(item, edge: edge, store: store, edit: key.edit, packs: packs, decode: decode)
             let image = loaded.image.flatMap { Self.drawn($0, in: space) }
             Task { @MainActor [weak self] in

@@ -30,7 +30,11 @@ public extension EditorModel {
         let photos = selectedForStacks
         let top = selectionID.flatMap(gridStacks.indexID(of:))
         return makeStackChange(
-            .stack(photos.ids, top: top), title: "Stack \(LibraryPanels.count(photos.ids.count))", photos: photos,
+            .stack(photos.ids, top: top), title: "Stack \(LibraryPanels.count(photos.ids.count))", displayTitle: String(
+                localized: "Stack \(LibraryPanels.localizedCount(photos.ids.count))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ), photos: photos,
         )
     }
 
@@ -47,7 +51,11 @@ public extension EditorModel {
         }
         let photos = stackPhotos(members)
         return makeStackChange(
-            .unstack(photos.ids), title: "Unstack \(LibraryPanels.count(photos.ids.count))", photos: photos,
+            .unstack(photos.ids), title: "Unstack \(LibraryPanels.count(photos.ids.count))", displayTitle: String(
+                localized: "Unstack \(LibraryPanels.localizedCount(photos.ids.count))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ), photos: photos,
         )
     }
 
@@ -59,7 +67,16 @@ public extension EditorModel {
               let stack = stacks.stack(containing: own)
         else { return false }
         let photos = stackPhotos(stacks.allPhotos(of: stack))
-        return makeStackChange(.top(id), title: "Move \(url.lastPathComponent) to the Top of Its Stack", photos: photos)
+        return makeStackChange(
+            .top(id),
+            title: "Move \(url.lastPathComponent) to the Top of Its Stack",
+            displayTitle: String(
+                localized: "Move \(url.lastPathComponent) to the Top of Its Stack",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+            photos: photos,
+        )
     }
 
     /// Whether ⌘G would stack anything: two photos selected or more, not counting a raw's JPEG, which the library
@@ -422,11 +439,12 @@ public extension EditorModel {
     /// Makes `change` as one of the panels' changes with Undo, then shows the stacks as the library has them, those
     /// holding `opening` (by their IDs here) open.
     internal func makeStackChange(
-        _ change: StackChange, title: String, photos: (urls: [URL], ids: [Int64]), opening: [Int64] = [],
+        _ change: StackChange, title: String, displayTitle: String? = nil, photos: (urls: [URL], ids: [Int64]),
+        opening: [Int64] = [],
     ) -> Bool {
         guard !photos.ids.isEmpty, libraryPanels.make(
             [.stacks(change)],
-            title: title,
+            title: title, displayTitle: displayTitle,
             onSelection: false,
             photos: photos,
         )

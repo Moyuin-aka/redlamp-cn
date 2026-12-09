@@ -22,8 +22,14 @@ final class LibraryCompareView: NSView {
     let halves: [CompareSide: CompareHalfView]
     let link = ToolbarButton(symbol: "lock.fill", identifier: "library.compare.link")
     let swap = ToolbarButton(symbol: "arrow.left.arrow.right", identifier: "library.compare.swap")
-    let makeSelect = ToolbarButton(title: "Make Select", identifier: "library.compare.makeSelect")
-    let done = ToolbarButton(title: "Done", identifier: "library.compare.done")
+    let makeSelect = ToolbarButton(
+        title: String(localized: "Make Select", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        identifier: "library.compare.makeSelect",
+    )
+    let done = ToolbarButton(
+        title: String(localized: "Done", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        identifier: "library.compare.done",
+    )
     let judgingBar: JudgingBar
     private var trackers: [Tracker] = []
     private var libraryObservation: LibraryObservation?
@@ -50,10 +56,22 @@ final class LibraryCompareView: NSView {
             half.photo.onPan = { [weak self] _, focus in self?.model.setCompareFocus(focus) }
             half.photo.onLens = { [weak self] _, point in self?.halves[side.other]?.photo.showLens(at: point) }
         }
-        link.toolTip = "Link Zoom and Pan"
-        swap.toolTip = "Swap (\(ShortcutAction.swapCompared.combos.first?.display ?? ""))"
-        makeSelect.toolTip = "Make Select (\(ShortcutAction.makeSelect.combos.first?.display ?? ""))"
-        done.toolTip = "Done (\(ShortcutAction.loupeView.combos.first?.display ?? ""))"
+        link.toolTip = String(localized: "Link Zoom and Pan", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        swap.toolTip = String(
+            localized: "Swap (\(ShortcutAction.swapCompared.combos.first?.display ?? ""))",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        makeSelect.toolTip = String(
+            localized: "Make Select (\(ShortcutAction.makeSelect.combos.first?.display ?? ""))",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        done.toolTip = String(
+            localized: "Done (\(ShortcutAction.loupeView.combos.first?.display ?? ""))",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         makeSelect.isBordered = true
         done.isBordered = true
         for button in [link, swap, makeSelect, done] {
@@ -69,7 +87,7 @@ final class LibraryCompareView: NSView {
         addSubview(judgingBar)
         setAccessibilityElement(true)
         setAccessibilityRole(.group)
-        setAccessibilityLabel("Compare")
+        setAccessibilityLabel(String(localized: "Compare", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         setAccessibilityIdentifier("library.compare")
     }
 
@@ -259,7 +277,12 @@ final class CompareHalfView: NSView, ThemeFollowing {
         self.side = side
         self.photo = photo
         super.init(frame: CGRect(x: 0, y: 0, width: 400, height: 300))
-        role.stringValue = side == .select ? "Select" : "Candidate"
+        role.stringValue = side == .select ? String(
+            localized: "compare.select",
+            defaultValue: "Select",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) : String(localized: "Candidate", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         role.font = .systemFont(ofSize: NSFont.systemFontSize)
         name.font = .systemFont(ofSize: NSFont.systemFontSize, weight: .semibold)
         caption.font = .systemFont(ofSize: NSFont.smallSystemFontSize)

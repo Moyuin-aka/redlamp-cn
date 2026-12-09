@@ -47,7 +47,7 @@ struct PaletteQueryField: NSViewRepresentable {
     func updateNSView(_ field: PaletteTextField, context: Context) {
         context.coordinator.parent = self
         configure(field)
-        if context.coordinator.revision != revision {
+        if context.coordinator.revision != revision, !field.hasMarkedText {
             context.coordinator.revision = revision
             field.select(all: selectsAll)
         }
@@ -63,7 +63,7 @@ struct PaletteQueryField: NSViewRepresentable {
         field.placeholderAttributedString = NSAttributedString(string: placeholder, attributes: [
             .font: font, .foregroundColor: placeholderColor, .paragraphStyle: paragraph,
         ])
-        if field.stringValue != text {
+        if field.stringValue != text, !field.hasMarkedText {
             field.stringValue = text
         }
     }
@@ -87,6 +87,7 @@ struct PaletteQueryField: NSViewRepresentable {
         }
 
         func control(_: NSControl, textView: NSTextView, doCommandBy selector: Selector) -> Bool {
+            guard !textView.hasMarkedText() else { return false }
             let flags = NSApp.currentEvent?.modifierFlags ?? []
             var modifiers: PaletteModifiers = []
             if flags.contains(.shift) {
@@ -126,6 +127,10 @@ struct PaletteQueryField: NSViewRepresentable {
 
 /// Takes focus once it's in a window, then places the selection as the palette asks.
 final class PaletteTextField: NSTextField {
+    var hasMarkedText: Bool {
+        (currentEditor() as? NSTextView)?.hasMarkedText() == true
+    }
+
     var takesFocus = true
     var selectsAllOnFocus = true
     /// ⌘↵, which reaches the field as a key equivalent before its editor sees it as a key.
@@ -133,7 +138,7 @@ final class PaletteTextField: NSTextField {
 
     override func performKeyEquivalent(with event: NSEvent) -> Bool {
         let modifiers = event.modifierFlags.intersection([.command, .shift, .option, .control])
-        guard event.type == .keyDown, [36, 76].contains(event.keyCode), modifiers == .command,
+        guard !hasMarkedText, event.type == .keyDown, [36, 76].contains(event.keyCode), modifiers == .command,
               let editor = currentEditor(), window?.firstResponder === editor
         else { return super.performKeyEquivalent(with: event) }
         return onCommandReturn?() ?? false
@@ -151,7 +156,7 @@ final class PaletteTextField: NSTextField {
 
     /// Selects the whole text, or puts the insertion point at its end.
     func select(all: Bool) {
-        guard let editor = currentEditor() else { return }
+        guard !hasMarkedText, let editor = currentEditor() else { return }
         if all {
             editor.selectAll(nil)
         } else {

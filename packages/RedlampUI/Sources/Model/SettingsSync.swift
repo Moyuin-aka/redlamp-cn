@@ -527,10 +527,21 @@ public final class SettingsSync {
                 }
             }
         }
-        let photos = "\(unread) photo\(unread == 1 ? "" : "s")"
         let parts = [
-            Task.isCancelled ? "Stopped before the end." : nil,
-            unread > 0 ? "\(photos) couldn't be put back: the edit can't be read." : nil,
+            Task.isCancelled ? String(
+                localized: "Stopped before the end.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : nil,
+            unread > 0 ? (unread == 1 ? String(
+                localized: "1 photo couldn't be put back: the edit can't be read.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "\(String(unread)) photos couldn't be put back: the edit can't be read.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )) : nil,
         ].compactMap(\.self)
         report = parts.isEmpty ? nil : parts.joined(separator: " ")
         progress = nil
@@ -603,15 +614,27 @@ public final class SettingsSync {
         }
         var preset: (name: String, notMade: Int, full: Int)?
         if case let .applyMaskPreset(applied) = job.change {
-            preset = (applied.name, tally.presetsNotMade, tally.presetsFull)
+            preset = (applied.localizedName, tally.presetsNotMade, tally.presetsFull)
         }
         report = Self.report(
             skipped: tally.skipped, editedSince: tally.editedSince, changedMeanwhile: tally.changedMeanwhile,
             failedMasks: tally.failedMasks, preset: preset, cancelled: Task.isCancelled,
         )
         if tally.editedInRedlamp > 0 {
-            let photos = "\(tally.editedInRedlamp) photo\(tally.editedInRedlamp == 1 ? " was" : "s were")"
-            report = [report, "\(photos) left alone: edited in Redlamp since the report."].compactMap(\.self)
+            report = [
+                report,
+                tally
+                    .editedInRedlamp == 1 ?
+                    String(
+                        localized: "1 photo was left alone: edited in Redlamp since the report.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ) : String(
+                        localized: "\(String(tally.editedInRedlamp)) photos were left alone: edited in Redlamp since the report.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+            ].compactMap(\.self)
                 .joined(separator: " ")
         }
         progress = nil
@@ -1015,32 +1038,77 @@ public final class SettingsSync {
     ) -> String? {
         var parts: [String] = []
         if cancelled {
-            parts.append("Stopped before the end.")
+            parts.append(String(
+                localized: "Stopped before the end.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if skipped > 0 {
-            let photos = "\(skipped) photo\(skipped == 1 ? " was" : "s were")"
-            parts.append("\(photos) left alone: edited by a newer Redlamp, or the edit can't be read.")
+            parts.append(skipped == 1 ? String(
+                localized: "1 photo was left alone: edited by a newer Redlamp, or the edit can't be read.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "\(String(skipped)) photos were left alone: edited by a newer Redlamp, or the edit can't be read.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if editedSince > 0 {
-            let photos = "\(editedSince) photo\(editedSince == 1 ? " was" : "s were")"
-            parts.append("\(photos) left alone: edited since Auto Sync changed them.")
+            parts.append(editedSince == 1 ? String(
+                localized: "1 photo was left alone: edited since Auto Sync changed them.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "\(String(editedSince)) photos were left alone: edited since Auto Sync changed them.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if changedMeanwhile > 0 {
-            let photos = "\(changedMeanwhile) photo\(changedMeanwhile == 1 ? " was" : "s were")"
-            parts.append("\(photos) left alone: edited while the batch ran.")
+            parts.append(changedMeanwhile == 1 ? String(
+                localized: "1 photo was left alone: edited while the batch ran.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "\(String(changedMeanwhile)) photos were left alone: edited while the batch ran.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if failedMasks > 0 {
-            parts.append("\(failedMasks) AI mask\(failedMasks == 1 ? "" : "s") couldn't be computed for its photo.")
+            parts.append(failedMasks == 1 ? String(
+                localized: "1 AI mask couldn't be computed for its photo.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "\(String(failedMasks)) AI masks couldn't be computed for their photos.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if let preset, preset.notMade > 0 {
-            let photos = "\(preset.notMade) photo\(preset.notMade == 1 ? " was" : "s were")"
-            let them = preset.notMade == 1 ? "it" : "them"
-            parts.append("\(photos) left alone: \(preset.name)'s masks couldn't be made for \(them).")
+            parts.append(preset.notMade == 1 ? String(
+                localized: "1 photo was left alone: \(preset.name)'s masks couldn't be made for it.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "\(String(preset.notMade)) photos were left alone: \(preset.name)'s masks couldn't be made for them.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         if let preset, preset.full > 0 {
-            let photos = "\(preset.full) photo\(preset.full == 1 ? " was" : "s were")"
-            let have = preset.full == 1 ? "it has" : "they have"
-            parts.append("\(photos) left alone: \(have) \(MaskLayer.maximumLayers) masks already.")
+            parts.append(preset.full == 1 ? String(
+                localized: "1 photo was left alone: it has \(String(MaskLayer.maximumLayers)) masks already.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "\(String(preset.full)) photos were left alone: they have \(String(MaskLayer.maximumLayers)) masks already.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         return parts.isEmpty ? nil : parts.joined(separator: " ")
     }

@@ -111,6 +111,10 @@ public enum ShortcutCategory: String, CaseIterable, Sendable {
     case masking = "Masking"
     case rating = "Rating & Flags"
     case file = "File & Edit"
+
+    public var title: String {
+        RedlampLocalization.bundle.localizedString(forKey: rawValue, value: rawValue, table: "Shortcuts")
+    }
 }
 
 /// Every shortcut of the Library and Develop modules, modelled on Lightroom Classic.
@@ -249,6 +253,16 @@ public enum ShortcutAction: String, CaseIterable, Sendable, Identifiable {
     }
 
     public var title: String {
+        if let number = keywordSetNumber {
+            return String(
+                localized: "Keyword Set: Keyword \(number)", table: "Shortcuts", bundle: RedlampLocalization.bundle,
+            )
+        }
+        return RedlampLocalization.bundle.localizedString(forKey: englishTitle, value: englishTitle, table: "Shortcuts")
+    }
+
+    /// The canonical name retained for search aliases and stored activity descriptions.
+    public var englishTitle: String {
         switch self {
         case .libraryModule: "Library"
         case .developModule: "Develop"

@@ -22,34 +22,44 @@ struct CropToolPanel: View {
         let custom = model.customCropAspects
         VStack(alignment: .leading, spacing: 10) {
             HStack {
-                Label(EditTool.crop.title, systemImage: EditTool.crop.symbol)
+                Label(developText(EditTool.crop.title), systemImage: EditTool.crop.symbol)
                     .font(.system(size: 13, weight: .semibold))
                     .foregroundStyle(Theme.value)
                 Spacer()
-                Button("Reset") { model.resetCrop() }
-                    .controlSize(.small)
-                    .disabled(model.recipe.crop.isFull && model.recipe.orientation.isIdentity
-                        && model.recipe.isDefault(.cropAngle))
+                Button(String(localized: "Reset", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    model.resetCrop()
+                }
+                .controlSize(.small)
+                .disabled(model.recipe.crop.isFull && model.recipe.orientation.isIdentity
+                    && model.recipe.isDefault(.cropAngle))
             }
 
             HStack(spacing: 6) {
-                Text("Aspect")
+                Text(String(localized: "Aspect", table: "Develop", bundle: RedlampLocalization.bundle))
                     .font(Theme.labelFont)
                     .foregroundStyle(Theme.label)
-                Picker("Aspect", selection: aspectChoice(custom)) {
+                Picker(
+                    String(localized: "Aspect", table: "Develop", bundle: RedlampLocalization.bundle),
+                    selection: aspectChoice(custom),
+                ) {
                     ForEach(CropAspect.builtIn, id: \.self) { aspect in
-                        Text(aspect.title).tag(AspectChoice.aspect(aspect))
+                        Text(developText(aspect.title)).tag(AspectChoice.aspect(aspect))
                     }
                     if !custom.isEmpty {
                         Divider()
                         ForEach(custom, id: \.self) { aspect in
-                            Text(aspect.title).tag(AspectChoice.aspect(.custom(aspect)))
+                            Text(developText(aspect.title)).tag(AspectChoice.aspect(.custom(aspect)))
                         }
                     }
                     Divider()
-                    Text("Enter Custom…").tag(AspectChoice.enterCustom)
+                    Text(String(localized: "Enter Custom…", table: "Develop", bundle: RedlampLocalization.bundle))
+                        .tag(AspectChoice.enterCustom)
                     if !custom.isEmpty {
-                        Text("Clear Custom Aspects").tag(AspectChoice.clearCustom)
+                        Text(String(
+                            localized: "Clear Custom Aspects",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        )).tag(AspectChoice.clearCustom)
                     }
                 }
                 .labelsHidden()
@@ -65,7 +75,11 @@ struct CropToolPanel: View {
                     Image(systemName: model.cropAspectLocked ? "lock" : "lock.open")
                 }
                 .buttonStyle(.borderless)
-                .help(model.cropAspectLocked ? "Unlock the aspect (A)" : "Lock the aspect (A)")
+                .help(model.cropAspectLocked ? String(
+                    localized: "Unlock the aspect (A)",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(localized: "Lock the aspect (A)", table: "Develop", bundle: RedlampLocalization.bundle))
                 let aspect = model.pixelAspect(of: model.recipe.crop)
                 Button {
                     model.swapCropOrientation()
@@ -74,46 +88,76 @@ struct CropToolPanel: View {
                 }
                 .buttonStyle(.borderless)
                 .disabled(abs(aspect - 1) < 0.005)
-                .help("Swap the crop between portrait and landscape (X)")
+                .help(String(
+                    localized: "Swap the crop between portrait and landscape (X)",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 .automationIdentifier("crop.aspect.swap")
             }
 
             HStack(spacing: 6) {
-                Text("Overlay")
+                Text(String(localized: "Overlay", table: "Develop", bundle: RedlampLocalization.bundle))
                     .font(Theme.labelFont)
                     .foregroundStyle(Theme.label)
-                Picker("Overlay", selection: $model.cropOverlay) {
+                Picker(
+                    String(localized: "Overlay", table: "Develop", bundle: RedlampLocalization.bundle),
+                    selection: $model.cropOverlay,
+                ) {
                     ForEach(CropOverlay.allCases, id: \.self) { overlay in
-                        Text(overlay.title).tag(overlay)
+                        Text(developText(overlay.title)).tag(overlay)
                     }
                 }
                 .labelsHidden()
                 .controlSize(.small)
-                .help("O cycles the chosen overlays, ⇧O turns it")
+                .help(String(
+                    localized: "O cycles the chosen overlays, ⇧O turns it",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 Button {
                     choosingOverlays.toggle()
                 } label: {
                     Image(systemName: "checklist")
                 }
                 .buttonStyle(.borderless)
-                .help("Choose Overlays to Cycle and Aspect Ratios")
+                .help(String(
+                    localized: "Choose Overlays to Cycle and Aspect Ratios",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 .popover(isPresented: $choosingOverlays, arrowEdge: .leading) {
                     CropOverlayChooser()
                         .environment(model)
                 }
             }
 
-            Toggle("Constrain to Image", isOn: $model.constrainCropToImage)
-                .toggleStyle(.checkbox)
-                .font(Theme.labelFont)
+            Toggle(
+                String(localized: "Constrain to Image", table: "Develop", bundle: RedlampLocalization.bundle),
+                isOn: $model.constrainCropToImage,
+            )
+            .toggleStyle(.checkbox)
+            .font(Theme.labelFont)
 
             HStack(spacing: 4) {
-                iconButton("rotate.left", "Rotate Left (⌘[)") { model.rotate(clockwise: false) }
-                iconButton("rotate.right", "Rotate Right (⌘])") { model.rotate(clockwise: true) }
-                iconButton("arrow.left.and.right.righttriangle.left.righttriangle.right", "Flip Horizontal") {
+                iconButton(
+                    "rotate.left",
+                    String(localized: "Rotate Left (⌘[)", table: "Develop", bundle: RedlampLocalization.bundle),
+                ) { model.rotate(clockwise: false) }
+                iconButton(
+                    "rotate.right",
+                    String(localized: "Rotate Right (⌘])", table: "Develop", bundle: RedlampLocalization.bundle),
+                ) { model.rotate(clockwise: true) }
+                iconButton(
+                    "arrow.left.and.right.righttriangle.left.righttriangle.right",
+                    String(localized: "Flip Horizontal", table: "Develop", bundle: RedlampLocalization.bundle),
+                ) {
                     model.flip(horizontally: true)
                 }
-                iconButton("arrow.up.and.down.righttriangle.up.righttriangle.down", "Flip Vertical") {
+                iconButton(
+                    "arrow.up.and.down.righttriangle.up.righttriangle.down",
+                    String(localized: "Flip Vertical", table: "Develop", bundle: RedlampLocalization.bundle),
+                ) {
                     model.flip(horizontally: false)
                 }
                 Button {
@@ -124,11 +168,17 @@ struct CropToolPanel: View {
                 }
                 .buttonStyle(.borderless)
                 .foregroundStyle(model.isStraightening ? Color.accentColor : Theme.label)
-                .help("Straighten: draw along a horizon or vertical (or ⌘-drag in the crop)")
+                .help(String(
+                    localized: "Straighten: draw along a horizon or vertical (or ⌘-drag in the crop)",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 Spacer()
-                Button("Done") { model.activeTool = .edit }
-                    .controlSize(.small)
-                    .keyboardShortcut(.return, modifiers: [])
+                Button(String(localized: "Done", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    model.activeTool = .edit
+                }
+                .controlSize(.small)
+                .keyboardShortcut(.return, modifiers: [])
             }
         }
         .padding(Theme.panelPadding)
@@ -173,19 +223,23 @@ struct CropAspectEntry: View {
     var body: some View {
         let aspect = CustomCropAspect(text)
         VStack(alignment: .leading, spacing: 8) {
-            Text("Enter Custom Aspect").font(.headline)
-            TextField("21 × 9 or 1080 × 1350", text: $text)
-                .focused($focused)
-                .onSubmit(enter)
-                .automationIdentifier("crop.aspect.custom")
+            Text(String(localized: "Enter Custom Aspect", table: "Develop", bundle: RedlampLocalization.bundle))
+                .font(.headline)
+            TextField(
+                String(localized: "21 × 9 or 1080 × 1350", table: "Develop", bundle: RedlampLocalization.bundle),
+                text: $text,
+            )
+            .focused($focused)
+            .onSubmit(enter)
+            .automationIdentifier("crop.aspect.custom")
             Text(caption(aspect))
                 .foregroundStyle(Theme.secondaryLabel)
                 .fixedSize(horizontal: false, vertical: true)
             HStack(spacing: 8) {
                 Spacer(minLength: 0)
-                Button("Cancel") { dismiss() }
+                Button(String(localized: "Cancel", table: "Develop", bundle: RedlampLocalization.bundle)) { dismiss() }
                     .keyboardShortcut(.cancelAction)
-                Button("Add", action: enter)
+                Button(String(localized: "Add", table: "Develop", bundle: RedlampLocalization.bundle), action: enter)
                     .keyboardShortcut(.defaultAction)
                     .disabled(aspect == nil)
                     .automationIdentifier("crop.aspect.add")
@@ -203,15 +257,35 @@ struct CropAspectEntry: View {
     /// What the field holds: how to fill it, why it won't do, or which way the crop will be.
     private func caption(_ aspect: CustomCropAspect?) -> String {
         if let aspect {
-            return aspect.ratio > 1 ? "A landscape crop." : aspect.ratio < 1 ? "A portrait crop." : "A square crop."
+            return aspect.ratio > 1 ? String(
+                localized: "A landscape crop.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : aspect.ratio < 1 ? String(
+                localized: "A portrait crop.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : String(localized: "A square crop.", table: "Develop", bundle: RedlampLocalization.bundle)
         }
         if text.trimmingCharacters(in: .whitespaces).isEmpty {
-            return "A ratio or a size in pixels. It crops as typed, and stays in the Aspect menu."
+            return String(
+                localized: "A ratio or a size in pixels. It crops as typed, and stays in the Aspect menu.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if let (width, height) = CustomCropAspect.numbers(in: text), width > 0, height > 0 {
-            return "One side can be at most \(Int(CustomCropAspect.longest)) times the other."
+            return String(
+                localized: "One side can be at most \(String(describing: Int(CustomCropAspect.longest))) times the other.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        return "Two numbers, such as 21 × 9 or 1080 × 1350."
+        return String(
+            localized: "Two numbers, such as 21 × 9 or 1080 × 1350.",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     private func enter() {
@@ -231,16 +305,26 @@ struct CropOverlayChooser: View {
         let choices = model.cropOverlayChoices
         HStack(alignment: .top, spacing: 24) {
             VStack(alignment: .leading, spacing: 6) {
-                heading("Overlays to Cycle", "O steps through these")
+                heading(
+                    String(localized: "Overlays to Cycle", table: "Develop", bundle: RedlampLocalization.bundle),
+                    String(localized: "O steps through these", table: "Develop", bundle: RedlampLocalization.bundle),
+                )
                 ForEach(CropOverlay.allCases, id: \.self) { overlay in
-                    Toggle(overlay.title, isOn: $model.cropOverlayChoices[overlay])
+                    Toggle(developText(overlay.title), isOn: $model.cropOverlayChoices[overlay])
                         .disabled(choices.overlays == [overlay])
                 }
             }
             VStack(alignment: .leading, spacing: 6) {
-                heading("Aspect Ratios", "For the Aspect Ratios overlay")
+                heading(
+                    String(localized: "Aspect Ratios", table: "Develop", bundle: RedlampLocalization.bundle),
+                    String(
+                        localized: "For the Aspect Ratios overlay",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                )
                 ForEach(CropOverlay.AspectRatio.allCases, id: \.self) { ratio in
-                    Toggle(ratio.title, isOn: $model.cropOverlayChoices[ratio])
+                    Toggle(developText(ratio.title), isOn: $model.cropOverlayChoices[ratio])
                         .disabled(choices.ratios == [ratio])
                 }
             }

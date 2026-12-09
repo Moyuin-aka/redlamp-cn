@@ -65,7 +65,11 @@ public enum RecipeActions {
     public static func importRecipes(model: EditorModel) {
         guard let chosen = chooseImports(
             recipeImportTypes,
-            message: "Choose recipes, Lightroom presets, or folders of them",
+            message: String(
+                localized: "Choose recipes, Lightroom presets, or folders of them",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ),
             multiple: true,
             folders: true,
             tableSpace: false,
@@ -78,7 +82,11 @@ public enum RecipeActions {
     public static func importLooks(model: EditorModel) {
         guard let chosen = chooseImports(
             lookTableTypes,
-            message: "Choose .cube or .3dl look tables, graded HaldCLUT images, or the folder of Fujifilm's LUTs",
+            message: String(
+                localized: "Choose .cube or .3dl look tables, graded HaldCLUT images, or the folder of Fujifilm's LUTs",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ),
             multiple: true,
             folders: true,
         ) else { return }
@@ -141,18 +149,19 @@ public enum RecipeActions {
     static func message(for summary: RecipeImportSummary) -> ImportMessage {
         if summary.imported.contains(where: { $0.report != nil }) {
             .sheet
-        } else if summary.failures.isEmpty {
+        } else if summary.localizedFailures.isEmpty {
             .none
         } else {
-            .alert(title: summary.failureTitle, text: summary.failures.joined(separator: "\n"))
+            .alert(title: summary.localizedFailureTitle, text: summary.localizedFailures.joined(separator: "\n"))
         }
     }
 
     private static func showSummary(_ summary: RecipeImportSummary, over window: NSWindow? = nil) {
         guard let window = window ?? EditorWindowController.frontWindow else {
             let alert = NSAlert()
-            alert.messageText = summary.headline
-            alert.informativeText = ([summary.placement].compactMap(\.self) + summary.failures).joined(separator: "\n")
+            alert.messageText = summary.localizedHeadline
+            alert.informativeText = ([summary.localizedPlacement].compactMap(\.self) + summary.localizedFailures)
+                .joined(separator: "\n")
             alert.runModal()
             return
         }
@@ -232,17 +241,25 @@ struct CreateRecipeSheet: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 14) {
-            Text("New Recipe").font(.headline)
+            Text(String(localized: "New Recipe", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                .font(.headline)
             Form {
-                TextField("Name", text: $name)
-                TextField("List", text: $group)
+                TextField(
+                    String(localized: "Name", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    text: $name,
+                )
+                TextField(
+                    String(localized: "List", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    text: $group,
+                )
             }
             .overlayScrollers()
-            Text("Settings to include").font(.subheadline).foregroundStyle(.secondary)
+            Text(String(localized: "Settings to include", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                .font(.subheadline).foregroundStyle(.secondary)
             ScrollView {
                 VStack(alignment: .leading, spacing: 6) {
                     ForEach(RecipeSettingGroup.allCases, id: \.self) { settingGroup in
-                        Toggle(settingGroup.name, isOn: Binding(
+                        Toggle(auxiliaryText(settingGroup.name), isOn: Binding(
                             get: { includes.contains(settingGroup) },
                             set: { on in
                                 if on {
@@ -267,11 +284,19 @@ struct CreateRecipeSheet: View {
                 }
             }
             HStack {
-                Button("Check All") { includes = Set(RecipeSettingGroup.allCases) }
-                Button("Check None") { includes = [] }
+                Button(String(localized: "Check All", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                    includes = Set(RecipeSettingGroup.allCases)
+                }
+                Button(String(localized: "Check None", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                    includes = []
+                }
                 Spacer()
-                Button("Cancel", role: .cancel, action: dismiss).keyboardShortcut(.cancelAction)
-                Button("Create") {
+                Button(
+                    String(localized: "Cancel", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                    role: .cancel,
+                    action: dismiss,
+                ).keyboardShortcut(.cancelAction)
+                Button(String(localized: "Create", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
                     let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
                     model.saveRecipe(name: trimmed, group: group.isEmpty ? "My Recipes" : group, includes: includes)
                     dismiss()
@@ -325,25 +350,52 @@ struct LookTableSpaceAccessory: View {
 
     var body: some View {
         Form {
-            Picker("Look tables are for", selection: $choice.input) {
-                Text("sRGB (most LUTs)").tag(LookTableSpaceChoice.Input.sRGB)
-                Text("Redlamp display (Rec.2020)").tag(LookTableSpaceChoice.Input.displayRec2020)
+            Picker(
+                String(localized: "Look tables are for", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                selection: $choice.input,
+            ) {
+                Text(String(localized: "sRGB (most LUTs)", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                    .tag(LookTableSpaceChoice.Input.sRGB)
+                Text(String(
+                    localized: "Redlamp display (Rec.2020)",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )).tag(LookTableSpaceChoice.Input.displayRec2020)
                 Divider()
                 ForEach(CameraLogSpace.allCases, id: \.self) { camera in
-                    Text("\(camera.name) footage").tag(LookTableSpaceChoice.Input.camera(camera))
+                    Text(String(
+                        localized: "\(camera.name) footage",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )).tag(LookTableSpaceChoice.Input.camera(camera))
                 }
             }
-            Picker("Output", selection: $choice.output) {
+            Picker(
+                String(localized: "Output", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+                selection: $choice.output,
+            ) {
                 ForEach(LookTableOutput.allCases, id: \.self) { Text($0.name).tag($0) }
             }
             .disabled(!choice.isForCameraFootage)
-            LabeledContent("Fujifilm's LUTs") {
-                Button("Get Them from Fujifilm…") { NSWorkspace.shared.open(FujifilmLUT.downloadPage) }
+            LabeledContent(String(
+                localized: "Fujifilm's LUTs",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )) {
+                Button(String(
+                    localized: "Get Them from Fujifilm…",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )) { NSWorkspace.shared.open(FujifilmLUT.downloadPage) }
             }
-            Text("Fujifilm's own LUTs are recognised and set up for you: choose the unzipped folder you downloaded.")
-                .font(.caption)
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
+            Text(String(
+                localized: "Fujifilm's own LUTs are recognised and set up for you: choose the unzipped folder you downloaded.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .font(.caption)
+            .foregroundStyle(.secondary)
+            .fixedSize(horizontal: false, vertical: true)
         }
         .overlayScrollers()
         .padding(12)

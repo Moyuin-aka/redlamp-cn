@@ -87,7 +87,7 @@ public final class StackWorkspaceModel: Identifiable {
             strategy = document.strategy
             strokes = document.retouch ?? []
         } catch {
-            errorMessage = error.localizedDescription
+            errorMessage = localizedEditingError(error)
         }
     }
 
@@ -132,13 +132,14 @@ public final class StackWorkspaceModel: Identifiable {
             )
             document.retouch = strokes.isEmpty ? nil : strokes
             try document.write(to: documentURL)
-            let preview = try await engine.focusStack(at: documentURL, maxLongEdge: Self.previewLongEdge) { value in
-                Task { @MainActor [weak self] in
-                    if self?.progress != nil {
-                        self?.progress = value
+            let preview = try await engine
+                .focusStack(at: documentURL, maxLongEdge: Self.previewLongEdge) { [self] value in
+                    Task { @MainActor [weak self] in
+                        if self?.progress != nil {
+                            self?.progress = value
+                        }
                     }
                 }
-            }
             let frames = included
             self.preview = preview
             unreadable = Set((preview.report.failedFrames ?? []).compactMap { failed in
@@ -150,7 +151,7 @@ public final class StackWorkspaceModel: Identifiable {
             depthMap = Self.depthMap(preview.depth)
             merged = settings
         } catch {
-            errorMessage = error.localizedDescription
+            errorMessage = localizedEditingError(error)
         }
     }
 

@@ -95,3 +95,31 @@ struct FilterSearchFieldFocusTests {
         #expect((editor.enclosingScrollView?.drawsBackground ?? false) == false)
     }
 }
+
+extension FilterSearchFieldFocusTests {
+    @Test func `model refresh preserves marked text and applies again after composition`() throws {
+        let field = FilterSearchField()
+        let window = window(field)
+        defer { window.close() }
+        #expect(window.makeFirstResponder(field))
+        let editor = try #require(field.currentEditor() as? NSTextView)
+        editor.setMarkedText(
+            "camera:\"zhong ",
+            selectedRange: NSRange(location: 14, length: 0),
+            replacementRange: NSRange(location: NSNotFound, length: 0),
+        )
+        let text = editor.string
+        let selection = editor.selectedRange()
+        let tokenizing = field.tokenizingCharacterSet
+        #expect(editor.hasMarkedText())
+        field.show("rating:5 ", typing: false)
+        field.followTyping()
+        #expect(editor.string == text)
+        #expect(editor.selectedRange() == selection)
+        #expect(editor.hasMarkedText())
+        #expect(field.tokenizingCharacterSet == tokenizing)
+        editor.unmarkText()
+        field.show("rating:5 ", typing: false)
+        #expect(field.text == "rating:5")
+    }
+}

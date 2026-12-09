@@ -57,18 +57,21 @@ struct MasksHeaderNext: View {
     var body: some View {
         @Bindable var model = model
         HStack(spacing: 6) {
-            Text("Masks")
+            Text(String(localized: "Masks", table: "Develop", bundle: RedlampLocalization.bundle))
                 .font(Theme.panelTitleFont)
                 .foregroundStyle(Theme.value)
             Spacer()
             Button {
                 picking = true
             } label: {
-                Label("New Mask", systemImage: "plus").font(Theme.labelFont)
+                Label(
+                    String(localized: "New Mask", table: "Develop", bundle: RedlampLocalization.bundle),
+                    systemImage: "plus",
+                ).font(Theme.labelFont)
             }
             .controlSize(.small)
             .disabled(model.info == nil)
-            .help("Make a new mask")
+            .help(String(localized: "Make a new mask", table: "Develop", bundle: RedlampLocalization.bundle))
             .automationIdentifier("masks.new")
             .popover(isPresented: $picking, arrowEdge: .leading) {
                 MaskPicker(mode: .new) { picking = false }
@@ -77,7 +80,8 @@ struct MasksHeaderNext: View {
             MaskPresetsMenu()
             headerToggle(
                 model.showMaskOverlay ? "circle.lefthalf.filled" : "circle", isOn: $model.showMaskOverlay,
-                help: "Show Overlay (O)", identifier: "masks.overlay",
+                help: String(localized: "Show Overlay (O)", table: "Develop", bundle: RedlampLocalization.bundle),
+                identifier: "masks.overlay",
             )
             Button {
                 choosingOverlay.toggle()
@@ -86,8 +90,16 @@ struct MasksHeaderNext: View {
             }
             .buttonStyle(.plain)
             .foregroundStyle(Theme.label)
-            .help("Overlay mode, color and opacity")
-            .accessibilityLabel("Overlay Options")
+            .help(String(
+                localized: "Overlay mode, color and opacity",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .accessibilityLabel(String(
+                localized: "Overlay Options",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
             .automationIdentifier("masks.overlayOptions")
             .popover(isPresented: $choosingOverlay, arrowEdge: .leading) {
                 MaskOverlayOptions()
@@ -95,7 +107,8 @@ struct MasksHeaderNext: View {
             }
             headerToggle(
                 model.showMaskPins ? "mappin.circle.fill" : "mappin.circle", isOn: $model.showMaskPins,
-                help: "Show Pins (H)", identifier: "masks.pins",
+                help: String(localized: "Show Pins (H)", table: "Develop", bundle: RedlampLocalization.bundle),
+                identifier: "masks.pins",
             )
             MaskActionsMenu()
         }
@@ -139,11 +152,19 @@ struct MasksHeaderNext: View {
 
     /// "New Mask", "Add to Sky", "Subtract from Sky", "Intersect with Sky".
     func title(targetName: String?) -> String {
-        guard case let .component(operation, _) = self, let name = targetName else { return "New Mask" }
+        guard case let .component(operation, _) = self, let name = targetName else { return String(
+            localized: "New Mask",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) }
         return switch operation {
-        case .add: "Add to \(name)"
-        case .subtract: "Subtract from \(name)"
-        case .intersect: "Intersect with \(name)"
+        case .add: String(localized: "Add to \(name)", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .subtract: String(localized: "Subtract from \(name)", table: "Develop", bundle: RedlampLocalization.bundle)
+        case .intersect: String(
+                localized: "Intersect with \(name)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 }
@@ -207,7 +228,7 @@ enum MaskKindGroup: String, CaseIterable, Identifiable {
                 let others = model.maskOutlines.filter { $0.id != target }
                 if !others.isEmpty {
                     VStack(alignment: .leading, spacing: 4) {
-                        Text("EXISTING MASK")
+                        Text(String(localized: "EXISTING MASK", table: "Develop", bundle: RedlampLocalization.bundle))
                             .font(Theme.sectionFont)
                             .tracking(0.6)
                             .foregroundStyle(Theme.tertiaryLabel)
@@ -265,7 +286,11 @@ enum MaskKindGroup: String, CaseIterable, Identifiable {
         }
         .buttonStyle(.plain)
         .disabled(!model.canCreateMask(kind) || model.aiMaskProgress != nil)
-        .help(model.canCreateMask(kind) ? kind.name : "\(kind.name) isn't available for this photo")
+        .help(model.canCreateMask(kind) ? developText(kind.name) : String(
+            localized: "\(developText(kind.name)) isn't available for this photo",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ))
         .automationIdentifier("masks.picker.\(kind.rawValue)")
     }
 
@@ -276,7 +301,7 @@ enum MaskKindGroup: String, CaseIterable, Identifiable {
             } else {
                 Image(systemName: kind.symbol).font(.system(size: 16))
             }
-            Text(kind.name)
+            Text(developText(kind.name))
                 .font(.system(size: 9.5))
                 .lineLimit(1)
                 .minimumScaleFactor(0.8)
@@ -327,17 +352,30 @@ struct MaskMessages: View {
             } else if let progress = model.modelDownloadProgress {
                 row {
                     ProgressView(value: progress).controlSize(.small).frame(width: 60)
-                    Text("Downloading model… \(Int(progress * 100))%")
+                    Text(String(
+                        localized: "Downloading model… \(String(describing: Int(progress * 100)))%",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                 }
             } else if let kind = model.aiMaskProgress {
                 row {
                     ProgressView().controlSize(.small)
                     Text(kind == .subject && model.aiMaskCount > 0
-                        ? "Updating AI masks…" : "Finding \(kind.name.lowercased())…")
+                        ? String(
+                            localized: "Updating AI masks…",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ) :
+                        String(
+                            localized: "Finding \(developText(kind.name).lowercased())…",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                 }
             } else if let message = model.maskMessage {
                 NoticeCard(message, tone: .caution, dismiss: { model.maskMessage = nil }) {
-                    Button("Report…") {
+                    Button(String(localized: "Report…", table: "Develop", bundle: RedlampLocalization.bundle)) {
                         model.sendFeedback(FeedbackPrefill(
                             featureID: FeedbackContext.suggestion(model),
                             message: message,
@@ -345,7 +383,11 @@ struct MaskMessages: View {
                     }
                     .buttonStyle(.link)
                     .font(Theme.labelFont)
-                    .help("Report a Bug about this message")
+                    .help(String(
+                        localized: "Report a Bug about this message",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                 }
             }
         }
@@ -379,7 +421,7 @@ struct ComponentOperationButtons: View {
                 Button {
                     picking = operation
                 } label: {
-                    Label(operation.name, systemImage: operation.symbol).font(Theme.labelFont)
+                    Label(developText(operation.name), systemImage: operation.symbol).font(Theme.labelFont)
                 }
                 .controlSize(.small)
                 .automationIdentifier("masks.\(operation.rawValue)")

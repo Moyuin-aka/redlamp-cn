@@ -1,0 +1,42 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSPhotoLibraryUsageDescription": {
+      "comment": "Photo library permission; Redlamp only reads the albums selected by the user.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp shows or copies the photos in the albums you choose. It never changes your Photos library."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp 会显示或复制你所选相簿中的照片，不会更改你的照片图库。"
+          }
+        }
+      }
+    },
+    "Redlamp Edit": {
+      "comment": "Localized exported-type description; app.redlamp.edit and the redlamp extension remain canonical.",
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp Edit"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp 编辑文件"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -79,28 +79,48 @@ struct LightroomImportReadingView: View {
     var body: some View {
         StageRail(stages: screen.stages)
         if let problem = screen.problem {
-            LightroomSection("Couldn't read it") {
-                Text("“\(screen.catalog)” couldn't be read: \(problem)")
-                    .font(Typography.label.font)
-                    .foregroundStyle(Theme.value)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .accessibilityIdentifier("lightroom.problem")
-                Text("Choose… reads another catalog, or a copy of this one.")
-                    .font(Typography.caption.font)
-                    .foregroundStyle(Theme.secondaryLabel)
+            LightroomSection(String(
+                localized: "Couldn't read it",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )) {
+                Text(String(
+                    localized: "“\(screen.catalog)” couldn't be read: \(problem)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Typography.label.font)
+                .foregroundStyle(Theme.value)
+                .fixedSize(horizontal: false, vertical: true)
+                .accessibilityIdentifier("lightroom.problem")
+                Text(String(
+                    localized: "Choose… reads another catalog, or a copy of this one.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Typography.caption.font)
+                .foregroundStyle(Theme.secondaryLabel)
             }
         } else {
-            LightroomSection("Reading") {
+            LightroomSection(String(localized: "Reading", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
                 HStack(spacing: 8) {
                     ProgressView()
                         .controlSize(.small)
-                    Text("Reading “\(screen.catalog)”: its photos, folders, keywords and collections.")
-                        .font(Typography.label.font)
-                        .foregroundStyle(Theme.value)
+                    Text(String(
+                        localized: "Reading “\(screen.catalog)”: its photos, folders, keywords and collections.",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .font(Typography.label.font)
+                    .foregroundStyle(Theme.value)
                 }
-                Text("It's read from a copy and never changed. Nothing is written until you import.")
-                    .font(Typography.caption.font)
-                    .foregroundStyle(Theme.secondaryLabel)
+                Text(String(
+                    localized: "It's read from a copy and never changed. Nothing is written until you import.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .font(Typography.caption.font)
+                .foregroundStyle(Theme.secondaryLabel)
             }
         }
     }
@@ -220,7 +240,7 @@ struct LightroomImportDetailsView: View {
                         .font(.system(size: 9, weight: .semibold))
                         .rotationEffect(.degrees(isOpen ? 90 : 0))
                         .foregroundStyle(Theme.secondaryLabel)
-                    Text("Details")
+                    Text(String(localized: "Details", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                         .font(Typography.label.weight(.semibold).font)
                         .foregroundStyle(Theme.label)
                     if !isOpen, let last = screen.log.last {
@@ -235,7 +255,7 @@ struct LightroomImportDetailsView: View {
                 .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
-            .accessibilityLabel("Details")
+            .accessibilityLabel(String(localized: "Details", table: "LibraryUI", bundle: RedlampLocalization.bundle))
             .accessibilityValue(isOpen ? "open" : "closed")
             .accessibilityIdentifier("lightroom.details")
             if isOpen {
@@ -262,12 +282,18 @@ struct LightroomImportDetailsView: View {
                 .frame(minHeight: 70, maxHeight: 150)
                 .background(RoundedRectangle(cornerRadius: Metrics.cardRadius).fill(Theme.well))
                 HStack(spacing: 8) {
-                    Button("Copy") {
+                    Button(String(localized: "Copy", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
                         copy(showsReport || screen.log.isEmpty
                             ? screen.reportText.joined(separator: "\n") : screen.logText)
                     }
                     if !screen.log.isEmpty, !screen.reportText.isEmpty {
-                        Button(showsReport ? "Log" : "Report Text") { showsReport.toggle() }
+                        Button(showsReport ? String(
+                            localized: "Log",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        ) : String(localized: "Report Text", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
+                            showsReport.toggle()
+                        }
                     }
                 }
                 .controlSize(.small)

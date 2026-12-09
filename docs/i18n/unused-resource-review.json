@@ -1,0 +1,15 @@
+{
+  "removed": [
+    {
+      "table": "Develop",
+      "key": "%@ photo%@",
+      "reason": "No current UI native/helper consumer; replaced by complete singular/plural templates. Similar photo+s expressions remaining in source are canonical logs/history, not this table."
+    },
+    {
+      "table": "Auxiliary",
+      "key": "Healed %@ specks of dust in %@ photos.",
+      "reason": "No current source consumer; EditorModel+Heal now supplies localized count+noun phrases to Healed %@ of dust in %@."
+    }
+  ],
+  "scope": "Confirmed obsolete entries only; dynamic domains and native literal references are validated separately."
+}

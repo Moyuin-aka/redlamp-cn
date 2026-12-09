@@ -52,27 +52,59 @@ public extension EditorModel {
 
     /// The status line under the Base Look: how the edit's exposure is anchored.
     var calibrationStatus: String {
-        guard let info, info.isRaw else { return "Not a raw photo: shown in its file's own light" }
+        guard let info, info.isRaw else { return String(
+            localized: "Not a raw photo: shown in its file's own light",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        ) }
         let anchor = renderedAnchor(of: recipe, info)
         guard anchor.source == .target else {
-            guard anchor.source == .estimated else { return "Not calibrated: typical exposure" }
-            return "Not calibrated: exposure estimated for \(info.cameraName ?? "this camera")"
+            guard anchor.source == .estimated else { return String(
+                localized: "Not calibrated: typical exposure",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) }
+            return String(
+                localized: "Not calibrated: exposure estimated for \(info.cameraName ?? String(localized: "this camera", table: "Auxiliary", bundle: RedlampLocalization.bundle))",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        let camera = anchor.camera ?? info.cameraName ?? "this camera"
+        let camera = anchor.camera ?? info.cameraName ?? String(
+            localized: "this camera",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
         guard let entry = cameras.entry(for: anchor.camera), abs(entry.stops - anchor.stops) < 1e-9 else {
-            return "Calibrated for \(camera) from a target"
+            return String(
+                localized: "Calibrated for \(camera) from a target",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        return "Calibrated for \(camera) from a target, \(entry.date.formatted(.dateTime.day().month(.abbreviated)))"
+        return String(
+            localized: "Calibrated for \(camera) from a target, \(entry.date.formatted(.dateTime.day().month(.abbreviated)))",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     /// What bends the rendering away from the scene's own values, for the status line; nil when
     /// nothing does.
     var reproductionChanges: String? {
-        let names = Self.bendingControls(in: recipe)
+        let names = Self.bendingControls(in: recipe).map(developText)
         guard !names.isEmpty else { return nil }
-        let shown = names.count > 3 ? Array(names.prefix(2)) + ["\(names.count - 2) more"] : names
+        let shown = names.count > 3 ? Array(names.prefix(2)) + [String(
+            localized: "\(String(names.count - 2)) more",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )] : names
         let list = ListFormatter.localizedString(byJoining: shown)
-        return "\(list) changed: tones no longer as measured"
+        return String(
+            localized: "\(list) changed: tones no longer as measured",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     /// The reference L* the popover offers: the last one used.
@@ -93,7 +125,11 @@ public extension EditorModel {
             ))
             calibrationMessage = nil
         } catch {
-            calibrationMessage = "The calibration couldn't be kept: \(error.localizedDescription)"
+            calibrationMessage = String(
+                localized: "The calibration couldn't be kept: \(error.localizedDescription)",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
             return
         }
         calibrationReference = lstar
@@ -133,7 +169,11 @@ public extension EditorModel {
             try cameras.forget(camera)
             calibrationMessage = nil
         } catch {
-            calibrationMessage = "The calibration couldn't be forgotten: \(error.localizedDescription)"
+            calibrationMessage = String(
+                localized: "The calibration couldn't be forgotten: \(error.localizedDescription)",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 }

@@ -8,10 +8,7 @@ public enum AppModule: String, CaseIterable, Identifiable, Sendable {
     }
 
     public var title: String {
-        switch self {
-        case .library: "Library"
-        case .develop: "Develop"
-        }
+        action.title
     }
 
     /// The action that shows the module (⌥⌘1, ⌥⌘2).

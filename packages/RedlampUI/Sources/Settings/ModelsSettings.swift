@@ -14,29 +14,40 @@ struct ModelsSettings: View {
         Form {
             Section {
                 if models.isEmpty {
-                    Text("No downloadable models.").foregroundStyle(.secondary)
+                    Text(String(
+                        localized: "No downloadable models.",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    )).foregroundStyle(.secondary)
                 }
                 ForEach(models) { model in
                     row(model)
                 }
             } footer: {
-                Text("""
+                Text(String(localized: """
                 Subject, Background and People masks use models built into macOS. Sky is estimated from the \
                 photo's colours until Segment Anything 2.1 and Depth Anything 3 are here, which find the sky that \
                 branches, wires and buildings cut off. Others are downloaded only when you first use them. Every \
                 model runs on this Mac: photos are never uploaded.
-                """)
-                .formFooter()
+                """, table: "Settings", bundle: RedlampLocalization.bundle))
+                    .formFooter()
             }
             Section {
-                Toggle("Offer models awaiting licence review", isOn: $evaluationModels)
-                    .onChange(of: evaluationModels) { Task { await refresh() } }
+                Toggle(
+                    String(
+                        localized: "Offer models awaiting licence review",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: $evaluationModels,
+                )
+                .onChange(of: evaluationModels) { Task { await refresh() } }
             } footer: {
-                Text("""
+                Text(String(localized: """
                 For evaluation: models whose training data's terms are still being reviewed. Masks made \
                 with them are kept in your edits either way.
-                """)
-                .formFooter()
+                """, table: "Settings", bundle: RedlampLocalization.bundle))
+                    .formFooter()
             }
             if let failure {
                 Section {
@@ -54,28 +65,47 @@ struct ModelsSettings: View {
         HStack(alignment: .firstTextBaseline) {
             VStack(alignment: .leading, spacing: 2) {
                 Text(model.name)
-                Text(model.purpose).font(.caption).foregroundStyle(.secondary)
+                Text(model.localizedPurpose).font(.caption).foregroundStyle(.secondary)
                 if let licence = model.licence {
                     HStack(spacing: 4) {
-                        Text("Licence: \(licence)")
+                        Text(String(
+                            localized: "Licence: \(licence)",
+                            table: "Settings",
+                            bundle: RedlampLocalization.bundle,
+                        ))
                         if let url = model.licenceURL {
-                            Link("Read it", destination: url)
+                            Link(
+                                String(localized: "Read it", table: "Settings", bundle: RedlampLocalization.bundle),
+                                destination: url,
+                            )
                         }
                     }
                     .font(.caption).foregroundStyle(.secondary)
                 }
                 if !model.trainingData.isEmpty {
-                    Text("Trained on \(model.trainingData.joined(separator: "; ")).")
-                        .font(.caption).foregroundStyle(.secondary)
+                    Text(String(
+                        localized: "Trained on \(model.trainingData.joined(separator: "; ")).",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .font(.caption).foregroundStyle(.secondary)
                 }
                 if !model.isCleared {
-                    Text("Awaiting licence review (\(model.decision ?? "pending")).")
-                        .font(.caption).foregroundStyle(.orange)
+                    Text(model.decision.map { String(
+                        localized: "Awaiting licence review (\($0)).",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ) } ?? String(
+                        localized: "Awaiting licence review.",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .font(.caption).foregroundStyle(.orange)
                 }
-                if let note = model.memoryNote, model.state != .ready {
+                if let note = model.localizedMemoryNote, model.state != .ready {
                     Text(note).font(.caption).foregroundStyle(.secondary)
                 }
-                if let note = model.untestedNote {
+                if let note = model.localizedUntestedNote {
                     Text(note).font(.caption).foregroundStyle(.orange)
                 }
             }
@@ -85,15 +115,23 @@ struct ModelsSettings: View {
             } else {
                 switch model.state {
                 case .ready:
-                    Button("Remove") { Task { await remove(model) } }
+                    Button(String(localized: "Remove", table: "Settings", bundle: RedlampLocalization.bundle)) {
+                        Task { await remove(model) }
+                    }
                 case .downloading:
                     ProgressView().controlSize(.small)
                 case .notDownloaded where !model.isPublished:
-                    Text("Not published").foregroundStyle(.secondary)
+                    Text(String(localized: "Not published", table: "Settings", bundle: RedlampLocalization.bundle))
+                        .foregroundStyle(.secondary)
                 case .notDownloaded where !model.fitsThisMac:
-                    Text("Not for this Mac").foregroundStyle(.secondary)
+                    Text(String(localized: "Not for this Mac", table: "Settings", bundle: RedlampLocalization.bundle))
+                        .foregroundStyle(.secondary)
                 case .notDownloaded:
-                    Button("Download \(model.formattedSize)") { Task { await download(model) } }
+                    Button(String(
+                        localized: "Download \(model.formattedSize)",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    )) { Task { await download(model) } }
                 }
             }
         }
@@ -112,7 +150,11 @@ struct ModelsSettings: View {
                 Task { @MainActor in progress[model.id] = fraction }
             }
         } catch {
-            failure = "\(model.name) couldn't be downloaded: \(error)"
+            failure = String(
+                localized: "\(model.name) couldn't be downloaded: \(String(describing: error))",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         await refresh()
     }
@@ -122,7 +164,11 @@ struct ModelsSettings: View {
         do {
             try await engine.removeModel(model.id)
         } catch {
-            failure = "\(model.name) couldn't be removed: \(error)"
+            failure = String(
+                localized: "\(model.name) couldn't be removed: \(String(describing: error))",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         await refresh()
     }

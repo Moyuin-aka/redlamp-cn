@@ -1,0 +1,2155 @@
+{
+  "table": "Develop",
+  "entries": [
+    {
+      "key": " Licences: %@.",
+      "english": " Licences: %@.",
+      "sources": [
+        "manual complete-template audit"
+      ]
+    },
+    {
+      "key": "%@  %@",
+      "english": "%@  %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HistogramView.swift"
+      ]
+    },
+    {
+      "key": "%@ %@",
+      "english": "%@ %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "%@ %@%",
+      "english": "%@ %@%",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/HealOverlayView.swift"
+      ]
+    },
+    {
+      "key": "%@ (%@)",
+      "english": "%@ (%@)",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HistogramView.swift"
+      ]
+    },
+    {
+      "key": "%@ brush",
+      "english": "%@ brush",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/HealOverlayView.swift"
+      ]
+    },
+    {
+      "key": "%@ covers %@ of the photo",
+      "english": "%@ covers %@ of the photo",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift"
+      ]
+    },
+    {
+      "key": "%@ has %@ edited settings: %@",
+      "english": "%@ has %@ edited settings: %@",
+      "sources": [
+        "manual complete-template audit"
+      ]
+    },
+    {
+      "key": "%@ is laid out for reference and renders in %@.",
+      "english": "%@ is laid out for reference and renders in %@.",
+      "sources": [
+        "DesignSystem/ParameterSlider.swift"
+      ]
+    },
+    {
+      "key": "%@ isn't available for this photo",
+      "english": "%@ isn't available for this photo",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MasksPanel.swift"
+      ]
+    },
+    {
+      "key": "%@ isn't in the library's folders",
+      "english": "%@ isn't in the library's folders",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/EditorModel+Drops.swift"
+      ]
+    },
+    {
+      "key": "%@ isn't on this Mac  ·  %@ stands in",
+      "english": "%@ isn't on this Mac  ·  %@ stands in",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "%@ lens profiles couldn't be read",
+      "english": "%@ lens profiles couldn't be read",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "%@ masks use %@, a %@ download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+      "english": "%@ masks use %@, a %@ download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "%@ of %@",
+      "english": "%@ of %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "%@ of %@ samples",
+      "english": "%@ of %@ samples",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "%@ photo%@",
+      "english": "%@ photo%@",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+      ]
+    },
+    {
+      "key": "%@ photos",
+      "english": "%@ photos",
+      "sources": [
+        "manual complete-template audit"
+      ]
+    },
+    {
+      "key": "%@ source",
+      "english": "%@ source",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
+        "packages/RedlampUI/Sources/Editor/HealOverlayView.swift"
+      ]
+    },
+    {
+      "key": "%@ step%@",
+      "english": "%@ step%@",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": "%@ steps",
+      "english": "%@ steps",
+      "sources": [
+        "manual complete-template audit"
+      ]
+    },
+    {
+      "key": "%@ to %@",
+      "english": "%@ to %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/EditorModel+Drops.swift"
+      ]
+    },
+    {
+      "key": "%@%",
+      "english": "%@%",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "%@'s actions",
+      "english": "%@'s actions",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "%@, from %@",
+      "english": "%@, from %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": "%@: choose how it combines",
+      "english": "%@: choose how it combines",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "%@: drag to move, double-click to reset",
+      "english": "%@: drag to move, double-click to reset",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/AppKit/ToneCurvePanelView.swift"
+      ]
+    },
+    {
+      "key": "%@: hue %@°, saturation %@. Double-click to reset.",
+      "english": "%@: hue %@°, saturation %@. Double-click to reset.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ColorPanels.swift",
+        "packages/RedlampUI/Sources/Inspector/AppKit/ColorGradingPanelView.swift"
+      ]
+    },
+    {
+      "key": "%@\nCounts the photos directly in this folder",
+      "english": "%@\\nCounts the photos directly in this folder",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+      ]
+    },
+    {
+      "key": "%@\nCounts the photos in this folder and the folders in it",
+      "english": "%@\\nCounts the photos in this folder and the folders in it",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+      ]
+    },
+    {
+      "key": "%@\nFrom %@: click to bring it back as a new step",
+      "english": "%@\\nFrom %@: click to bring it back as a new step",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": "%@\nNo photos directly in this folder. Turn on Show Photos in Subfolders to see the ones below it.",
+      "english": "%@\\nNo photos directly in this folder. Turn on Show Photos in Subfolders to see the ones below it.",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+      ]
+    },
+    {
+      "key": "%@\nNo photos in this folder",
+      "english": "%@\\nNo photos in this folder",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+      ]
+    },
+    {
+      "key": "%@\nNo photos in this folder or the folders in it",
+      "english": "%@\\nNo photos in this folder or the folders in it",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+      ]
+    },
+    {
+      "key": "%@\nNot found: it may be on a disk that isn't connected",
+      "english": "%@\\nNot found: it may be on a disk that isn't connected",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+      ]
+    },
+    {
+      "key": "%@\nUndone: click to go back to it",
+      "english": "%@\\nUndone: click to go back to it",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": ", current step",
+      "english": ", current step",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": ", undone",
+      "english": ", undone",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": ", with its colour fringe correction",
+      "english": ", with its colour fringe correction",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "1 lens profile couldn't be read",
+      "english": "1 lens profile couldn't be read",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "21 × 9 or 1080 × 1350",
+      "english": "21 × 9 or 1080 × 1350",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+      ]
+    },
+    {
+      "key": "A ratio or a size in pixels. It crops as typed, and stays in the Aspect menu.",
+      "english": "A ratio or a size in pixels. It crops as typed, and stays in the Aspect menu.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+      ]
+    },
+    {
+      "key": "A shared album of Apple Photos kept in place: Photos keeps its photos as reduced copies, not the originals",
+      "english": "A shared album of Apple Photos kept in place: Photos keeps its photos as reduced copies, not the originals",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/ApplePhotosRowViews.swift"
+      ]
+    },
+    {
+      "key": "Add a folder of photos with +",
+      "english": "Add a folder of photos with +",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/FolderOutlineView.swift"
+      ]
+    },
+    {
+      "key": "Also sets the Base Look: %@",
+      "english": "Also sets the Base Look: %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": "An earlier session with this photo, started %@",
+      "english": "An earlier session with this photo, started %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": "Apply to %@ Selected Photos",
+      "english": "Apply to %@ Selected Photos",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Arrives in %@.",
+      "english": "Arrives in %@.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HistogramView.swift"
+      ]
+    },
+    {
+      "key": "Ask for these files to be supported. You can follow the reply in Your Reports.",
+      "english": "Ask for these files to be supported. You can follow the reply in Your Reports.",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Base Look “%@” isn't installed  ·  Showing the photo without it",
+      "english": "Base Look “%@” isn't installed  ·  Showing the photo without it",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Before",
+      "english": "Before",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Calibrate %@",
+      "english": "Calibrate %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CalibrationTargetPopover.swift"
+      ]
+    },
+    {
+      "key": "Cancel",
+      "english": "Cancel",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Choose Adobe camera profiles (.dcp) and profiles (.xmp), or folders of them. Redlamp reads them where they are, on this Mac only.",
+      "english": "Choose Adobe camera profiles (.dcp) and profiles (.xmp), or folders of them. Redlamp reads them where they are, on this Mac only.",
+      "sources": [
+        "manual presentation audit"
+      ]
+    },
+    {
+      "key": "Choose folders of photos to add to Folders. Nothing in them is moved or changed.",
+      "english": "Choose folders of photos to add to Folders. Nothing in them is moved or changed.",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+      ]
+    },
+    {
+      "key": "Click a colour to add a Point Color swatch  ·  Esc to cancel",
+      "english": "Click a colour to add a Point Color swatch  ·  Esc to cancel",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Click a neutral area to set white balance  ·  Esc to cancel",
+      "english": "Click a neutral area to set white balance  ·  Esc to cancel",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Click a point to type its Input and Output",
+      "english": "Click a point to type its Input and Output",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/AppKit/ToneCurvePanelView.swift"
+      ]
+    },
+    {
+      "key": "Click a target's grey patch to calibrate this camera's exposure, after white balancing on it",
+      "english": "Click a target's grey patch to calibrate this camera's exposure, after white balancing on it",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/BasicPanel.swift"
+      ]
+    },
+    {
+      "key": "Click an object, or brush over it, to remove it.",
+      "english": "Click an object, or brush over it, to remove it.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Click an object, or brush over it, to remove it. Brush over a part the selected one left out to add it.",
+      "english": "Click an object, or brush over it, to remove it. Brush over a part the selected one left out to add it.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Click an object, or brush over it, to select it. Click or brush again to add to it, with Option to take away.",
+      "english": "Click an object, or brush over it, to select it. Click or brush again to add to it, with Option to take away.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Click an object, or drag a box around it, to remove it.",
+      "english": "Click an object, or drag a box around it, to remove it.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Click an object, or drag a box around it, to select it. Click again to add to it, Option-click to take away.",
+      "english": "Click an object, or drag a box around it, to select it. Click again to add to it, Option-click to take away.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Click the photo to add a spot, or drag to brush one. Its source is found nearby.",
+      "english": "Click the photo to add a spot, or drag to brush one. Its source is found nearby.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Click the target's grey patch to calibrate  ·  Esc to cancel",
+      "english": "Click the target's grey patch to calibrate  ·  Esc to cancel",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Collections you make show here: + in this panel's header makes one",
+      "english": "Collections you make show here: + in this panel's header makes one",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+      ]
+    },
+    {
+      "key": "Color: hue %@°, saturation %@",
+      "english": "Color: hue %@°, saturation %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Color: none. Click to tint the mask",
+      "english": "Color: none. Click to tint the mask",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Content-Aware",
+      "english": "Content-Aware",
+      "sources": [
+        "manual presentation audit",
+        "built-in choice presentation"
+      ]
+    },
+    {
+      "key": "Content-Aware fills from the photo around the spot; Generative repaints it with an image model on this Mac, for areas too large to fill from the photo",
+      "english": "Content-Aware fills from the photo around the spot; Generative repaints it with an image model on this Mac, for areas too large to fill from the photo",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Convert Again replaces this edit with a new conversion of the photo’s XMP, keeping this edit as a snapshot.",
+      "english": "Convert Again replaces this edit with a new conversion of the photo’s XMP, keeping this edit as a snapshot.",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/ProvenanceBanner.swift"
+      ]
+    },
+    {
+      "key": "Copy",
+      "english": "Copy",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift"
+      ]
+    },
+    {
+      "key": "Copy Settings",
+      "english": "Copy Settings",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift"
+      ]
+    },
+    {
+      "key": "Copy into a Folder chosen.",
+      "english": "Copy into a Folder chosen.",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/ApplePhotosRowViews.swift"
+      ]
+    },
+    {
+      "key": "Copying to %@",
+      "english": "Copying to %@",
+      "sources": [
+        "manual complete-template audit"
+      ]
+    },
+    {
+      "key": "Curve",
+      "english": "Curve",
+      "sources": [
+        "built-in choice presentation"
+      ]
+    },
+    {
+      "key": "Curve Presets",
+      "english": "Curve Presets",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift"
+      ]
+    },
+    {
+      "key": "Delete",
+      "english": "Delete",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Delete %@",
+      "english": "Delete %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Delete Effect",
+      "english": "Delete Effect",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Delete Preset",
+      "english": "Delete Preset",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Distortion and vignetting corrections from %@",
+      "english": "Distortion and vignetting corrections from %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Done",
+      "english": "Done",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Double-click to reset. Shift-drag for fine control.",
+      "english": "Double-click to reset. Shift-drag for fine control.",
+      "sources": [
+        "DesignSystem/ParameterSlider.swift"
+      ]
+    },
+    {
+      "key": "Double-click, or Option-click, to reset %@",
+      "english": "Double-click, or Option-click, to reset %@",
+      "sources": [
+        "DesignSystem/ParameterSlider.swift"
+      ]
+    },
+    {
+      "key": "Download Again",
+      "english": "Download Again",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/OriginalDownloadStatus.swift"
+      ]
+    },
+    {
+      "key": "Downloading model… %@%",
+      "english": "Downloading model… %@%",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MasksPanel.swift"
+      ]
+    },
+    {
+      "key": "Drag on the photo from full effect to no effect.",
+      "english": "Drag on the photo from full effect to no effect.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Drag on the photo to draw a %@  ·  Esc to cancel",
+      "english": "Drag on the photo to draw a %@  ·  Esc to cancel",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Drag the spot or its source to move it, or its handle to resize it.",
+      "english": "Drag the spot or its source to move it, or its handle to resize it.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Draw up to four guides along edges that should be vertical or horizontal",
+      "english": "Draw up to four guides along edges that should be vertical or horizontal",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Edited · %@",
+      "english": "Edited\\u{2009}·\\u{2009}%@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/PanelSection.swift"
+      ]
+    },
+    {
+      "key": "Edits made before process %@ render without this lens correction",
+      "english": "Edits made before process %@ render without this lens correction",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Flip Horizontal",
+      "english": "Flip Horizontal",
+      "sources": [
+        "manual presentation audit"
+      ]
+    },
+    {
+      "key": "Flip Vertical",
+      "english": "Flip Vertical",
+      "sources": [
+        "manual presentation audit"
+      ]
+    },
+    {
+      "key": "For the Aspect Ratios overlay",
+      "english": "For the Aspect Ratios overlay",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Forget the calibration for %@; edits keep the exposure they have",
+      "english": "Forget the calibration for %@; edits keep the exposure they have",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/BasicPanel.swift"
+      ]
+    },
+    {
+      "key": "From %@.",
+      "english": "From %@.",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift"
+      ]
+    },
+    {
+      "key": "From this photo onto the %@ other selected photos.",
+      "english": "From this photo onto the %@ other selected photos.",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift"
+      ]
+    },
+    {
+      "key": "Generated",
+      "english": "Generated",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/HealOverlayView.swift"
+      ]
+    },
+    {
+      "key": "Generating",
+      "english": "Generating",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/HealOverlayView.swift"
+      ]
+    },
+    {
+      "key": "Generative",
+      "english": "Generative",
+      "sources": [
+        "manual presentation audit",
+        "built-in choice presentation"
+      ]
+    },
+    {
+      "key": "Generative fill uses %@, a %@ download. It runs on this Mac; your photos are never uploaded. Its training data is undisclosed, so what it makes is labelled as generated fill.",
+      "english": "Generative fill uses %@, a %@ download. It runs on this Mac; your photos are never uploaded. Its training data is undisclosed, so what it makes is labelled as generated fill.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Heal the dust found in the same place on the sensor in several of the selected photos, in all of them",
+      "english": "Heal the dust found in the same place on the sensor in several of the selected photos, in all of them",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Hide %@",
+      "english": "Hide %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Hide clipping (J)",
+      "english": "Hide clipping (J)",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HistogramView.swift"
+      ]
+    },
+    {
+      "key": "Hide mask. Option-click to show it alone",
+      "english": "Hide mask. Option-click to show it alone",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Hover to preview, click to apply",
+      "english": "Hover to preview, click to apply",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift",
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": "Hover to preview, click to apply with its grain, halation and bloom",
+      "english": "Hover to preview, click to apply with its grain, halation and bloom",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": "In %@ Photos",
+      "english": "In %@ Photos",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "In your Lens Profiles folder:",
+      "english": "In your Lens Profiles folder:",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Include",
+      "english": "Include",
+      "sources": [
+        "built-in UI choice"
+      ]
+    },
+    {
+      "key": "Leave out",
+      "english": "Leave out",
+      "sources": [
+        "built-in UI choice"
+      ]
+    },
+    {
+      "key": "Level the photo and make converging verticals parallel",
+      "english": "Level the photo and make converging verticals parallel",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Level the photo by its horizontal and vertical edges",
+      "english": "Level the photo by its horizontal and vertical edges",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Level the photo, make verticals parallel and horizontals level",
+      "english": "Level the photo, make verticals parallel and horizontals level",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Level, verticals and perspective, balanced so the result still looks natural",
+      "english": "Level, verticals and perspective, balanced so the result still looks natural",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Lock the aspect (A)",
+      "english": "Lock the aspect (A)",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Looks and film stocks are in Base Looks",
+      "english": "Looks and film stocks are in Base Looks",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift"
+      ]
+    },
+    {
+      "key": "Luminance %@",
+      "english": "Luminance %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ColorPanels.swift",
+        "packages/RedlampUI/Sources/Inspector/AppKit/ColorGradingPanelView.swift"
+      ]
+    },
+    {
+      "key": "Make %@ more fills to choose from",
+      "english": "Make %@ more fills to choose from",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Mask Presets",
+      "english": "Mask Presets",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Mask Presets, applied to the %@ selected photos",
+      "english": "Mask Presets, applied to the %@ selected photos",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Moving to %@",
+      "english": "Moving to %@",
+      "sources": [
+        "manual complete-template audit"
+      ]
+    },
+    {
+      "key": "Name",
+      "english": "Name",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Needs %@, a %@ download",
+      "english": "Needs %@, a %@ download",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift"
+      ]
+    },
+    {
+      "key": "No lens profile on this Mac fits this photo. Put LCP files in your Lens Profiles folder, or install Lightroom Classic or Camera Raw",
+      "english": "No lens profile on this Mac fits this photo. Put LCP files in your Lens Profiles folder, or install Lightroom Classic or Camera Raw",
+      "sources": [
+        "manual presentation audit"
+      ]
+    },
+    {
+      "key": "Off",
+      "english": "Off",
+      "sources": [
+        "built-in choice presentation"
+      ]
+    },
+    {
+      "key": "On",
+      "english": "On",
+      "sources": [
+        "built-in choice presentation"
+      ]
+    },
+    {
+      "key": "One side can be at most %@ times the other.",
+      "english": "One side can be at most %@ times the other.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Paint into this brush",
+      "english": "Paint into this brush",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Paint over an edge to solve it again from the photo, hair by hair. [ and ] or ⌘-scroll change the size.",
+      "english": "Paint over an edge to solve it again from the photo, hair by hair. [ and ] or ⌘-scroll change the size.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Photos Redlamp moves to the Trash show here until it's emptied",
+      "english": "Photos Redlamp moves to the Trash show here until it's emptied",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/TrashRowViews.swift"
+      ]
+    },
+    {
+      "key": "Photos show here once the library has indexed a folder",
+      "english": "Photos show here once the library has indexed a folder",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+      ]
+    },
+    {
+      "key": "Point Color Selector: click a colour on the photo to add a swatch",
+      "english": "Point Color Selector: click a colour on the photo to add a swatch",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+      ]
+    },
+    {
+      "key": "Point Color Selector: click the photo to pick the selected swatch's colour again",
+      "english": "Point Color Selector: click the photo to pick the selected swatch's colour again",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+      ]
+    },
+    {
+      "key": "Preview",
+      "english": "Preview",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Preview: %@",
+      "english": "Preview: %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift",
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Profile can't be used: %@",
+      "english": "Profile can't be used: %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Profile not on this Mac: %@",
+      "english": "Profile not on this Mac: %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Profile, film, simulation and LUT list a whole kind.",
+      "english": "Profile, film, simulation and LUT list a whole kind.",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift"
+      ]
+    },
+    {
+      "key": "RAW from most cameras (ARW, CR3, NEF, RAF, DNG…), plus JPEG, HEIC and TIFF.\nOr drop files and folders here.",
+      "english": "RAW from most cameras (ARW, CR3, NEF, RAF, DNG…), plus JPEG, HEIC and TIFF.\\nOr drop files and folders here.",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "RESET %@",
+      "english": "RESET %@",
+      "sources": [
+        "DesignSystem/ParameterSlider.swift"
+      ]
+    },
+    {
+      "key": "Read the licence",
+      "english": "Read the licence",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Refine Edges, Refine Edge Brush, Delete",
+      "english": "Refine Edges, Refine Edge Brush, Delete",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Remove Upright's perspective and rotation",
+      "english": "Remove Upright's perspective and rotation",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Remove fills the spot from the photo around it; Heal matches a source to the light around the spot; Clone copies it as it is",
+      "english": "Remove fills the spot from the photo around it; Heal matches a source to the light around the spot; Clone copies it as it is",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Remove this %@",
+      "english": "Remove this %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/HealOverlayView.swift"
+      ]
+    },
+    {
+      "key": "Repaint this spot with the image model, with %@ fills to choose from",
+      "english": "Repaint this spot with the image model, with %@ fills to choose from",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Report a Bug about this photo not opening",
+      "english": "Report a Bug about this photo not opening",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Report…",
+      "english": "Report…",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Reset %@",
+      "english": "Reset %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/PanelSection.swift"
+      ]
+    },
+    {
+      "key": "Rotate Left (⌘[)",
+      "english": "Rotate Left (⌘[)",
+      "sources": [
+        "manual presentation audit"
+      ]
+    },
+    {
+      "key": "Rotate Right (⌘])",
+      "english": "Rotate Right (⌘])",
+      "sources": [
+        "manual presentation audit"
+      ]
+    },
+    {
+      "key": "SELECT id, parent, path FROM folders",
+      "english": "SELECT id, parent, path FROM folders",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/FolderCounts.swift"
+      ]
+    },
+    {
+      "key": "Sample again",
+      "english": "Sample again",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Send Feedback…",
+      "english": "Send Feedback…",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+      ]
+    },
+    {
+      "key": "Set to %@",
+      "english": "Set to %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Show %@",
+      "english": "Show %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Show clipping (J)",
+      "english": "Show clipping (J)",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HistogramView.swift"
+      ]
+    },
+    {
+      "key": "Show mask. Option-click to show it alone",
+      "english": "Show mask. Option-click to show it alone",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Show the photo's edges in white, so dust and specks stand out; Visualize below sets how much shows",
+      "english": "Show the photo's edges in white, so dust and specks stand out; Visualize below sets how much shows",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Show the spots, their outlines and pins on the photo (H); hide them to see a fill with nothing over it",
+      "english": "Show the spots, their outlines and pins on the photo (H); hide them to see a fill with nothing over it",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Size %@  ·  Feather %@",
+      "english": "Size %@  ·  Feather %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/MaskOverlayView.swift",
+        "packages/RedlampUI/Sources/Editor/HealOverlayView.swift"
+      ]
+    },
+    {
+      "key": "Sky masks are better with %@, ",
+      "english": "Sky masks are better with %@, ",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Sky masks are better with %@, a %@ download: it finds the sky that branches, wires and buildings cut off. Without it, Sky is estimated from the photo's colours. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+      "english": "Sky masks are better with %@, a %@ download: it finds the sky that branches, wires and buildings cut off. Without it, Sky is estimated from the photo's colours. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+      "sources": [
+        "manual complete-template audit"
+      ]
+    },
+    {
+      "key": "Sky masks are better with %@, together a %@ download: they find the sky that branches, wires and buildings cut off. Without them, Sky is estimated from the photo's colours. They run on this Mac; your photos are never uploaded. You can remove them in Settings › Models.",
+      "english": "Sky masks are better with %@, together a %@ download: they find the sky that branches, wires and buildings cut off. Without them, Sky is estimated from the photo's colours. They run on this Mac; your photos are never uploaded. You can remove them in Settings › Models.",
+      "sources": [
+        "manual complete-template audit"
+      ]
+    },
+    {
+      "key": "Some files can't be used as camera profiles",
+      "english": "Some files can't be used as camera profiles",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/BasicPanel.swift"
+      ]
+    },
+    {
+      "key": "Spot adds a spot where you click; Person and Object remove the person or object you click, and Object what you drag a box around or brush over",
+      "english": "Spot adds a spot where you click; Person and Object remove the person or object you click, and Object what you drag a box around or brush over",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. ",
+      "english": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. ",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+      ]
+    },
+    {
+      "key": "Synchronize",
+      "english": "Synchronize",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift"
+      ]
+    },
+    {
+      "key": "Synchronize Settings",
+      "english": "Synchronize Settings",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift"
+      ]
+    },
+    {
+      "key": "The library hasn't read these photos yet",
+      "english": "The library hasn't read these photos yet",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/EditorModel+Drops.swift"
+      ]
+    },
+    {
+      "key": "The library is off, so Folders lists folders itself",
+      "english": "The library is off, so Folders lists folders itself",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+      ]
+    },
+    {
+      "key": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks ",
+      "english": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks ",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/BasicPanel.swift"
+      ]
+    },
+    {
+      "key": "The photos weren't %@ to %@",
+      "english": "The photos weren't %@ to %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/EditorModel+Drops.swift"
+      ]
+    },
+    {
+      "key": "The photos weren't copied to %@",
+      "english": "The photos weren't copied to %@",
+      "sources": [
+        "manual complete-template audit"
+      ]
+    },
+    {
+      "key": "The photos weren't moved to %@",
+      "english": "The photos weren't moved to %@",
+      "sources": [
+        "manual complete-template audit"
+      ]
+    },
+    {
+      "key": "The target collection (+): Photo › Add to Target Collection puts photos in it",
+      "english": "The target collection (+): Photo › Add to Target Collection puts photos in it",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+      ]
+    },
+    {
+      "key": "This patch reads L* %@.",
+      "english": "This patch reads L* %@.",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/CalibrationTargetPopover.swift"
+      ]
+    },
+    {
+      "key": "This photo carries no lens correction",
+      "english": "This photo carries no lens correction",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Try Again",
+      "english": "Try Again",
+      "sources": [
+        "packages/RedlampUI/Sources/Editor/OriginalDownloadStatus.swift"
+      ]
+    },
+    {
+      "key": "Turn %@ %@",
+      "english": "Turn %@ %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
+        "packages/RedlampUI/Sources/Inspector/PanelSection.swift"
+      ]
+    },
+    {
+      "key": "Two numbers, such as 21 × 9 or 1080 × 1350.",
+      "english": "Two numbers, such as 21 × 9 or 1080 × 1350.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Unlock the aspect (A)",
+      "english": "Unlock the aspect (A)",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Update AI Masks on %@ Photos",
+      "english": "Update AI Masks on %@ Photos",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "Version %@",
+      "english": "Version %@",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Version %@ (Current)",
+      "english": "Version %@ (Current)",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "Version %@ (newer Redlamp)",
+      "english": "Version %@ (newer Redlamp)",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "What a drag on the photo picks with: a box around the object, or a stroke over it, as in an Objects mask",
+      "english": "What a drag on the photo picks with: a box around the object, or a stroke over it, as in an Objects mask",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+      ]
+    },
+    {
+      "key": "Where is “%@” now? It was at %@.",
+      "english": "Where is “%@” now? It was at %@.",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+      ]
+    },
+    {
+      "key": "Where it stops being full",
+      "english": "Where it stops being full",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "and Redlamp keeps its changes to them on this Mac",
+      "english": "and Redlamp keeps its changes to them on this Mac",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/ApplePhotosRowViews.swift"
+      ]
+    },
+    {
+      "key": "branches, wires and buildings cut off. Without %@, Sky is estimated from the ",
+      "english": "branches, wires and buildings cut off. Without %@, Sky is estimated from the ",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "can't be used on this photo",
+      "english": "can't be used on this photo",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+      ]
+    },
+    {
+      "key": "object",
+      "english": "object",
+      "sources": [
+        "built-in UI choice"
+      ]
+    },
+    {
+      "key": "off",
+      "english": "off",
+      "sources": [
+        "built-in choice presentation"
+      ]
+    },
+    {
+      "key": "on",
+      "english": "on",
+      "sources": [
+        "built-in choice presentation"
+      ]
+    },
+    {
+      "key": "person",
+      "english": "person",
+      "sources": [
+        "built-in UI choice"
+      ]
+    },
+    {
+      "key": "photo's colours. %@ on this Mac; your photos are never uploaded. You can ",
+      "english": "photo's colours. %@ on this Mac; your photos are never uploaded. You can ",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "remove %@ in Settings › Models.",
+      "english": "remove %@ in Settings › Models.",
+      "sources": [
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+      ]
+    },
+    {
+      "key": "them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with ",
+      "english": "them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with ",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/ApplePhotosRowViews.swift"
+      ]
+    },
+    {
+      "key": "where they were, with their edits; emptying the Trash removes them for good.",
+      "english": "where they were, with their edits; emptying the Trash removes them for good.",
+      "sources": [
+        "packages/RedlampUI/Sources/Sidebar/AppKit/TrashRowViews.swift"
+      ]
+    },
+    {
+      "key": "Amount",
+      "english": "Amount",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Angle",
+      "english": "Angle",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Aspect",
+      "english": "Aspect",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Balance",
+      "english": "Balance",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Blacks",
+      "english": "Blacks",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Blending",
+      "english": "Blending",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Bloom",
+      "english": "Bloom",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Blue",
+      "english": "Blue",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Blue Shift",
+      "english": "Blue Shift",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Chrome FX Blue",
+      "english": "Chrome FX Blue",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Clarity",
+      "english": "Clarity",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Color",
+      "english": "Color",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Color Chrome",
+      "english": "Color Chrome",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Color Hue",
+      "english": "Color Hue",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Color Saturation",
+      "english": "Color Saturation",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Contrast",
+      "english": "Contrast",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Darks",
+      "english": "Darks",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Defringe",
+      "english": "Defringe",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Dehaze",
+      "english": "Dehaze",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Density",
+      "english": "Density",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Detail",
+      "english": "Detail",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Distortion",
+      "english": "Distortion",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Dust",
+      "english": "Dust",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Dynamic Range",
+      "english": "Dynamic Range",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Edge",
+      "english": "Edge",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Edge Print",
+      "english": "Edge Print",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Enable Profile Corrections",
+      "english": "Enable Profile Corrections",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Exposure",
+      "english": "Exposure",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Feather",
+      "english": "Feather",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Flow",
+      "english": "Flow",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Frame",
+      "english": "Frame",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Gap",
+      "english": "Gap",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Green",
+      "english": "Green",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Green Amount",
+      "english": "Green Amount",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Green Hue High",
+      "english": "Green Hue High",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Green Hue Low",
+      "english": "Green Hue Low",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Halation",
+      "english": "Halation",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Height",
+      "english": "Height",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Highlights",
+      "english": "Highlights",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Highlights split",
+      "english": "Highlights split",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Horizontal",
+      "english": "Horizontal",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Hue",
+      "english": "Hue",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Hue Range",
+      "english": "Hue Range",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Hue Shift",
+      "english": "Hue Shift",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Hue Uniformity",
+      "english": "Hue Uniformity",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Lights",
+      "english": "Lights",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Luminance",
+      "english": "Luminance",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Luminance Range",
+      "english": "Luminance Range",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Luminance Shift",
+      "english": "Luminance Shift",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Luminance Uniformity",
+      "english": "Luminance Uniformity",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Masking",
+      "english": "Masking",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Midpoint",
+      "english": "Midpoint",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Midtones split",
+      "english": "Midtones split",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Moiré",
+      "english": "Moiré",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Noise",
+      "english": "Noise",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Opacity",
+      "english": "Opacity",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Orientation",
+      "english": "Orientation",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Purple Amount",
+      "english": "Purple Amount",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Purple Hue High",
+      "english": "Purple Hue High",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Purple Hue Low",
+      "english": "Purple Hue Low",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Radius",
+      "english": "Radius",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Red",
+      "english": "Red",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Red Shift",
+      "english": "Red Shift",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Refine",
+      "english": "Refine",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Remove Chromatic Aberration",
+      "english": "Remove Chromatic Aberration",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Rotate",
+      "english": "Rotate",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Roughness",
+      "english": "Roughness",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Roundness",
+      "english": "Roundness",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Saturation",
+      "english": "Saturation",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Saturation Range",
+      "english": "Saturation Range",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Saturation Shift",
+      "english": "Saturation Shift",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Saturation Uniformity",
+      "english": "Saturation Uniformity",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Scale",
+      "english": "Scale",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Scratches",
+      "english": "Scratches",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Shadows",
+      "english": "Shadows",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Shadows split",
+      "english": "Shadows split",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Shape",
+      "english": "Shape",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Sharpness",
+      "english": "Sharpness",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Size",
+      "english": "Size",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Smoothness",
+      "english": "Smoothness",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Style",
+      "english": "Style",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Temp",
+      "english": "Temp",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Texture",
+      "english": "Texture",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Tint",
+      "english": "Tint",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Variation",
+      "english": "Variation",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Vertical",
+      "english": "Vertical",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Vibrance",
+      "english": "Vibrance",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Vignetting",
+      "english": "Vignetting",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Visualize",
+      "english": "Visualize",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Warmth",
+      "english": "Warmth",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Whites",
+      "english": "Whites",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Width",
+      "english": "Width",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "X Offset",
+      "english": "X Offset",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "Y Offset",
+      "english": "Y Offset",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+      ]
+    },
+    {
+      "key": "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, and Redlamp keeps its changes to them on this Mac",
+      "english": "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, and Redlamp keeps its changes to them on this Mac",
+      "sources": [
+        "Sidebar/AppKit/ApplePhotosRowViews.swift"
+      ]
+    },
+    {
+      "key": "%@ in the Apple Photos albums your imports follow, not those kept in Photos. Import brings them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with Copy into a Folder chosen.",
+      "english": "%@ in the Apple Photos albums your imports follow, not those kept in Photos. Import brings them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with Copy into a Folder chosen.",
+      "sources": [
+        "Sidebar/AppKit/ApplePhotosRowViews.swift"
+      ]
+    },
+    {
+      "key": "A smart album of Apple Photos kept in place: its photos are those Photos puts in it",
+      "english": "A smart album of Apple Photos kept in place: its photos are those Photos puts in it",
+      "sources": [
+        "Sidebar/AppKit/ApplePhotosRowViews.swift"
+      ]
+    },
+    {
+      "key": "A folder of Apple Photos: a click shows the photos of every album kept in it",
+      "english": "A folder of Apple Photos: a click shows the photos of every album kept in it",
+      "sources": [
+        "Sidebar/AppKit/ApplePhotosRowViews.swift"
+      ]
+    },
+    {
+      "key": "From Apple Photos",
+      "english": "From Apple Photos",
+      "sources": [
+        "Sidebar/AppKit/ApplePhotosRowViews.swift"
+      ]
+    },
+    {
+      "key": "From Apple Photos, %@",
+      "english": "From Apple Photos, %@",
+      "sources": [
+        "Sidebar/AppKit/ApplePhotosRowViews.swift"
+      ]
+    },
+    {
+      "key": "%@ · Person %@",
+      "english": "%@ · Person %@",
+      "sources": [
+        "Inspector/MaskingPanel.swift"
+      ]
+    }
+  ]
+}

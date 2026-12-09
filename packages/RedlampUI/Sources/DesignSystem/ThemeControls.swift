@@ -16,27 +16,48 @@ public struct ThemeControls: View {
         VStack(alignment: .leading, spacing: 10) {
             ThemePicker(selection: $theme)
                 .labelsHidden()
-            Picker("Appearance", selection: $theme.appearance) {
-                Label("Dark", systemImage: "moon.fill").tag(ThemeAppearance.dark)
-                Label("Light", systemImage: "sun.max.fill").tag(ThemeAppearance.light)
+            Picker(
+                String(localized: "Appearance", table: "Design", bundle: DesignLocalization.bundle),
+                selection: $theme.appearance,
+            ) {
+                Label(
+                    String(localized: "Dark", table: "Design", bundle: DesignLocalization.bundle),
+                    systemImage: "moon.fill",
+                ).tag(ThemeAppearance.dark)
+                Label(
+                    String(localized: "Light", table: "Design", bundle: DesignLocalization.bundle),
+                    systemImage: "sun.max.fill",
+                ).tag(ThemeAppearance.light)
             }
             .labelsHidden()
             .pickerStyle(.segmented)
-            .help("Dark or light half of the theme")
+            .help(String(
+                localized: "Dark or light half of the theme",
+                table: "Design",
+                bundle: DesignLocalization.bundle,
+            ))
             VStack(alignment: .leading, spacing: 2) {
-                Text("Tint").font(.callout)
+                Text(String(localized: "Tint", table: "Settings", bundle: RedlampLocalization.bundle)).font(.callout)
                 TintSlider(tint: $theme.tint)
             }
             if let transparency {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("Transparency").font(.callout)
+                    Text(String(localized: "Transparency", table: "Design", bundle: DesignLocalization.bundle))
+                        .font(.callout)
                     TransparencySlider(transparency: transparency)
                 }
             }
-            Toggle("Tint native controls", isOn: $theme.tintsNativeControls)
-                .toggleStyle(.checkbox)
-                .font(.callout)
-                .help("Checkboxes, segmented pickers and buttons take the theme's accent instead of the system one")
+            Toggle(
+                String(localized: "Tint native controls", table: "Design", bundle: DesignLocalization.bundle),
+                isOn: $theme.tintsNativeControls,
+            )
+            .toggleStyle(.checkbox)
+            .font(.callout)
+            .help(String(
+                localized: "Checkboxes, segmented pickers and buttons take the theme's accent instead of the system one",
+                table: "Design",
+                bundle: DesignLocalization.bundle,
+            ))
         }
     }
 }
@@ -50,10 +71,13 @@ public struct ThemePicker: View {
     }
 
     public var body: some View {
-        Picker("Theme", selection: $selection.familyID) {
+        Picker(
+            String(localized: "Theme", table: "Design", bundle: DesignLocalization.bundle),
+            selection: $selection.familyID,
+        ) {
             ForEach(ThemeCatalog.families) { family in
                 Label {
-                    Text(family.displayName)
+                    Text(family.localizedDisplayName)
                 } icon: {
                     ThemeDot(family: family, appearance: selection.appearance).image
                 }
@@ -61,7 +85,11 @@ public struct ThemePicker: View {
             }
         }
         .pickerStyle(.menu)
-        .help("The theme the panels are drawn in")
+        .help(String(
+            localized: "The theme the panels are drawn in",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        ))
     }
 }
 
@@ -93,7 +121,11 @@ public struct TintSlider: View {
                 .foregroundStyle(.secondary)
                 .frame(width: 40, alignment: .trailing)
         }
-        .help("How much of the theme's hue to keep. 0 % keeps its tones in neutral grey.")
+        .help(String(
+            localized: "How much of the theme's hue to keep. 0 % keeps its tones in neutral grey.",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        ))
     }
 }
 
@@ -115,7 +147,11 @@ public struct TransparencySlider: View {
                 .foregroundStyle(.secondary)
                 .frame(width: 40, alignment: .trailing)
         }
-        .help("How much of the blurred window background shows through the panels. 0 % paints them solid.")
+        .help(String(
+            localized: "How much of the blurred window background shows through the panels. 0 % paints them solid.",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        ))
     }
 }
 

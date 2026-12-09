@@ -188,13 +188,14 @@ struct LightroomCensusTests {
         #expect(census.historySteps == 9 && census.photosWithHistory == 3)
 
         #expect(census.paired && census.found == 7)
-        #expect(census.rotations == [
+        let rotations: [LightroomCensus.Rotation] = [
             .init(code: "AB", photos: 4, orientations: ["1": 3]),
             .init(code: "BC", photos: 1, orientations: ["6": 1]),
             .init(code: "CD", photos: 1, orientations: ["1": 1]),
             .init(code: "DA", photos: 1, orientations: ["8": 1]),
             .init(code: "none", photos: 2, orientations: ["none": 1]),
-        ])
+        ]
+        #expect(census.rotations == rotations)
         #expect(census.notes.isEmpty, "\(census.notes)")
     }
 

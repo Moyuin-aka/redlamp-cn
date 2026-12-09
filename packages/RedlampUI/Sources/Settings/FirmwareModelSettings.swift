@@ -24,17 +24,24 @@ import SwiftUI
         var body: some View {
             Form {
                 Section {
-                    Toggle("Firmware film model", isOn: $enabled)
-                        .accessibilityIdentifier("settings.firmware-model")
+                    Toggle(
+                        String(localized: "Firmware film model", table: "Settings", bundle: RedlampLocalization.bundle),
+                        isOn: $enabled,
+                    )
+                    .accessibilityIdentifier("settings.firmware-model")
                     if !hosted {
-                        TextField("Folder", text: $folder, prompt: Text(FirmwareFilmModel.defaultFolder.path))
+                        TextField(
+                            String(localized: "Folder", table: "Settings", bundle: RedlampLocalization.bundle),
+                            text: $folder,
+                            prompt: Text(FirmwareFilmModel.defaultFolder.path),
+                        )
                     }
                     if enabled, let status = recipes?.firmwareStatus {
                         Text(status)
                             .foregroundStyle(.secondary)
                     }
                 } header: {
-                    Text("Film Simulations")
+                    Text(String(localized: "Film Simulations", table: "Settings", bundle: RedlampLocalization.bundle))
                 } footer: {
                     Text(footer)
                         .formFooter()
@@ -45,20 +52,20 @@ import SwiftUI
         }
 
         private var footer: String {
-            let what = """
+            let what = String(localized: """
             An experiment: 20 film simulations from a model of a camera's own processing. The Camera \
             Recipe group in Develop's Effects gains a Simulation menu with Highlight and Shadow, Color, \
             D-Range and, for black and white, toning, and recipe cards render through the model.
-            """
+            """, table: "Settings", bundle: RedlampLocalization.bundle)
             let source = hosted
-                ? """
+                ? String(localized: """
                 Redlamp downloads the model when you turn this on. It may be withdrawn, but the looks \
                 your photos use stay on this Mac, so their edits still render.
-                """
-                : """
+                """, table: "Settings", bundle: RedlampLocalization.bundle)
+                : String(localized: """
                 This build reads the model's four files from the folder. The looks your photos use \
                 stay on this Mac, so their edits render with it off.
-                """
+                """, table: "Settings", bundle: RedlampLocalization.bundle)
             return "\(what) \(source)"
         }
     }

@@ -5,7 +5,7 @@ let project = Project(
     name: Module.ui.name,
     settings: .redlampProject,
     targets: [
-        .frameworkTarget(module: .ui),
+        .frameworkTarget(module: .ui, resources: ["Resources/**"]),
         .frameworkTestTarget(module: .ui),
     ],
 )

@@ -54,7 +54,7 @@ public extension EditorModel {
             guard !masks.isEmpty else {
                 let error: MaskComputationError = kind == .landscape ? .notFound(landscape)
                     : kind == .people && part != .entirePerson ? .notFound(part) : .nothingFound(kind)
-                maskMessage = error.description
+                maskMessage = error.localizedMessage
                 return
             }
             var next = recipe
@@ -72,7 +72,7 @@ public extension EditorModel {
                 commit(next, .mask(kind), "\(operation.name) \(title)")
             } else {
                 guard hasRoomForMask(next.masks) else { return }
-                let mask = MaskLayer(name: title, components: components)
+                let mask = MaskLayer(name: developText(title), components: components)
                 next.masks.append(mask)
                 selectedMaskID = mask.id
                 commit(next, .mask(kind), "New \(title)")
@@ -80,7 +80,7 @@ public extension EditorModel {
             selectedComponentID = components.last?.id
         } catch {
             guard currentVisit == visit else { return }
-            maskMessage = (error as? MaskComputationError)?.description ?? error.localizedDescription
+            maskMessage = (error as? MaskComputationError)?.localizedMessage ?? localizedEditingError(error)
         }
     }
 
@@ -123,7 +123,7 @@ public extension EditorModel {
         maskMessage = nil
         defer { modelDownloadProgress = nil }
         do {
-            try await engine.downloadModel(model.id) { fraction in
+            try await engine.downloadModel(model.id) { [self] fraction in
                 Task { @MainActor [weak self] in self?.modelDownloadProgress = fraction }
             }
             await refreshAvailableMasks()
@@ -131,7 +131,11 @@ public extension EditorModel {
             guard currentVisit == visit, peoplePicker == nil else { return }
             await startAIMask(kind, part: part, landscape: landscape, operation: operation, addingTo: target)
         } catch {
-            maskMessage = "\(model.name) couldn't be downloaded: \(error)"
+            maskMessage = String(
+                localized: "\(model.name) couldn't be downloaded: \(String(describing: error))",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
@@ -166,11 +170,15 @@ public extension EditorModel {
         for offered in models {
             let (before, bytes) = (Double(done), Double(offered.downloadBytes))
             do {
-                try await engine.downloadModel(offered.id) { fraction in
+                try await engine.downloadModel(offered.id) { [self] fraction in
                     Task { @MainActor [weak self] in self?.modelDownloadProgress = (before + fraction * bytes) / total }
                 }
             } catch {
-                maskMessage = "\(offered.name) couldn't be downloaded: \(error)"
+                maskMessage = String(
+                    localized: "\(offered.name) couldn't be downloaded: \(String(describing: error))",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
                 return
             }
             done += offered.downloadBytes
@@ -219,7 +227,15 @@ public extension EditorModel {
         let (next, failed) = await Self.recomputingAIMasks(recipe, in: masks, engine: engine)
         guard currentVisit == visit else { return }
         if failed > 0 {
-            maskMessage = "\(failed) AI mask\(failed == 1 ? "" : "s") couldn't be updated and kept their previous result."
+            maskMessage = failed == 1 ? String(
+                localized: "1 AI mask couldn't be updated and kept its previous result.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "\(String(failed)) AI masks couldn't be updated and kept their previous result.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         commit(next, .mask(nil), "Update AI Masks")
     }

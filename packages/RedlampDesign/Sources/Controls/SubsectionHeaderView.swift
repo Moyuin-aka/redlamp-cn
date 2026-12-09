@@ -6,6 +6,7 @@ import RedlampEngineAPI
 public final class SubsectionHeaderView: NSView {
     private let title: String
     private let parameters: [ParameterID]
+    private let localizesTitle: Bool
     private let editor: ParameterEditing
     private let accessory: NSView?
     private var tracker: Tracker?
@@ -24,11 +25,13 @@ public final class SubsectionHeaderView: NSView {
         title: String,
         parameters: [ParameterID],
         editor: ParameterEditing,
+        localizesTitle: Bool = true,
         accessory: NSView? = nil,
         update: (@MainActor () -> Void)? = nil,
     ) {
         self.title = title
         self.parameters = parameters
+        self.localizesTitle = localizesTitle
         self.editor = editor
         self.accessory = accessory
         self.update = update
@@ -38,7 +41,11 @@ public final class SubsectionHeaderView: NSView {
         if let accessory {
             addSubview(accessory)
         }
-        toolTip = "Double-click, or Option-click, to reset \(title)"
+        toolTip = String(
+            localized: "Double-click, or Option-click, to reset \(localizesTitle ? DesignLocalization.text(title) : title)",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        )
     }
 
     @available(*, unavailable)
@@ -91,7 +98,11 @@ public final class SubsectionHeaderView: NSView {
     }
 
     override public func draw(_: NSRect) {
-        let text = resetMode ? "RESET \(title.uppercased())" : title.uppercased()
+        let text = resetMode ? String(
+            localized: "RESET \((localizesTitle ? DesignLocalization.text(title) : title).uppercased())",
+            table: "Design",
+            bundle: DesignLocalization.bundle,
+        ) : (localizesTitle ? DesignLocalization.text(title) : title).uppercased()
         let color = resetMode ? Palette.accent : Palette.secondaryLabel.nsColor
         TextLine.draw(text, font: Typography.section, color: color, in: contentRect, scale: backingScale)
     }

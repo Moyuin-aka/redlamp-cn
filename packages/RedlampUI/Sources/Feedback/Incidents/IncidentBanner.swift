@@ -16,21 +16,33 @@ struct IncidentBanner: View {
                 Image(systemName: "exclamationmark.triangle.fill")
                     .symbolRenderingMode(.multicolor)
                 VStack(alignment: .leading, spacing: 2) {
-                    Text(pending.incident.headline)
+                    Text(auxiliaryText(pending.incident.headline))
                         .font(.system(size: 12, weight: .semibold))
                     Text(Self.detail(pending.incident))
                         .font(.system(size: 11))
                         .foregroundStyle(.secondary)
                 }
                 .lineLimit(1)
-                Button("Review Report…") { model.sendFeedback(FeedbackPrefill(incident: pending)) }
-                    .buttonStyle(.borderless)
-                    .help("Opens the report, to read before you send it")
-                    .automationIdentifier("incident.banner.review")
-                Button("Not Now") { history.dismiss(pending.id) }
-                    .buttonStyle(.borderless)
-                    .help("Keeps it in Help › Your Reports for 30 days")
-                    .automationIdentifier("incident.banner.notNow")
+                Button(String(localized: "Review Report…", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                    model.sendFeedback(FeedbackPrefill(incident: pending))
+                }
+                .buttonStyle(.borderless)
+                .help(String(
+                    localized: "Opens the report, to read before you send it",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .automationIdentifier("incident.banner.review")
+                Button(String(localized: "Not Now", table: "Auxiliary", bundle: RedlampLocalization.bundle)) {
+                    history.dismiss(pending.id)
+                }
+                .buttonStyle(.borderless)
+                .help(String(
+                    localized: "Keeps it in Help › Your Reports for 30 days",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ))
+                .automationIdentifier("incident.banner.notNow")
             }
             .font(.system(size: 12, weight: .medium))
             .padding(.horizontal, 14)
@@ -51,8 +63,18 @@ struct IncidentBanner: View {
 
     /// "Today at 10:08. You can read the report before you send it."; a hang's says how long it lasted.
     static func detail(_ incident: Incident) -> String {
-        let length = incident.kind == .hang ? incident.duration.map { ", for \(Incident.seconds($0))" } : nil
-        return "\(when(incident.time))\(length ?? ""). You can read the report before you send it."
+        if incident.kind == .hang, let duration = incident.duration {
+            return String(
+                localized: "\(when(incident.time)), for \(Incident.seconds(duration)). You can read the report before you send it.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
+        }
+        return String(
+            localized: "\(when(incident.time)). You can read the report before you send it.",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 
     /// "Today at 10:08", "Yesterday at 22:14", "12 Oct 2026 at 09:30".

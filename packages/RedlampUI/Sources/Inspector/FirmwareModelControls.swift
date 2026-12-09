@@ -19,30 +19,58 @@ import SwiftUI
         var body: some View {
             if model.usesFirmwareModel {
                 VStack(alignment: .leading, spacing: 0) {
-                    ControlRow(label: "Simulation") { simulationPicker }
+                    ControlRow(label: String(
+                        localized: "Simulation",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    )) { simulationPicker }
                     if let settings = model.firmwareSettings {
-                        ControlRow(label: "Highlight") {
+                        ControlRow(label: String(
+                            localized: "Highlight",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        )) {
                             picker("highlight", settings.highlight, tones) { $0.highlight = $1 }
                         }
-                        ControlRow(label: "Shadow") {
+                        ControlRow(label: String(
+                            localized: "Shadow",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        )) {
                             picker("shadow", settings.shadow, tones) { $0.shadow = $1 }
                         }
-                        ControlRow(label: "Color") {
+                        ControlRow(label: String(
+                            localized: "Color",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        )) {
                             picker("color", settings.color, Array(FirmwareLookSettings.colorRange)) { $0.color = $1 }
                         }
-                        ControlRow(label: "D-Range") {
+                        ControlRow(label: String(
+                            localized: "D-Range",
+                            table: "Develop",
+                            bundle: RedlampLocalization.bundle,
+                        )) {
                             picker(
                                 "dynamic-range", settings.dynamicRange, FirmwareLookSettings.dynamicRanges,
                                 format: { "DR\($0)" },
                             ) { $0.dynamicRange = $1 }
                         }
                         if settings.simulation.isMonochrome {
-                            ControlRow(label: "Warm/Cool") {
+                            ControlRow(label: String(
+                                localized: "Warm/Cool",
+                                table: "Develop",
+                                bundle: RedlampLocalization.bundle,
+                            )) {
                                 picker("warm-cool", settings.warmCool, Array(FirmwareLookSettings.toningRange)) {
                                     $0.warmCool = $1
                                 }
                             }
-                            ControlRow(label: "Magenta/Green") {
+                            ControlRow(label: String(
+                                localized: "Magenta/Green",
+                                table: "Develop",
+                                bundle: RedlampLocalization.bundle,
+                            )) {
                                 picker(
                                     "magenta-green",
                                     settings.magentaGreen,
@@ -67,26 +95,30 @@ import SwiftUI
         }
 
         private var simulationPicker: some View {
-            Picker("Simulation", selection: Binding(
-                get: { model.firmwareSettings?.simulation },
-                set: { simulation in
-                    if let simulation {
-                        var settings = model.firmwareSettings ?? FirmwareLookSettings(simulation: simulation)
-                        settings.simulation = simulation
-                        model.setFirmwareLook(settings)
-                    } else {
-                        model.setFirmwareLook(nil)
-                    }
-                },
-            )) {
-                Text("None").tag(FirmwareSimulation?.none)
+            Picker(
+                String(localized: "Simulation", table: "Develop", bundle: RedlampLocalization.bundle),
+                selection: Binding(
+                    get: { model.firmwareSettings?.simulation },
+                    set: { simulation in
+                        if let simulation {
+                            var settings = model.firmwareSettings ?? FirmwareLookSettings(simulation: simulation)
+                            settings.simulation = simulation
+                            model.setFirmwareLook(settings)
+                        } else {
+                            model.setFirmwareLook(nil)
+                        }
+                    },
+                ),
+            ) {
+                Text(String(localized: "None", table: "Develop", bundle: RedlampLocalization.bundle))
+                    .tag(FirmwareSimulation?.none)
                 Divider()
                 ForEach(FirmwareSimulation.allCases.filter { $0.slot != nil }, id: \.self) {
-                    Text($0.name).tag(FirmwareSimulation?.some($0))
+                    Text($0.localizedName).tag(FirmwareSimulation?.some($0))
                 }
                 Divider()
                 ForEach(FirmwareSimulation.allCases.filter { $0.slot == nil }, id: \.self) {
-                    Text($0.name).tag(FirmwareSimulation?.some($0))
+                    Text($0.localizedName).tag(FirmwareSimulation?.some($0))
                 }
             }
             .labelsHidden()

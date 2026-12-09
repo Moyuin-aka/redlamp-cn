@@ -10,7 +10,7 @@ public extension EditorModel {
         do {
             try suggestion.save(to: url)
         } catch {
-            errorMessage = error.localizedDescription
+            errorMessage = localizedEditingError(error)
             formatNotSupportedYet = false
             return
         }

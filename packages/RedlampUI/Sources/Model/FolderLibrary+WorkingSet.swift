@@ -69,7 +69,7 @@ public extension FolderLibrary {
     /// left the working set or was located elsewhere meanwhile. `url` is a panel's or a drop's, which reaches the
     /// folder until the app quits.
     private func bookmark(_ root: WorkingFolder, at url: URL) {
-        scheduler.submit(.lookAhead) {
+        scheduler.submit(.lookAhead) { [self] in
             let made = WorkingFolder.make(for: url, id: root.id)
             Task { @MainActor [weak self] in
                 guard let self, roots.contains(where: { $0.id == root.id && $0.path == made.path }) else { return }
@@ -91,7 +91,7 @@ public extension FolderLibrary {
     func restore(_ restored: @escaping @MainActor (_ folder: URL?, _ photo: URL?) -> Void) {
         let saved = roots
         let open = openFolder
-        scheduler.submit(.onScreen) {
+        scheduler.submit(.onScreen) { [self] in
             let found = saved.map { ($0, $0.resolve()) }
             Task { @MainActor [weak self] in
                 guard let self else { return }
@@ -118,7 +118,7 @@ public extension FolderLibrary {
     /// Marks roots found or lost (a volume mounted or unmounted), checked off the main thread.
     internal func recheckRoots(_ changed: @escaping @MainActor (_ found: [WorkingFolder]) -> Void = { _ in }) {
         let saved = roots
-        scheduler.submit(.lookAhead) {
+        scheduler.submit(.lookAhead) { [self] in
             let found = saved.map { ($0, $0.resolve()) }
             Task { @MainActor [weak self] in
                 guard let self else { return }
@@ -168,7 +168,7 @@ public extension FolderLibrary {
     func listTree(_ folder: URL, lane: WorkScheduler.Lane = .lookAhead) {
         let path = folder.standardizedFileURL.path
         guard listingTree.insert(path).inserted else { return }
-        scheduler.submit(lane, key: keyPrefix + "tree:\(path)") {
+        scheduler.submit(lane, key: keyPrefix + "tree:\(path)") { [self] in
             let listing = try? FolderScanner.list(folder)
             Task { @MainActor [weak self] in
                 guard let self else { return }

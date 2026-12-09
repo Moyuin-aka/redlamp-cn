@@ -142,9 +142,43 @@ enum GroupHeaderText {
 
     /// "42 photos · 3 picks", or "42 photos · no pick yet".
     static func detail(count: Int, picks: Int) -> String {
-        let photos = "\(count.formatted()) \(count == 1 ? "photo" : "photos")"
-        guard picks > 0 else { return photos + " · no pick yet" }
-        return photos + " · \(picks.formatted()) \(picks == 1 ? "pick" : "picks")"
+        if picks == 0 {
+            return count == 1
+                ? String(
+                    localized: "\(count.formatted()) photo · no pick yet",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "\(count.formatted()) photos · no pick yet",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+        }
+        if count == 1 {
+            return picks == 1
+                ? String(
+                    localized: "\(count.formatted()) photo · \(picks.formatted()) pick",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "\(count.formatted()) photo · \(picks.formatted()) picks",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+        }
+        return picks == 1
+            ? String(
+                localized: "\(count.formatted()) photos · \(picks.formatted()) pick",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "\(count.formatted()) photos · \(picks.formatted()) picks",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     /// Drawn in `space`, the window's, so Core Animation shows it as it is.

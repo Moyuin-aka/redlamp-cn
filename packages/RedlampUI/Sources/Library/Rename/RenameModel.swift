@@ -86,7 +86,7 @@ final class RenameModel {
             template = try NamingTemplate(parsing: text, asYouType: true)
             error = nil
         } catch {
-            self.error = error.message
+            self.error = error.localizedMessage
         }
         onChange?(.template)
         requestNames()
@@ -184,16 +184,33 @@ final class RenameModel {
     /// One line: how many photos, renamed, unchanged and numbered, and the tokens that came out empty.
     var summary: String {
         guard let batch, let job, let named else {
-            return phase == .reading ? "Reading \(Self.count(photos)) photo\(photos == 1 ? "" : "s")…" : ""
+            return phase == .reading ? String(
+                localized: "Reading \(RedlampLocalization.libraryCount(photos, "photo"))…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : ""
         }
-        var line = "\(Self.count(job.ids.count)) photo\(job.ids.count == 1 ? "" : "s"): "
-            + "\(Self.count(renamed)) renamed, \(Self.count(batch.unchanged)) unchanged"
+        var line = "\(RedlampLocalization.libraryCount(job.ids.count, "photo")): "
+            + String(
+                localized: "\(Self.count(renamed)) renamed, \(Self.count(batch.unchanged)) unchanged",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         if batch.collisions > 0 {
-            line += ", \(Self.count(batch.collisions)) numbered to tell them apart"
+            line += String(
+                localized: ", \(Self.count(batch.collisions)) numbered to tell them apart",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let empty = zip(named.template.tokens, batch.emptyCounts).filter { $0.1 > 0 }
         if !empty.isEmpty {
-            line += "; empty: " + empty.map { "\($0.0) for \(Self.count($0.1))" }.joined(separator: ", ")
+            line += String(localized: "; empty: ", table: "LibraryUI", bundle: RedlampLocalization.bundle) + empty
+                .map { String(
+                    localized: "\(String(describing: $0.0)) for \(Self.count($0.1))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) }.joined(separator: ", ")
         }
         return line
     }
@@ -205,24 +222,54 @@ final class RenameModel {
         let result = batch.results[row]
         var notes: [String] = []
         if result.isUnchanged {
-            notes.append("unchanged")
+            notes.append(String(localized: "unchanged", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         }
         if let collision = result.collision {
             switch collision.holder {
             case let .photo(index):
-                notes.append("numbered: \((job.paths[index] as NSString).lastPathComponent) has the name")
+                notes.append(String(
+                    localized: "numbered: \((job.paths[index] as NSString).lastPathComponent) has the name",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
             case let .file(name):
-                notes.append("numbered: \(name) is in the folder")
+                notes.append(String(
+                    localized: "numbered: \(name) is in the folder",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
         }
         let tokens = named.template.tokens
         if !result.emptyTokens.isEmpty {
-            notes.append("empty: " + result.emptyTokens.filter(tokens.indices.contains)
-                .map { tokens[$0].description }.joined(separator: ", "))
+            notes
+                .append(String(localized: "empty: ", table: "LibraryUI", bundle: RedlampLocalization.bundle) + result
+                    .emptyTokens.filter(tokens.indices.contains)
+                    .map { tokens[$0].description }.joined(separator: ", "))
         }
         let adjustments: [(NamingAdjustments, String)] = [
-            (.replaced, "characters replaced"), (.trimmed, "trimmed"), (.shortened, "shortened"),
-            (.reserved, "a device name, given an ending"), (.keptName, "nothing made, so it keeps its name"),
+            (
+                .replaced,
+                String(localized: "characters replaced", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            ), (.trimmed, String(localized: "trimmed", table: "LibraryUI", bundle: RedlampLocalization.bundle)), (
+                .shortened,
+                String(localized: "shortened", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+            ),
+            (
+                .reserved,
+                String(
+                    localized: "a device name, given an ending",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            ), (
+                .keptName,
+                String(
+                    localized: "nothing made, so it keeps its name",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            ),
         ]
         notes += adjustments.compactMap { result.adjustments.contains($0.0) ? $0.1 : nil }
         return (notes.joined(separator: "; "), !result.emptyTokens.isEmpty || result.collision != nil)

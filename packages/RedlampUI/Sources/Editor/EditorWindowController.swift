@@ -25,7 +25,7 @@ public final class EditorWindowController: NSWindowController, NSToolbarDelegate
     private weak var exportItem: NSToolbarItem?
     private weak var viewGroup: NSToolbarItemGroup?
     private weak var feedbackItem: NSToolbarItem?
-    private lazy var themePopover: NSPopover = {
+    private lazy var themePopover: NSPopover = { @MainActor in
         let popover = NSPopover()
         popover.behavior = .transient
         popover.contentViewController = NSHostingController(rootView: ThemePopover(theme: theme).focusEffectDisabled())
@@ -161,7 +161,7 @@ public final class EditorWindowController: NSWindowController, NSToolbarDelegate
                 identifier,
                 "Export",
                 "square.and.arrow.up",
-                help: "Export (⇧⌘E)",
+                help: String(localized: "Export (⇧⌘E)", table: "Develop", bundle: RedlampLocalization.bundle),
                 action: #selector(export),
             )
             item.autovalidates = false
@@ -180,17 +180,35 @@ public final class EditorWindowController: NSWindowController, NSToolbarDelegate
                 target: self,
                 action: #selector(viewGroupChanged(_:)),
             )
-            group.subitems[0].toolTip = "Before / After (\\)"
-            group.subitems[1].toolTip = "Show Filmstrip"
+            group.subitems[0].toolTip = String(
+                localized: "Before / After (\\)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+            group.subitems[1].toolTip = String(
+                localized: "Show Filmstrip",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
             group.setSelected(model.showBefore, at: 0)
             group.setSelected(model.filmstripVisible, at: 1)
             viewGroup = group
             return group
         case .theme:
-            return button(identifier, "Theme", "paintpalette", help: "Theme", action: #selector(showTheme(_:)))
+            return button(
+                identifier,
+                "Theme",
+                "paintpalette",
+                help: String(localized: "Theme", table: "Develop", bundle: RedlampLocalization.bundle),
+                action: #selector(showTheme(_:)),
+            )
         case .feedback:
             let item = button(
-                identifier, "Feedback", "exclamationmark.bubble", help: "Report a Bug or Send Feedback",
+                identifier, "Feedback", "exclamationmark.bubble", help: String(
+                    localized: "Report a Bug or Send Feedback",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ),
                 action: #selector(sendFeedback),
             )
             item.badge = Self.feedbackBadge

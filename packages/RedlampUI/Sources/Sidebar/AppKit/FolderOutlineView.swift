@@ -20,7 +20,11 @@ final class FolderOutlineView: SidebarOutlineView {
     private var nodes: [String: SidebarNode] = [:]
     /// Each folder's subfolders as the outline last asked for them, by path.
     private var shownSubfolders: [String: [URL]] = [:]
-    private var placeholder = SidebarNode(.placeholder("Add a folder of photos with +"))
+    private var placeholder = SidebarNode(.placeholder(String(
+        localized: "Add a folder of photos with +",
+        table: "Develop",
+        bundle: RedlampLocalization.bundle,
+    )))
     private let trashNode = SidebarNode(.recentlyTrashed(TrashRow(count: nil, isOpen: false)))
     private let emptyTrashNode = SidebarNode(.placeholder(RecentlyTrashedText.empty))
     /// Recently Trashed's rows after the folders: none with the library closed.

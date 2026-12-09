@@ -16,6 +16,21 @@ extension LibraryService {
         var outcome: FileOutcome?
         /// Why nothing, or not everything, was done, in words; nil for a batch its Stop stopped.
         var error: String?
+        var presentationError: String?
+        var stoppedPartway = false
+
+        func localizedError(operationTitle: String) -> String? {
+            guard error != nil else { return nil }
+            if stoppedPartway {
+                return String(
+                    localized: "\(operationTitle) stopped partway",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+            }
+            return presentationError ?? error
+        }
+
         /// Its Stop stopped it partway, or before it began.
         var stopped = false
         /// Where each of the photos is now, as the index has it, by index ID.
@@ -127,16 +142,31 @@ extension LibraryService {
                             run.stopped = true
                         } else {
                             run.error = "\(batch.title) stopped partway"
+                            run.stoppedPartway = true
                         }
                     }
                 }
                 if !batch.gone.isEmpty {
                     run.error = Self.left(batch.gone)
+                    let names = batch.gone.prefix(3).map { ($0 as NSString).lastPathComponent }.joined(separator: ", ")
+                    run.presentationError = batch.gone.count == 1
+                        ? String(
+                            localized: "\(names) is no longer where it was left",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        )
+                        : String(
+                            localized: "\(batch.gone.count) files are no longer where they were left (\(names)\(batch.gone.count > 3 ? "…" : ""))",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        )
+                    run.stoppedPartway = false
                 }
             } catch is CancellationError {
                 run.stopped = true
             } catch {
                 run.error = Self.describe(error)
+                run.presentationError = (error as? FileOperationError)?.localizedMessage
             }
             run.paths = await Self.paths(of: ids, in: core.index)
             return run

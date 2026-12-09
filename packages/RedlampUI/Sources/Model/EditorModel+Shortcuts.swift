@@ -13,7 +13,7 @@ public extension EditorModel {
         }
         let performed = runShortcut(action, shifted: shifted)
         if performed {
-            activity.record(.action, action.title)
+            activity.record(.action, action.englishTitle)
         }
         return performed
     }

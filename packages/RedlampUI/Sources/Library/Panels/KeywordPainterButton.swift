@@ -13,7 +13,7 @@ final class KeywordPainterButton: NSButton {
         title = ""
         image = PixelSymbol.image("paintbrush.pointed", pointSize: 13, accessibilityDescription: "Painter")
         imagePosition = .imageOnly
-        setAccessibilityLabel("Painter")
+        setAccessibilityLabel(String(localized: "Painter", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         setButtonType(.pushOnPushOff)
         bezelStyle = .push
         controlSize = .regular

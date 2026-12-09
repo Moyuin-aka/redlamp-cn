@@ -11,7 +11,10 @@ import SwiftUI
 /// on.
 @MainActor
 public final class ApplePhotosCopyWindowController: NSWindowController, NSWindowDelegate {
-    public nonisolated static let title = "Copy to Folder"
+    public nonisolated static var title: String {
+        String(localized: "Copy to Folder", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+    }
+
     /// The window open now.
     @_spi(Harness) public private(set) static var current: ApplePhotosCopyWindowController?
     /// Where To's settings are kept: Import's, but in tests, which keep their own.
@@ -32,8 +35,16 @@ public final class ApplePhotosCopyWindowController: NSWindowController, NSWindow
     init(model: ApplePhotosCopyModel) {
         self.model = model
         destinationView = ImportDestinationViewController(
-            model: model.destination, showsCard: false, noExample: "Counting what’s chosen…",
-            noDestination: "Not chosen yet: Copy asks for it",
+            model: model.destination, showsCard: false, noExample: String(
+                localized: "Counting what’s chosen…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
+            noDestination: String(
+                localized: "Not chosen yet: Copy asks for it",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ),
         )
         let screen = model.screen
         shown = ApplePhotosScreenBox(screen: screen.page)
@@ -110,9 +121,17 @@ public final class ApplePhotosCopyWindowController: NSWindowController, NSWindow
             button.isHidden = true
             return (kind, button)
         }
-        buttons.first { $0.kind == .stop }?.button.toolTip = "Ends once the photos being copied are done"
+        buttons.first { $0.kind == .stop }?.button.toolTip = String(
+            localized: "Ends once the photos being copied are done",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         buttons.first { $0.kind == .undo }?.button.toolTip =
-            "Moves the copies to the Trash, and lists the photos kept in Apple Photos again"
+            String(
+                localized: "Moves the copies to the Trash, and lists the photos kept in Apple Photos again",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         let bar = NSStackView(views: [status] + buttons.map(\.button))
         bar.orientation = .horizontal
         bar.alignment = .centerY
@@ -252,8 +271,16 @@ public final class ApplePhotosCopyWindowController: NSWindowController, NSWindow
         panel.canChooseDirectories = true
         panel.canChooseFiles = false
         panel.canCreateDirectories = true
-        panel.prompt = "Choose"
-        panel.message = backup ? "Choose where the backup copies go." : "Choose where the photos are copied to."
+        panel.prompt = String(localized: "Choose", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = backup ? String(
+            localized: "Choose where the backup copies go.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) : String(
+            localized: "Choose where the photos are copied to.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         panel.directoryURL = backup ? destination.settings.backup : destination.settings.destination
         panel.beginSheetModal(for: window) { [weak self] response in
             guard response == .OK, let url = panel.url else {

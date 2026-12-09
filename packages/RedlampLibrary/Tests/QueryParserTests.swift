@@ -330,3 +330,26 @@ struct QueryParserTests {
         #expect(QueryCalendar.today(now: lateEvening, timeZone: .gmt) == today)
     }
 }
+
+extension QueryParserTests {
+    @Test func `query error metadata preserves raw field payload and canonical identity`() throws {
+        let field = "私有字段_甲"
+        let error = try #require(Self.error("\(field):value"))
+        #expect(error.range == 0 ..< field.count)
+        #expect(error.message == "\(field) isn't a field")
+        #expect(error.presentation?.key == "%@ isn't a field")
+        #expect(error.presentation?.arguments == [field])
+        let canonical = LibraryQueryError(range: error.range, message: error.message)
+        #expect(error == canonical)
+        #expect(Set([error, canonical]).count == 1)
+        #expect(canonical.presentation == nil)
+    }
+
+    @Test func `value error metadata preserves query grammar words and range`() throws {
+        let error = try #require(Self.error("edited:perhaps"))
+        #expect(error.range == 7 ..< 14)
+        #expect(error.message == "edited is yes or no")
+        #expect(error.presentation?.key == "%@ is yes or no")
+        #expect(error.presentation?.arguments == ["edited"])
+    }
+}

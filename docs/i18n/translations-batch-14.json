@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Auxiliary",
+    "key": "tables of %@ points aren't supported (2 to 65)",
+    "translation": "不支持每边含 %@ 个点的查找表（支持 2 至 65 个点）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the disk is full",
+    "translation": "磁盘已满"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the disk is read-only",
+    "translation": "磁盘为只读"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the file is larger than 16 MB",
+    "translation": "文件大于 16 MB"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the image can't be read",
+    "translation": "无法读取图像"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "the input mesh points must increase",
+    "translation": "输入网格点必须递增"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "this camera",
+    "translation": "此相机"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "to come",
+    "translation": "即将推出"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "under way",
+    "translation": "进行中"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "value %@ is not a finite number in -0.5...1.5",
+    "translation": "数值 %@ 不是 -0.5...1.5 范围内的有限数字"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "values above 65535 aren't 10, 12 or 16-bit",
+    "translation": "高于 65535 的数值不适用于 10、12 或 16 位格式"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "values can't be negative",
+    "translation": "数值不能为负数"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "• Each raw mode your camera offers, such as compressed, uncompressed or a crop mode",
+    "translation": "• 相机支持的每种 RAW 模式，例如压缩、未压缩或裁切模式"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "35 mm Film",
+    "translation": "35 毫米胶片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A balanced black-and-white conversion.",
+    "translation": "均衡的黑白转换。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A black border that fits any photo to a 4:5 portrait post",
+    "translation": "黑色边框，可将任意照片适配为 4:5 纵向社交媒体图片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A black border that fits any photo to a square",
+    "translation": "黑色边框，可将任意照片适配为正方形"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A card slide mount around the photo",
+    "translation": "照片周围带有卡纸幻灯片框"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A forgotten roll of Gold: leaks, dust, scratches and the film's rebate",
+    "translation": "一卷被遗忘的 Gold 胶卷：漏光、灰尘、划痕和胶片齿孔边"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A gentle lift in color and depth that suits almost anything.",
+    "translation": "轻柔提升色彩和层次，适合大多数照片。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A hard Tri-X print with darkroom dust",
+    "translation": "高反差 Tri-X 相纸照片，带有暗房灰尘"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A paper mat with a fine black line around the photo",
+    "translation": "纸质卡纸衬框，照片周围带有纤细黑线"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A thin black border, the same all round",
+    "translation": "四边等宽的细黑边框"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A thin white border, the same all round",
+    "translation": "四边等宽的细白边框"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A white border for a 3:4 portrait post, as the profile grid shows it",
+    "translation": "白色边框，适配个人主页网格中的 3:4 纵向图片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A white border for a full-screen story",
+    "translation": "适用于全屏快拍的白色边框"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A white border that fits any photo to a 4:5 portrait post",
+    "translation": "白色边框，可将任意照片适配为 4:5 纵向社交媒体图片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A white border that fits any photo to a square",
+    "translation": "白色边框，可将任意照片适配为正方形"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A white margin around the photo on 8 × 10 paper, turned with the photo",
+    "translation": "在 8 × 10 相纸上为照片留白边，并随照片方向旋转"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "A wide paper mat with a heavier bottom, as a framer cuts one",
+    "translation": "宽幅卡纸衬框，下边较宽，仿照装框师裁切的样式"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Add Detail",
+    "translation": "增加细节"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Amber-tinted negative with muted blues.",
+    "translation": "琥珀色调负片，蓝色柔和。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "An instant mini card",
+    "translation": "拍立得 Mini 相纸卡片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "An instant square card with its wide bottom",
+    "translation": "底部较宽的拍立得方形相纸卡片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "An instant wide card",
+    "translation": "拍立得 Wide 相纸卡片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Autumn Glow",
+    "translation": "秋日暖光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Balanced slide-film color, the everyday default.",
+    "translation": "均衡的反转片色彩，日常默认效果。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Balanced slide-film color, the everyday default. Measured from 28 cameras' own renderings.",
+    "translation": "均衡的反转片色彩，日常默认效果。根据 28 款相机的机内渲染测量。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Balanced slide-film color, the everyday default. Measured from 50 cameras' own renderings.",
+    "translation": "均衡的反转片色彩，日常默认效果。根据 50 款相机的机内渲染测量。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black 4:5",
+    "translation": "黑色 4:5"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black Square",
+    "translation": "黑色正方形"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 100",
+    "translation": "黑白负片 · ISO 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 125",
+    "translation": "黑白负片 · ISO 125"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 3200",
+    "translation": "黑白负片 · ISO 3200"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 400",
+    "translation": "黑白负片 · ISO 400"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 400 pushed to 1600",
+    "translation": "黑白负片 · ISO 400 推至 1600"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white negative · ISO 50",
+    "translation": "黑白负片 · ISO 50"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white print · grade 1",
+    "translation": "黑白相纸 · 1 号"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white print · grade 2",
+    "translation": "黑白相纸 · 2 号"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white print · grade 4",
+    "translation": "黑白相纸 · 4 号"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white through a green filter: lighter foliage, fuller skin.",
+    "translation": "通过绿色滤镜拍摄的黑白效果：树叶更亮，肤色更饱满。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white through a red filter: dramatic skies, pale skin.",
+    "translation": "通过红色滤镜拍摄的黑白效果：天空更有戏剧感，肤色更浅。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Black and white through a yellow filter: darker skies.",
+    "translation": "通过黄色滤镜拍摄的黑白效果：天空更暗。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bleach",
+    "translation": "漂白"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bleach bypass: silvery, desaturated and contrasty.",
+    "translation": "漂白旁路：银色调、低饱和、高反差。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Blue Hour",
+    "translation": "蓝调时刻"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Blue Sky",
+    "translation": "蓝天"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bright HP5 with deep blacks, for documentary work",
+    "translation": "明亮的 HP5，黑位深沉，适合纪实摄影"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bright Kodachrome with cool shadows, like old family slides",
+    "translation": "明亮的 Kodachrome，阴影偏冷，宛如旧家庭幻灯片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bright Slide",
+    "translation": "明亮反转片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bright, airy Portra, as photographers share their scans",
+    "translation": "摄影师分享扫描作品时常见的明亮通透 Portra 效果"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Bright, airy and clean.",
+    "translation": "明亮、通透、干净。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Brighten Snow",
+    "translation": "提亮雪景"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Brighten Subject",
+    "translation": "提亮主体"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Burn",
+    "translation": "加深"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Chrome",
+    "translation": "Chrome"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Chrome Street",
+    "translation": "街头 Chrome"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "CineStill 50D",
+    "translation": "CineStill 50D"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "CineStill 800T",
+    "translation": "CineStill 800T"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "CineStill Nights",
+    "translation": "CineStill 夜景"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "CineStill after dark: deep shadows and a cool split tone",
+    "translation": "入夜后的 CineStill：阴影深沉，冷色分离调"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "CineStill at night: strong halation, bloom and a little dust",
+    "translation": "夜间 CineStill：明显光晕、泛光和少许灰尘"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema",
+    "translation": "电影感"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema Teal",
+    "translation": "电影青色调"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative on print film · ISO 250",
+    "translation": "电影负片 · 拷贝胶片 · ISO 250"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative on print film · ISO 250 (discontinued)",
+    "translation": "电影负片 · 拷贝胶片 · ISO 250（已停产）"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative on print film · ISO 50",
+    "translation": "电影负片 · 拷贝胶片 · ISO 50"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative on print film · ISO 500",
+    "translation": "电影负片 · 拷贝胶片 · ISO 500"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative on print film, bleach bypass · ISO 500",
+    "translation": "电影负片 · 漂白旁路拷贝胶片 · ISO 500"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative printed on 2383 print film",
+    "translation": "印制在 2383 电影拷贝胶片上的电影负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema negative printed on 2383 print film. Built from Kodak's published datasheet.",
+    "translation": "印制在 2383 电影拷贝胶片上的电影负片。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema print with its silver left in: desaturated, dense and hard",
+    "translation": "保留银层的电影拷贝：低饱和、浓重、高反差"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cinema print with its silver left in: desaturated, dense and hard. Built from Kodak's published datasheet.",
+    "translation": "保留银层的电影拷贝：低饱和、浓重、高反差。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Classic Negative",
+    "translation": "Classic Negative"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Classic black and white, scanned",
+    "translation": "经典黑白扫描效果"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Classic black and white, scanned. Built from Kodak's published datasheet.",
+    "translation": "经典黑白扫描效果。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Classic medium-speed black and white with a gentle shoulder",
+    "translation": "经典中速黑白胶片，高光肩部柔和"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Classic medium-speed black and white with a gentle shoulder. Built from Ilford's published datasheet.",
+    "translation": "经典中速黑白胶片，高光肩部柔和。根据 Ilford 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Clean & Bright",
+    "translation": "清爽明亮"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Clean, bright slide color for sunny days.",
+    "translation": "干净明亮的反转片色彩，适合晴天。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Clean, natural slide film",
+    "translation": "干净自然的反转片效果"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Clean, natural slide film. Built from Fujifilm's published datasheet.",
+    "translation": "干净自然的反转片效果。根据 Fujifilm 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 100",
+    "translation": "彩色负片 · ISO 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 160",
+    "translation": "彩色负片 · ISO 160"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 200",
+    "translation": "彩色负片 · ISO 200"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 400",
+    "translation": "彩色负片 · ISO 400"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 400 (discontinued)",
+    "translation": "彩色负片 · ISO 400（已停产）"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 400 rated 100",
+    "translation": "彩色负片 · ISO 400 按 ISO 100 曝光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 800",
+    "translation": "彩色负片 · ISO 800"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Colour negative · ISO 800 pushed to 1600",
+    "translation": "彩色负片 · ISO 800 推至 1600"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Contact Sheet",
+    "translation": "接触印样"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cool",
+    "translation": "冷调"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cool shadows and warm highlights, like a toned print.",
+    "translation": "阴影偏冷，高光偏暖，宛如调色照片。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cooler consumer colour negative with Fujifilm's greens",
+    "translation": "色调偏冷的消费级彩色负片，带有 Fujifilm 式绿色"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cooler consumer colour negative with Fujifilm's greens. Built from Fujifilm's published datasheet.",
+    "translation": "色调偏冷的消费级彩色负片，带有 Fujifilm 式绿色。根据 Fujifilm 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Crisp Contrast",
+    "translation": "清晰高反差"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Crisp, neutral studio color with soft skin.",
+    "translation": "清晰中性的棚拍色彩，肤色柔和。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cross Process",
+    "translation": "交叉冲洗"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Cross-processed Provia with halation and a cool leak, for neon nights",
+    "translation": "交叉冲洗的 Provia，带有光晕和冷色漏光，适合霓虹夜景"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Dark skies and bright skin, as through a red filter.",
+    "translation": "仿红色滤镜效果：天空更暗，肤色更亮。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Darken Background",
+    "translation": "压暗背景"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Darker, cooler and quieter.",
+    "translation": "更暗、更冷、更克制。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Darker, richer blue skies and clean greens.",
+    "translation": "蓝天更深邃浓郁，绿色更干净。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight cinema film with projector scratches, dust and a dark edge",
+    "translation": "日光电影胶片效果，带有放映机划痕、灰尘和暗边"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight cinema negative printed on 2383",
+    "translation": "印制在 2383 拷贝胶片上的日光电影负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight cinema negative printed on 2383. Built from Kodak's published datasheet.",
+    "translation": "印制在 2383 拷贝胶片上的日光电影负片。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight cinema negative without anti-halation: fine grain, glowing highlights",
+    "translation": "无防光晕层的日光电影负片：颗粒细腻，高光发亮"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight cinema negative without anti-halation: fine grain, glowing highlights. Built from CineStill's published datasheet.",
+    "translation": "无防光晕层的日光电影负片：颗粒细腻，高光发亮。根据 CineStill 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Daylight colour negative · ISO 50",
+    "translation": "日光彩色负片 · ISO 50"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Deep Blue Sky",
+    "translation": "深蓝天空"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Deep blacks and bright whites with highlights protected.",
+    "translation": "黑位深沉、白位明亮，同时保留高光细节。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Deep blacks and bright whites.",
+    "translation": "黑位深沉，白位明亮。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Deep blue dusk with the lights kept warm.",
+    "translation": "深蓝暮色，灯光保持暖调。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Delta 100",
+    "translation": "Delta 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Delta 3200",
+    "translation": "Delta 3200"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Documentary",
+    "translation": "纪实"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Dodge",
+    "translation": "减淡"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ektachrome E100",
+    "translation": "Ektachrome E100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ektar 100",
+    "translation": "Ektar 100"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ektar Colour",
+    "translation": "Ektar 彩色负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Enhance Vegetation",
+    "translation": "增强植被"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Eterna Vivid 250D · 2383",
+    "translation": "Eterna Vivid 250D · 2383"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Even Skin Tone",
+    "translation": "均匀肤色"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Everyday Superia: bright, cool-leaning and grainy",
+    "translation": "日常 Superia：明亮偏冷，颗粒感明显"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Expired Stock",
+    "translation": "过期胶片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "FP4 Plus",
+    "translation": "FP4 Plus"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Faded Film",
+    "translation": "褪色胶片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fast Portra: warm and rich, with more grain",
+    "translation": "浓郁温暖的 Portra，颗粒更多"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fast Portra: warm and rich, with more grain. Built from Kodak's published datasheet.",
+    "translation": "浓郁温暖的 Portra，颗粒更多。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Filed Carrier",
+    "translation": "镂空底片夹"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Film Portrait",
+    "translation": "胶片人像"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fine, neutral black and white.",
+    "translation": "细腻中性的黑白效果。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fine-grained, saturated colour negative",
+    "translation": "颗粒细腻、色彩饱和的彩色负片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fine-grained, saturated colour negative. Built from Kodak's published datasheet.",
+    "translation": "颗粒细腻、色彩饱和的彩色负片。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Flat, muted motion-picture color with cool blues.",
+    "translation": "平淡低饱和的电影色彩，蓝调偏冷。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fujifilm's pastel wedding film: soft contrast and minty greens",
+    "translation": "Fujifilm 柔和的婚礼胶片效果：低反差，绿色带薄荷感"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fujifilm's pastel wedding film: soft contrast and minty greens. Built from Fujifilm's published datasheet.",
+    "translation": "Fujifilm 柔和的婚礼胶片效果：低反差，绿色带薄荷感。根据 Fujifilm 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fujifilm's vivid daylight cinema negative, printed on 2383",
+    "translation": "Fujifilm 鲜艳的日光电影负片，印制在 2383 拷贝胶片上"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Fujifilm's vivid daylight cinema negative, printed on 2383. Built from Fujifilm's published datasheet.",
+    "translation": "Fujifilm 鲜艳的日光电影负片，印制在 2383 拷贝胶片上。根据 Fujifilm 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gallery Mat",
+    "translation": "画廊卡纸衬框"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gallery Mat with Keyline",
+    "translation": "带细线的画廊卡纸衬框"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gentle contrast and even, luminous skin.",
+    "translation": "反差柔和，肤色均匀透亮。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Glowing signs and rich color, highlights held.",
+    "translation": "招牌光芒鲜亮，色彩浓郁，同时保留高光。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gold 200",
+    "translation": "Gold 200"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gold Standard",
+    "translation": "Gold 标准色调"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gold Summer",
+    "translation": "Gold 夏日"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Golden Hour",
+    "translation": "黄金时刻"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Golden Leak",
+    "translation": "金色漏光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Gritty Street",
+    "translation": "粗粝街拍"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "HP5 Documentary",
+    "translation": "HP5 纪实"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "HP5 Plus",
+    "translation": "HP5 Plus"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Hard Light",
+    "translation": "硬光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Hard snapshot negative with cyan shadows and punchy grain.",
+    "translation": "高反差快照负片，阴影偏青，颗粒鲜明。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Hard, muted chrome color with grain and weight.",
+    "translation": "硬朗、低饱和的 Chrome 色彩，颗粒明显，质感厚重。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "High Contrast",
+    "translation": "高反差"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Home Movie",
+    "translation": "家庭电影"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Honest snapshot negative, a little desaturated.",
+    "translation": "自然的快照负片效果，饱和度略低。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ilford's fastest film: big, gritty grain for low light",
+    "translation": "Ilford 感光度最高的胶片：颗粒粗粝，适合弱光"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ilford's fastest film: big, gritty grain for low light. Built from Ilford's published datasheet.",
+    "translation": "Ilford 感光度最高的胶片：颗粒粗粝，适合弱光。根据 Ilford 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ilford's fine-grained modern black and white",
+    "translation": "Ilford 颗粒细腻的现代黑白胶片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Ilford's fine-grained modern black and white. Built from Ilford's published datasheet.",
+    "translation": "Ilford 颗粒细腻的现代黑白胶片。根据 Ilford 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Instant Mini",
+    "translation": "拍立得 Mini"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Instant Square",
+    "translation": "拍立得 Square"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Instant Wide",
+    "translation": "拍立得 Wide"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodachrome 64",
+    "translation": "Kodachrome 64"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodachrome Memories",
+    "translation": "Kodachrome 回忆"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodak's clean, cool slide film",
+    "translation": "Kodak 干净偏冷的反转片"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodak's clean, cool slide film. Built from Kodak's published datasheet.",
+    "translation": "Kodak 干净偏冷的反转片。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodak's finest-grained black and white: smooth and sharp",
+    "translation": "Kodak 颗粒最细腻的黑白胶片：平滑锐利"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Kodak's finest-grained black and white: smooth and sharp. Built from Kodak's published datasheet.",
+    "translation": "Kodak 颗粒最细腻的黑白胶片：平滑锐利。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Lifted blacks and softened contrast.",
+    "translation": "黑位抬高，反差柔和。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Lost Roll",
+    "translation": "遗失的胶卷"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Low contrast and restrained color, a flat start for heavy editing.",
+    "translation": "低反差、低饱和，为大幅后期处理提供平淡起点。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Medium Format",
+    "translation": "中画幅"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Mist",
+    "translation": "薄雾"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Misty Morning",
+    "translation": "薄雾清晨"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Modern fast black and white: tight grain, long tonal range",
+    "translation": "现代高速黑白胶片：颗粒细腻，影调范围宽广"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Modern fast black and white: tight grain, long tonal range. Built from Kodak's published datasheet.",
+    "translation": "现代高速黑白胶片：颗粒细腻，影调范围宽广。根据 Kodak 公布的数据表制作。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Monochrome",
+    "translation": "单色"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Monochrome + Green",
+    "translation": "单色 + 绿色滤镜"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Monochrome + Red",
+    "translation": "单色 + 红色滤镜"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Monochrome + Yellow",
+    "translation": "单色 + 黄色滤镜"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Moody",
+    "translation": "情绪感"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "More contrast and color, highlights held.",
+    "translation": "反差和色彩更强，同时保留高光。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "More contrast and saturation for punchy results.",
+    "translation": "提高反差和饱和度，效果更鲜明。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Motion-picture look: flat, very muted, teal-leaning shadows.",
+    "translation": "电影风格：画面平淡、低饱和，阴影偏青绿。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Muted chrome color, hard shadows and deep blues.",
+    "translation": "低饱和 Chrome 色彩、硬朗阴影和深蓝色调。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Muted motion-picture color with teal shadows.",
+    "translation": "低饱和电影色彩，阴影偏青绿。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Muted, dense color with hard tone and cool, deep blues.",
+    "translation": "浓郁低饱和的色彩、硬朗影调和冷峻深蓝。"
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Muted, dense color with hard tone and cool, deep blues. Measured from 4 cameras' own renderings.",
+    "translation": "浓郁低饱和的色彩、硬朗影调和冷峻深蓝。根据 4 款相机的机内渲染测量。"
+  }
+]

@@ -1,0 +1,1449 @@
+[
+  {
+    "table": "BuiltIns",
+    "key": "Muted, dense color with hard tone and cool, deep blues. Measured from 5 cameras' own renderings.",
+    "source": "Muted, dense color with hard tone and cool, deep blues. Measured from 5 cameras' own renderings.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Natural Pop",
+    "source": "Natural Pop",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Negative High",
+    "source": "Negative High",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Negative Standard",
+    "source": "Negative Standard",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Neon Night",
+    "source": "Neon Night",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Neon Rain",
+    "source": "Neon Rain",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Night Glow",
+    "source": "Night Glow",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "No tone curve: every tone renders as measured, for copying artwork from a target. Anything brighter than white turns white.",
+    "source": "No tone curve: every tone renders as measured, for copying artwork from a target. Anything brighter than white turns white.",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Nostalgic Negative",
+    "source": "Nostalgic Negative",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Nostalgic Summer",
+    "source": "Nostalgic Summer",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Open shadows and gentle grain.",
+    "source": "Open shadows and gentle grain.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Open, bright Tri-X, as street photographers print it",
+    "source": "Open, bright Tri-X, as street photographers print it",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Out-of-date film: faded, color-shifted and grainy.",
+    "source": "Out-of-date film: faded, color-shifted and grainy.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Overexposed Portra with a warm light leak and soft glow",
+    "source": "Overexposed Portra with a warm light leak and soft glow",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Pan F Plus",
+    "source": "Pan F Plus",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Pastel Pro 400H with a cool leak and a soft mist",
+    "source": "Pastel Pro 400H with a cool leak and a soft mist",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Pastel, soft Pro 400H, the classic film wedding look",
+    "source": "Pastel, soft Pro 400H, the classic film wedding look",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Pop Eyes",
+    "source": "Pop Eyes",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/MaskEffects.swift",
+      "packages/RedlampEngineAPI/Sources/MaskPresets.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 160",
+    "source": "Portra 160",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 160 through a diffusion filter: glowing highlights, gentle contrast",
+    "source": "Portra 160 through a diffusion filter: glowing highlights, gentle contrast",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 400",
+    "source": "Portra 400",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 400 · +2",
+    "source": "Portra 400 · +2",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 800",
+    "source": "Portra 800",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 800 rated at 1600 and pushed a stop: denser shadows, more contrast",
+    "source": "Portra 800 rated at 1600 and pushed a stop: denser shadows, more contrast",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 800 rated at 1600 and pushed a stop: denser shadows, more contrast. Built from Kodak's published datasheet.",
+    "source": "Portra 800 rated at 1600 and pushed a stop: denser shadows, more contrast. Built from Kodak's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra 800 · Pushed to 1600",
+    "source": "Portra 800 · Pushed to 1600",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra Days",
+    "source": "Portra Days",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra overexposed two stops: airy, pastel and soft",
+    "source": "Portra overexposed two stops: airy, pastel and soft",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra overexposed two stops: airy, pastel and soft. Built from Kodak's published datasheet.",
+    "source": "Portra overexposed two stops: airy, pastel and soft. Built from Kodak's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra's finer-grained, gentler sister",
+    "source": "Portra's finer-grained, gentler sister",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portra's finer-grained, gentler sister. Built from Kodak's published datasheet.",
+    "source": "Portra's finer-grained, gentler sister. Built from Kodak's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portrait negative warmth with golden highlights.",
+    "source": "Portrait negative warmth with golden highlights.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Portrait negative with a little extra contrast.",
+    "source": "Portrait negative with a little extra contrast.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Print 8×10",
+    "source": "Print 8×10",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Pro 400H",
+    "source": "Pro 400H",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Projected Kodachrome, with a few specks of dust",
+    "source": "Projected Kodachrome, with a few specks of dust",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Provia 100F",
+    "source": "Provia 100F",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Provia 100F · Cross-Processed",
+    "source": "Provia 100F · Cross-Processed",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Provia developed as a negative: contrasty, with cool shadows",
+    "source": "Provia developed as a negative: contrasty, with cool shadows",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Provia developed as a negative: contrasty, with cool shadows. Built from Fujifilm's published datasheet.",
+    "source": "Provia developed as a negative: contrasty, with cool shadows. Built from Fujifilm's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Punchy",
+    "source": "Punchy",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Punchy transparency film with fine grain.",
+    "source": "Punchy transparency film with fine grain.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Punchy, warm everyday colour negative",
+    "source": "Punchy, warm everyday colour negative",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Punchy, warm everyday colour negative. Built from Kodak's published datasheet.",
+    "source": "Punchy, warm everyday colour negative. Built from Kodak's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Red Filter Drama",
+    "source": "Red Filter Drama",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Color",
+    "source": "Redlamp Color",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Landscape",
+    "source": "Redlamp Landscape",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Monochrome",
+    "source": "Redlamp Monochrome",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Neutral",
+    "source": "Redlamp Neutral",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Portrait",
+    "source": "Redlamp Portrait",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Reproduction",
+    "source": "Redlamp Reproduction",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp Vivid",
+    "source": "Redlamp Vivid",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Redlamp's default rendering: natural contrast and color.",
+    "source": "Redlamp's default rendering: natural contrast and color.",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Reduce Haze",
+    "source": "Reduce Haze",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/MaskEffects.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Richer greens and blues with a little extra contrast.",
+    "source": "Richer greens and blues with a little extra contrast.",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated Slide",
+    "source": "Saturated Slide",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated slide color with the highlights held.",
+    "source": "Saturated slide color with the highlights held.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated, contrasty slide film",
+    "source": "Saturated, contrasty slide film",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated, contrasty slide film with deep blues and greens.",
+    "source": "Saturated, contrasty slide film with deep blues and greens.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated, contrasty slide film with deep blues and greens. Measured from 10 cameras' own renderings.",
+    "source": "Saturated, contrasty slide film with deep blues and greens. Measured from 10 cameras' own renderings.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated, contrasty slide film with deep blues and greens. Measured from 12 cameras' own renderings.",
+    "source": "Saturated, contrasty slide film with deep blues and greens. Measured from 12 cameras' own renderings.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Saturated, contrasty slide film. Built from Fujifilm's published datasheet.",
+    "source": "Saturated, contrasty slide film. Built from Fujifilm's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Selenium",
+    "source": "Selenium",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Sepia",
+    "source": "Sepia",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Sepia Print",
+    "source": "Sepia Print",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Silver Screen",
+    "source": "Silver Screen",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Silvery, contrasty midday light with highlight headroom.",
+    "source": "Silvery, contrasty midday light with highlight headroom.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide Mount",
+    "source": "Slide Mount",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide Show",
+    "source": "Slide Show",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film in C-41 · ISO 100",
+    "source": "Slide film in C-41 · ISO 100",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film in C-41 · ISO 50",
+    "source": "Slide film in C-41 · ISO 50",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film in negative chemistry: shifted greens and yellow highlights.",
+    "source": "Slide film in negative chemistry: shifted greens and yellow highlights.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film · ISO 100",
+    "source": "Slide film · ISO 100",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film · ISO 50",
+    "source": "Slide film · ISO 50",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slide film · ISO 64 (discontinued)",
+    "source": "Slide film · ISO 64 (discontinued)",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slow, ultra-fine black and white with rich contrast",
+    "source": "Slow, ultra-fine black and white with rich contrast",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Slow, ultra-fine black and white with rich contrast. Built from Ilford's published datasheet.",
+    "source": "Slow, ultra-fine black and white with rich contrast. Built from Ilford's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Smooth Skin",
+    "source": "Smooth Skin",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/MaskEffects.swift",
+      "packages/RedlampEngineAPI/Sources/MaskPresets.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Snapshot Negative",
+    "source": "Snapshot Negative",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Snapshot negative: hard shadows, cyan-green cast, magenta reds.",
+    "source": "Snapshot negative: hard shadows, cyan-green cast, magenta reds.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft Matte",
+    "source": "Soft Matte",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft Silver",
+    "source": "Soft Silver",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft Skin",
+    "source": "Soft Skin",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft Slide",
+    "source": "Soft Slide",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft negative film with a touch of grain and fade.",
+    "source": "Soft negative film with a touch of grain and fade.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft portrait negative, low contrast and natural skin.",
+    "source": "Soft portrait negative, low contrast and natural skin.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft slide film: gentle contrast and flattering skin.",
+    "source": "Soft slide film: gentle contrast and flattering skin.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft slide film: gentle contrast and flattering skin. Measured from 3 cameras' own renderings.",
+    "source": "Soft slide film: gentle contrast and flattering skin. Measured from 3 cameras' own renderings.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Soft, cool and airy, for fog and haze.",
+    "source": "Soft, cool and airy, for fog and haze.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Softer contrast and gentle, even skin tones.",
+    "source": "Softer contrast and gentle, even skin tones.",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BaseLook.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Softer, grainier black and white, scanned",
+    "source": "Softer, grainier black and white, scanned",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Softer, grainier black and white, scanned. Built from Ilford's published datasheet.",
+    "source": "Softer, grainier black and white, scanned. Built from Ilford's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Standard",
+    "source": "Standard",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Story 9:16",
+    "source": "Story 9:16",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Studio Clean",
+    "source": "Studio Clean",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Summer '98",
+    "source": "Summer '98",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Sunny Gold 200 with soft contrast and more grain",
+    "source": "Sunny Gold 200 with soft contrast and more grain",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Superia 400",
+    "source": "Superia 400",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Superia Snapshots",
+    "source": "Superia Snapshots",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "T-Max 100",
+    "source": "T-Max 100",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "T-Max 400",
+    "source": "T-Max 400",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Teal shadows and warm light, a cinematic city.",
+    "source": "Teal shadows and warm light, a cinematic city.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The 120 frame with its narrow rebate and edge print",
+    "source": "The 120 frame with its narrow rebate and edge print",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The 35 mm frame with its rebate, sprocket holes and edge print",
+    "source": "The 35 mm frame with its rebate, sprocket holes and edge print",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The finest-grained cinema negative, printed on 2383",
+    "source": "The finest-grained cinema negative, printed on 2383",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The finest-grained cinema negative, printed on 2383. Built from Kodak's published datasheet.",
+    "source": "The finest-grained cinema negative, printed on 2383. Built from Kodak's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The legendary K-14 slide: warm reds, deep blues, dense shadows",
+    "source": "The legendary K-14 slide: warm reds, deep blues, dense shadows",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The legendary K-14 slide: warm reds, deep blues, dense shadows. Built from Kodak's published datasheet.",
+    "source": "The legendary K-14 slide: warm reds, deep blues, dense shadows. Built from Kodak's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "The rough black edge of a filed-out negative carrier, on white paper",
+    "source": "The rough black edge of a filed-out negative carrier, on white paper",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Thin Black",
+    "source": "Thin Black",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Thin White",
+    "source": "Thin White",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X 400",
+    "source": "Tri-X 400",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X 400 · Pushed to 1600",
+    "source": "Tri-X 400 · Pushed to 1600",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X Street",
+    "source": "Tri-X Street",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper at grade 1: gentle and open",
+    "source": "Tri-X printed on Multigrade paper at grade 1: gentle and open",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper at grade 1: gentle and open. Built from Kodak · Ilford's published datasheet.",
+    "source": "Tri-X printed on Multigrade paper at grade 1: gentle and open. Built from Kodak · Ilford's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper at grade 4: deep blacks, bright whites",
+    "source": "Tri-X printed on Multigrade paper at grade 4: deep blacks, bright whites",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper at grade 4: deep blacks, bright whites. Built from Kodak · Ilford's published datasheet.",
+    "source": "Tri-X printed on Multigrade paper at grade 4: deep blacks, bright whites. Built from Kodak · Ilford's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper, grade 2",
+    "source": "Tri-X printed on Multigrade paper, grade 2",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X printed on Multigrade paper, grade 2. Built from Kodak · Ilford's published datasheet.",
+    "source": "Tri-X printed on Multigrade paper, grade 2. Built from Kodak · Ilford's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X rated at 1600 and push-processed: gritty and hard",
+    "source": "Tri-X rated at 1600 and push-processed: gritty and hard",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X rated at 1600 and push-processed: gritty and hard. Built from Kodak's published datasheet.",
+    "source": "Tri-X rated at 1600 and push-processed: gritty and hard. Built from Kodak's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X · Darkroom Print",
+    "source": "Tri-X · Darkroom Print",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X · Hard Print",
+    "source": "Tri-X · Hard Print",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tri-X · Soft Print",
+    "source": "Tri-X · Soft Print",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tungsten City",
+    "source": "Tungsten City",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tungsten cinema negative without anti-halation: red glow around lights",
+    "source": "Tungsten cinema negative without anti-halation: red glow around lights",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tungsten cinema negative without anti-halation: red glow around lights. Built from CineStill's published datasheet.",
+    "source": "Tungsten cinema negative without anti-halation: red glow around lights. Built from CineStill's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Tungsten colour negative · ISO 800",
+    "source": "Tungsten colour negative · ISO 800",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "UltraMax 400",
+    "source": "UltraMax 400",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Urban Teal",
+    "source": "Urban Teal",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia 100",
+    "source": "Velvia 100",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia 50",
+    "source": "Velvia 50",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia 50 · Cross-Processed",
+    "source": "Velvia 50 · Cross-Processed",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia Landscapes",
+    "source": "Velvia Landscapes",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia as landscape photographers scan it: open shadows, rich colour",
+    "source": "Velvia as landscape photographers scan it: open shadows, rich colour",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia developed as a negative: punchy, with wild colour shifts",
+    "source": "Velvia developed as a negative: punchy, with wild colour shifts",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia developed as a negative: punchy, with wild colour shifts. Built from Fujifilm's published datasheet.",
+    "source": "Velvia developed as a negative: punchy, with wild colour shifts. Built from Fujifilm's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia's faster, slightly gentler sibling",
+    "source": "Velvia's faster, slightly gentler sibling",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Velvia's faster, slightly gentler sibling. Built from Fujifilm's published datasheet.",
+    "source": "Velvia's faster, slightly gentler sibling. Built from Fujifilm's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vision3 250D · 2383",
+    "source": "Vision3 250D · 2383",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vision3 500T · 2383",
+    "source": "Vision3 500T · 2383",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vision3 500T · 2383 Bleach Bypass",
+    "source": "Vision3 500T · 2383 Bleach Bypass",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vision3 50D · 2383",
+    "source": "Vision3 50D · 2383",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vivid Landscape",
+    "source": "Vivid Landscape",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Vivid Slide",
+    "source": "Vivid Slide",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm",
+    "source": "Warm",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/MaskEffects.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm Negative",
+    "source": "Warm Negative",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm Portrait",
+    "source": "Warm Portrait",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm brown-toned monochrome.",
+    "source": "Warm brown-toned monochrome.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm brown-toned print with soft highlights.",
+    "source": "Warm brown-toned print with soft highlights.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm consumer colour negative with a little more grain",
+    "source": "Warm consumer colour negative with a little more grain",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm consumer colour negative with a little more grain. Built from Kodak's published datasheet.",
+    "source": "Warm consumer colour negative with a little more grain. Built from Kodak's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm consumer film and a light leak",
+    "source": "Warm consumer film and a light leak",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm light and glowing highlights.",
+    "source": "Warm light and glowing highlights.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm oranges and golden yellows for fall color.",
+    "source": "Warm oranges and golden yellows for fall color.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm portrait negative with golden skin and soft highlights.",
+    "source": "Warm portrait negative with golden skin and soft highlights.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm street light over teal shadows.",
+    "source": "Warm street light over teal shadows.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm, amber-tinted highlights and softly faded color.",
+    "source": "Warm, amber-tinted highlights and softly faded color.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm, gentle colour negative, as a Frontier scan renders it",
+    "source": "Warm, gentle colour negative, as a Frontier scan renders it",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift",
+      "packages/RedlampRecipes/Sources/Film/FilmLookCatalog.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm, gentle colour negative, as a Frontier scan renders it. Built from Kodak's published datasheet.",
+    "source": "Warm, gentle colour negative, as a Frontier scan renders it. Built from Kodak's published datasheet.",
+    "context": [
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json",
+      "packages/RedlampRecipes/Resources/BaseLooks/BaseLooks.json"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm, soft daylight color like an old print.",
+    "source": "Warm, soft daylight color like an old print.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Warm, vivid Ektar with open shadows",
+    "source": "Warm, vivid Ektar with open shadows",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Washed-out prints with split-toned shadows and highlights.",
+    "source": "Washed-out prints with split-toned shadows and highlights.",
+    "context": [
+      "packages/RedlampRecipes/Sources/StarterPack.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Wedding Day",
+    "source": "Wedding Day",
+    "context": [
+      "packages/RedlampRecipes/Sources/Film/MoodLooks.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "White 3:4",
+    "source": "White 3:4",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "White 4:5",
+    "source": "White 4:5",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "White Square",
+    "source": "White Square",
+    "context": [
+      "packages/RedlampRecipes/Sources/BorderRecipes.swift"
+    ]
+  },
+  {
+    "table": "BuiltIns",
+    "key": "Whiten Teeth",
+    "source": "Whiten Teeth",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/MaskEffects.swift",
+      "packages/RedlampEngineAPI/Sources/MaskPresets.swift"
+    ]
+  }
+]

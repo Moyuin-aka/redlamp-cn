@@ -56,7 +56,7 @@ final class WelcomeModel {
         showPages()
         guard let player else { return }
         filmOpacity = 0
-        Task {
+        Task { [self] in
             for volume in [0.75, 0.5, 0.25, 0] {
                 player.volume = Float(volume)
                 try? await Task.sleep(for: .milliseconds(60))

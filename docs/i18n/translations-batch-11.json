@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Auxiliary",
+    "key": "%@ AI masks couldn't be computed for their photos.",
+    "translation": "无法为这些照片计算 %@ 个 AI 蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ and %@",
+    "translation": "%@ 和 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ approximated",
+    "translation": "%@ 项近似处理"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ ignored",
+    "translation": "%@ 项已忽略"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ mapped",
+    "translation": "%@ 项已映射"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos",
+    "translation": "%@ 张照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos (%@ and %@ more)",
+    "translation": "%@ 张照片（%@ 项及另外 %@ 项）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos couldn't be put back: the edit can't be read.",
+    "translation": "%@ 张照片无法还原：无法读取编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: %@'s masks couldn't be made for them.",
+    "translation": "%@ 张照片未处理：无法为它们创建 %@ 的蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: edited by a newer Redlamp, or the edit can't be read.",
+    "translation": "%@ 张照片未处理：这些照片由较新版本的 Redlamp 编辑，或编辑无法读取。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: edited in Redlamp since the report.",
+    "translation": "%@ 张照片未处理：报告生成后，这些照片已在 Redlamp 中编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: edited since Auto Sync changed them.",
+    "translation": "%@ 张照片未处理：自动同步更改后，这些照片又被编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: edited while the batch ran.",
+    "translation": "%@ 张照片未处理：批处理运行期间，这些照片被编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos were left alone: they have %@ masks already.",
+    "translation": "%@ 张照片未处理：它们已经有 %@ 个蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ specks",
+    "translation": "%@ 个斑点"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ wasn't saved to %@.",
+    "translation": "%@ 未保存到 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ wasn't saved to %@: %@.",
+    "translation": "%@ 未保存到 %@：%@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ with a Lightroom edit; %@ to convert",
+    "translation": "%@ 项包含 Lightroom 编辑；%@ 项待转换"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 AI mask couldn't be computed for its photo.",
+    "translation": "无法为这张照片计算 1 个 AI 蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 AI mask couldn't be updated and kept its previous result.",
+    "translation": "无法更新 1 个 AI 蒙版，已保留先前结果。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 Star",
+    "translation": "1 星"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo",
+    "translation": "1 张照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo couldn't be put back: the edit can't be read.",
+    "translation": "1 张照片无法还原：无法读取编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: %@'s masks couldn't be made for it.",
+    "translation": "1 张照片未处理：无法为其创建 %@ 的蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: edited by a newer Redlamp, or the edit can't be read.",
+    "translation": "1 张照片未处理：此照片由较新版本的 Redlamp 编辑，或编辑无法读取。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: edited in Redlamp since the report.",
+    "translation": "1 张照片未处理：报告生成后，此照片已在 Redlamp 中编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: edited since Auto Sync changed them.",
+    "translation": "1 张照片未处理：自动同步更改后，此照片又被编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: edited while the batch ran.",
+    "translation": "1 张照片未处理：批处理运行期间，此照片被编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 photo was left alone: it has %@ masks already.",
+    "translation": "1 张照片未处理：它已经有 %@ 个蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 speck",
+    "translation": "1 个斑点"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "2 Stars",
+    "translation": "2 星"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "3 Stars",
+    "translation": "3 星"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "4 Stars",
+    "translation": "4 星"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "5 Stars",
+    "translation": "5 星"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A file couldn't be imported",
+    "translation": "无法导入文件"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Accept Proposals",
+    "translation": "接受建议"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Already edited in Redlamp, keeping their edit: %@",
+    "translation": "已在 Redlamp 中编辑，保留原编辑：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Approximated",
+    "translation": "近似处理"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Blue Label",
+    "translation": "蓝色标签"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clear Rating",
+    "translation": "清除评级"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Convert fully: %@",
+    "translation": "完整转换：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Converted before, not converted again: %@",
+    "translation": "之前已转换，不再重复转换：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Converted when opened, as their size can’t be read before: %@",
+    "translation": "打开时转换，因为无法提前读取尺寸：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Crop, straighten, rotate and flip.",
+    "translation": "裁剪、拉直、旋转和翻转。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "DOMAIN_MAX must exceed DOMAIN_MIN",
+    "translation": "DOMAIN_MAX 必须大于 DOMAIN_MIN"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Debug build: sending is a dry run, and files nothing.",
+    "translation": "调试版本：发送仅为试运行，不会提交问题报告。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Decrease Rating",
+    "translation": "降低评级"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Default rendering",
+    "translation": "默认渲染"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Delete",
+    "translation": "删除"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Demosaic Artefacts",
+    "translation": "去马赛克伪影"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Depth",
+    "translation": "深度"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Depth Map",
+    "translation": "深度图"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Depth Range",
+    "translation": "深度范围"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Detail",
+    "translation": "细节"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Develop",
+    "translation": "显影"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Developing…",
+    "translation": "正在显影…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Display Colour and HDR",
+    "translation": "显示色彩与 HDR"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Done",
+    "translation": "完成"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Downloadable Models",
+    "translation": "可下载模型"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Downloading from iCloud",
+    "translation": "正在从 iCloud 下载"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Downloading from iCloud, %@ of %@ MB",
+    "translation": "正在从 iCloud 下载，%@ / %@ MB"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Downloading from iCloud, %@%%",
+    "translation": "正在从 iCloud 下载，%@%%"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Downloading the model…",
+    "translation": "正在下载模型…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Dry run: nothing was filed",
+    "translation": "试运行：未提交问题报告"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Duplicate",
+    "translation": "重复项"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Each edit is kept in a small file beside its photo. There's nothing to import, and nothing leaves your Mac.",
+    "translation": "每项编辑都保存在照片旁的小文件中。无需导入任何内容，也不会有任何数据离开你的 Mac。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Earlier Sessions",
+    "translation": "早期会话"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Edges",
+    "translation": "边缘"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Edited in a newer version of Redlamp  ·  Changes won't be saved",
+    "translation": "由较新版本的 Redlamp 编辑 · 更改不会保存"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Edits Not Saved",
+    "translation": "编辑未保存"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Edits from another Mac couldn't be merged here  ·  They're kept as they are",
+    "translation": "无法在此合并来自另一台 Mac 的编辑 · 已原样保留"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Edits to %@ can't be saved: %@",
+    "translation": "无法保存对 %@ 的编辑：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Effects",
+    "translation": "效果"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Every time",
+    "translation": "每次"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Everything you know",
+    "translation": "你熟悉的一切"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Export",
+    "translation": "导出"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Export Dialog",
+    "translation": "导出对话框"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Export Looks Different from the Editor",
+    "translation": "导出效果与编辑器中不同"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Export Presets and Export with Previous",
+    "translation": "导出预设和“按上次设置导出”"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Exported %@",
+    "translation": "已导出 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Exporting %@…",
+    "translation": "正在导出 %@…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Exporting Several Photos",
+    "translation": "导出多张照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Exposure",
+    "translation": "曝光"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Favorites and Search",
+    "translation": "收藏夹和搜索"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Favourites",
+    "translation": "收藏夹"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "File names (otherwise Photo A, Photo B)",
+    "translation": "文件名（否则显示为“照片 A”“照片 B”）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "File on GitHub Instead…",
+    "translation": "改为在 GitHub 上提交文件…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film Looks",
+    "translation": "胶片外观"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film Looks Window",
+    "translation": "胶片外观窗口"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film Styles",
+    "translation": "胶片风格"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film stock tables are missing",
+    "translation": "缺少胶片类型查找表"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Films and papers",
+    "translation": "胶片和相纸"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Filmstrip and Selecting Photos",
+    "translation": "胶片栏与照片选择"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Filter Bar and Sorting",
+    "translation": "筛选栏和排序"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Find Adjustment",
+    "translation": "查找调整项"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Find and Remove All",
+    "translation": "查找并全部移除"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Firmware Film Model",
+    "translation": "固件胶片模型"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Flag as Pick",
+    "translation": "标记为留用"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Flag as Rejected",
+    "translation": "标记为排除"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Focus Stacking",
+    "translation": "焦点堆栈"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Folders Panel",
+    "translation": "文件夹面板"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Formats and Quality",
+    "translation": "格式和画质"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Frame under cursor",
+    "translation": "指针下方的帧"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Framing",
+    "translation": "取景"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Free and open source",
+    "translation": "免费且开源"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Freezes",
+    "translation": "冻结"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Fujifilm's LUTs",
+    "translation": "Fujifilm 的 LUT"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Fujifilm's own LUTs are recognised and set up for you: choose the unzipped folder you downloaded.",
+    "translation": "Redlamp 会识别并设置 Fujifilm 自带的 LUT：请选择已下载并解压的文件夹。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo.",
+    "translation": "Fujifilm 自带的胶片模拟 LUT 可从“基础外观”面板导入，并可用于任何照片。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "General Feedback",
+    "translation": "一般反馈"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "General feedback, the website and docs, and the command-line tool.",
+    "translation": "一般反馈、网站和文档，以及命令行工具。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Generative Remove",
+    "translation": "生成式移除"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Get Them from Fujifilm…",
+    "translation": "从 Fujifilm 获取…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "GitHub username",
+    "translation": "GitHub 用户名"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Give a sample on raw.pixls.us",
+    "translation": "在 raw.pixls.us 上提供样本"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Grain",
+    "translation": "颗粒"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Green Label",
+    "translation": "绿色标签"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Grid",
+    "translation": "网格"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hair masks need a photo with its own hair matte, such as an iPhone portrait.",
+    "translation": "头发蒙版需要照片本身带有头发遮罩数据，例如 iPhone 人像照片。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Halation",
+    "translation": "光晕"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hardness",
+    "translation": "硬度"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hardness %@%%",
+    "translation": "硬度 %@%%"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Haven't tried",
+    "translation": "尚未尝试"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Heal",
+    "translation": "修复"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Healed %@ of dust in %@.",
+    "translation": "已修复 %@ 个灰尘斑点，分布在 %@ 张照片中。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Healed %@ specks of dust in %@ photos.",
+    "translation": "已修复 %@ 个灰尘斑点，分布在 %@ 张照片中。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Healing",
+    "translation": "修复"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hearing back",
+    "translation": "等待回复"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Help › Your Reports lists it with its status, and links to it. You don't need a GitHub account to read it or its replies.",
+    "translation": "“帮助 › 你的报告”会列出此报告及其状态，并提供链接。无需 GitHub 账户即可查看报告和回复。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "High ISO (3200 or higher)",
+    "translation": "高 ISO（3200 或更高）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Highlights",
+    "translation": "高光"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Highlights and Clipped Areas",
+    "translation": "高光与溢出区域"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Histogram",
+    "translation": "直方图"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "History & Snapshots",
+    "translation": "历史记录与快照"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "History Panel",
+    "translation": "历史记录面板"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hot Pixels and Banding",
+    "translation": "热像素与色带"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Hover to preview in the editor, click to apply, hold ⌥ to compare with the photo before.",
+    "translation": "悬停可在编辑器中预览，点按可应用，按住 ⌥ 可与修改前的照片比较。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "How could it work?",
+    "translation": "你希望它如何运作？"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "How often?",
+    "translation": "频率如何？"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "I read every report. It's how Redlamp gets better.",
+    "translation": "我会阅读每一份报告。这有助于 Redlamp 不断改进。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Idea",
+    "translation": "想法"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Ignored",
+    "translation": "已忽略"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Images lose their metadata, location included, before they're sent. To show a video, add it to the report on GitHub once it's sent.",
+    "translation": "图像在发送前会移除所有元数据，包括位置信息。若要展示视频，请在报告发送后将视频添加到 GitHub 上的报告中。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Import Photos",
+    "translation": "导入照片"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported %@ Lightroom presets",
+    "translation": "已导入 %@ 个 Lightroom 预设"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported %@ recipes",
+    "translation": "已导入 %@ 个配方"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported %@ recipes, %@ of them from Lightroom presets",
+    "translation": "已导入 %@ 个配方，其中 %@ 个来自 Lightroom 预设"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported 1 Lightroom preset",
+    "translation": "已导入 1 个 Lightroom 预设"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported 1 recipe",
+    "translation": "已导入 1 个配方"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Importing Presets and LUTs",
+    "translation": "正在导入预设和 LUT"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In Use",
+    "translation": "正在使用"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In the Base Looks panel under %@",
+    "translation": "位于“基础外观”面板的 %@ 下"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In the Recipes panel under %@",
+    "translation": "位于“配方”面板的 %@ 下"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In the Recipes panel under %@, and the Base Looks panel under %@",
+    "translation": "位于“配方”面板的 %@ 下，以及“基础外观”面板的 %@ 下"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In the darkroom, there's one light you can work by. It shows you everything, and harms nothing. Redlamp: a raw photo editor for the Mac.",
+    "translation": "在暗房里，有一盏让你安心工作的灯。它呈现一切，却不会造成损害。Redlamp：适用于 Mac 的 RAW 照片编辑器。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Include this screenshot of Redlamp's window",
+    "translation": "附上 Redlamp 窗口的屏幕截图"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Included with your report",
+    "translation": "随报告附上"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Increase Rating",
+    "translation": "提高评级"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Info Overlay",
+    "translation": "信息叠加层"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Insert Recent Steps",
+    "translation": "插入最近步骤"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Installed",
+    "translation": "已安装"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "It shows your photo and its file name, as they were when you opened this, and it will be public.",
+    "translation": "它会显示你打开此页面时的照片和文件名，内容将公开。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "It's early, and you can help",
+    "translation": "产品仍处于早期阶段，你可以帮助改进"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog.",
+    "translation": "照片保留在 Apple 照片中，因此无法导出到原片旁边。请在“导出”对话框中选择导出文件夹。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its edit, snapshots and history are removed. The photo and its other versions stay.",
+    "translation": "其编辑、快照和历史记录会被移除。照片及其其他版本会保留。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its licence comes with its files when it downloads.",
+    "translation": "下载时，许可证会与文件一同提供。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its licence, which came with its files:",
+    "translation": "其许可证（随文件一同提供）："
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its source code, as built",
+    "translation": "其构建版本的源代码"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "JPEG, HEIC, TIFF and PNG",
+    "translation": "JPEG、HEIC、TIFF 和 PNG"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Keep the report and send it the next time Redlamp can reach redlamp.app",
+    "translation": "保留报告，并在 Redlamp 下次能够连接 redlamp.app 时发送"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Keeps it in Help › Your Reports for 30 days",
+    "translation": "在“帮助 › 你的报告”中保留 30 天"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Keyboard Shortcuts",
+    "translation": "键盘快捷键"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Keywords and the Keyword List",
+    "translation": "关键词和关键词列表"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Kind",
+    "translation": "类型"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Label “%@”",
+    "translation": "标签“%@”"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Landscape",
+    "translation": "风景"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Left alone, as their edit can’t be read: %@",
+    "translation": "未处理，因为无法读取编辑：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lens Corrections",
+    "translation": "镜头校正"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Library",
+    "translation": "图库"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Library Health",
+    "translation": "图库健康"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Library Panel",
+    "translation": "图库面板"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Library and Develop Modules",
+    "translation": "图库和显影模块"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Licence and Source Code",
+    "translation": "许可证和源代码"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lightroom process version %@ predates Process 2012, whose sliders Redlamp maps",
+    "translation": "Lightroom 处理版本 %@ 早于 Process 2012；Redlamp 会映射 Process 2012 的滑块"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Lights Out and Full Screen",
+    "translation": "熄灯模式和全屏"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Linear Gradient",
+    "translation": "线性渐变"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "List",
+    "translation": "列表"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Local Adjustments",
+    "translation": "局部调整"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Look tables are for",
+    "translation": "外观查找表适用于"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Loupe",
+    "translation": "放大视图"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Luminance Range",
+    "translation": "亮度范围"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Mapped",
+    "translation": "已映射"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Mark",
+    "translation": "标记"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Mark / Unmark",
+    "translation": "标记 / 取消标记"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Mask Presets",
+    "translation": "蒙版预设"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Masking",
+    "translation": "蒙版"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Masks and local adjustments: AI masks, brushes, gradients and ranges.",
+    "translation": "蒙版和局部调整：AI 蒙版、画笔、渐变和范围。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Measurements only: no pixels, file names, paths, GPS, serial numbers, owner fields or capture times. The contributor ID is random, kept on this Mac, and only counts contributors.",
+    "translation": "仅包含测量数据：不含像素、文件名、路径、GPS、序列号、所有者字段或拍摄时间。贡献者 ID 为随机值，保存在此 Mac 上，仅用于统计贡献者人数。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Memory, Heat and Battery",
+    "translation": "内存、温度和电池"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Merge",
+    "translation": "合并"
+  }
+]

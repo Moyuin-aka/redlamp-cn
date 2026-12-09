@@ -30,14 +30,14 @@ final class HealthSheetModel {
                 return kind
             })
             count = acted.count
-            heading = HealthWords.question(findings.check, count: count, kinds: kinds)
+            heading = LocalizedHealthWords.question(findings.check, count: count, kinds: kinds)
             countLine = plan.map { plan in
-                HealthWords.count(
+                LocalizedHealthWords.count(
                     findings.check, count: plan.photos.count, groups: Set(plan.findings.compactMap(\.group)).count,
                     bytes: plan.bytes,
                 )
             } ?? ""
-            leftOut = HealthWords.leftOut(findings, choosing: chosen)
+            leftOut = LocalizedHealthWords.leftOut(findings, choosing: chosen)
         }
     }
 
@@ -98,7 +98,7 @@ final class HealthSheetModel {
                 self.words = words
                 phase = .ready
             case let .failure(error):
-                phase = .failed(HealthWords.failure(error))
+                phase = .failed(LocalizedHealthWords.failure(error))
             }
             planned = planned ?? .now - requested
             onChange?()
@@ -137,11 +137,11 @@ final class HealthSheetModel {
     }
 
     var what: String {
-        HealthWords.what(check)
+        LocalizedHealthWords.what(check)
     }
 
     var undo: String {
-        HealthWords.undo(check)
+        LocalizedHealthWords.undo(check)
     }
 
     var leftOut: String {
@@ -149,18 +149,22 @@ final class HealthSheetModel {
     }
 
     var choice: String {
-        HealthWords.choice(check, count: selectedApart.count)
+        LocalizedHealthWords.choice(check, count: selectedApart.count)
     }
 
     var actionTitle: String {
-        HealthWords.action(check)
+        LocalizedHealthWords.action(check)
     }
 
     var status: String {
         switch phase {
-        case .planning: HealthWords.planning(check)
-        case .ready: plan?.batch.steps.isEmpty == true ? "Nothing to do: every photo the check found stays." : ""
-        case let .running(done, total): HealthWords.progress(check, done: done, total: total)
+        case .planning: LocalizedHealthWords.planning(check)
+        case .ready: plan?.batch.steps.isEmpty == true ? String(
+                localized: "Nothing to do: every photo the check found stays.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : ""
+        case let .running(done, total): LocalizedHealthWords.progress(check, done: done, total: total)
         case let .failed(message): message
         }
     }
@@ -204,7 +208,11 @@ final class HealthSheetController: NSViewController {
     private let choice = NSButton(checkboxWithTitle: "", target: nil, action: nil)
     private let status = NSTextField(wrappingLabelWithString: "")
     private let progress = NSProgressIndicator()
-    private let cancel = NSButton(title: "Cancel", target: nil, action: nil)
+    private let cancel = NSButton(
+        title: String(localized: "Cancel", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+        target: nil,
+        action: nil,
+    )
     private let accept = NSButton(title: "", target: nil, action: nil)
     /// When the sheet went up, for the regression suite.
     private(set) var shown: ContinuousClock.Instant?
@@ -235,7 +243,7 @@ final class HealthSheetController: NSViewController {
             contentRect: CGRect(x: 0, y: 0, width: width, height: 260), styleMask: [.titled], backing: .buffered,
             defer: false,
         )
-        sheet.title = "Library Health"
+        sheet.title = String(localized: "Library Health", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         sheet.contentViewController = controller
         editor.isModalDialogOpen = true
         current = controller

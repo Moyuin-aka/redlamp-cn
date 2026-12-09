@@ -1,0 +1,877 @@
+[
+  {
+    "table": "Develop",
+    "key": "Show Pins (H)",
+    "translation": "显示控制点（H）"
+  },
+  {
+    "table": "Develop",
+    "key": "Show Sensor Clipping (⌥J)",
+    "translation": "显示传感器溢出（⌥J）"
+  },
+  {
+    "table": "Develop",
+    "key": "Show Spots",
+    "translation": "显示修复点"
+  },
+  {
+    "table": "Develop",
+    "key": "Show in Finder",
+    "translation": "在 Finder 中显示"
+  },
+  {
+    "table": "Develop",
+    "key": "Show in Photos",
+    "translation": "在“照片”中显示"
+  },
+  {
+    "table": "Develop",
+    "key": "Show what the selected swatch selects in colour, and the rest of the photo in grey",
+    "translation": "以彩色显示所选色板选中的区域，其余照片显示为灰色"
+  },
+  {
+    "table": "Develop",
+    "key": "Side by Side",
+    "translation": "并排"
+  },
+  {
+    "table": "Develop",
+    "key": "Simulation",
+    "translation": "模拟"
+  },
+  {
+    "table": "Develop",
+    "key": "Size",
+    "translation": "大小"
+  },
+  {
+    "table": "Develop",
+    "key": "Slide Mount",
+    "translation": "幻灯片框"
+  },
+  {
+    "table": "Develop",
+    "key": "Slide Mount (Plastic)",
+    "translation": "幻灯片框（塑料）"
+  },
+  {
+    "table": "Develop",
+    "key": "Snapshots",
+    "translation": "快照"
+  },
+  {
+    "table": "Develop",
+    "key": "Snow",
+    "translation": "雪景"
+  },
+  {
+    "table": "Develop",
+    "key": "Solo Mode",
+    "translation": "独显模式"
+  },
+  {
+    "table": "Develop",
+    "key": "Solve the mask's edge again from the photo",
+    "translation": "根据照片重新计算蒙版边缘"
+  },
+  {
+    "table": "Develop",
+    "key": "Sony",
+    "translation": "Sony"
+  },
+  {
+    "table": "Develop",
+    "key": "Splits",
+    "translation": "分割"
+  },
+  {
+    "table": "Develop",
+    "key": "Start Over",
+    "translation": "重新开始"
+  },
+  {
+    "table": "Develop",
+    "key": "Start a new edit. The damaged file is kept in the photo's sidecar.",
+    "translation": "开始新的编辑。损坏的文件会保留在照片的附属文件中。"
+  },
+  {
+    "table": "Develop",
+    "key": "Stop downloading this photo's original: it stays on its preview",
+    "translation": "停止下载此照片的原片：预览图仍会保留"
+  },
+  {
+    "table": "Develop",
+    "key": "Stop outlining what was found",
+    "translation": "停止勾勒已找到的内容"
+  },
+  {
+    "table": "Develop",
+    "key": "Straighten: draw along a horizon or vertical (or ⌘-drag in the crop)",
+    "translation": "拉直：沿地平线或垂直线绘制（或在裁剪工具中按住 ⌘ 拖动）"
+  },
+  {
+    "table": "Develop",
+    "key": "Strong Contrast",
+    "translation": "强对比度"
+  },
+  {
+    "table": "Develop",
+    "key": "Style",
+    "translation": "样式"
+  },
+  {
+    "table": "Develop",
+    "key": "Swap the crop between portrait and landscape (X)",
+    "translation": "切换裁剪方向：纵向或横向（X）"
+  },
+  {
+    "table": "Develop",
+    "key": "Teeth",
+    "translation": "牙齿"
+  },
+  {
+    "table": "Develop",
+    "key": "Texture",
+    "translation": "纹理"
+  },
+  {
+    "table": "Develop",
+    "key": "The canvas's shape: Even adds the same margin on every side",
+    "translation": "画布形状：“均匀”会在四边添加相同的边距"
+  },
+  {
+    "table": "Develop",
+    "key": "The frame number, and the film's name when the Base Look is a film stock",
+    "translation": "画幅编号；基础外观为胶片类型时，还显示胶片名称"
+  },
+  {
+    "table": "Develop",
+    "key": "The look of the camera profile embedded in this file",
+    "translation": "此文件内嵌相机配置文件的外观"
+  },
+  {
+    "table": "Develop",
+    "key": "The next fill",
+    "translation": "下一个填充结果"
+  },
+  {
+    "table": "Develop",
+    "key": "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them ",
+    "translation": "Redlamp 移到废纸篓且仍在其中的照片。“放回”（⌘⌫）可将其放回"
+  },
+  {
+    "table": "Develop",
+    "key": "The previous fill",
+    "translation": "上一个填充结果"
+  },
+  {
+    "table": "Develop",
+    "key": "Theme",
+    "translation": "主题"
+  },
+  {
+    "table": "Develop",
+    "key": "This frame covers the photo's edges; a border goes around the photo instead",
+    "translation": "此画框会覆盖照片边缘；边框则环绕照片外侧"
+  },
+  {
+    "table": "Develop",
+    "key": "This spot is filled by FLUX.2 [klein] 4B, an image model, rather than from the photo",
+    "translation": "此区域由图像模型 FLUX.2 [klein] 4B 填充，而非使用照片内容"
+  },
+  {
+    "table": "Develop",
+    "key": "Tone",
+    "translation": "色调"
+  },
+  {
+    "table": "Develop",
+    "key": "Tone Curve",
+    "translation": "色调曲线"
+  },
+  {
+    "table": "Develop",
+    "key": "Transform",
+    "translation": "变换"
+  },
+  {
+    "table": "Develop",
+    "key": "Treatment",
+    "translation": "处理方式"
+  },
+  {
+    "table": "Develop",
+    "key": "Treatment and Base Look",
+    "translation": "处理方式与基础外观"
+  },
+  {
+    "table": "Develop",
+    "key": "Tungsten",
+    "translation": "钨丝灯"
+  },
+  {
+    "table": "Develop",
+    "key": "Uniformity",
+    "translation": "均匀度"
+  },
+  {
+    "table": "Develop",
+    "key": "Update AI Masks",
+    "translation": "更新 AI 蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Update AI Masks, Delete All Masks",
+    "translation": "更新 AI 蒙版，删除所有蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Update Calibration",
+    "translation": "更新校准"
+  },
+  {
+    "table": "Develop",
+    "key": "Upright",
+    "translation": "透视校正"
+  },
+  {
+    "table": "Develop",
+    "key": "Upright and Transform",
+    "translation": "透视校正与变换"
+  },
+  {
+    "table": "Develop",
+    "key": "Use a shot exposed as the meter read, white-balanced on this patch.",
+    "translation": "使用按测光表读数曝光、并以此色块设置白平衡的照片。"
+  },
+  {
+    "table": "Develop",
+    "key": "Vegetation",
+    "translation": "植被"
+  },
+  {
+    "table": "Develop",
+    "key": "Vertical",
+    "translation": "垂直"
+  },
+  {
+    "table": "Develop",
+    "key": "Vibrance",
+    "translation": "自然饱和度"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette",
+    "translation": "晕影"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette Amount",
+    "translation": "晕影强度"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette Feather",
+    "translation": "晕影羽化"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette Highlights",
+    "translation": "晕影高光"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette Midpoint",
+    "translation": "晕影中点"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignette Roundness",
+    "translation": "晕影圆度"
+  },
+  {
+    "table": "Develop",
+    "key": "Visualize Range",
+    "translation": "可视化范围"
+  },
+  {
+    "table": "Develop",
+    "key": "Visualize Spots",
+    "translation": "可视化修复点"
+  },
+  {
+    "table": "Develop",
+    "key": "Warm/Cool",
+    "translation": "暖/冷"
+  },
+  {
+    "table": "Develop",
+    "key": "Water",
+    "translation": "水面"
+  },
+  {
+    "table": "Develop",
+    "key": "What a drag on the photo selects with: a box around the object, or a stroke over it",
+    "translation": "在照片上拖动时的选择方式：框选对象，或在对象上涂抹"
+  },
+  {
+    "table": "Develop",
+    "key": "White",
+    "translation": "白色"
+  },
+  {
+    "table": "Develop",
+    "key": "White Balance",
+    "translation": "白平衡"
+  },
+  {
+    "table": "Develop",
+    "key": "White Balance Selector (W): click a neutral area of the photo",
+    "translation": "白平衡选择器（W）：点按照片中的中性色区域"
+  },
+  {
+    "table": "Develop",
+    "key": "Whites",
+    "translation": "白色色阶"
+  },
+  {
+    "table": "Develop",
+    "key": "Yellow",
+    "translation": "黄色"
+  },
+  {
+    "table": "Develop",
+    "key": "Zoom ratio",
+    "translation": "缩放比例"
+  },
+  {
+    "table": "Develop",
+    "key": "from the target's data sheet",
+    "translation": "根据色卡的数据表"
+  },
+  {
+    "table": "Develop",
+    "key": "Update AI Masks on %@ Photos",
+    "translation": "更新 %@ 张照片上的 AI 蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Show clipping (J)",
+    "translation": "显示溢出警告（J）"
+  },
+  {
+    "table": "Develop",
+    "key": "Unlock the aspect (A)",
+    "translation": "解锁长宽比（A）"
+  },
+  {
+    "table": "Develop",
+    "key": "Turn %@ %@",
+    "translation": "将 %@ %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Version %@ (newer Redlamp)",
+    "translation": "版本 %@（较新的 Redlamp）"
+  },
+  {
+    "table": "Develop",
+    "key": "Version %@ (Current)",
+    "translation": "版本 %@（当前）"
+  },
+  {
+    "table": "Develop",
+    "key": "Version %@",
+    "translation": "版本 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Try Again",
+    "translation": "重试"
+  },
+  {
+    "table": "Develop",
+    "key": "This patch reads L* %@.",
+    "translation": "此色块的 L* 读数为 %@。"
+  },
+  {
+    "table": "Develop",
+    "key": "Synchronize Settings",
+    "translation": "同步设置"
+  },
+  {
+    "table": "Develop",
+    "key": "Synchronize",
+    "translation": "同步"
+  },
+  {
+    "table": "Develop",
+    "key": "The photos weren't %@ to %@",
+    "translation": "照片未能%@到 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Where is “%@” now? It was at %@.",
+    "translation": "“%@”现在位于何处？原位置为 %@。"
+  },
+  {
+    "table": "Develop",
+    "key": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. ",
+    "translation": "“%@”的强度。0 表示保持照片原样；200 表示效果加倍。"
+  },
+  {
+    "table": "Develop",
+    "key": "off",
+    "translation": "关闭"
+  },
+  {
+    "table": "Develop",
+    "key": "on",
+    "translation": "开启"
+  },
+  {
+    "table": "Develop",
+    "key": "Show the spots, their outlines and pins on the photo (H); hide them to see a fill with nothing over it",
+    "translation": "在照片上显示修复点、轮廓和控制点（H）；隐藏它们可查看无叠加内容的填充结果"
+  },
+  {
+    "table": "Develop",
+    "key": "Spot adds a spot where you click; Person and Object remove the person or object you click, and Object what you drag a box around or brush over",
+    "translation": "“修复点”会在点按处添加修复点；“人物”和“对象”会移除点按的人物或对象；“对象”还可通过框选或涂抹来移除"
+  },
+  {
+    "table": "Develop",
+    "key": "What a drag on the photo picks with: a box around the object, or a stroke over it, as in an Objects mask",
+    "translation": "在照片上拖动时的选择方式：像“对象”蒙版一样框选对象或在对象上涂抹"
+  },
+  {
+    "table": "Develop",
+    "key": "Show the photo's edges in white, so dust and specks stand out; Visualize below sets how much shows",
+    "translation": "以白色显示照片边缘，让灰尘和斑点更明显；下方的“可视化”设置显示强度"
+  },
+  {
+    "table": "Develop",
+    "key": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks ",
+    "translation": "每个滑块下方的外观（Lightroom 中称为“配置文件”）。所有外观、胶片类型和 LUT 都位于“基础外观”中"
+  },
+  {
+    "table": "Develop",
+    "key": "Some files can't be used as camera profiles",
+    "translation": "某些文件不能用作相机配置文件"
+  },
+  {
+    "table": "Develop",
+    "key": "Sky masks are better with %@, ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "Develop",
+    "key": "branches, wires and buildings cut off. Without %@, Sky is estimated from the ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "Develop",
+    "key": "photo's colours. %@ on this Mac; your photos are never uploaded. You can ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "Develop",
+    "key": "remove %@ in Settings › Models.",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "Develop",
+    "key": "Show mask. Option-click to show it alone",
+    "translation": "显示蒙版。按住 Option 点按可单独显示"
+  },
+  {
+    "table": "Develop",
+    "key": "Where it stops being full",
+    "translation": "完全覆盖的边界"
+  },
+  {
+    "table": "Develop",
+    "key": "Two numbers, such as 21 × 9 or 1080 × 1350.",
+    "translation": "输入两个数字，例如 21 × 9 或 1080 × 1350。"
+  },
+  {
+    "table": "Develop",
+    "key": "This photo carries no lens correction",
+    "translation": "此照片没有镜头校正"
+  },
+  {
+    "table": "Develop",
+    "key": "can't be used on this photo",
+    "translation": "无法用于此照片"
+  },
+  {
+    "table": "Develop",
+    "key": "Size %@  ·  Feather %@",
+    "translation": "大小 %@  ·  羽化 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "The library hasn't read these photos yet",
+    "translation": "照片库尚未读取这些照片"
+  },
+  {
+    "table": "Develop",
+    "key": "where they were, with their edits; emptying the Trash removes them for good.",
+    "translation": "保留原位置及其编辑；清空废纸篓后将无法恢复。"
+  },
+  {
+    "table": "Develop",
+    "key": "The library is off, so Folders lists folders itself",
+    "translation": "照片库不可用，因此“文件夹”会自行列出文件夹"
+  },
+  {
+    "table": "Develop",
+    "key": "The target collection (+): Photo › Add to Target Collection puts photos in it",
+    "translation": "目标收藏集（+）：“照片 › 添加到目标收藏集”可将照片加入其中"
+  },
+  {
+    "table": "Develop",
+    "key": "and Redlamp keeps its changes to them on this Mac",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "Develop",
+    "key": "them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with ",
+    "translation": "使用上次导入的设置导入；点按此行会打开“从 Apple 照片添加相簿”，并选择“复制到文件夹”"
+  },
+  {
+    "table": "Develop",
+    "key": "Sky masks are better with %@, a %@ download: it finds the sky that branches, wires and buildings cut off. Without it, Sky is estimated from the photo's colours. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+    "translation": "使用 %@（下载大小 %@）可改善天空蒙版：它能识别被树枝、电线和建筑物隔断的天空。没有该模型时，天空区域会根据照片颜色估算。模型在此 Mac 上运行，照片绝不会上传。可在“设置 › 模型”中移除。"
+  },
+  {
+    "table": "Develop",
+    "key": "Sky masks are better with %@, together a %@ download: they find the sky that branches, wires and buildings cut off. Without them, Sky is estimated from the photo's colours. They run on this Mac; your photos are never uploaded. You can remove them in Settings › Models.",
+    "translation": "同时使用 %@（总下载大小 %@）可改善天空蒙版：这些模型能识别被树枝、电线和建筑物隔断的天空。没有这些模型时，天空区域会根据照片颜色估算。模型在此 Mac 上运行，照片绝不会上传。可在“设置 › 模型”中移除。"
+  },
+  {
+    "table": "Develop",
+    "key": "The photos weren't copied to %@",
+    "translation": "照片未能复制到 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "The photos weren't moved to %@",
+    "translation": "照片未能移到 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "person",
+    "translation": "人物"
+  },
+  {
+    "table": "Develop",
+    "key": "object",
+    "translation": "对象"
+  },
+  {
+    "table": "Develop",
+    "key": "X Offset",
+    "translation": "X 偏移"
+  },
+  {
+    "table": "Develop",
+    "key": "Width",
+    "translation": "宽度"
+  },
+  {
+    "table": "Develop",
+    "key": "Y Offset",
+    "translation": "Y 偏移"
+  },
+  {
+    "table": "Develop",
+    "key": "Warmth",
+    "translation": "暖度"
+  },
+  {
+    "table": "Develop",
+    "key": "Variation",
+    "translation": "变化"
+  },
+  {
+    "table": "Develop",
+    "key": "Vignetting",
+    "translation": "晕影"
+  },
+  {
+    "table": "Develop",
+    "key": "Visualize",
+    "translation": "可视化"
+  },
+  {
+    "table": "Develop",
+    "key": "Temp",
+    "translation": "色温"
+  },
+  {
+    "table": "Develop",
+    "key": "Tint",
+    "translation": "色调"
+  },
+  {
+    "table": "Develop",
+    "key": "Smoothness",
+    "translation": "平滑度"
+  },
+  {
+    "table": "Develop",
+    "key": "An album of Apple Photos kept in place: its photos stay in Photos, shown from Photos' own thumbnails, and Redlamp keeps its changes to them on this Mac",
+    "translation": "保留在原位置的 Apple 照片相簿：照片仍保留在“照片”中，并显示其自身缩略图；Redlamp 对照片所做的更改会保留在此 Mac 上"
+  },
+  {
+    "table": "Develop",
+    "key": "%@ in the Apple Photos albums your imports follow, not those kept in Photos. Import brings them with the last import’s settings; a click on the row opens Add Albums from Apple Photos with Copy into a Folder chosen.",
+    "translation": "%@ 位于你导入时关注的 Apple 照片相簿中，而非保留在“照片”中的相簿。导入时会沿用上次导入设置；点按此行会打开“从 Apple 照片添加相簿”，并选择“复制到文件夹”。"
+  },
+  {
+    "table": "Develop",
+    "key": "A smart album of Apple Photos kept in place: its photos are those Photos puts in it",
+    "translation": "保留在原位置的 Apple 照片智能相簿：其中照片由“照片”自动归入"
+  },
+  {
+    "table": "Develop",
+    "key": "A folder of Apple Photos: a click shows the photos of every album kept in it",
+    "translation": "Apple 照片文件夹：点按可显示其中每个保留相簿的照片"
+  },
+  {
+    "table": "Develop",
+    "key": "From Apple Photos",
+    "translation": "来自 Apple 照片"
+  },
+  {
+    "table": "Develop",
+    "key": "From Apple Photos, %@",
+    "translation": "来自 Apple 照片，%@"
+  },
+  {
+    "table": "Develop",
+    "key": "%@ · Person %@",
+    "translation": "%@ · 人物 %@"
+  },
+  {
+    "table": "Design",
+    "key": "Double-click to reset. Shift-drag for fine control. Drag or click the number.",
+    "translation": "双击可重置。按住 Shift 并拖动可精细调整。拖动或点按数值进行设置。"
+  },
+  {
+    "table": "Design",
+    "key": "Double-click to reset. Shift-drag for fine control. ⌘-scroll to adjust. Drag or click the number.",
+    "translation": "双击可重置。按住 Shift 并拖动可精细调整。按住 ⌘ 滚动以调整。拖动或点按数值进行设置。"
+  },
+  {
+    "table": "Design",
+    "key": "Slide Mount",
+    "translation": "幻灯片框"
+  },
+  {
+    "table": "Design",
+    "key": "Tone",
+    "translation": "色调"
+  },
+  {
+    "table": "Design",
+    "key": "Vignette Amount",
+    "translation": "晕影强度"
+  },
+  {
+    "table": "Design",
+    "key": "Vignette Feather",
+    "translation": "晕影羽化"
+  },
+  {
+    "table": "Design",
+    "key": "Vignette Highlights",
+    "translation": "晕影高光"
+  },
+  {
+    "table": "Design",
+    "key": "Vignette Midpoint",
+    "translation": "晕影中点"
+  },
+  {
+    "table": "Design",
+    "key": "Vignette Roundness",
+    "translation": "晕影圆度"
+  },
+  {
+    "table": "Design",
+    "key": "Yellow",
+    "translation": "黄色"
+  },
+  {
+    "table": "Design",
+    "key": "%@ has edits",
+    "translation": "%@ 有编辑"
+  },
+  {
+    "table": "Design",
+    "key": "Edited",
+    "translation": "已编辑"
+  },
+  {
+    "table": "Design",
+    "key": "Turn %@ off",
+    "translation": "关闭 %@"
+  },
+  {
+    "table": "Design",
+    "key": "Turn %@ on",
+    "translation": "开启 %@"
+  },
+  {
+    "table": "Design",
+    "key": "Neutral",
+    "translation": "中性"
+  },
+  {
+    "table": "Design",
+    "key": "Kanagawa",
+    "translation": "Kanagawa"
+  },
+  {
+    "table": "Design",
+    "key": "Tokyo Night",
+    "translation": "Tokyo Night"
+  },
+  {
+    "table": "Design",
+    "key": "Moonlight",
+    "translation": "Moonlight"
+  },
+  {
+    "table": "Design",
+    "key": "Nord",
+    "translation": "Nord"
+  },
+  {
+    "table": "Design",
+    "key": "Solarized",
+    "translation": "Solarized"
+  },
+  {
+    "table": "Design",
+    "key": "Dracula",
+    "translation": "Dracula"
+  },
+  {
+    "table": "Design",
+    "key": "Gruvbox",
+    "translation": "Gruvbox"
+  },
+  {
+    "table": "Design",
+    "key": "Catppuccin",
+    "translation": "Catppuccin"
+  },
+  {
+    "table": "Design",
+    "key": "Rose Pine",
+    "translation": "Rose Pine"
+  },
+  {
+    "table": "Design",
+    "key": "Tone Curve",
+    "translation": "色调曲线"
+  },
+  {
+    "table": "Design",
+    "key": "Transform",
+    "translation": "变换"
+  },
+  {
+    "table": "Design",
+    "key": "Snapshots",
+    "translation": "快照"
+  },
+  {
+    "table": "Design",
+    "key": "X Offset",
+    "translation": "X 偏移"
+  },
+  {
+    "table": "Design",
+    "key": "Width",
+    "translation": "宽度"
+  },
+  {
+    "table": "Design",
+    "key": "Vibrance",
+    "translation": "自然饱和度"
+  },
+  {
+    "table": "Design",
+    "key": "Size",
+    "translation": "大小"
+  },
+  {
+    "table": "Design",
+    "key": "Y Offset",
+    "translation": "Y 偏移"
+  },
+  {
+    "table": "Design",
+    "key": "Warmth",
+    "translation": "暖度"
+  },
+  {
+    "table": "Design",
+    "key": "Whites",
+    "translation": "白色色阶"
+  },
+  {
+    "table": "Design",
+    "key": "Variation",
+    "translation": "变化"
+  },
+  {
+    "table": "Design",
+    "key": "Vignetting",
+    "translation": "晕影"
+  },
+  {
+    "table": "Design",
+    "key": "Vertical",
+    "translation": "垂直"
+  },
+  {
+    "table": "Design",
+    "key": "Visualize",
+    "translation": "可视化"
+  },
+  {
+    "table": "Design",
+    "key": "Texture",
+    "translation": "纹理"
+  },
+  {
+    "table": "Design",
+    "key": "Temp",
+    "translation": "色温"
+  },
+  {
+    "table": "Design",
+    "key": "Tint",
+    "translation": "色调"
+  },
+  {
+    "table": "Design",
+    "key": "Smoothness",
+    "translation": "平滑度"
+  },
+  {
+    "table": "Design",
+    "key": "Style",
+    "translation": "样式"
+  }
+]

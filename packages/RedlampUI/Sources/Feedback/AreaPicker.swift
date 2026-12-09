@@ -28,14 +28,28 @@ struct AreaPicker: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            TextField("Search, for example “object selector” or “export”", text: $query)
-                .textFieldStyle(.roundedBorder)
-                .padding(10)
+            TextField(
+                String(
+                    localized: "Search, for example “object selector” or “export”",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                text: $query,
+            )
+            .textFieldStyle(.roundedBorder)
+            .padding(10)
             if let suggestion, !searching {
                 Button {
                     choose(suggestion.feature.id)
                 } label: {
-                    Label("Suggested from what you were doing: \(suggestion.path)", systemImage: "sparkle")
+                    Label(
+                        String(
+                            localized: "Suggested from what you were doing: \(suggestion.localizedPath)",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                        systemImage: "sparkle",
+                    )
                 }
                 .buttonStyle(.link)
                 .padding(.horizontal, 12)
@@ -54,21 +68,21 @@ struct AreaPicker: View {
     private var browser: some View {
         HStack(spacing: 0) {
             List(FeedbackArea.catalog, selection: $areaID) { area in
-                Label(area.title, systemImage: area.symbol).tag(area.id)
+                Label(area.localizedTitle, systemImage: area.symbol).tag(area.id)
             }
             .overlayScrollers()
             .frame(width: 220)
             Divider()
             VStack(alignment: .leading, spacing: 0) {
                 if let area {
-                    Text(area.summary)
+                    Text(area.localizedSummary)
                         .font(.caption)
                         .foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
                         .padding(.horizontal, 14)
                         .padding(.vertical, 8)
                     List(area.features) { feature in
-                        row(feature.title, detail: nil, id: feature.id)
+                        row(feature.localizedTitle, detail: nil, id: feature.id)
                     }
                     .overlayScrollers()
                 }
@@ -81,14 +95,22 @@ struct AreaPicker: View {
         return Group {
             if found.isEmpty {
                 VStack(spacing: 6) {
-                    Text("Nothing matches “\(query)”.")
-                    Text("Try another word, or choose Something Else › Not Sure.").font(.caption)
+                    Text(String(
+                        localized: "Nothing matches “\(query)”.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    Text(String(
+                        localized: "Try another word, or choose Something Else › Not Sure.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )).font(.caption)
                         .foregroundStyle(.secondary)
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             } else {
                 List(found) { topic in
-                    row(topic.feature.title, detail: topic.area.title, id: topic.id)
+                    row(topic.feature.localizedTitle, detail: topic.area.localizedTitle, id: topic.id)
                 }
                 .overlayScrollers()
             }

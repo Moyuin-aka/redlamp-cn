@@ -1,0 +1,669 @@
+{
+  "table": "Design",
+  "entries": [
+    {
+      "key": "%@ has %@ edited settings: %@",
+      "english": "%@ has %@ edited settings: %@"
+    },
+    {
+      "key": "%@ has edits",
+      "english": "%@ has edits"
+    },
+    {
+      "key": "%@ is laid out for reference and renders in %@.",
+      "english": "%@ is laid out for reference and renders in %@."
+    },
+    {
+      "key": "Amount",
+      "english": "Amount"
+    },
+    {
+      "key": "Angle",
+      "english": "Angle"
+    },
+    {
+      "key": "Aqua",
+      "english": "Aqua"
+    },
+    {
+      "key": "Aspect",
+      "english": "Aspect"
+    },
+    {
+      "key": "Balance",
+      "english": "Balance"
+    },
+    {
+      "key": "Basic",
+      "english": "Basic"
+    },
+    {
+      "key": "Blacks",
+      "english": "Blacks"
+    },
+    {
+      "key": "Blending",
+      "english": "Blending"
+    },
+    {
+      "key": "Bloom",
+      "english": "Bloom"
+    },
+    {
+      "key": "Blue",
+      "english": "Blue"
+    },
+    {
+      "key": "Blue Primary",
+      "english": "Blue Primary"
+    },
+    {
+      "key": "Blue Shift",
+      "english": "Blue Shift"
+    },
+    {
+      "key": "Border",
+      "english": "Border"
+    },
+    {
+      "key": "Calibration",
+      "english": "Calibration"
+    },
+    {
+      "key": "Camera Recipe",
+      "english": "Camera Recipe"
+    },
+    {
+      "key": "Catppuccin",
+      "english": "Catppuccin"
+    },
+    {
+      "key": "Chrome FX Blue",
+      "english": "Chrome FX Blue"
+    },
+    {
+      "key": "Clarity",
+      "english": "Clarity"
+    },
+    {
+      "key": "Color",
+      "english": "Color"
+    },
+    {
+      "key": "Color Chrome",
+      "english": "Color Chrome"
+    },
+    {
+      "key": "Color Detail",
+      "english": "Color Detail"
+    },
+    {
+      "key": "Color Grading",
+      "english": "Color Grading"
+    },
+    {
+      "key": "Color Hue",
+      "english": "Color Hue"
+    },
+    {
+      "key": "Color Mixer",
+      "english": "Color Mixer"
+    },
+    {
+      "key": "Color Noise Reduction",
+      "english": "Color Noise Reduction"
+    },
+    {
+      "key": "Color Saturation",
+      "english": "Color Saturation"
+    },
+    {
+      "key": "Color Smoothness",
+      "english": "Color Smoothness"
+    },
+    {
+      "key": "Contrast",
+      "english": "Contrast"
+    },
+    {
+      "key": "Darks",
+      "english": "Darks"
+    },
+    {
+      "key": "Defringe",
+      "english": "Defringe"
+    },
+    {
+      "key": "Dehaze",
+      "english": "Dehaze"
+    },
+    {
+      "key": "Density",
+      "english": "Density"
+    },
+    {
+      "key": "Detail",
+      "english": "Detail"
+    },
+    {
+      "key": "Distortion",
+      "english": "Distortion"
+    },
+    {
+      "key": "Double-click to reset. Shift-drag for fine control. Drag or click the number.",
+      "english": "Double-click to reset. Shift-drag for fine control. Drag or click the number."
+    },
+    {
+      "key": "Double-click to reset. Shift-drag for fine control. ⌘-scroll to adjust. Drag or click the number.",
+      "english": "Double-click to reset. Shift-drag for fine control. ⌘-scroll to adjust. Drag or click the number."
+    },
+    {
+      "key": "Double-click, or Option-click, to reset %@",
+      "english": "Double-click, or Option-click, to reset %@"
+    },
+    {
+      "key": "Dracula",
+      "english": "Dracula"
+    },
+    {
+      "key": "Dust",
+      "english": "Dust"
+    },
+    {
+      "key": "Dust & Scratches",
+      "english": "Dust & Scratches"
+    },
+    {
+      "key": "Dynamic Range",
+      "english": "Dynamic Range"
+    },
+    {
+      "key": "Edge",
+      "english": "Edge"
+    },
+    {
+      "key": "Edge Print",
+      "english": "Edge Print"
+    },
+    {
+      "key": "Edited",
+      "english": "Edited"
+    },
+    {
+      "key": "Edited · %@",
+      "english": "Edited · %@"
+    },
+    {
+      "key": "Effects",
+      "english": "Effects"
+    },
+    {
+      "key": "Enable Profile Corrections",
+      "english": "Enable Profile Corrections"
+    },
+    {
+      "key": "Exposure",
+      "english": "Exposure"
+    },
+    {
+      "key": "Feather",
+      "english": "Feather"
+    },
+    {
+      "key": "Flow",
+      "english": "Flow"
+    },
+    {
+      "key": "Frame",
+      "english": "Frame"
+    },
+    {
+      "key": "Gap",
+      "english": "Gap"
+    },
+    {
+      "key": "Grain",
+      "english": "Grain"
+    },
+    {
+      "key": "Grain Size",
+      "english": "Grain Size"
+    },
+    {
+      "key": "Green",
+      "english": "Green"
+    },
+    {
+      "key": "Green Amount",
+      "english": "Green Amount"
+    },
+    {
+      "key": "Green Hue High",
+      "english": "Green Hue High"
+    },
+    {
+      "key": "Green Hue Low",
+      "english": "Green Hue Low"
+    },
+    {
+      "key": "Green Primary",
+      "english": "Green Primary"
+    },
+    {
+      "key": "Gruvbox",
+      "english": "Gruvbox"
+    },
+    {
+      "key": "Halation",
+      "english": "Halation"
+    },
+    {
+      "key": "Height",
+      "english": "Height"
+    },
+    {
+      "key": "Highlights",
+      "english": "Highlights"
+    },
+    {
+      "key": "Highlights split",
+      "english": "Highlights split"
+    },
+    {
+      "key": "History",
+      "english": "History"
+    },
+    {
+      "key": "Horizontal",
+      "english": "Horizontal"
+    },
+    {
+      "key": "Hue",
+      "english": "Hue"
+    },
+    {
+      "key": "Hue Range",
+      "english": "Hue Range"
+    },
+    {
+      "key": "Hue Shift",
+      "english": "Hue Shift"
+    },
+    {
+      "key": "Hue Uniformity",
+      "english": "Hue Uniformity"
+    },
+    {
+      "key": "Kanagawa",
+      "english": "Kanagawa"
+    },
+    {
+      "key": "Keyline",
+      "english": "Keyline"
+    },
+    {
+      "key": "Lens Corrections",
+      "english": "Lens Corrections"
+    },
+    {
+      "key": "Light Leak",
+      "english": "Light Leak"
+    },
+    {
+      "key": "Lights",
+      "english": "Lights"
+    },
+    {
+      "key": "Luminance",
+      "english": "Luminance"
+    },
+    {
+      "key": "Luminance Contrast",
+      "english": "Luminance Contrast"
+    },
+    {
+      "key": "Luminance Detail",
+      "english": "Luminance Detail"
+    },
+    {
+      "key": "Luminance Noise Reduction",
+      "english": "Luminance Noise Reduction"
+    },
+    {
+      "key": "Luminance Range",
+      "english": "Luminance Range"
+    },
+    {
+      "key": "Luminance Shift",
+      "english": "Luminance Shift"
+    },
+    {
+      "key": "Luminance Uniformity",
+      "english": "Luminance Uniformity"
+    },
+    {
+      "key": "Magenta",
+      "english": "Magenta"
+    },
+    {
+      "key": "Manual",
+      "english": "Manual"
+    },
+    {
+      "key": "Masking",
+      "english": "Masking"
+    },
+    {
+      "key": "Masks",
+      "english": "Masks"
+    },
+    {
+      "key": "Midpoint",
+      "english": "Midpoint"
+    },
+    {
+      "key": "Midtones split",
+      "english": "Midtones split"
+    },
+    {
+      "key": "Moiré",
+      "english": "Moiré"
+    },
+    {
+      "key": "Moonlight",
+      "english": "Moonlight"
+    },
+    {
+      "key": "Navigator",
+      "english": "Navigator"
+    },
+    {
+      "key": "Neutral",
+      "english": "Neutral"
+    },
+    {
+      "key": "Noise",
+      "english": "Noise"
+    },
+    {
+      "key": "Noise Reduction",
+      "english": "Noise Reduction"
+    },
+    {
+      "key": "None",
+      "english": "None"
+    },
+    {
+      "key": "Nord",
+      "english": "Nord"
+    },
+    {
+      "key": "Opacity",
+      "english": "Opacity"
+    },
+    {
+      "key": "Orange",
+      "english": "Orange"
+    },
+    {
+      "key": "Orange Saturation",
+      "english": "Orange Saturation"
+    },
+    {
+      "key": "Orientation",
+      "english": "Orientation"
+    },
+    {
+      "key": "Post-Crop Vignetting",
+      "english": "Post-Crop Vignetting"
+    },
+    {
+      "key": "Presence",
+      "english": "Presence"
+    },
+    {
+      "key": "Print Border",
+      "english": "Print Border"
+    },
+    {
+      "key": "Profile",
+      "english": "Profile"
+    },
+    {
+      "key": "Purple",
+      "english": "Purple"
+    },
+    {
+      "key": "Purple Amount",
+      "english": "Purple Amount"
+    },
+    {
+      "key": "Purple Hue High",
+      "english": "Purple Hue High"
+    },
+    {
+      "key": "Purple Hue Low",
+      "english": "Purple Hue Low"
+    },
+    {
+      "key": "RESET %@",
+      "english": "RESET %@"
+    },
+    {
+      "key": "Radius",
+      "english": "Radius"
+    },
+    {
+      "key": "Recipes",
+      "english": "Recipes"
+    },
+    {
+      "key": "Red",
+      "english": "Red"
+    },
+    {
+      "key": "Red Primary",
+      "english": "Red Primary"
+    },
+    {
+      "key": "Red Shift",
+      "english": "Red Shift"
+    },
+    {
+      "key": "Refine",
+      "english": "Refine"
+    },
+    {
+      "key": "Remove Chromatic Aberration",
+      "english": "Remove Chromatic Aberration"
+    },
+    {
+      "key": "Rose Pine",
+      "english": "Rose Pine"
+    },
+    {
+      "key": "Rotate",
+      "english": "Rotate"
+    },
+    {
+      "key": "Roughness",
+      "english": "Roughness"
+    },
+    {
+      "key": "Roundness",
+      "english": "Roundness"
+    },
+    {
+      "key": "Saturation",
+      "english": "Saturation"
+    },
+    {
+      "key": "Saturation Range",
+      "english": "Saturation Range"
+    },
+    {
+      "key": "Saturation Shift",
+      "english": "Saturation Shift"
+    },
+    {
+      "key": "Saturation Uniformity",
+      "english": "Saturation Uniformity"
+    },
+    {
+      "key": "Scale",
+      "english": "Scale"
+    },
+    {
+      "key": "Scratches",
+      "english": "Scratches"
+    },
+    {
+      "key": "Shadows",
+      "english": "Shadows"
+    },
+    {
+      "key": "Shadows Hue",
+      "english": "Shadows Hue"
+    },
+    {
+      "key": "Shadows split",
+      "english": "Shadows split"
+    },
+    {
+      "key": "Shape",
+      "english": "Shape"
+    },
+    {
+      "key": "Sharpening",
+      "english": "Sharpening"
+    },
+    {
+      "key": "Sharpness",
+      "english": "Sharpness"
+    },
+    {
+      "key": "Size",
+      "english": "Size"
+    },
+    {
+      "key": "Slide Mount",
+      "english": "Slide Mount"
+    },
+    {
+      "key": "Smoothness",
+      "english": "Smoothness"
+    },
+    {
+      "key": "Snapshots",
+      "english": "Snapshots"
+    },
+    {
+      "key": "Solarized",
+      "english": "Solarized"
+    },
+    {
+      "key": "Style",
+      "english": "Style"
+    },
+    {
+      "key": "Temp",
+      "english": "Temp"
+    },
+    {
+      "key": "Texture",
+      "english": "Texture"
+    },
+    {
+      "key": "Tint",
+      "english": "Tint"
+    },
+    {
+      "key": "Tokyo Night",
+      "english": "Tokyo Night"
+    },
+    {
+      "key": "Tone",
+      "english": "Tone"
+    },
+    {
+      "key": "Tone Curve",
+      "english": "Tone Curve"
+    },
+    {
+      "key": "Transform",
+      "english": "Transform"
+    },
+    {
+      "key": "Turn %@ off",
+      "english": "Turn %@ off"
+    },
+    {
+      "key": "Turn %@ on",
+      "english": "Turn %@ on"
+    },
+    {
+      "key": "Variation",
+      "english": "Variation"
+    },
+    {
+      "key": "Vertical",
+      "english": "Vertical"
+    },
+    {
+      "key": "Vibrance",
+      "english": "Vibrance"
+    },
+    {
+      "key": "Vignette Amount",
+      "english": "Vignette Amount"
+    },
+    {
+      "key": "Vignette Feather",
+      "english": "Vignette Feather"
+    },
+    {
+      "key": "Vignette Highlights",
+      "english": "Vignette Highlights"
+    },
+    {
+      "key": "Vignette Midpoint",
+      "english": "Vignette Midpoint"
+    },
+    {
+      "key": "Vignette Roundness",
+      "english": "Vignette Roundness"
+    },
+    {
+      "key": "Vignetting",
+      "english": "Vignetting"
+    },
+    {
+      "key": "Visualize",
+      "english": "Visualize"
+    },
+    {
+      "key": "Warmth",
+      "english": "Warmth"
+    },
+    {
+      "key": "Whites",
+      "english": "Whites"
+    },
+    {
+      "key": "Width",
+      "english": "Width"
+    },
+    {
+      "key": "X Offset",
+      "english": "X Offset"
+    },
+    {
+      "key": "Y Offset",
+      "english": "Y Offset"
+    },
+    {
+      "key": "Yellow",
+      "english": "Yellow"
+    }
+  ]
+}

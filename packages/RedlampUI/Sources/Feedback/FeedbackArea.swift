@@ -113,7 +113,13 @@ public extension FeedbackArea {
         var scored: [(topic: FeedbackTopic, score: Int, order: Int)] = []
         for area in catalog {
             for feature in area.features {
-                let terms = [feature.title, area.title, "\(area.title) \(feature.title)"] + feature.keywords
+                let terms = [
+                    feature.title,
+                    area.title,
+                    "\(area.title) \(feature.title)",
+                    feature.localizedTitle,
+                    area.localizedTitle,
+                ] + feature.keywords
                 if let score = SearchMatcher.score(words, terms: terms) {
                     scored.append((FeedbackTopic(area: area, feature: feature), score, scored.count))
                 }
@@ -224,5 +230,35 @@ public extension FeedbackArea {
         case .heal: return "healing.heal"
         case .clone: return "healing.clone"
         }
+    }
+}
+
+public extension FeedbackArea {
+    var localizedTitle: String {
+        auxiliaryText(title)
+    }
+
+    var localizedSummary: String {
+        auxiliaryText(summary)
+    }
+}
+
+public extension FeedbackFeature {
+    var localizedTitle: String {
+        if id.hasSuffix(".other"), let areaID = id.split(separator: ".").first,
+           let area = FeedbackArea.area(String(areaID)) {
+            return String(
+                localized: "Something else in \(area.localizedTitle)",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
+        }
+        return auxiliaryText(title)
+    }
+}
+
+public extension FeedbackTopic {
+    var localizedPath: String {
+        "\(area.localizedTitle) › \(feature.localizedTitle)"
     }
 }

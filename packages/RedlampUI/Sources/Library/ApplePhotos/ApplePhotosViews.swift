@@ -50,7 +50,7 @@ struct ApplePhotosPageView: View {
     }
 
     private func working(_ screen: ApplePhotosScreen) -> some View {
-        LightroomSection("Apple Photos") {
+        LightroomSection(String(localized: "Apple Photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)) {
             HStack(spacing: 8) {
                 ProgressView().controlSize(.small)
                 Text(screen.heading)
@@ -138,7 +138,7 @@ struct ApplePhotosAlbumsView: View {
         let screen = shown.screen
         ScrollView(.vertical) {
             VStack(alignment: .leading, spacing: 10) {
-                Text("From")
+                Text(String(localized: "From", table: "LibraryUI", bundle: RedlampLocalization.bundle))
                     .font(.system(size: NSFont.smallSystemFontSize, weight: .semibold))
                     .foregroundStyle(Theme.secondaryLabel)
                 ForEach(screen.groups) { group in
@@ -150,9 +150,13 @@ struct ApplePhotosAlbumsView: View {
                                 .fixedSize(horizontal: false, vertical: true)
                         }
                         if group.albums.isEmpty {
-                            Text("None in Photos")
-                                .font(Typography.caption.font)
-                                .foregroundStyle(Theme.tertiaryLabel)
+                            Text(String(
+                                localized: "None in Photos",
+                                table: "LibraryUI",
+                                bundle: RedlampLocalization.bundle,
+                            ))
+                            .font(Typography.caption.font)
+                            .foregroundStyle(Theme.tertiaryLabel)
                         }
                         ForEach(group.albums) { album in
                             HStack(spacing: 6) {
@@ -163,9 +167,13 @@ struct ApplePhotosAlbumsView: View {
                                     .padding(.leading, CGFloat(album.depth) * 18)
                                 Spacer(minLength: 8)
                                 if album.isKept {
-                                    Text("In Library")
-                                        .font(Typography.caption.font)
-                                        .foregroundStyle(Theme.tertiaryLabel)
+                                    Text(String(
+                                        localized: "In Library",
+                                        table: "LibraryUI",
+                                        bundle: RedlampLocalization.bundle,
+                                    ))
+                                    .font(Typography.caption.font)
+                                    .foregroundStyle(Theme.tertiaryLabel)
                                 }
                                 if let count = album.count {
                                     Text(ProgressText.count(count))
@@ -183,17 +191,37 @@ struct ApplePhotosAlbumsView: View {
                     .accessibilityIdentifier("photos.chosen")
                 if screen.options {
                     ApplePhotosCheckbox(
-                        title: "Include hidden photos", check: screen.includesHidden ? .on : .off,
-                        identifier: "photos.hidden", help: "Photos’ Hidden album’s photos come too",
+                        title: String(
+                            localized: "Include hidden photos",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        ), check: screen.includesHidden ? .on : .off,
+                        identifier: "photos.hidden", help: String(
+                            localized: "Photos’ Hidden album’s photos come too",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        ),
                     ) { actions.includeHidden($0) }
                     ApplePhotosCheckbox(
-                        title: "Follow these albums", check: screen.follows ? .on : .off, identifier: "photos.follow",
-                        help: "The Library panel’s From Apple Photos offers the new photos that arrive in them",
+                        title: String(
+                            localized: "Follow these albums",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        ), check: screen.follows ? .on : .off, identifier: "photos.follow",
+                        help: String(
+                            localized: "The Library panel’s From Apple Photos offers the new photos that arrive in them",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        ),
                     ) { actions.follow($0) }
-                    Text("The Library panel offers the new photos that arrive in albums you follow.")
-                        .font(Typography.caption.font)
-                        .foregroundStyle(Theme.tertiaryLabel)
-                        .fixedSize(horizontal: false, vertical: true)
+                    Text(String(
+                        localized: "The Library panel offers the new photos that arrive in albums you follow.",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .font(Typography.caption.font)
+                    .foregroundStyle(Theme.tertiaryLabel)
+                    .fixedSize(horizontal: false, vertical: true)
                 }
             }
             .padding(.horizontal, 16)
@@ -229,9 +257,13 @@ struct ApplePhotosProgressView: View {
                     Text(ProgressText.count(progress.done))
                         .font(ProgressTypography.figure.font)
                         .foregroundStyle(Theme.value)
-                    Text("of \(ProgressText.count(progress.total, "photo"))")
-                        .font(Typography.label.font)
-                        .foregroundStyle(Theme.secondaryLabel)
+                    Text(String(
+                        localized: "of \(RedlampLocalization.libraryCount(progress.total, "photo"))",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .font(Typography.label.font)
+                    .foregroundStyle(Theme.secondaryLabel)
                     Spacer(minLength: 4)
                     Text("\(Int((progress.fraction * 100).rounded(.down)))%")
                         .font(ProgressTypography.figure.font)
@@ -241,7 +273,11 @@ struct ApplePhotosProgressView: View {
                 PartsBar(fraction: progress.fraction, height: 8)
                     .accessibilityElement(children: .ignore)
                     .accessibilityLabel(progress.title)
-                    .accessibilityValue("\(progress.done) of \(progress.total) photos")
+                    .accessibilityValue(String(
+                        localized: "\(progress.done) of \(progress.total) photos",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                     .accessibilityIdentifier("photos.progress")
                 ForEach(progress.lines, id: \.self) { line in
                     Text(line)

@@ -30,8 +30,8 @@ public final class LibrarySources {
 
         public var title: String {
             switch self {
-            case .library: "Library"
-            case .collections: "Collections"
+            case .library: String(localized: "Library", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            case .collections: String(localized: "Collections", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             }
         }
 

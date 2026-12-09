@@ -17,13 +17,25 @@ final class FilterSearchField: NSTokenField {
     private static let lineHeight: CGFloat = 18
 
     let clearButton = FilterSearchField.button(
-        "xmark.circle.fill", identifier: "library.filter.clear", tip: "Clear the Filter",
+        "xmark.circle.fill", identifier: "library.filter.clear", tip: String(
+            localized: "Clear the Filter",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ),
     )
     let attributeButton = FilterSearchField.button(
-        "line.3.horizontal.decrease.circle", identifier: "library.filter.attribute", tip: "Attribute Row",
+        "line.3.horizontal.decrease.circle", identifier: "library.filter.attribute", tip: String(
+            localized: "Attribute Row",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ),
     )
     let metadataButton = FilterSearchField.button(
-        "tablecells", identifier: "library.filter.metadata", tip: "Metadata Columns",
+        "tablecells", identifier: "library.filter.metadata", tip: String(
+            localized: "Metadata Columns",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ),
     )
     private let glass = NSImageView()
 
@@ -53,7 +65,7 @@ final class FilterSearchField: NSTokenField {
             addSubview(button)
         }
         setAccessibilityIdentifier("library.filter.text")
-        setAccessibilityLabel("Filter")
+        setAccessibilityLabel(String(localized: "Filter", table: "LibraryUI", bundle: RedlampLocalization.bundle))
     }
 
     @available(*, unavailable)
@@ -171,6 +183,7 @@ final class FilterSearchField: NSTokenField {
     /// Shows `text`'s terms as tokens; with `typing`, while the field is edited, the last term, unfinished, as text
     /// being typed, the cursor after it. Nothing it changes reaches the delegate as typed (`isShowing`).
     func show(_ text: String, typing: Bool) {
+        guard (currentEditor() as? NSTextView)?.hasMarkedText() != true else { return }
         var terms = FilterQueryTerms.split(text)
         let last = typing && currentEditor() != nil && !FilterQueryTerms.isFinished(text) ? terms.popLast() : nil
         isShowing = true
@@ -190,6 +203,7 @@ final class FilterSearchField: NSTokenField {
 
     /// Tokenizes at spaces unless a quote or a parenthesis is open in the text being typed.
     func followTyping() {
+        guard (currentEditor() as? NSTextView)?.hasMarkedText() != true else { return }
         let open = typing.map { FilterQueryTerms.isOpen($0.text) } ?? false
         let wanted = open ? Self.tokenizingInsideQuotes : Self.tokenizing
         if tokenizingCharacterSet != wanted {

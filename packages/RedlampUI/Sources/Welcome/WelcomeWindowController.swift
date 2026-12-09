@@ -19,7 +19,7 @@ public final class WelcomeWindowController: NSWindowController, NSWindowDelegate
         model = WelcomeModel(film: film, reduceMotion: reduceMotion)
         self.onClose = onClose
         let window = FilmWindow.make(
-            title: "Welcome to Redlamp",
+            title: String(localized: "Welcome to Redlamp", table: "Auxiliary", bundle: RedlampLocalization.bundle),
             size: WelcomeView.size,
             content: WelcomeView(model: model),
         )

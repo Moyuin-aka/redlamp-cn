@@ -1,0 +1,10 @@
+{
+  "table": "Settings",
+  "entries": [
+    {
+      "key": "Last Rename",
+      "english": "Last Rename",
+      "context": "Generated cache preset id last-rename; existing user-authored presets remain unchanged."
+    }
+  ]
+}

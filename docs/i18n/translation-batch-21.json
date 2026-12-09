@@ -1,0 +1,1202 @@
+[
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ moments without a pick",
+    "source": "%@ of %@ moments without a pick",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: stopping after the photo in hand…",
+    "source": "%@: stopping after the photo in hand…",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ of %@ steps",
+    "source": "%@ of %@ steps",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: putting back, %@",
+    "source": "%@: putting back, %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keywords, or those of “%@”",
+    "source": "Keywords, or those of “%@”",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Keywords to paint",
+    "source": "Keywords to paint",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld%% softer",
+    "source": "%lld%% softer",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Soft",
+    "source": "Soft",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Open in Loupe",
+    "source": "Open in Loupe",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Open in Develop",
+    "source": "Open in Develop",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Show in Photos",
+    "source": "Show in Photos",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Not a Focus Stack",
+    "source": "Not a Focus Stack",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set Rating",
+    "source": "Set Rating",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set Flag",
+    "source": "Set Flag",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Set Color Label",
+    "source": "Set Color Label",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Original",
+    "source": "Original",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this ) has no ( before it",
+    "source": "this ) has no ( before it",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ needs a term after it",
+    "source": "%@ needs a term after it",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ needs a term before it",
+    "source": "%@ needs a term before it",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "- needs a term after it",
+    "source": "- needs a term after it",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this ( isn't closed",
+    "source": "this ( isn't closed",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "there's nothing between these parentheses",
+    "source": "there's nothing between these parentheses",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "there's nothing between these quotes",
+    "source": "there's nothing between these quotes",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a field's name is missing before %@",
+    "source": "a field's name is missing before %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a field",
+    "source": "%@ isn't a field",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't be compared with %@",
+    "source": "%@ can't be compared with %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a comparison takes one value",
+    "source": "a comparison takes one value",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a comparison takes one value, not a range",
+    "source": "a comparison takes one value, not a range",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ needs a value",
+    "source": "%@ needs a value",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a value is missing after this comma",
+    "source": "a value is missing after this comma",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a value is missing before this",
+    "source": "a value is missing before this",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "rating is a whole number from 0 to 5",
+    "source": "rating is a whole number from 0 to 5",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "iso is a number, or a range such as 100..800",
+    "source": "iso is a number, or a range such as 100..800",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "f is a number, or a range such as 1.4..2.8",
+    "source": "f is a number, or a range such as 1.4..2.8",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focal is millimetres, or a range such as 24..70",
+    "source": "focal is millimetres, or a range such as 24..70",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focal35 is millimetres in 35 mm terms, or a range such as 24..70",
+    "source": "focal35 is millimetres in 35 mm terms, or a range such as 24..70",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "widest is an f-number, or a range such as 1.2..2",
+    "source": "widest is an f-number, or a range such as 1.2..2",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "shutter is seconds, such as 1/250 or 2, or a range",
+    "source": "shutter is seconds, such as 1/250 or 2, or a range",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "megapixels is a number, such as 24, or a range such as 24..45",
+    "source": "megapixels is a number, such as 24, or a range such as 24..45",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "aspect is the long side over the short, such as 1.5 or 3:2, or a range",
+    "source": "aspect is the long side over the short, such as 1.5 or 3:2, or a range",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a number",
+    "source": "%@ isn't a number",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "is takes a trait: %@ or %@",
+    "source": "is takes a trait: %@ or %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "flag is pick, reject or none",
+    "source": "flag is pick, reject or none",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is yes or no",
+    "source": "%@ is yes or no",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "has is gps, keywords, caption, title, xmp, creator, copyright or location",
+    "source": "has is gps, keywords, caption, title, xmp, creator, copyright or location",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "orientation is landscape, portrait, square or none",
+    "source": "orientation is landscape, portrait, square or none",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "source is folders or photos",
+    "source": "source is folders or photos",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ext is raw, jpeg, heic, tiff, png or an extension such as cr3",
+    "source": "ext is raw, jpeg, heic, tiff, png or an extension such as cr3",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a range needs a start or an end",
+    "source": "a range needs a start or an end",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this range runs backwards: %@ is more than %@",
+    "source": "this range runs backwards: %@ is more than %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "dates are written 2024, 2024-06, 2024-06-01 or 2024-06-01T14:30, or today, yesterday or last:30d",
+    "source": "dates are written 2024, 2024-06, 2024-06-01 or 2024-06-01T14:30, or today, yesterday or last:30d",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "last: can't start or end a range",
+    "source": "last: can't start or end a range",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this range runs backwards: %@ is after %@",
+    "source": "this range runs backwards: %@ is after %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Filters Off",
+    "source": "Filters Off",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Default Columns",
+    "source": "Default Columns",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Flagged",
+    "source": "Flagged",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Rated",
+    "source": "Rated",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw Files",
+    "source": "Raw Files",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Location Columns",
+    "source": "Location Columns",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Raw",
+    "source": "Raw",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "TIFF",
+    "source": "TIFF",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "PNG",
+    "source": "PNG",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "pick",
+    "source": "pick",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "picks",
+    "source": "picks",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "manual stack",
+    "source": "manual stack",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "manual stacks",
+    "source": "manual stacks",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "raw and JPEG pair",
+    "source": "raw and JPEG pair",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "raw and JPEG pairs",
+    "source": "raw and JPEG pairs",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focus-stack suggestion",
+    "source": "focus-stack suggestion",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "focus-stack suggestions",
+    "source": "focus-stack suggestions",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "missing photo",
+    "source": "missing photo",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "missing photos",
+    "source": "missing photos",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Version",
+    "source": "Version",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Versions",
+    "source": "Versions",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Capture Date",
+    "source": "Capture Date",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Has",
+    "source": "Has",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Country Code",
+    "source": "Country Code",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Megapixels",
+    "source": "Megapixels",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Aspect Ratio",
+    "source": "Aspect Ratio",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "not yet checked against Lightroom",
+    "source": "not yet checked against Lightroom",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Process 2003's and 2010's tone",
+    "source": "Process 2003's and 2010's tone",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lightroom features Redlamp doesn't have",
+    "source": "Lightroom features Redlamp doesn't have",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "values that can't be read",
+    "source": "values that can't be read",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "settings Redlamp doesn't know",
+    "source": "settings Redlamp doesn't know",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lightroom features Redlamp doesn't have yet (OTH-01)",
+    "source": "Lightroom features Redlamp doesn't have yet (OTH-01)",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lightroom features Redlamp doesn't have yet (OTH-03)",
+    "source": "Lightroom features Redlamp doesn't have yet (OTH-03)",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lightroom features Redlamp doesn't have yet (TON-42)",
+    "source": "Lightroom features Redlamp doesn't have yet (TON-42)",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the oldest of the %lld edited or rated copies",
+    "source": "the oldest of the %lld edited or rated copies",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the shortest path of the oldest of the %lld edited or rated copies",
+    "source": "the shortest path of the oldest of the %lld edited or rated copies",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Looking…",
+    "source": "Looking…",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No catalog found in Lightroom Classic's preferences or in Pictures › Lightroom",
+    "source": "No catalog found in Lightroom Classic's preferences or in Pictures › Lightroom",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "changed %@",
+    "source": "changed %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The catalog Lightroom Classic last used",
+    "source": "The catalog Lightroom Classic last used",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The newest catalog in Pictures › Lightroom",
+    "source": "The newest catalog in Pictures › Lightroom",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The catalog chosen",
+    "source": "The catalog chosen",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@%@. It's read, never changed.",
+    "source": "%@: %@%@. It's read, never changed.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photo in %@",
+    "source": "photo in %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photos in %@",
+    "source": "photos in %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Reading the catalog…",
+    "source": "Reading the catalog…",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Lightroom Classic has %@ open: quit Lightroom, or choose a copy of the catalog",
+    "source": "Lightroom Classic has %@ open: quit Lightroom, or choose a copy of the catalog",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp can't read Camera Raw's Settings folder",
+    "source": "Redlamp can't read Camera Raw's Settings folder",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No presets in Camera Raw's Settings folder",
+    "source": "No presets in Camera Raw's Settings folder",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "preset in %@",
+    "source": "preset in %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "presets in %@",
+    "source": "presets in %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Camera Raw's Settings folder",
+    "source": "Camera Raw's Settings folder",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing the presets…",
+    "source": "Importing the presets…",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@. %@",
+    "source": "%@. %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@.",
+    "source": "%@.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@; %@ couldn't be imported.",
+    "source": "%@; %@ couldn't be imported.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No camera or lens profiles on this Mac",
+    "source": "No camera or lens profiles on this Mac",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Used on this Mac only",
+    "source": "Used on this Mac only",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp can't read %@",
+    "source": "Redlamp can't read %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No Adobe camera profiles on this Mac",
+    "source": "No Adobe camera profiles on this Mac",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "where Lightroom Classic and Camera Raw install them",
+    "source": "where Lightroom Classic and Camera Raw install them",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in your Camera Raw folder",
+    "source": "in your Camera Raw folder",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in the files and folders you chose",
+    "source": "in the files and folders you chose",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp reads them where they are, on this Mac only, and lists each camera's in its photos' Base Look menu.",
+    "source": "Redlamp reads them where they are, on this Mac only, and lists each camera's in its photos' Base Look menu.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "No lens profiles on this Mac",
+    "source": "No lens profiles on this Mac",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in Camera Raw's lens profiles",
+    "source": "in Camera Raw's lens profiles",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in your Camera Raw lens profiles",
+    "source": "in your Camera Raw lens profiles",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in your Lens Profiles folder",
+    "source": "in your Lens Profiles folder",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp reads them where they are, on this Mac only. Edits from process 17 on use those in Camera Raw's folders too.",
+    "source": "Redlamp reads them where they are, on this Mac only. Edits from process 17 on use those in Camera Raw's folders too.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Redlamp reads them where they are, on this Mac only.",
+    "source": "Redlamp reads them where they are, on this Mac only.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ imported from “%@”",
+    "source": "%@ imported from “%@”",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the keywords and collections of “%@” imported",
+    "source": "the keywords and collections of “%@” imported",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Catalog: %@, stopped before the end, %@",
+    "source": "Catalog: %@, stopped before the end, %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Catalog: %@, %@",
+    "source": "Catalog: %@, %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Recipes › %@",
+    "source": "Recipes › %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Base Looks › %@",
+    "source": "Base Looks › %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets: %@ imported, %@",
+    "source": "Presets: %@ imported, %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets: %@ imported into %@, %@",
+    "source": "Presets: %@ imported into %@, %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets: %@ imported",
+    "source": "Presets: %@ imported",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Presets: %@ imported into %@",
+    "source": "Presets: %@ imported into %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a Lightroom Classic catalog, or a copy of one: it's read, never changed.",
+    "source": "Choose a Lightroom Classic catalog, or a copy of one: it's read, never changed.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing changes %@ in the library, adding %@ to Folders first. Lightroom’s value replaces the library’s where Lightroom has one.",
+    "source": "Importing changes %@ in the library, adding %@ to Folders first. Lightroom’s value replaces the library’s where Lightroom has one.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing changes %@ in the library. Lightroom’s value replaces the library’s where Lightroom has one.",
+    "source": "Importing changes %@ in the library. Lightroom’s value replaces the library’s where Lightroom has one.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Adding the catalog’s folders to Folders…",
+    "source": "Adding the catalog’s folders to Folders…",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Adding the catalog’s folders: %@ of %@ photos indexed…",
+    "source": "Adding the catalog’s folders: %@ of %@ photos indexed…",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing…",
+    "source": "Importing…",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopping after this part: %@ of %@ photos, part %lld of %lld",
+    "source": "Stopping after this part: %@ of %@ photos, part %lld of %lld",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopping after this part: %@ of %@ photos",
+    "source": "Stopping after this part: %@ of %@ photos",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing: %@ of %@ photos, part %lld of %lld",
+    "source": "Importing: %@ of %@ photos, part %lld of %lld",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Importing: %@ of %@ photos",
+    "source": "Importing: %@ of %@ photos",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Imported.",
+    "source": "Imported.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Imported %@, stopped before the end; %@ couldn’t be written. Undo Import takes it back.",
+    "source": "Imported %@, stopped before the end; %@ couldn’t be written. Undo Import takes it back.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Imported %@; %@ couldn’t be written. Undo Import takes it back.",
+    "source": "Imported %@; %@ couldn’t be written. Undo Import takes it back.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Imported %@, stopped before the end. Undo Import takes it back.",
+    "source": "Imported %@, stopped before the end. Undo Import takes it back.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Imported %@. Undo Import takes it back.",
+    "source": "Imported %@. Undo Import takes it back.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import is taken back.",
+    "source": "The import is taken back.",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Now",
+    "source": "Now",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Next",
+    "source": "Next",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "And %lld more; why, for each, in Details",
+    "source": "And %lld more; why, for each, in Details",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Why, for each, in Details",
+    "source": "Why, for each, in Details",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "root folder",
+    "source": "root folder",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "root folders",
+    "source": "root folders",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "camera profile",
+    "source": "camera profile",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "camera profiles",
+    "source": "camera profiles",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "lens profile",
+    "source": "lens profile",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "lens profiles",
+    "source": "lens profiles",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "There's no catalog at %@",
+    "source": "There's no catalog at %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a Lightroom Classic catalog",
+    "source": "%@ isn't a Lightroom Classic catalog",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ can't be read: %@",
+    "source": "%@ can't be read: %@",
+    "context": []
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The library isn't open yet",
+    "source": "The library isn't open yet",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Favorites",
+    "source": "Favorites",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "My Recipes",
+    "source": "My Recipes",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "In This Photo",
+    "source": "In This Photo",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Adobe Raw",
+    "source": "Adobe Raw",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Camera Matching",
+    "source": "Camera Matching",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your Profiles",
+    "source": "Your Profiles",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Creative",
+    "source": "Creative",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film Stocks",
+    "source": "Film Stocks",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Firmware Model",
+    "source": "Firmware Model",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Fujifilm LUTs",
+    "source": "Fujifilm LUTs",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Imported",
+    "source": "Imported",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Essentials",
+    "source": "Essentials",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Portrait",
+    "source": "Portrait",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color",
+    "source": "Color",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Borders",
+    "source": "Borders",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Camera Recipes",
+    "source": "Camera Recipes",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Film-inspired",
+    "source": "Film-inspired",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Mood",
+    "source": "Mood",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Night",
+    "source": "Night",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Street",
+    "source": "Street",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No image is open.",
+    "source": "No image is open.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Another photo was opened before this one could be rendered.",
+    "source": "Another photo was opened before this one could be rendered.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ is not a supported image.",
+    "source": "%@ is not a supported image.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The image could not be decoded: %@",
+    "source": "The image could not be decoded: %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "JPEG XL mosaic DNGs",
+    "source": "JPEG XL mosaic DNGs",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ aren't supported yet.",
+    "source": "%@ aren't supported yet.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "No Metal GPU is available.",
+    "source": "No Metal GPU is available.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Rendering failed: %@",
+    "source": "Rendering failed: %@",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This build has no generative model.",
+    "source": "This build has no generative model.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Generative fill's model isn't published yet.",
+    "source": "Generative fill's model isn't published yet.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "iCloud can't be reached: this photo's original isn't on this Mac",
+    "source": "iCloud can't be reached: this photo's original isn't on this Mac",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Apple Photos no longer has this photo",
+    "source": "Apple Photos no longer has this photo",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp isn't allowed to read Photos",
+    "source": "Redlamp isn't allowed to read Photos",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.001",
+    "source": "Redlamp opened the file.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.002",
+    "source": "Nikon's High Efficiency NEFs (HE and HE*) don't open yet: LibRaw 0.22 can't read them.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.003",
+    "source": "JPEG XL mosaic DNGs don't open yet.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.004",
+    "source": "The camera has no colour matrix, so its colours can't be right.",
+    "context": []
+  }
+]

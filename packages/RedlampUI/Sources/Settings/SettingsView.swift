@@ -33,32 +33,56 @@ public struct SettingsView: View {
 
     public var body: some View {
         TabView {
-            Tab("Appearance", systemImage: "paintpalette") {
+            Tab(
+                String(localized: "Appearance", table: "Settings", bundle: RedlampLocalization.bundle),
+                systemImage: "paintpalette",
+            ) {
                 AppearanceSettings(theme: theme)
             }
             if let library {
-                Tab("Library", systemImage: "photo.stack") {
+                Tab(
+                    String(localized: "Library", table: "Settings", bundle: RedlampLocalization.bundle),
+                    systemImage: "photo.stack",
+                ) {
                     LibrarySettings(library: library)
                 }
             }
-            Tab("Import", systemImage: "sdcard") {
+            Tab(
+                String(localized: "Import", table: "Settings", bundle: RedlampLocalization.bundle),
+                systemImage: "sdcard",
+            ) {
                 ImportSettingsView(preferences: .shared)
             }
-            Tab("Shortcuts", systemImage: "keyboard") {
+            Tab(
+                String(localized: "Shortcuts", table: "Settings", bundle: RedlampLocalization.bundle),
+                systemImage: "keyboard",
+            ) {
                 ShortcutsSettings()
             }
             if let engine {
-                Tab("Models", systemImage: "cpu") {
+                Tab(
+                    String(localized: "Models", table: "Settings", bundle: RedlampLocalization.bundle),
+                    systemImage: "cpu",
+                ) {
                     ModelsSettings(engine: engine)
                 }
             }
-            Tab("Experimental", systemImage: "flask") {
+            Tab(
+                String(localized: "Experimental", table: "Settings", bundle: RedlampLocalization.bundle),
+                systemImage: "flask",
+            ) {
                 FirmwareModelSettings(recipes: recipes)
             }
-            Tab("Privacy", systemImage: "hand.raised") {
+            Tab(
+                String(localized: "Privacy", table: "Settings", bundle: RedlampLocalization.bundle),
+                systemImage: "hand.raised",
+            ) {
                 PrivacySettings(activityLog: .shared)
             }
-            Tab("About", systemImage: "info.circle") {
+            Tab(
+                String(localized: "About", table: "Settings", bundle: RedlampLocalization.bundle),
+                systemImage: "info.circle",
+            ) {
                 AboutSettings(checksForUpdates: checksForUpdates, showsWhatsNew: showsWhatsNew, engine: engine)
             }
         }
@@ -73,70 +97,98 @@ private struct AppearanceSettings: View {
         Form {
             Section {
                 ThemePicker(selection: $theme.selection)
-                Picker("Appearance", selection: $theme.selection.appearance) {
-                    Label("Dark", systemImage: "moon.fill").tag(ThemeAppearance.dark)
-                    Label("Light", systemImage: "sun.max.fill").tag(ThemeAppearance.light)
+                Picker(
+                    String(localized: "Appearance", table: "Settings", bundle: RedlampLocalization.bundle),
+                    selection: $theme.selection.appearance,
+                ) {
+                    Label(
+                        String(localized: "Dark", table: "Settings", bundle: RedlampLocalization.bundle),
+                        systemImage: "moon.fill",
+                    ).tag(ThemeAppearance.dark)
+                    Label(
+                        String(localized: "Light", table: "Settings", bundle: RedlampLocalization.bundle),
+                        systemImage: "sun.max.fill",
+                    ).tag(ThemeAppearance.light)
                 }
                 .pickerStyle(.segmented)
-                LabeledContent("Tint") {
+                LabeledContent(String(localized: "Tint", table: "Settings", bundle: RedlampLocalization.bundle)) {
                     TintSlider(tint: $theme.selection.tint)
                 }
             } footer: {
-                Text("""
+                Text(String(localized: """
                 Neutral is Redlamp's own grey, which never tints your judgment of color. \
                 Lower the tint to keep a theme's tones without its hue.
-                """)
-                .formFooter()
+                """, table: "Settings", bundle: RedlampLocalization.bundle))
+                    .formFooter()
             }
             Section {
-                LabeledContent("Transparency") {
+                LabeledContent(String(
+                    localized: "Transparency",
+                    table: "Settings",
+                    bundle: RedlampLocalization.bundle,
+                )) {
                     TransparencySlider(transparency: $theme.panelTransparency)
                 }
             } footer: {
-                Text("""
+                Text(String(localized: """
                 How much of the blurred window background shows through the panels and the \
                 filmstrip. At 0 % they are solid, so a zoomed-in photo passing beneath them \
                 can't tint them. Reduce Transparency in Accessibility settings makes them solid.
-                """)
-                .formFooter()
+                """, table: "Settings", bundle: RedlampLocalization.bundle))
+                    .formFooter()
             }
             Section {
-                Toggle("Tint native controls", isOn: $theme.selection.tintsNativeControls)
+                Toggle(
+                    String(localized: "Tint native controls", table: "Settings", bundle: RedlampLocalization.bundle),
+                    isOn: $theme.selection.tintsNativeControls,
+                )
             } footer: {
-                Text("""
+                Text(String(localized: """
                 Checkboxes, segmented pickers and buttons take the theme's accent \
                 instead of the one chosen in System Settings.
-                """)
-                .formFooter()
+                """, table: "Settings", bundle: RedlampLocalization.bundle))
+                    .formFooter()
             }
             CommandPaletteThemeSettings(theme: theme)
             Section {
-                Toggle("Hide automatically", isOn: Bindable(FilmstripPreference.shared).hidesAutomatically)
-                    .accessibilityIdentifier("settings.filmstrip.hide-automatically")
-                Toggle("Show info line", isOn: Bindable(FilmstripPreference.shared).showsInfoLine)
-                    .accessibilityIdentifier("settings.filmstrip.info-line")
-                Picker("Thumbnails", selection: Binding(
-                    get: { FilmstripSize(cellHeight: FilmstripPreference.shared.cellHeight) },
-                    set: { size in size.map { FilmstripPreference.shared.resize(to: $0.cellHeight) } },
-                )) {
-                    Text("Small").tag(FilmstripSize?.some(.small))
-                    Text("Medium").tag(FilmstripSize?.some(.medium))
-                    Text("Large").tag(FilmstripSize?.some(.large))
+                Toggle(
+                    String(localized: "Hide automatically", table: "Settings", bundle: RedlampLocalization.bundle),
+                    isOn: Bindable(FilmstripPreference.shared).hidesAutomatically,
+                )
+                .accessibilityIdentifier("settings.filmstrip.hide-automatically")
+                Toggle(
+                    String(localized: "Show info line", table: "Settings", bundle: RedlampLocalization.bundle),
+                    isOn: Bindable(FilmstripPreference.shared).showsInfoLine,
+                )
+                .accessibilityIdentifier("settings.filmstrip.info-line")
+                Picker(
+                    String(localized: "Thumbnails", table: "Settings", bundle: RedlampLocalization.bundle),
+                    selection: Binding(
+                        get: { FilmstripSize(cellHeight: FilmstripPreference.shared.cellHeight) },
+                        set: { size in size.map { FilmstripPreference.shared.resize(to: $0.cellHeight) } },
+                    ),
+                ) {
+                    Text(String(localized: "Small", table: "Settings", bundle: RedlampLocalization.bundle))
+                        .tag(FilmstripSize?.some(.small))
+                    Text(String(localized: "Medium", table: "Settings", bundle: RedlampLocalization.bundle))
+                        .tag(FilmstripSize?.some(.medium))
+                    Text(String(localized: "Large", table: "Settings", bundle: RedlampLocalization.bundle))
+                        .tag(FilmstripSize?.some(.large))
                 }
                 .pickerStyle(.segmented)
                 .accessibilityIdentifier("settings.filmstrip.size")
             } header: {
-                Text("Filmstrip")
+                Text(String(localized: "Filmstrip", table: "Settings", bundle: RedlampLocalization.bundle))
             } footer: {
-                Text("""
+                Text(String(localized: """
                 The filmstrip slides in when the pointer reaches the bottom of the window, and away \
                 once it leaves. Turned off, the filmstrip stays up and the photo is fitted above it. \
                 The info line shows the folder, the count and the open photo above the thumbnails; \
                 hidden, a selection's Sync, a sync's progress and a focus stack found show at the \
                 filmstrip's top edge. Drag that edge to size the thumbnails between Small and Large. \
                 View › Filmstrip and the filmstrip's own menu change these too.
-                """)
-                .formFooter()
+                """, table: "Settings", bundle: RedlampLocalization.bundle))
+                    .formFooter()
             }
         }
         .overlayScrollers()
@@ -151,34 +203,47 @@ private struct CommandPaletteThemeSettings: View {
 
     var body: some View {
         Section {
-            Picker("Theme", selection: Binding(
-                get: { theme.paletteSelection != nil },
-                // Starts from the app's theme, so choosing one changes only what's picked.
-                set: { theme.paletteSelection = $0 ? (theme.paletteSelection ?? theme.selection) : nil },
-            )) {
-                Text("Same as the app").tag(false)
-                Text("Its own").tag(true)
+            Picker(
+                String(localized: "Theme", table: "Settings", bundle: RedlampLocalization.bundle),
+                selection: Binding(
+                    get: { theme.paletteSelection != nil },
+                    // Starts from the app's theme, so choosing one changes only what's picked.
+                    set: { theme.paletteSelection = $0 ? (theme.paletteSelection ?? theme.selection) : nil },
+                ),
+            ) {
+                Text(String(localized: "Same as the app", table: "Settings", bundle: RedlampLocalization.bundle))
+                    .tag(false)
+                Text(String(localized: "Its own", table: "Settings", bundle: RedlampLocalization.bundle)).tag(true)
             }
             .pickerStyle(.segmented)
             if theme.paletteSelection != nil {
                 ThemePicker(selection: paletteSelection)
-                Picker("Appearance", selection: paletteSelection.appearance) {
-                    Label("Dark", systemImage: "moon.fill").tag(ThemeAppearance.dark)
-                    Label("Light", systemImage: "sun.max.fill").tag(ThemeAppearance.light)
+                Picker(
+                    String(localized: "Appearance", table: "Settings", bundle: RedlampLocalization.bundle),
+                    selection: paletteSelection.appearance,
+                ) {
+                    Label(
+                        String(localized: "Dark", table: "Settings", bundle: RedlampLocalization.bundle),
+                        systemImage: "moon.fill",
+                    ).tag(ThemeAppearance.dark)
+                    Label(
+                        String(localized: "Light", table: "Settings", bundle: RedlampLocalization.bundle),
+                        systemImage: "sun.max.fill",
+                    ).tag(ThemeAppearance.light)
                 }
                 .pickerStyle(.segmented)
-                LabeledContent("Tint") {
+                LabeledContent(String(localized: "Tint", table: "Settings", bundle: RedlampLocalization.bundle)) {
                     TintSlider(tint: paletteSelection.tint)
                 }
             }
         } header: {
-            Text("Command Palette")
+            Text(String(localized: "Command Palette", table: "Settings", bundle: RedlampLocalization.bundle))
         } footer: {
-            Text("""
+            Text(String(localized: """
             The command palette (⌘K) floats over the photo. Give it its own theme to set it \
             apart from the panels, for example a light palette over a dark editor.
-            """)
-            .formFooter()
+            """, table: "Settings", bundle: RedlampLocalization.bundle))
+                .formFooter()
         }
     }
 
@@ -208,19 +273,44 @@ private struct AboutSettings: View {
                 .foregroundStyle(.secondary)
                 .textSelection(.enabled)
             if let checksForUpdates {
-                Toggle("Automatically check for updates", isOn: checksForUpdates)
-                    .padding(.top, 4)
+                Toggle(
+                    String(
+                        localized: "Automatically check for updates",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: checksForUpdates,
+                )
+                .padding(.top, 4)
             }
             if let showsWhatsNew {
-                Toggle("Show what's new after updates", isOn: showsWhatsNew)
+                Toggle(
+                    String(
+                        localized: "Show what's new after updates",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: showsWhatsNew,
+                )
             }
-            Text("Redlamp develops your raw photos without ever touching the originals.")
-                .multilineTextAlignment(.center)
-                .padding(.top, 10)
-            Link("Support Redlamp", destination: SettingsView.supportURL)
-                .padding(.top, 4)
+            Text(String(
+                localized: "Redlamp develops your raw photos without ever touching the originals.",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .multilineTextAlignment(.center)
+            .padding(.top, 10)
+            Link(
+                String(localized: "Support Redlamp", table: "Settings", bundle: RedlampLocalization.bundle),
+                destination: SettingsView.supportURL,
+            )
+            .padding(.top, 4)
             if let engine {
-                Button("Acknowledgements and Trademarks") { AcknowledgementsWindowController.show(engine: engine) }
+                Button(String(
+                    localized: "Acknowledgements and Trademarks",
+                    table: "Settings",
+                    bundle: RedlampLocalization.bundle,
+                )) { AcknowledgementsWindowController.show(engine: engine) }
                     .buttonStyle(.link)
             }
             if let copyright = info["NSHumanReadableCopyright"] as? String {
@@ -238,7 +328,11 @@ private struct AboutSettings: View {
     private var version: String {
         let short = info["CFBundleShortVersionString"] as? String ?? "–"
         let build = info["CFBundleVersion"] as? String
-        return build.map { "Version \(short) (\($0))" } ?? "Version \(short)"
+        return build.map { String(
+            localized: "Version \(short) (\($0))",
+            table: "Settings",
+            bundle: RedlampLocalization.bundle,
+        ) } ?? String(localized: "Version \(short)", table: "Settings", bundle: RedlampLocalization.bundle)
     }
 }
 

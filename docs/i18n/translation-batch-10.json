@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "LibraryUI",
+    "key": "%@ is a word, such as %@",
+    "source": "%@ is a word, such as %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ is missing before this %@",
+    "source": "%@ is missing before this %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a modifier",
+    "source": "%@ isn't a modifier"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a range: write 5..8, 5.., ..3 or -4.., counting from 1 at the start or from -1 at the end",
+    "source": "%@ isn't a range: write 5..8, 5.., ..3 or -4.., counting from 1 at the start or from -1 at the end"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a token",
+    "source": "%@ isn't a token"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't a zone: write camera, local, utc, an offset such as +05:30, or a zone such as Europe/Lisbon",
+    "source": "%@ isn't a zone: write camera, local, utc, an offset such as +05:30, or a zone such as Europe/Lisbon"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ isn't part of a date: use yyyy, MM, dd, HH, mm, ss or SSS, and put text in 'quotes'",
+    "source": "%@ isn't part of a date: use yyyy, MM, dd, HH, mm, ss or SSS, and put text in 'quotes'"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ takes a format and a zone, as in {%@:yyyyMMdd-HHmmss:utc}",
+    "source": "%@ takes a format and a zone, as in {%@:yyyyMMdd-HHmmss:utc}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ takes its number of digits, as in {%@:4}",
+    "source": "%@ takes its number of digits, as in {%@:4}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ takes its text, as in %@:%@",
+    "source": "%@ takes its text, as in %@:%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ takes no value",
+    "source": "%@ takes no value"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ takes the characters to keep, as in {%@:-4..}",
+    "source": "%@ takes the characters to keep, as in {%@:-4..}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "; did you mean %@?",
+    "source": "; did you mean %@?"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a folder's level is 1 for its own folder, 2 for its parent, and so on",
+    "source": "a folder's level is 1 for its own folder, 2 for its parent, and so on"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a modifier's name",
+    "source": "a modifier's name"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a quote can't be inside a value: put the whole value in quotes",
+    "source": "a quote can't be inside a value: put the whole value in quotes"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a second's fraction has at most 9 digits",
+    "source": "a second's fraction has at most 9 digits"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a sequence counts in the job, folder or extension, as in {sequence:4:folder}",
+    "source": "a sequence counts in the job, folder or extension, as in {sequence:4:folder}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a template holds at most %@ tokens",
+    "source": "a template holds at most %@ tokens"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a token's name",
+    "source": "a token's name"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a token's name is missing between these braces",
+    "source": "a token's name is missing between these braces"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a { can only be in a value in quotes",
+    "source": "a { can only be in a value in quotes"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "after a value in quotes comes :, | or }",
+    "source": "after a value in quotes comes :, | or }"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "counter needs a name, as in {counter:shoot:4}: each name keeps its own count",
+    "source": "counter needs a name, as in {counter:shoot:4}: each name keeps its own count"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "counter takes its name and digits, as in {counter:shoot:4}",
+    "source": "counter takes its name and digits, as in {counter:shoot:4}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "folder takes how many levels up the folder is, as in {folder:2} for its parent",
+    "source": "folder takes how many levels up the folder is, as in {folder:2} for its parent"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "keywords takes the text to put between them, as in {keywords:\"-\"}",
+    "source": "keywords takes the text to put between them, as in {keywords:\"-\"}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photo's",
+    "source": "photo's"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photos",
+    "source": "photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photos found, of %@",
+    "source": "photos found, of %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photos'",
+    "source": "photos'"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "places",
+    "source": "places"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "range takes the characters to keep, as in range:-4..",
+    "source": "range takes the characters to keep, as in range:-4.."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "rating",
+    "source": "rating"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "ratings",
+    "source": "ratings"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "raw",
+    "source": "raw"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "raws",
+    "source": "raws"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "regex takes a pattern, what to put instead and i to ignore case, as in regex:\"^IMG_\":\"\":i",
+    "source": "regex takes a pattern, what to put instead and i to ignore case, as in regex:\"^IMG_\":\"\":i"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "replace takes the text to find and the text to put instead, as in replace:IMG_:Photo-",
+    "source": "replace takes the text to find and the text to put instead, as in replace:IMG_:Photo-"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "s",
+    "source": "s"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "sequence takes its digits and what it counts in, as in {sequence:4:folder}",
+    "source": "sequence takes its digits and what it counts in, as in {sequence:4:folder}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "set",
+    "source": "set"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "sets",
+    "source": "sets"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "shortened",
+    "source": "shortened"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "sidecar",
+    "source": "sidecar"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "sidecars",
+    "source": "sidecars"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "smart collection",
+    "source": "smart collection"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "smart collections",
+    "source": "smart collections"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "something went wrong",
+    "source": "something went wrong"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "text takes the name of the job's text, as in {text:shoot}",
+    "source": "text takes the name of the job's text, as in {text:shoot}"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the Mac cooling down",
+    "source": "the Mac cooling down"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the digits are a number from 1 to %@, as in {sequence:4} for 0001",
+    "source": "the digits are a number from 1 to %@, as in {sequence:4} for 0001"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the last value of regex is i, to ignore case",
+    "source": "the last value of regex is i, to ignore case"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the library was closed",
+    "source": "the library was closed"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the regular expression is missing",
+    "source": "the regular expression is missing"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "the text to replace is missing",
+    "source": "the text to replace is missing"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "their",
+    "source": "their"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "their rules ask for what Redlamp doesn't have",
+    "source": "their rules ask for what Redlamp doesn't have"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "they are",
+    "source": "they are"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this ' isn't closed: end the text with '",
+    "source": "this ' isn't closed: end the text with '"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this quote isn't closed",
+    "source": "this quote isn't closed"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this regular expression isn't valid",
+    "source": "this regular expression isn't valid"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this { isn't closed: end the token with }",
+    "source": "this { isn't closed: end the token with }"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "this } doesn't close a token; write }} for a brace in the name",
+    "source": "this } doesn't close a token; write }} for a brace in the name"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "to Redlamp on this Mac",
+    "source": "to Redlamp on this Mac"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "trimmed",
+    "source": "trimmed"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "unchanged",
+    "source": "unchanged"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "version",
+    "source": "version"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "versions",
+    "source": "versions"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "video",
+    "source": "video"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "videos",
+    "source": "videos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "{%@} takes no value",
+    "source": "{%@} takes no value"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” couldn't be read: %@",
+    "source": "“%@” couldn't be read: %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "“%@” isn't in the library any more, so nothing was moved",
+    "source": "“%@” isn't in the library any more, so nothing was moved"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "⌘-click adds or removes a photo, ⇧-click selects a range; ⌥⌘D keeps only this one",
+    "source": "⌘-click adds or removes a photo, ⇧-click selects a range; ⌥⌘D keeps only this one"
+  },
+  {
+    "table": "Auxiliary",
+    "key": " · %@ frames couldn't be read, left out",
+    "source": " · %@ frames couldn't be read, left out"
+  },
+  {
+    "table": "Auxiliary",
+    "key": " · 1 frame couldn't be read, left out",
+    "source": " · 1 frame couldn't be read, left out"
+  },
+  {
+    "table": "Auxiliary",
+    "key": " · depth confident over %.0f%%",
+    "source": " · depth confident over %.0f%%"
+  },
+  {
+    "table": "Auxiliary",
+    "key": " · focus breathing %.1f%%",
+    "source": " · focus breathing %.1f%%"
+  },
+  {
+    "table": "Auxiliary",
+    "key": " · merged in %.0f s",
+    "source": " · merged in %.0f s"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ AI masks couldn't be updated and kept their previous result.",
+    "source": "%@ AI masks couldn't be updated and kept their previous result."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ can't start over: %@",
+    "source": "%@ can't start over: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ changed: tones no longer as measured",
+    "source": "%@ changed: tones no longer as measured"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ couldn't be downloaded: %@",
+    "source": "%@ couldn't be downloaded: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ couldn't be read, so the merge left it out — click to leave it out of the stack",
+    "source": "%@ couldn't be read, so the merge left it out — click to leave it out of the stack"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ footage",
+    "source": "%@ footage"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ masks aren't available on this device yet.",
+    "source": "%@ masks aren't available on this device yet."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ masks need the SAM 3 evaluation model.",
+    "source": "%@ masks need the SAM 3 evaluation model."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ merge",
+    "source": "%@ merge"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ more",
+    "source": "%@ more"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ of %@ frames",
+    "source": "%@ of %@ frames"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ of %@ tested",
+    "source": "%@ of %@ tested"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ replies",
+    "source": "%@ replies"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ simulations read from %@",
+    "source": "%@ simulations read from %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ strokes",
+    "source": "%@ strokes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ — click to include",
+    "source": "%@ — click to include"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ — click to leave out",
+    "source": "%@ — click to leave out"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@, for %@. You can read the report before you send it.",
+    "source": "%@, for %@. You can read the report before you send it."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@. You can read the report before you send it.",
+    "source": "%@. You can read the report before you send it."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 reply",
+    "source": "1 reply"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "1 stroke",
+    "source": "1 stroke"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A Photo Won't Open",
+    "source": "A Photo Won't Open"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A portrait frame",
+    "source": "A portrait frame"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A report on a crash or a hang is a bug",
+    "source": "A report on a crash or a hang is a bug"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "AI Model Downloads",
+    "source": "AI Model Downloads"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "About what I was doing just now",
+    "source": "About what I was doing just now"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Acknowledgements",
+    "source": "Acknowledgements"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Acknowledgements…",
+    "source": "Acknowledgements…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Add",
+    "source": "Add"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Add Image…",
+    "source": "Add Image…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Add to Favourites",
+    "source": "Add to Favourites"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Adds the last things you did, from the activity this report includes",
+    "source": "Adds the last things you did, from the activity this report includes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Adobe Camera Profiles",
+    "source": "Adobe Camera Profiles"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Aligning frames…",
+    "source": "Aligning frames…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Alignment",
+    "source": "Alignment"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "All",
+    "source": "All"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "And %@ more",
+    "source": "And %@ more"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Anything to add (optional)",
+    "source": "Anything to add (optional)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Apart from your camera's picture style, do these look like the same photos?",
+    "source": "Apart from your camera's picture style, do these look like the same photos?"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Applied to this photo",
+    "source": "Applied to this photo"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Applying Recipes",
+    "source": "Applying Recipes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Apps and services",
+    "source": "Apps and services"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Asks redlamp.app every few hours how your reports are doing",
+    "source": "Asks redlamp.app every few hours how your reports are doing"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Attached: %@",
+    "source": "Attached: %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Auto",
+    "source": "Auto"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Auto Settings",
+    "source": "Auto Settings"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Auto Sync",
+    "source": "Auto Sync"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Auto: detail from the sharpest frames near the depth map · Smooth: clean surfaces · Detail: hair and bristles, more halos",
+    "source": "Auto: detail from the sharpest frames near the depth map · Smooth: clean surfaces · Detail: hair and bristles, more halos"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Back",
+    "source": "Back"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Background",
+    "source": "Background"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Base ISO (200 or lower)",
+    "source": "Base ISO (200 or lower)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Base Look",
+    "source": "Base Look"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Base Looks Panel",
+    "source": "Base Looks Panel"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Base Looks and Recipes: profiles, film stocks, LUTs, presets and the Film Looks window.",
+    "source": "Base Looks and Recipes: profiles, film stocks, LUTs, presets and the Film Looks window."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Before",
+    "source": "Before"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Before / After",
+    "source": "Before / After"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Before you send a report",
+    "source": "Before you send a report"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Black & White",
+    "source": "Black & White"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Black level",
+    "source": "Black level"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Bloom",
+    "source": "Bloom"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Border",
+    "source": "Border"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Brush",
+    "source": "Brush"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Bug",
+    "source": "Bug"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Built In",
+    "source": "Built In"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Calibrated for %@ from a target",
+    "source": "Calibrated for %@ from a target"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Calibrated for %@ from a target, %@",
+    "source": "Calibrated for %@ from a target, %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Calibration and Process Version",
+    "source": "Calibration and Process Version"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Camera Bench",
+    "source": "Camera Bench"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Camera Recipe",
+    "source": "Camera Recipe"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Cameras and their log formats",
+    "source": "Cameras and their log formats"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Cancel",
+    "source": "Cancel"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look.",
+    "source": "Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Changes on Disk",
+    "source": "Changes on Disk"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Check All",
+    "source": "Check All"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Check None",
+    "source": "Check None"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Check Now",
+    "source": "Check Now"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Check for replies and changes",
+    "source": "Check for replies and changes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Checked by redlamp.app (a dry run; nothing kept).",
+    "source": "Checked by redlamp.app (a dry run; nothing kept)."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Choose .cube or .3dl look tables, graded HaldCLUT images, or the folder of Fujifilm's LUTs",
+    "source": "Choose .cube or .3dl look tables, graded HaldCLUT images, or the folder of Fujifilm's LUTs"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Choose Photos or a Folder…",
+    "source": "Choose Photos or a Folder…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Choose an answer",
+    "source": "Choose an answer"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Choose an area…",
+    "source": "Choose an area…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Choose recipes, Lightroom presets, or folders of them",
+    "source": "Choose recipes, Lightroom presets, or folders of them"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Cinema",
+    "source": "Cinema"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clear",
+    "source": "Clear"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Click a card's star to keep it here.",
+    "source": "Click a card's star to keep it here."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Click to apply %@",
+    "source": "Click to apply %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clipped highlights (a bright sky or a lamp)",
+    "source": "Clipped highlights (a bright sky or a lamp)"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clipping and Sensor Clipping",
+    "source": "Clipping and Sensor Clipping"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Clone",
+    "source": "Clone"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Closed",
+    "source": "Closed"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Closed as a duplicate",
+    "source": "Closed as a duplicate"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Closed as completed",
+    "source": "Closed as completed"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Closed as not planned",
+    "source": "Closed as not planned"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Collections and Smart Collections",
+    "source": "Collections and Smart Collections"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color Assessment View",
+    "source": "Color Assessment View"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color Chrome",
+    "source": "Color Chrome"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color Grading",
+    "source": "Color Grading"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color Mixer",
+    "source": "Color Mixer"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Color Range",
+    "source": "Color Range"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Colour Negative",
+    "source": "Colour Negative"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Colour matrix",
+    "source": "Colour matrix"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Colours",
+    "source": "Colours"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Colours Look Wrong When a Photo Opens",
+    "source": "Colours Look Wrong When a Photo Opens"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Combining Masks",
+    "source": "Combining Masks"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Command Palette",
+    "source": "Command Palette"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Command-Line Tool",
+    "source": "Command-Line Tool"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Completed",
+    "source": "Completed"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Continue",
+    "source": "Continue"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Copy",
+    "source": "Copy"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Copy Link",
+    "source": "Copy Link"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Copy Settings",
+    "source": "Copy Settings"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Copy, Paste & Sync",
+    "source": "Copy, Paste & Sync"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Copying, pasting and syncing settings between photos.",
+    "source": "Copying, pasting and syncing settings between photos."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Couldn't import",
+    "source": "Couldn't import"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Crashes",
+    "source": "Crashes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Create",
+    "source": "Create"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Creating and Exporting Recipes",
+    "source": "Creating and Exporting Recipes"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Crop & Straighten",
+    "source": "Crop & Straighten"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Crop and Aspect Ratio",
+    "source": "Crop and Aspect Ratio"
+  }
+]

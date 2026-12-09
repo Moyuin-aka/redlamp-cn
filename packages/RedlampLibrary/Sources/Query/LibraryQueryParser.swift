@@ -156,7 +156,7 @@ struct LibraryQueryParser {
                 if asYouType, reachesEnd, index == items.count - 1 {
                     break
                 }
-                throw failure(item.range, error.message)
+                throw failure(item.range, Message(error.message, presentation: error.presentation))
             }
         }
         guard !values.isEmpty else { return nil }
@@ -292,9 +292,13 @@ struct LibraryQueryParser {
         character.isWhitespace || character == ")"
     }
 
-    private func failure(_ range: Range<Int>, _ message: String) -> LibraryQueryError {
+    private func failure(_ range: Range<Int>, _ message: Message) -> LibraryQueryError {
         let lower = min(range.lowerBound, characters.count)
-        return LibraryQueryError(range: lower ..< max(lower, min(range.upperBound, characters.count)), message: message)
+        return LibraryQueryError(
+            range: lower ..< max(lower, min(range.upperBound, characters.count)),
+            message: message.text,
+            presentation: message.presentation,
+        )
     }
 }
 
@@ -302,6 +306,12 @@ struct LibraryQueryParser {
 enum LibraryQueryValues {
     struct Invalid: Error {
         let message: String
+        let presentation: LibraryQueryError.Presentation?
+
+        init(message: LibraryQueryParser.Message) {
+            self.message = message.text
+            presentation = message.presentation
+        }
     }
 
     static func value(_ text: String, for field: LibraryQuery.Field) throws(Invalid) -> LibraryQuery.Value {
@@ -442,7 +452,7 @@ enum LibraryQueryValues {
 
     /// A number, or a range of numbers with either end open, each read by `read`.
     private static func numbers(
-        _ text: String, invalid: String, _ read: (Substring) -> Double?,
+        _ text: String, invalid: LibraryQueryParser.Message, _ read: (Substring) -> Double?,
     ) throws(Invalid) -> LibraryQuery.Value {
         guard let separator = text.range(of: "..") else {
             guard let value = read(Substring(text)) else { throw Invalid(message: invalid) }
@@ -601,6 +611,59 @@ private extension QueryDate {
         switch self {
         case .year, .month, .day, .time: interval(today: 0)
         case .today, .yesterday, .last: nil
+        }
+    }
+}
+
+extension LibraryQueryParser {
+    struct Message: ExpressibleByStringLiteral, ExpressibleByStringInterpolation {
+        var text: String
+        var presentation: LibraryQueryError.Presentation?
+
+        init(stringLiteral value: String) {
+            text = value
+            presentation = .init(key: value)
+        }
+
+        init(stringInterpolation: StringInterpolation) {
+            text = stringInterpolation.text
+            presentation = .init(key: stringInterpolation.key, arguments: stringInterpolation.arguments)
+        }
+
+        init(_ text: String, presentation: LibraryQueryError.Presentation?) {
+            self.text = text
+            self.presentation = presentation
+        }
+
+        init(_ message: Message, suggestion: String?) {
+            text = message.text + (suggestion.map { "; did you mean \($0)?" } ?? "")
+            presentation = message.presentation.map {
+                .init(key: $0.key, arguments: $0.arguments, suggestion: suggestion)
+            }
+        }
+
+        struct StringInterpolation: StringInterpolationProtocol {
+            var text = ""
+            var key = ""
+            var arguments: [String] = []
+
+            init(literalCapacity: Int, interpolationCount: Int) {
+                text.reserveCapacity(literalCapacity)
+                key.reserveCapacity(literalCapacity)
+                arguments.reserveCapacity(interpolationCount)
+            }
+
+            mutating func appendLiteral(_ literal: String) {
+                text += literal
+                key += literal.replacingOccurrences(of: "%", with: "%%")
+            }
+
+            mutating func appendInterpolation(_ value: some CustomStringConvertible) {
+                let argument = value.description
+                text += argument
+                key += "%@"
+                arguments.append(argument)
+            }
         }
     }
 }

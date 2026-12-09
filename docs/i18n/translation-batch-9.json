@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Export",
+    "key": "Its Base Look, “%@”, isn't installed.",
+    "source": "Its Base Look, “%@”, isn't installed."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Shutter Speed",
+    "source": "Shutter Speed"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Small Letters",
+    "source": "Small Letters"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Smart Albums",
+    "source": "Smart Albums"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Sort",
+    "source": "Sort"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stacking",
+    "source": "Stacking"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stack…",
+    "source": "Stack…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "State / Province",
+    "source": "State / Province"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stays behind",
+    "source": "Stays behind"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stays in Photos",
+    "source": "Stays in Photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stop",
+    "source": "Stop"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stop after the photo being written; the files written stay",
+    "source": "Stop after the photo being written; the files written stay"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stop after the photo in hand",
+    "source": "Stop after the photo in hand"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stop downloading originals from iCloud; those downloaded stay",
+    "source": "Stop downloading originals from iCloud; those downloaded stay"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stop ends it once the photos being copied are done. Closing the window lets it carry on.",
+    "source": "Stop ends it once the photos being copied are done. Closing the window lets it carry on."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopped",
+    "source": "Stopped"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopped after part %lld of %lld: %@ of %@ photos",
+    "source": "Stopped after part %lld of %lld: %@ of %@ photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopped with %@ copied",
+    "source": "Stopped with %@ copied"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopped with %@ imported",
+    "source": "Stopped with %@ imported"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopping after this part",
+    "source": "Stopping after this part"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopping: the photos being copied finish, and Resume takes up where it stopped.",
+    "source": "Stopping: the photos being copied finish, and Resume takes up where it stopped."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Stopping…",
+    "source": "Stopping…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Sublocation",
+    "source": "Sublocation"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Survey",
+    "source": "Survey"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Swap (%@)",
+    "source": "Swap (%@)"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Sync…",
+    "source": "Sync…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Synonyms:",
+    "source": "Synonyms:"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "System Settings › Privacy & Security › Photos",
+    "source": "System Settings › Privacy & Security › Photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Taken back",
+    "source": "Taken back"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Taking back",
+    "source": "Taking back"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Taking back the import",
+    "source": "Taking back the import"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Taking back the import: %@ of %@",
+    "source": "Taking back the import: %@ of %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Taking the copy back…",
+    "source": "Taking the copy back…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Taking the import back…",
+    "source": "Taking the import back…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Text",
+    "source": "Text"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Text After",
+    "source": "Text After"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Text Before",
+    "source": "Text Before"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The %@ written before are kept.",
+    "source": "The %@ written before are kept."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The Last Four Characters",
+    "source": "The Last Four Characters"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The Library panel offers the new photos that arrive in albums you follow.",
+    "source": "The Library panel offers the new photos that arrive in albums you follow."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The Library panel’s From Apple Photos offers the new photos that arrive in them",
+    "source": "The Library panel’s From Apple Photos offers the new photos that arrive in them"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The albums appear in the Apple Photos section, shown from Photos’ own thumbnails. An original is downloaded from iCloud only to see it at full size, edit or export it, and Redlamp keeps its edits on this Mac.",
+    "source": "The albums appear in the Apple Photos section, shown from Photos’ own thumbnails. An original is downloaded from iCloud only to see it at full size, edit or export it, and Redlamp keeps its edits on this Mac."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The albums follow Photos: new photos come in, and photos deleted in Photos are listed by Library Health.",
+    "source": "The albums follow Photos: new photos come in, and photos deleted in Photos are listed by Library Health."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The catalog is read from a copy and never changed.",
+    "source": "The catalog is read from a copy and never changed."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The copies of %@ are in the Trash and out of the library.",
+    "source": "The copies of %@ are in the Trash and out of the library."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The copy didn’t finish",
+    "source": "The copy didn’t finish"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The copy is taken back",
+    "source": "The copy is taken back"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The filter is off: click to turn it on (%@)",
+    "source": "The filter is off: click to turn it on (%@)"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The filter, its rows and its columns are saved under this name.",
+    "source": "The filter, its rows and its columns are saved under this name."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The halves of raw and JPEG pairs the rule chosen for pairs would drop",
+    "source": "The halves of raw and JPEG pairs the rule chosen for pairs would drop"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import didn’t finish",
+    "source": "The import didn’t finish"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import is taken back",
+    "source": "The import is taken back"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import is taken back: %@ as they were",
+    "source": "The import is taken back: %@ as they were"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The import stopped in part %lld: %@",
+    "source": "The import stopped in part %lld: %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The library isn't open",
+    "source": "The library isn't open"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The move stopped: %@. What it moved is %@, the rest %@, and Redlamp reads both.",
+    "source": "The move stopped: %@. What it moved is %@, the rest %@, and Redlamp reads both."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The other %@ aren't changed.",
+    "source": "The other %@ aren't changed."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The photo's versions: each is another edit of it, with its own history and snapshots",
+    "source": "The photo's versions: each is another edit of it, with its own history and snapshots"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The photos Library Health's checks found that were kept anyway",
+    "source": "The photos Library Health's checks found that were kept anyway"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The photos flagged as rejects",
+    "source": "The photos flagged as rejects"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The photos kept in Apple Photos are back in the library, with what Redlamp keeps of them.",
+    "source": "The photos kept in Apple Photos are back in the library, with what Redlamp keeps of them."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The photos marked with B: Redlamp's quick collection",
+    "source": "The photos marked with B: Redlamp's quick collection"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The photos the last import copied",
+    "source": "The photos the last import copied"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The photos weren't moved to the Trash",
+    "source": "The photos weren't moved to the Trash"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The photos weren't put back",
+    "source": "The photos weren't put back"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The preset keeps the template and its options.",
+    "source": "The preset keeps the template and its options."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The rest are still in Photos: Resume takes up where it stopped",
+    "source": "The rest are still in Photos: Resume takes up where it stopped"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The rest are still only in Photos: Resume takes up where it stopped",
+    "source": "The rest are still only in Photos: Resume takes up where it stopped"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The result",
+    "source": "The result"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "The version's new name.",
+    "source": "The version's new name."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Their albums are followed: new photos in them show in the Library panel’s From Apple Photos",
+    "source": "Their albums are followed: new photos in them show in the Library panel’s From Apple Photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Their photos list in the Apple Photos section as they’re read. Photos is only read.",
+    "source": "Their photos list in the Apple Photos section as they’re read. Photos is only read."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "This Mac gives ",
+    "source": "This Mac gives "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "This folder isn't available. Is its disk connected?",
+    "source": "This folder isn't available. Is its disk connected?"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "This photo's settings onto the other selected photos (⇧⌘S)",
+    "source": "This photo's settings onto the other selected photos (⇧⌘S)"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Thumbnail Size",
+    "source": "Thumbnail Size"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Thumbnail Size (%@ and %@)",
+    "source": "Thumbnail Size (%@ and %@)"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Thumbnails Only",
+    "source": "Thumbnails Only"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Tighter",
+    "source": "Tighter"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Tighter or Looser Moments",
+    "source": "Tighter or Looser Moments"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Times are the camera's clock. Photos' files are never changed.",
+    "source": "Times are the camera's clock. Photos' files are never changed."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Title",
+    "source": "Title"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Title Case",
+    "source": "Title Case"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Titles",
+    "source": "Titles"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Titles, people and pets, memories and Recently Deleted: PhotoKit doesn’t give them",
+    "source": "Titles, people and pets, memories and Recently Deleted: PhotoKit doesn’t give them"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "To",
+    "source": "To"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "To add albums from Photos, turn Redlamp on in %@, then come back to this window.",
+    "source": "To add albums from Photos, turn Redlamp on in %@, then come back to this window."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "To add albums, choose Full Access for Redlamp in %@, then come back to this window.",
+    "source": "To add albums, choose Full Access for Redlamp in %@, then come back to this window."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "To:",
+    "source": "To:"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Today",
+    "source": "Today"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Total",
+    "source": "Total"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Try:",
+    "source": "Try:"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo",
+    "source": "Undo"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo Copy",
+    "source": "Undo Copy"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo Copy moves the copies to the Trash, and the photos kept in Apple Photos come back.",
+    "source": "Undo Copy moves the copies to the Trash, and the photos kept in Apple Photos come back."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo Import",
+    "source": "Undo Import"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Undo Import moves the copies to the Trash and takes them out of the library.",
+    "source": "Undo Import moves the copies to the Trash and takes them out of the library."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Unreadable Files",
+    "source": "Unreadable Files"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Untitled Preset",
+    "source": "Untitled Preset"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Version Name",
+    "source": "Version Name"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "What came across, with Undo Import",
+    "source": "What came across, with Undo Import"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "What comes across",
+    "source": "What comes across"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "When Empty",
+    "source": "When Empty"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Where is this folder now? Lightroom Classic had it at %@.",
+    "source": "Where is this folder now? Lightroom Classic had it at %@."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Whoever manages this Mac can allow it in %@.",
+    "source": "Whoever manages this Mac can allow it in %@."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Width",
+    "source": "Width"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Words find names, folders, keywords and captions; terms such as rating>=3 camera:X-T5 kw:birds -flag:reject filter, Tab completing them",
+    "source": "Words find names, folders, keywords and captions; terms such as rating>=3 camera:X-T5 kw:birds -flag:reject filter, Tab completing them"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Working out where each photo goes…",
+    "source": "Working out where each photo goes…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Write",
+    "source": "Write"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Writing %@",
+    "source": "Writing %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Writing Lightroom's fields",
+    "source": "Writing Lightroom's fields"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Wrong Extensions",
+    "source": "Wrong Extensions"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Year / Month",
+    "source": "Year / Month"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Year / Year-Month-Day",
+    "source": "Year / Year-Month-Day"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Year / Year-Month-Day Shoot",
+    "source": "Year / Year-Month-Day Shoot"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Year-Month-Day",
+    "source": "Year-Month-Day"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "You can close this window: the import carries on.",
+    "source": "You can close this window: the import carries on."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Zone:",
+    "source": "Zone:"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "a device name, given an ending",
+    "source": "a device name, given an ending"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "added first, %@",
+    "source": "added first, %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "album",
+    "source": "album"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "albums",
+    "source": "albums"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "and %lld more",
+    "source": "and %lld more"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "are",
+    "source": "are"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "aren’t photos",
+    "source": "aren’t photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "beside the photos",
+    "source": "beside the photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "burst",
+    "source": "burst"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "burst frame",
+    "source": "burst frame"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "burst frames",
+    "source": "burst frames"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "bursts",
+    "source": "bursts"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "caption",
+    "source": "caption"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "captions",
+    "source": "captions"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "change in the library",
+    "source": "change in the library"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "characters replaced",
+    "source": "characters replaced"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "collection",
+    "source": "collection"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "collections",
+    "source": "collections"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "contains",
+    "source": "contains"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "dates",
+    "source": "dates"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "doesn't contain",
+    "source": "doesn't contain"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "edit",
+    "source": "edit"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "edited photo",
+    "source": "edited photo"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "edited photos",
+    "source": "edited photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "edits",
+    "source": "edits"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "empty: ",
+    "source": "empty: "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "en_US_POSIX",
+    "source": "en_US_POSIX"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "external",
+    "source": "external"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "external SSD",
+    "source": "external SSD"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "external, spinning disk",
+    "source": "external, spinning disk"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "favourite",
+    "source": "favourite"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "favourites",
+    "source": "favourites"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "file",
+    "source": "file"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "files",
+    "source": "files"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "flag:pick edited:no",
+    "source": "flag:pick edited:no"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "folder",
+    "source": "folder"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "folders",
+    "source": "folders"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "folders to add first",
+    "source": "folders to add first"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "frame",
+    "source": "frame"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "frames",
+    "source": "frames"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "h",
+    "source": "h"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "has",
+    "source": "has"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "have",
+    "source": "have"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "hidden photo",
+    "source": "hidden photo"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "hidden photos",
+    "source": "hidden photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in %@",
+    "source": "in %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "in Redlamp on this Mac",
+    "source": "in Redlamp on this Mac"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "internal",
+    "source": "internal"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "is",
+    "source": "is"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "isn't",
+    "source": "isn't"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "isn’t a photo",
+    "source": "isn’t a photo"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "it is",
+    "source": "it is"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "item",
+    "source": "item"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "items",
+    "source": "items"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "its",
+    "source": "its"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "keyword",
+    "source": "keyword"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "keywords",
+    "source": "keywords"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "label",
+    "source": "label"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "labels",
+    "source": "labels"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "macOS 27 would add ",
+    "source": "macOS 27 would add "
+  },
+  {
+    "table": "LibraryUI",
+    "key": "macOS asks you once. You can change your answer in %@.",
+    "source": "macOS asks you once. You can change your answer in %@."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "min",
+    "source": "min"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "more photo",
+    "source": "more photo"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "more photos",
+    "source": "more photos"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "network disk",
+    "source": "network disk"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "none",
+    "source": "none"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "not found where Lightroom had them",
+    "source": "not found where Lightroom had them"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "nothing made, so it keeps its name",
+    "source": "nothing made, so it keeps its name"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "numbered: %@ has the name",
+    "source": "numbered: %@ has the name"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "numbered: %@ is in the folder",
+    "source": "numbered: %@ is in the folder"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "of %@",
+    "source": "of %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "of %@ photos in part %lld of %lld",
+    "source": "of %@ photos in part %lld of %lld"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "of %@ photos indexed",
+    "source": "of %@ photos indexed"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "of %@ photos · part %lld of %lld",
+    "source": "of %@ photos · part %lld of %lld"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "of these rules:",
+    "source": "of these rules:"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "of these:",
+    "source": "of these:"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "original",
+    "source": "original"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "original names",
+    "source": "original names"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "originals",
+    "source": "originals"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "part",
+    "source": "part"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "parts",
+    "source": "parts"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "photo",
+    "source": "photo"
+  }
+]

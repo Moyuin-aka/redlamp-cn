@@ -20,12 +20,20 @@ import RedlampLibrary
 
     var verb: String {
         switch self {
-        case .primary: "Run"
-        case .showInLibrary, .openInDevelop, .revealInFinder: "Show"
-        case .addSelectionToCollection, .addKeywordToSelection: "Add"
-        case .filterOut, .filterBy: "Filter"
-        case .searchAll: "Search"
-        case .resetSlider: "Reset"
+        case .primary: String(localized: "Run", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .showInLibrary, .openInDevelop, .revealInFinder: String(
+                localized: "Show",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .addSelectionToCollection, .addKeywordToSelection: String(
+                localized: "Add",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .filterOut, .filterBy: String(localized: "Filter", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .searchAll: String(localized: "Search", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .resetSlider: String(localized: "Reset", table: "Palette", bundle: RedlampLocalization.bundle)
         }
     }
 
@@ -86,18 +94,54 @@ import RedlampLibrary
 
     private func title(of action: PaletteRowAction, on subject: PaletteItem) -> String {
         let count = editor.selectedCount
-        let photos = count == 1 ? "the Selected Photo" : "the \(count.formatted()) Selected Photos"
+        let photos = count == 1 ? String(
+            localized: "the Selected Photo",
+            table: "Palette",
+            bundle: RedlampLocalization.bundle,
+        ) : String(
+            localized: "the \(count.formatted()) Selected Photos",
+            table: "Palette",
+            bundle: RedlampLocalization.bundle,
+        )
         return switch action {
-        case .primary: "\(subject.kind.verb) “\(subject.title)”"
-        case .showInLibrary: "Show in Library"
-        case .openInDevelop: "Open in Develop"
-        case .revealInFinder: "Reveal in Finder"
-        case .addSelectionToCollection: "Add \(photos) to It"
-        case .addKeywordToSelection: "Add to \(photos)"
-        case .filterOut: "Leave Out of the Filter"
-        case .filterBy: "Filter by It"
-        case .searchAll: "Search All Photographs"
-        case .resetSlider: "Reset to Its Default"
+        case .primary: String(
+                localized: "\(subject.kind.verb) “\(subject.title)”",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .showInLibrary: String(localized: "Show in Library", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .openInDevelop: String(localized: "Open in Develop", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .revealInFinder: String(
+                localized: "Reveal in Finder",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .addSelectionToCollection: String(
+                localized: "Add \(photos) to It",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .addKeywordToSelection: String(
+                localized: "Add to \(photos)",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .filterOut: String(
+                localized: "Leave Out of the Filter",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .filterBy: String(localized: "Filter by It", table: "Palette", bundle: RedlampLocalization.bundle)
+        case .searchAll: String(
+                localized: "Search All Photographs",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .resetSlider: String(
+                localized: "Reset to Its Default",
+                table: "Palette",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 

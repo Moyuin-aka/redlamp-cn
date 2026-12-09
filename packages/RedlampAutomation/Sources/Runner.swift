@@ -95,6 +95,12 @@
             nonmutating set { state.value = newValue }
         }
 
+        private static var initialFocusTimeout: Double {
+            guard let value = ProcessInfo.processInfo.environment["REDLAMP_E2E_FOCUS_TIMEOUT"],
+                  let timeout = Double(value), timeout.isFinite, timeout > 0 else { return 10 }
+            return min(timeout, 120)
+        }
+
         func run(_ ids: [String]) {
             let launched = Date()
             let catalogue = Dictionary(uniqueKeysWithValues: Catalogue.all.map { ($0.id, $0) })
@@ -108,14 +114,15 @@
                     ["seconds": Date().timeIntervalSince(launched), "footprintMB": Memory.footprint()],
                 )
             } catch {
-                recorder.write("launch-failed", ["reason": "\(error)"])
+                let state = app.recordFailure("launch", "\(error)")
+                recorder.write("launch-failed", ["reason": "\(error)", "state": state.path])
                 finish()
                 return
             }
             // Every scenario that needs the app in front would fail, one after another.
             if app.allowsFocus {
                 do {
-                    try app.focus()
+                    try app.focus(timeout: Self.initialFocusTimeout)
                 } catch {
                     let reason = (try? MainThread.run { Displays.whatHoldsTheFront }) ?? "\(error)"
                     recorder.write("focus-unavailable", ["reason": reason])

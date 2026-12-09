@@ -15,12 +15,14 @@ struct ProvenanceBanner: View {
                     .foregroundStyle(.secondary)
                     .automationIdentifier("provenance.title")
                 if !notice.leftOut.isEmpty || !notice.approximated.isEmpty || notice.canConvertAgain {
-                    Button("Details") { showsDetails = true }
-                        .buttonStyle(.borderless)
-                        .automationIdentifier("provenance.details")
-                        .popover(isPresented: $showsDetails, arrowEdge: .bottom) {
-                            details(notice)
-                        }
+                    Button(String(localized: "Details", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                        showsDetails = true
+                    }
+                    .buttonStyle(.borderless)
+                    .automationIdentifier("provenance.details")
+                    .popover(isPresented: $showsDetails, arrowEdge: .bottom) {
+                        details(notice)
+                    }
                 }
                 Button {
                     closedFor = url
@@ -28,7 +30,7 @@ struct ProvenanceBanner: View {
                     Image(systemName: "xmark")
                 }
                 .buttonStyle(.borderless)
-                .help("Hide for this photo")
+                .help(String(localized: "Hide for this photo", table: "Develop", bundle: RedlampLocalization.bundle))
             }
             .font(.system(size: 12))
             .padding(.horizontal, 14)
@@ -50,12 +52,16 @@ struct ProvenanceBanner: View {
             if notice.canConvertAgain {
                 Divider()
                 Text(
-                    "Convert Again replaces this edit with a new conversion of the photo’s XMP, keeping this edit as a snapshot.",
+                    String(
+                        localized: "Convert Again replaces this edit with a new conversion of the photo’s XMP, keeping this edit as a snapshot.",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 )
                 .font(.system(size: 11))
                 .foregroundStyle(.secondary)
                 .fixedSize(horizontal: false, vertical: true)
-                Button("Convert Again") {
+                Button(String(localized: "Convert Again", table: "Develop", bundle: RedlampLocalization.bundle)) {
                     showsDetails = false
                     model.convertLightroomEditAgain()
                 }

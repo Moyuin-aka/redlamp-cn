@@ -21,67 +21,118 @@ struct LibrarySettings: View {
     var body: some View {
         Form {
             Section {
-                LabeledContent("Index") {
+                LabeledContent(String(localized: "Index", table: "Settings", bundle: RedlampLocalization.bundle)) {
                     Text(model.status)
                         .multilineTextAlignment(.trailing)
                         .accessibilityIdentifier("settings.library.state")
                 }
             } header: {
-                Text("Library")
+                Text(String(localized: "Library", table: "Settings", bundle: RedlampLocalization.bundle))
             }
             Section {
-                Toggle("Write .xmp sidecars for other apps", isOn: Binding(
-                    get: { model.settings.writes },
-                    set: { model.ask(writes: $0) },
-                ))
+                Toggle(
+                    String(
+                        localized: "Write .xmp sidecars for other apps",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: Binding(
+                        get: { model.settings.writes },
+                        set: { model.ask(writes: $0) },
+                    ),
+                )
                 .accessibilityIdentifier("settings.library.xmp.write")
-                Picker("Label names", selection: Binding(
-                    get: { model.settings.conventions.labels },
-                    set: { model.set(labels: $0) },
-                )) {
-                    Text("Lightroom Classic").tag(XMPLabelNames.lightroom)
-                    Text("Lightroom Classic’s Review Status").tag(XMPLabelNames.lightroomReviewStatus)
-                    Text("Adobe Bridge").tag(XMPLabelNames.bridge)
+                Picker(
+                    String(localized: "Label names", table: "Settings", bundle: RedlampLocalization.bundle),
+                    selection: Binding(
+                        get: { model.settings.conventions.labels },
+                        set: { model.set(labels: $0) },
+                    ),
+                ) {
+                    Text(String(localized: "Lightroom Classic", table: "Settings", bundle: RedlampLocalization.bundle))
+                        .tag(XMPLabelNames.lightroom)
+                    Text(String(
+                        localized: "Lightroom Classic’s Review Status",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    )).tag(XMPLabelNames.lightroomReviewStatus)
+                    Text(String(localized: "Adobe Bridge", table: "Settings", bundle: RedlampLocalization.bundle))
+                        .tag(XMPLabelNames.bridge)
                 }
                 .accessibilityIdentifier("settings.library.xmp.labels")
-                Toggle("Also as Photo Mechanic’s color classes", isOn: Binding(
-                    get: { model.settings.conventions.urgency },
-                    set: { model.set(urgency: $0) },
+                Toggle(
+                    String(
+                        localized: "Also as Photo Mechanic’s color classes",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: Binding(
+                        get: { model.settings.conventions.urgency },
+                        set: { model.set(urgency: $0) },
+                    ),
+                )
+                .help(String(
+                    localized: "Labels in photoshop:Urgency, which Capture One links to its color tags",
+                    table: "Settings",
+                    bundle: RedlampLocalization.bundle,
                 ))
-                .help("Labels in photoshop:Urgency, which Capture One links to its color tags")
                 .accessibilityIdentifier("settings.library.xmp.urgency")
                 if model.settings.writes {
                     allPhotos
                 }
             } header: {
-                Text("Other Apps")
+                Text(String(localized: "Other Apps", table: "Settings", bundle: RedlampLocalization.bundle))
             } footer: {
                 Text(model.footer)
                     .formFooter()
             }
             Section {
-                Toggle("Import new photos from followed albums automatically", isOn: $applePhotos.importsAutomatically)
-                    .accessibilityIdentifier("settings.library.apple-photos.automatic")
-                Picker("Keep downloaded originals up to", selection: Binding(
-                    get: { model.originals?.budget ?? ApplePhotosOriginals.defaultBudget },
-                    set: { model.setOriginalsBudget($0) },
-                )) {
+                Toggle(
+                    String(
+                        localized: "Import new photos from followed albums automatically",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    isOn: $applePhotos.importsAutomatically,
+                )
+                .accessibilityIdentifier("settings.library.apple-photos.automatic")
+                Picker(
+                    String(
+                        localized: "Keep downloaded originals up to",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    selection: Binding(
+                        get: { model.originals?.budget ?? ApplePhotosOriginals.defaultBudget },
+                        set: { model.setOriginalsBudget($0) },
+                    ),
+                ) {
                     ForEach(LibrarySettingsModel.originalsBudgets, id: \.self) { bytes in
                         Text(LibrarySettingsModel.size(bytes)).tag(bytes)
                     }
                 }
                 .accessibilityIdentifier("settings.library.apple-photos.budget")
-                LabeledContent("Downloaded originals") {
+                LabeledContent(String(
+                    localized: "Downloaded originals",
+                    table: "Settings",
+                    bundle: RedlampLocalization.bundle,
+                )) {
                     HStack(spacing: 8) {
                         Text(model.originalsUsed)
                             .accessibilityIdentifier("settings.library.apple-photos.used")
-                        Button("Empty Cache") { model.emptyOriginals() }
-                            .disabled(model.originals.map { $0.files == 0 } ?? true)
-                            .accessibilityIdentifier("settings.library.apple-photos.empty")
+                        Button(String(
+                            localized: "Empty Cache",
+                            table: "Settings",
+                            bundle: RedlampLocalization.bundle,
+                        )) {
+                            model.emptyOriginals()
+                        }
+                        .disabled(model.originals.map { $0.files == 0 } ?? true)
+                        .accessibilityIdentifier("settings.library.apple-photos.empty")
                     }
                 }
             } header: {
-                Text("Apple Photos")
+                Text(String(localized: "Apple Photos", table: "Settings", bundle: RedlampLocalization.bundle))
             } footer: {
                 Text(LibrarySettingsModel.applePhotosFooter)
                     .formFooter()
@@ -111,17 +162,29 @@ struct LibrarySettings: View {
         ) { confirmation in
             switch confirmation {
             case .turningOn:
-                Button("Turn On") { model.confirm() }
-                    .keyboardShortcut(.defaultAction)
-                Button("Turn On and Write All Photos") { model.confirm(writingAll: true) }
+                Button(String(localized: "Turn On", table: "Settings", bundle: RedlampLocalization.bundle)) {
+                    model.confirm()
+                }
+                .keyboardShortcut(.defaultAction)
+                Button(String(
+                    localized: "Turn On and Write All Photos",
+                    table: "Settings",
+                    bundle: RedlampLocalization.bundle,
+                )) { model.confirm(writingAll: true) }
             case .turningOff:
-                Button("Turn Off") { model.confirm() }
-                    .keyboardShortcut(.defaultAction)
+                Button(String(localized: "Turn Off", table: "Settings", bundle: RedlampLocalization.bundle)) {
+                    model.confirm()
+                }
+                .keyboardShortcut(.defaultAction)
             case .writingAll:
-                Button("Write All") { model.confirm() }
-                    .keyboardShortcut(.defaultAction)
+                Button(String(localized: "Write All", table: "Settings", bundle: RedlampLocalization.bundle)) {
+                    model.confirm()
+                }
+                .keyboardShortcut(.defaultAction)
             }
-            Button("Cancel", role: .cancel) { model.cancel() }
+            Button(String(localized: "Cancel", table: "Settings", bundle: RedlampLocalization.bundle), role: .cancel) {
+                model.cancel()
+            }
         } message: { confirmation in
             Text(model.message(confirmation))
         }
@@ -130,16 +193,26 @@ struct LibrarySettings: View {
     @ViewBuilder private var allPhotos: some View {
         if model.library.isWritingAllXMP {
             LabeledContent {
-                Button("Stop") { model.library.stopWritingXMPForAllPhotos() }
+                Button(String(localized: "Stop", table: "Settings", bundle: RedlampLocalization.bundle)) {
+                    model.library.stopWritingXMPForAllPhotos()
+                }
             } label: {
                 HStack(spacing: 6) {
                     ProgressView().controlSize(.small)
-                    Text(model.library.xmpRemaining.map { "Writing .xmp: \(LibrarySettingsModel.photos($0)) left" }
-                        ?? "Writing .xmp…")
+                    Text(model.library.xmpRemaining.map { String(
+                        localized: "Writing .xmp: \(LibrarySettingsModel.photos($0)) left",
+                        table: "Settings",
+                        bundle: RedlampLocalization.bundle,
+                    ) }
+                        ?? String(localized: "Writing .xmp…", table: "Settings", bundle: RedlampLocalization.bundle))
                 }
             }
         } else {
-            Button("Write .xmp for All Photos…") { model.confirming = .writingAll }
+            Button(String(
+                localized: "Write .xmp for All Photos…",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )) { model.confirming = .writingAll }
                 .accessibilityIdentifier("settings.library.xmp.all")
         }
     }
@@ -179,14 +252,11 @@ final class LibrarySettingsModel {
 
     /// Under Apple Photos: the albums imports follow (LIB-55), which leave out those kept in Photos (LIB-64), and the
     /// originals downloaded from iCloud (LIB-60).
-    static let applePhotosFooter =
-        "Copy into a Folder follows the albums it imports when Follow these albums is on, and the Library panel’s "
-            + "From Apple Photos offers the new photos in them. Turned on, they’re imported with the last import’s "
-            + "settings a minute after Photos last changes, while Redlamp runs. The copies stay when their photos "
-            + "leave Photos or an album. Albums kept in Photos aren’t offered or imported this way: they follow "
-            + "Photos by themselves, new photos coming in and photos deleted in Photos listed by Library Health. "
-            + "Photos kept in Apple Photos download their originals from iCloud to be edited, seen at full size or "
-            + "exported; Redlamp keeps them on this Mac up to the size chosen, the least recently opened removed first."
+    static let applePhotosFooter = String(
+        localized: "Copy into a Folder follows the albums it imports when Follow these albums is on, and the Library panel’s From Apple Photos offers the new photos in them. Turned on, they’re imported with the last import’s settings a minute after Photos last changes, while Redlamp runs. The copies stay when their photos leave Photos or an album. Albums kept in Photos aren’t offered or imported this way: they follow Photos by themselves, new photos coming in and photos deleted in Photos listed by Library Health. Photos kept in Apple Photos download their originals from iCloud to be edited, seen at full size or exported; Redlamp keeps them on this Mac up to the size chosen, the least recently opened removed first.",
+        table: "Settings",
+        bundle: RedlampLocalization.bundle,
+    )
 
     // MARK: - Originals from Apple Photos (LIB-60)
 
@@ -199,8 +269,22 @@ final class LibrarySettingsModel {
     /// What they take: 3.2 GB in 84 originals.
     var originalsUsed: String {
         guard let originals else { return "…" }
-        guard originals.files > 0 else { return "None" }
-        return "\(Self.size(originals.bytes)) in \(originals.files) \(originals.files == 1 ? "original" : "originals")"
+        guard originals.files > 0 else { return String(
+            localized: "None",
+            table: "Settings",
+            bundle: RedlampLocalization.bundle,
+        ) }
+        return originals.files == 1
+            ? String(
+                localized: "\(Self.size(originals.bytes)) in 1 original",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "\(Self.size(originals.bytes)) in \(originals.files.formatted()) originals",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     static func size(_ bytes: Int64) -> String {
@@ -217,7 +301,11 @@ final class LibrarySettingsModel {
             do {
                 try await cache.setBudget(bytes)
             } catch {
-                failure = "The budget for originals couldn't be kept: \(error.localizedDescription)"
+                failure = String(
+                    localized: "The budget for originals couldn't be kept: \(error.localizedDescription)",
+                    table: "Settings",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
             originals = await cache.usage()
         }
@@ -279,7 +367,11 @@ final class LibrarySettingsModel {
     @discardableResult
     private func save(_ changed: XMPSettings) async -> Bool {
         let saved = await library.setXMPSettings(changed)
-        failure = saved ? nil : "The library’s settings couldn’t be saved: is its disk full?"
+        failure = saved ? nil : String(
+            localized: "The library’s settings couldn’t be saved: is its disk full?",
+            table: "Settings",
+            bundle: RedlampLocalization.bundle,
+        )
         return saved
     }
 
@@ -288,69 +380,103 @@ final class LibrarySettingsModel {
     var status: String {
         switch library.state {
         case .opening where library.isUpdatingIndex:
-            "Being updated for this version of Redlamp. Search waits until it’s done."
+            String(
+                localized: "Being updated for this version of Redlamp. Search waits until it’s done.",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
         case .opening:
-            "Opening…"
+            String(localized: "Opening…", table: "Settings", bundle: RedlampLocalization.bundle)
         case .ready:
-            photos.map(Self.photos) ?? "Open"
+            photos.map(Self.photos) ?? String(localized: "Open", table: "Settings", bundle: RedlampLocalization.bundle)
         case let .unavailable(reason):
-            "Not available, so Folders lists folders itself: \(reason)"
+            String(
+                localized: "Not available, so Folders lists folders itself: \(reason)",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 
     var footer: String {
-        let reading = """
+        let reading = String(localized: """
         Ratings, flags, labels, keywords, titles, captions and capture times other apps leave in .xmp \
         sidecars and in the photos themselves are always read, and their later changes taken in.
-        """
+        """, table: "Settings", bundle: RedlampLocalization.bundle)
         guard settings.writes else {
-            return reading + """
+            return reading + String(localized: """
              Turned on, each change Redlamp makes to them also writes a standard .xmp beside the photo, for \
             Lightroom Classic, Bridge, Capture One and Photo Mechanic. The photos themselves are never written.
-            """
+            """, table: "Settings", bundle: RedlampLocalization.bundle)
         }
-        return reading + """
+        return reading + String(localized: """
          Each change Redlamp makes to them writes the photo’s .xmp beside it, keeping what other apps wrote \
         there; a photo not changed since keeps the .xmp it has. Labels already written keep their names \
         until they change.
-        """
+        """, table: "Settings", bundle: RedlampLocalization.bundle)
     }
 
     func title(_ confirmation: Confirmation) -> String {
         switch confirmation {
-        case .turningOn: "Write .xmp sidecars for other apps?"
-        case .turningOff: "Stop writing .xmp sidecars?"
-        case .writingAll: "Write .xmp sidecars for \(photos.map { "all \(Self.photos($0))" } ?? "every photo")?"
+        case .turningOn: String(
+                localized: "Write .xmp sidecars for other apps?",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .turningOff: String(
+                localized: "Stop writing .xmp sidecars?",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .writingAll:
+            photos.map { String(
+                localized: "Write .xmp sidecars for all \(Self.photos($0))?",
+                table: "Settings",
+                bundle: RedlampLocalization.bundle,
+            ) }
+                ?? String(
+                    localized: "Write .xmp sidecars for every photo?",
+                    table: "Settings",
+                    bundle: RedlampLocalization.bundle,
+                )
         }
     }
 
     /// What the change does to the photos already in the library.
     func message(_ confirmation: Confirmation) -> String {
-        let existing = photos.map { "The \(Self.photos($0)) already in the library are" }
-            ?? "The photos already in the library are"
+        let existing = photos.map { String(
+            localized: "\(Self.photos($0)) already in the library",
+            table: "Settings",
+            bundle: RedlampLocalization.bundle,
+        ) }
+            ?? String(localized: "Photos already in the library", table: "Settings", bundle: RedlampLocalization.bundle)
         switch confirmation {
         case .turningOn:
-            return """
+            return String(localized: """
             From now on, each change you make to a photo’s rating, flag, label, keywords, title, caption or \
-            capture time writes a standard .xmp beside it, keeping what other apps wrote there. \(existing) left \
+            capture time writes a standard .xmp beside it, keeping what other apps wrote there. \(existing) are left \
             as they are until they change, unless you write them all now.
-            """
+            """, table: "Settings", bundle: RedlampLocalization.bundle)
         case .turningOff:
-            return """
+            return String(localized: """
             The .xmp sidecars Redlamp wrote stay beside your photos, and other apps go on reading them, without \
             the changes you make from now on. Other apps’ changes are still taken in.
-            """
+            """, table: "Settings", bundle: RedlampLocalization.bundle)
         case .writingAll:
-            return """
+            return String(localized: """
             Each photo’s .xmp gets the metadata its .redlamp sidecar holds, keeping what other apps wrote there, \
             and changes other apps made since are taken into the .redlamp first. It runs in the background, \
             between your own changes.
-            """
+            """, table: "Settings", bundle: RedlampLocalization.bundle)
         }
     }
 
     /// `1 photo`, `12,345 photos`.
     static func photos(_ count: Int) -> String {
-        count == 1 ? "1 photo" : "\(count.formatted()) photos"
+        count == 1 ? String(localized: "1 photo", table: "Settings", bundle: RedlampLocalization.bundle) : String(
+            localized: "\(count.formatted()) photos",
+            table: "Settings",
+            bundle: RedlampLocalization.bundle,
+        )
     }
 }

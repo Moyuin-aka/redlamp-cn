@@ -1,3 +1,4 @@
+import Foundation
 import RedlampEngineAPI
 
 public extension ParameterID {
@@ -29,6 +30,45 @@ public extension ParameterID {
             return "Curve \(label)"
         }
         return label
+    }
+
+    /// Presentation label only. `displayName` remains the canonical history title.
+    var localizedDisplayName: String {
+        let label = developText(spec.label)
+        if let band = ColorBand.allCases.first(where: { $0.hueParameter == self }) {
+            return Self.groupedDisplayName(developText(band.name), developText("Hue"))
+        }
+        if let band = ColorBand.allCases.first(where: { $0.saturationParameter == self }) {
+            return Self.groupedDisplayName(developText(band.name), developText("Saturation"))
+        }
+        if let band = ColorBand.allCases.first(where: { $0.luminanceParameter == self }) {
+            return Self.groupedDisplayName(developText(band.name), developText("Luminance"))
+        }
+        if let range = GradingRange.allCases.first(where: {
+            [$0.hueParameter, $0.saturationParameter, $0.luminanceParameter].contains(self)
+        }) {
+            return Self.groupedDisplayName(developText(range.name), label)
+        }
+        if let name = Self.names[self] {
+            return developText(name)
+        }
+        if let group = AdjustmentSearch.groups[self] {
+            return Self.groupedDisplayName(developText(group), label)
+        }
+        if PanelID.toneCurve.parameters.contains(self) {
+            return Self.groupedDisplayName(developText("Curve"), label)
+        }
+        return label
+    }
+
+    internal static func groupedDisplayName(_ group: String, _ label: String, format: String? = nil) -> String {
+        let pattern = format ?? String(
+            localized: "parameter.groupedName",
+            defaultValue: "%@ %@",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
+        return String(format: pattern, group, label)
     }
 
     /// Lightroom's own names where "group label" would read oddly.

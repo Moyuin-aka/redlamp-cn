@@ -38,7 +38,7 @@ final class LabelledValuesView: LayerDrawnView {
 
     init(title: String? = nil, _ items: [(label: String, field: ValueFieldView)]) {
         self.title = title
-        labels = items.map(\.label)
+        labels = items.map { developText($0.label) }
         fields = items.map(\.field)
         super.init(frame: .zero)
         for field in fields {

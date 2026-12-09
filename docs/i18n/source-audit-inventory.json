@@ -1,0 +1,1909 @@
+{
+  "method": "File inventory plus manual source/domain review; counts are not automated dataflow proof. Runtime coverage is recorded separately.",
+  "files": [
+    {
+      "path": "packages/RedlampDesign/Sources/Binding/ParameterEditing.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Binding/Tracker.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/ClosureActions.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/ColumnView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/ControlRowView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/LayerDrawnView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/OverlayScrollView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/OverlayScrollers.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/PaddingView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/PanelColumnScrollView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 6,
+      "reviewedHelperSites": 8,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/PixelGrid.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/PixelSymbol.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/SliderRowView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 2,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/SliderTrackView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 3,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/Symbol.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/TextLine.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/ValueFieldSpec.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/ValueFieldView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/DesignLocalization.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Diagnostics/MainThreadMonitor.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Themes/ThemeCatalog.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 1,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Themes/ThemeMapping.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/Brand.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/Metrics.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/Notice.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/Palette.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/RGBA.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/TrackGradients.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/Typography.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Shared control/theme display projection. Drawing/math/symbol/format/diagnostic values remain invariant; canonical reset data and tagged user titles bypass translation."
+    },
+    {
+      "path": "packages/RedlampEngine/Sources/AdobeProfileLook.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Authorized nonpersistent display metadata only. Canonical fields, coding/identity contracts and algorithm decisions are preserved; see focused tests/probes."
+    },
+    {
+      "path": "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Authorized nonpersistent display metadata only. Canonical fields, coding/identity contracts and algorithm decisions are preserved; see focused tests/probes."
+    },
+    {
+      "path": "packages/RedlampEngineAPI/Sources/CameraProfileLook.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Authorized nonpersistent display metadata only. Canonical fields, coding/identity contracts and algorithm decisions are preserved; see focused tests/probes."
+    },
+    {
+      "path": "packages/RedlampRecipes/Sources/Bench/CameraBenchChecks.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Authorized nonpersistent display metadata only. Canonical fields, coding/identity contracts and algorithm decisions are preserved; see focused tests/probes."
+    },
+    {
+      "path": "packages/RedlampRecipes/Sources/RecipeLibrary.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Authorized nonpersistent display metadata only. Canonical fields, coding/identity contracts and algorithm decisions are preserved; see focused tests/probes."
+    },
+    {
+      "path": "packages/RedlampRecipes/Sources/RecipeValidator.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Authorized nonpersistent display metadata only. Canonical fields, coding/identity contracts and algorithm decisions are preserved; see focused tests/probes."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/Acknowledgements.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 1,
+      "reviewNote": "App descriptions/descriptive links localize; official names and legal/copyright/trademark bodies remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 15,
+      "reviewedHelperSites": 4,
+      "reviewNote": "App descriptions/descriptive links localize; official names and legal/copyright/trademark bodies remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsWindowController.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 0,
+      "reviewNote": "App descriptions/descriptive links localize; official names and legal/copyright/trademark bodies remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/ModelInfo+Presentation.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 1,
+      "reviewNote": "App descriptions/descriptive links localize; official names and legal/copyright/trademark bodies remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/TrademarkNotices.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "App descriptions/descriptive links localize; official names and legal/copyright/trademark bodies remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CameraBench/BenchCheckPresentation.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchModel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchRelay.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 37,
+      "reviewedHelperSites": 4,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchWindowController.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/AutomationIdentifier.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ChoiceMenu.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/FocusRings.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/MenuPresses.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/NSWindow+Sheets.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/NoticeCard.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ParameterSlider.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 3,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Progress/ProgressBars.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Progress/ProgressPace.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 11,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Progress/StageRail.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 2,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Progress/ThroughputChart.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Theme.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ThemeControls.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 12,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ThemeSettings.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ValueFieldControl.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/View+TakesKeys.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/BrushRingLayer.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/CalibrationTargetPopover.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 9,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/CanvasArea.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 29,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/CompareOverlay.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 10,
+      "reviewedHelperSites": 4,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/CropOverlayView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/EditorSplitViewController.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/EditorView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/EditorWindowController.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 5,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/GuidesOverlayView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 10,
+      "reviewedHelperSites": 8,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/MaskOverlayView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/OriginalDownloadStatus.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 5,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/ProvenanceBanner.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/SaveErrorBanner.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Export/ExportActions.swift",
+      "owner": "parent-reviewed typed-error caller",
+      "nativeLocalizationCalls": 12,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/ActivityLog.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/ActivityLogSetting.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/ActivityRecorder.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/AppLogTail.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/AreaPicker.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackActions.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackArea.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 3,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackClient.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackContext.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackFallbacks.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackRedaction.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 95,
+      "reviewedHelperSites": 5,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackSheetModel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/HangWatchdog.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/Incident.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/IncidentBanner.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 6,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/IncidentCheck.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/IncidentReport.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/MacCrashReport.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/MetricKitDiagnostics.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/SessionJournal.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/SessionRecorder.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Screenshots.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/SystemSnapshot.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/YourReportsView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 28,
+      "reviewedHelperSites": 3,
+      "reviewNote": "UI wrappers/canonical catalog projection localize; user report/remote content, transport/redaction/log data remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/FocusStack/StackWorkspaceModel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 2,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 37,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/BasicPanelView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 5,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/ColorGradingPanelView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/ColorMixerPanelView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 5,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/HistogramGraphView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/InspectorColumnView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/InspectorPanelsView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/LabelledValuesView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/MasksPanelView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/PanelRows.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/PanelSections.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 5,
+      "reviewedHelperSites": 4,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 9,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/ToneCurvePanelView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 8,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/ToolStripView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 3,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/BasicPanel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 25,
+      "reviewedHelperSites": 3,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/BorderPanel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 24,
+      "reviewedHelperSites": 2,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/CameraProfileChooser.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/CameraProfilePresentation.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 10,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/ColorPanels.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 10,
+      "reviewedHelperSites": 4,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 33,
+      "reviewedHelperSites": 6,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/DevelopLocalization.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/FirmwareModelControls.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 9,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/FoundThingText.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 13,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 62,
+      "reviewedHelperSites": 2,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/HistogramView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 6,
+      "reviewedHelperSites": 6,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 11,
+      "reviewedHelperSites": 2,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/LensProfileMenus.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 13,
+      "reviewedHelperSites": 5,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 105,
+      "reviewedHelperSites": 9,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/MasksPanel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 18,
+      "reviewedHelperSites": 5,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/MenuChoices.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 8,
+      "reviewedHelperSites": 13,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 13,
+      "reviewedHelperSites": 2,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/PointColorControls.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 7,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 49,
+      "reviewedHelperSites": 2,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 11,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Judging/RawHistogramView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 8,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/KeywordingPanelView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 11,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/KeywordingViews.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 7,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 61,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/PhotoPanelView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 18,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 8,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/BrushSettings.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/CameraCalibrations.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/CameraProfileIssueText.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 1,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/CullingChange.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 7,
+      "reviewedHelperSites": 2,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditingErrorPresentation.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 13,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+AIMasks.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 2,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Border.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Brush.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+BrushSize.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+CameraProfiles.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+CommandPalette.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Compare.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+CopySettings.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Crop.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+CropAspects.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+CropOverlays.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Culling.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+EdgeBrush.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Export.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Filmstrip.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+FirmwareLook.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+FocusStack.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 1,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+GenerativeFill.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 2,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 7,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+History.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+LandscapePicker.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 4,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+LensProfiles.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Library.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+LibraryUndo.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+LightroomEdits.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 33,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+MaskEffects.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+MaskPresets.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+MaskThumbnails.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Masking.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Objects.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Originals.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+PeoplePicker.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 3,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+PointColor.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Ranges.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Readout.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Recipes.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Reproduction.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 11,
+      "reviewedHelperSites": 1,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 7,
+      "reviewedHelperSites": 2,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Selection.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Shortcuts.swift",
+      "owner": "shell (read-only in this audit)",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Sync.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Versions.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 1,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorTypes.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary+Collections.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary+Items.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary+Library.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary+Watching.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary+WorkingSet.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderSettingsCopy.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/GeneratedNames+Localization.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/GeneratedNames.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/MaskComputationError+Presentation.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 8,
+      "reviewedHelperSites": 4,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/ParameterNames.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 11,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/SaveQueue.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/SearchMatcher.swift",
+      "owner": "shell (read-only in this audit)",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/SelectedPhotos.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/SettingsSync.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 18,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/ThumbnailLoader.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Reviewed model/data/forwarding boundary. Canonical stored titles/values, raw ids and activity logs remain data; declared consumers project known display text."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/AuxiliaryLocalization.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/BaseLookBrowser.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 2,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/BaseLookFolders.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 6,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 12,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 19,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/FirmwareFailurePresentation.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 9,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/LightroomNotePresentation.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 4,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/LookIconImage.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeActions.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 18,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeCatalog+Firmware.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeCatalog.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 14,
+      "reviewedHelperSites": 4,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeImportPresentation.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 16,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeImportSheet.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/AppDistribution.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Settings UI and typed model descriptions project display text; preference keys/serialized presets/logs and user-entered names remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/FirmwareModelSettings.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 6,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Settings UI and typed model descriptions project display text; preference keys/serialized presets/logs and user-entered names remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/ImportSettingsView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Settings UI and typed model descriptions project display text; preference keys/serialized presets/logs and user-entered names remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/LibrarySettings.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 48,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Settings UI and typed model descriptions project display text; preference keys/serialized presets/logs and user-entered names remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/ModelsSettings.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 15,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Settings UI and typed model descriptions project display text; preference keys/serialized presets/logs and user-entered names remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/NamingPresets.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Settings UI and typed model descriptions project display text; preference keys/serialized presets/logs and user-entered names remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/PrivacySettings.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Settings UI and typed model descriptions project display text; preference keys/serialized presets/logs and user-entered names remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/SettingsView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 41,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Settings UI and typed model descriptions project display text; preference keys/serialized presets/logs and user-entered names remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/ShortcutEditor.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 1,
+      "reviewNote": "Settings UI and typed model descriptions project display text; preference keys/serialized presets/logs and user-entered names remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/ShortcutsSettings.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 24,
+      "reviewedHelperSites": 0,
+      "reviewNote": "Settings UI and typed model descriptions project display text; preference keys/serialized presets/logs and user-entered names remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/ApplePhotosRowViews.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 14,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/FolderCountView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/FolderOutlineView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 18,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/HistoryRowViews.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/LibrarySourcesViews.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/NavigatorPanelView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 29,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarColumnView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 3,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 15,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarOutlineView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SourceListSectionView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SourceOutlineView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SourcePanels.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 6,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 16,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SymbolImageView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/TrashRowViews.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 4,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/EditorModel+Drops.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 6,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/EditorModel+Sources.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/FolderCounts.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 27,
+      "reviewedHelperSites": 19,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/SidebarView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 12,
+      "reviewedHelperSites": 1,
+      "reviewNote": "UI labels/help/a11y and declared canonical producers reviewed; user/imported names use identity guards or bypass, numeric/symbol/id values remain data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/FilmPages.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/Welcome.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/WelcomeModel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/WelcomeView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 15,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/WelcomeWindowController.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 0,
+      "reviewNote": "UI chrome and status wrappers reviewed; geometry, numeric/symbol/id values and user/provider content remain original."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNew.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "App chrome localizes; server-authored release content, version ids/cache keys remain provider data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewFeed.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "App chrome localizes; server-authored release content, version ids/cache keys remain provider data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewModel.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 2,
+      "reviewedHelperSites": 0,
+      "reviewNote": "App chrome localizes; server-authored release content, version ids/cache keys remain provider data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewRelay.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "App chrome localizes; server-authored release content, version ids/cache keys remain provider data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewStore.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 0,
+      "reviewedHelperSites": 0,
+      "reviewNote": "App chrome localizes; server-authored release content, version ids/cache keys remain provider data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewView.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 7,
+      "reviewedHelperSites": 0,
+      "reviewNote": "App chrome localizes; server-authored release content, version ids/cache keys remain provider data."
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewWindowController.swift",
+      "owner": "inspector/auxiliary",
+      "nativeLocalizationCalls": 1,
+      "reviewedHelperSites": 0,
+      "reviewNote": "App chrome localizes; server-authored release content, version ids/cache keys remain provider data."
+    }
+  ]
+}

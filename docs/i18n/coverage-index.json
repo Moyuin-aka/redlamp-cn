@@ -1,0 +1,3623 @@
+{
+  "scope": "macOS application and shared UI/Design/Canvas source inventory; developer CLI/harness, raw diagnostics and user/provider data are outside UI prose. File coverage alone is not string or runtime coverage.",
+  "sourceFiles": 512,
+  "unreviewedFiles": [],
+  "files": [
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/Acknowledgements.swift",
+      "sha256": "0f9fa0b5a562acf393b0a821bd7204fa87a0baefb1197e9fdfaccde9691f9eb6",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift",
+      "sha256": "8c668a96cfcd409e806bd1dc169425d9fd76c4fd59d826152144d16cd8b6d422",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsWindowController.swift",
+      "sha256": "8b68f514cf720c5c6c678863af1aeeb30afb1b69d1eb170b1b4184218596f0db",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/ModelInfo+Presentation.swift",
+      "sha256": "4c3524b0861716c256b0caf6f4af01e3b43baf34ef80fc370cf7896ff8d5e8ba",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Acknowledgements/TrademarkNotices.swift",
+      "sha256": "e0f2944cf671020de26f315656789507b510334422166ab46a944082075b1a5c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CameraBench/BenchCheckPresentation.swift",
+      "sha256": "aec8a51440facf3c3a2c2ff02a07f00527f8c06ac998c8c84d7fb063766f5d17",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchModel.swift",
+      "sha256": "570cb0037663b8c519af621e04b347e03ee15b74c59a823bd4e1cc5fa175a56a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchRelay.swift",
+      "sha256": "c59a4884d240dcc817ded92a87cde60e405877b919674d89b37bcfbf4f600879",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift",
+      "sha256": "9c8e54224a8f7ff888f10deb6ebb5d4da0f03fcf4a90bb7fafaabbe0b3c4d495",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CameraBench/CameraBenchWindowController.swift",
+      "sha256": "c9ab9670de9df479821a27283ec26994a32ed325458ce4323b497cb2743a472a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/CommandPaletteModel+Library.swift",
+      "sha256": "4d8bc5591cb879878a1715532ecc80fce7668f6db211989ca2047de7a10f5039",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/CommandPaletteModel+Previews.swift",
+      "sha256": "c4dfac3af4fd48c7fe9b8735eb6bfed8f5d6979f9c327755685bc4772608f832",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/CommandPaletteModel+SliderBar.swift",
+      "sha256": "3a48968151a0915ac28f0892878f373776f6a1df99985e91a72e0d5ac2ae9d0a",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/CommandPaletteModel.swift",
+      "sha256": "3984a977261c3267b8a80b50f3af1f0c02c2d56760e0c2b9e29fe1807280b67a",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/CommandPaletteView.swift",
+      "sha256": "4a471654d4e15ebae2540131c821c80cecc30b11f7f9542eb36aa0e142015472",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/PaletteCatalog.swift",
+      "sha256": "ba804ebf52e3478362172f80c2469c0ba1faf888599760ff23c68c65c19cfde3",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/PaletteHintBar.swift",
+      "sha256": "548dcc76933cabd3b745fbf202b48271ea50c61520dde84ae1328cf0d4786dd5",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/PaletteHints.swift",
+      "sha256": "c8dcf5841e0546c579af07234d8f4cadc86f42eb367a6863a0a100c105ac9c9e",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/PaletteItem.swift",
+      "sha256": "80d2c4f81ce3ecfe7590744b541078db6fb6f01d337bc53cc1670654c6791391",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/PaletteQueryField.swift",
+      "sha256": "fb38b27bdab49d4770e9adbd780471005779aebf2d21ab9fcc827c34c1fb5c34",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/PaletteRecents.swift",
+      "sha256": "b10d7ecc01966cf0d99fb9b7fef444fafe714a56f95afd35bf313058d2fb5b77",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/PaletteRowActions.swift",
+      "sha256": "e0ecd7cd06b926c32752678f8b40f3cd7d416d60ee8d5449c8c5d2798e222b8b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/PaletteSliderBar.swift",
+      "sha256": "f203d35d3a1953d9d18f9f94ebcbfedd81d35b51f58dca14b6098b6fc847f87b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/CommandPalette/ShortcutAction+Palette.swift",
+      "sha256": "c5584c8f2b3e6374d8b039deffa893badca645e98941b2ed0d2b5f03fc17f7c4",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/AutomationIdentifier.swift",
+      "sha256": "9da8831092a9f7920cb95860458fd6b157ca7a6798a0d788d8e8e4f45800a12d",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ChoiceMenu.swift",
+      "sha256": "80c3b8ea3656cbff4f94245bb17e0de6d24095faff923e77289cf20b3a578245",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/FocusRings.swift",
+      "sha256": "10c8cafcc873b5e4dccebd1ae382344990def6d0472a63fca2cd74a923fb5d92",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/MenuPresses.swift",
+      "sha256": "839a66bced9d5f4199a0299faf27e71d028068cf3aaddc28148edbee84696530",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/NSWindow+Sheets.swift",
+      "sha256": "03b0765eb4aefe3a5ec49dac76e9fe1177297cdbb77201eb099265fdec212787",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/NoticeCard.swift",
+      "sha256": "7c5eaa447bb0052db6f2f542f0cc433723047bc9b41cfc030b4841721836c985",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ParameterSlider.swift",
+      "sha256": "a889d0e349eb0f66b7422cd8eb7866405774dc2843417059a6c27b3a3d8e4723",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Progress/ProgressBars.swift",
+      "sha256": "91d7f047b8a5435cd5ffe909ce3bc6d8ae9315a02ee6d7b7c1dca508b7f4bd25",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Progress/ProgressPace.swift",
+      "sha256": "0b04936692059764d514cd38edd36b15924c006d39e31a2304511d6d969235fa",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Progress/StageRail.swift",
+      "sha256": "0399230cd879f5916dfdfa298ddf632749ceaf014fa39bebbe15b9031c06bd4a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Progress/ThroughputChart.swift",
+      "sha256": "15862259aa523a268fd84f896a210526495ed02906e2b7a748561f177fe00ed6",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/Theme.swift",
+      "sha256": "63da7afea64ba0904979f47bfc329f2cb24f43764530fad033192ba5b6d0ef4b",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ThemeControls.swift",
+      "sha256": "d72173d0a957841c31e4fc1b17515dc5e10c8fa0097ac9928501b75ff7c1c796",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ThemeSettings.swift",
+      "sha256": "def705a206f42790e85c34f4a1c0c7e4da27045b40a64580b784fff0cbf4573a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/ValueFieldControl.swift",
+      "sha256": "6aa675b18231bb5aaa3ec8e54f66ccdb61cf311f241092a5ca872c80901f49c5",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/DesignSystem/View+TakesKeys.swift",
+      "sha256": "02e528bad6c08d5035d05ba44feb9d17380e6190a1e775fc393ac1f5c25162b4",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/BrushRingLayer.swift",
+      "sha256": "4f3c4d5f1ea908dd6230a6e863c3f5e44ad8af983401a377bb2fd465c5b5e0a1",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/CalibrationTargetPopover.swift",
+      "sha256": "79da09ba58396158ac132aa7679312af33708ff91ef6180c371049aa187421fa",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/CanvasArea.swift",
+      "sha256": "884615be03655bc6de4a9b38b438533a4ddc35d9f6d2898acd2f572ff3ac7a20",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/CompareOverlay.swift",
+      "sha256": "385c62cd169f8707260ac2e24dc8ce83d05c7785a95f1ad1b4ab56d258e81c7b",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/CopySettingsSheet.swift",
+      "sha256": "d9c4fa6ee0e2a11422927036f9814d266224cc570c8a2567674b64253d9381d5",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/CropOverlayView.swift",
+      "sha256": "ff3a3020cafc4098061d815a789d0274e6cbe28ec8f7a2e78c1f1ee7f1a9fc59",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/EditorSplitViewController.swift",
+      "sha256": "8854dab9b4d59b1f0cfd6076dc23369614fbc4b536ac668714809a28f7fb75e5",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/EditorView.swift",
+      "sha256": "289ff429ace4c74fec52e3af8ce7b39cad75af63ff14fb0e81f588f2af3a42df",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/EditorWindowController.swift",
+      "sha256": "96b2bbb62b74c1826b0fdb99f8eeef02d288145babf268c05dc21b94ce4e697a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/GuidesOverlayView.swift",
+      "sha256": "79f9a848877c58c95dd0d5fd1a7011e7e8027ddbaa8f1c7eb0b42fca5b80cea3",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/HealOverlayView.swift",
+      "sha256": "2271c1253ae42fd7b01fa2aba4ff14c81537270a20361d0913fca3307d7528d0",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/MaskOverlayView.swift",
+      "sha256": "a8f23c030616890143ef2c0089046f4b72ad7fcb0e0d077934797824b78988b9",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/OriginalDownloadStatus.swift",
+      "sha256": "5e0c90317edcdbba919d1afe74589d7d6f4f1bf589f702cc0f3d9600a335f365",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/ProvenanceBanner.swift",
+      "sha256": "1972e109ac55912b3e59f34be8b95871a21b294446cf1169c44d988d284613bf",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Editor/SaveErrorBanner.swift",
+      "sha256": "d577b9bbfe58d958145b68706861b77fed7857a9297adbb4b047119be4704a4d",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Export/BatchExport.swift",
+      "sha256": "fdbcf244f5183bec93265d2c18d4dd24b75fca6b7661d499b5874ca7bb04afcc",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Export/ExportActions.swift",
+      "sha256": "61e5e547029d1dfd9c6f1c591d4414fe8cea7ffbf77987e5423c2de6f5b45b1a",
+      "reviews": [
+        "source-audit-inventory.json",
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Export/ExportNamingField.swift",
+      "sha256": "1ba5038b125e511599369a1ad83c9aea64299ca7f3e05344963d0d738f160261",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Export/ExportPlan.swift",
+      "sha256": "18ad45f4d2f21bd2c994df336698bd7e3597f7067421be64fa3423c704b132a5",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Export/ExportPresetStore.swift",
+      "sha256": "1a563ac106e24ff67012f5b0d24ab8b4bbb07c5dcc4eaf7fa1fbeb926ab142a5",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Export/ExportSheet.swift",
+      "sha256": "f1cef436fe49b6e489ecb5d6ecc9b74e07a28b720e33ddc8948e195ba84d33e6",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Export/ExportSheetSections.swift",
+      "sha256": "7ca57f026ac17948bdf8da119dcc74f39a5af85fec1a2a24ba0bd2b78ff73258",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/ActivityLog.swift",
+      "sha256": "6442e04ede30812ed44e54364fcccd11877b71b24fdc8b9d1c914afb8511b7fd",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/ActivityLogSetting.swift",
+      "sha256": "b64b201e6185e3ffa0d95c006055fea65740da54310bd5da42e5418850de70f1",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/ActivityRecorder.swift",
+      "sha256": "e5bd9e0b2892fe9bdb2902ac25ceb024da573ef4ec2319ad0057a498bfe7ab5b",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/AppLogTail.swift",
+      "sha256": "c5416f6ea05182f46d760863c4b85489cc5694aa2679f98eb11b63cd66e27bf9",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/AreaPicker.swift",
+      "sha256": "eaffa395af845af8764c86bd1b701a63eef55b536614d43472c73327dd5e4528",
+      "reviews": [
+        "source-audit-inventory.json"
+      ],
+      "integrationNotes": [
+        "Final parent review localized Feedback Area labels and suggested canonical topic via localizedPath; report IDs/payload unchanged."
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackActions.swift",
+      "sha256": "af31e7e2c9c644731a9bf2056791c222fa213c833528305cfb35379f2d311fd8",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackArea.swift",
+      "sha256": "3c5379c5a290fc4e17332c2cb107343ad944cd9085d8c604499a3d7ece58bbe1",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift",
+      "sha256": "c57428274ed282f04cbdcedd93817e0a40969916da2ad4bd45de829850405df8",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackClient.swift",
+      "sha256": "be7e76abf81ea7616485b4d9db2dffa09fd6134534428aa7621a7087818dff0f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackContext.swift",
+      "sha256": "eac80ca0d4163f9cd4c53f2b59f2dbba4755b101f4cceae18b80f7c611a72c60",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackFallbacks.swift",
+      "sha256": "3b5c7c8cc364f3f9f0cad4eb7b38b18476e7c7744d19b33c68bcb74e3d066496",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift",
+      "sha256": "3a8e02888b821943a17532dff19455615c1fad8d5951d9ba6d331280c9f665e1",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackRedaction.swift",
+      "sha256": "2e345dad5d9f05cb464f67a31b88fe155ed7ab369f1ab250b07064fd1739d589",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift",
+      "sha256": "1f57d24f79c4bbf9dca9a2bbdc15f4ebd29ca3f04d03a46365a737f087c9ff2a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+      "sha256": "61bbfd79d9e6a33d4907bbe02b5d32bea826f074fd949caf46194f552da10002",
+      "reviews": [
+        "source-audit-inventory.json"
+      ],
+      "integrationNotes": [
+        "Final parent review localized Feedback Area labels and suggested canonical topic via localizedPath; report IDs/payload unchanged."
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/FeedbackSheetModel.swift",
+      "sha256": "6f2161e75d8f2b4b6ed1cd23700628381279888fd23f995cbfdd716d0e7821ea",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/HangWatchdog.swift",
+      "sha256": "62d3ed43d9c0251033cd9dd2d127edf0f0ccbb1711df91d1953a3e67fe62490b",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/Incident.swift",
+      "sha256": "c64a4f5a3f85e8f535b4c8f939bc51ba451d3c663cade17ca1125be5c34f3885",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/IncidentBanner.swift",
+      "sha256": "a86524e99d76ca041800abf2a60901375f668628fe41a882604299e1910725bc",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/IncidentCheck.swift",
+      "sha256": "a2c3ee32299ddb5e2800df36dc4459af4f51995ed9c7d5a23306655fe9035e76",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/IncidentReport.swift",
+      "sha256": "cecd3ff5c4fff4e2bcc2a97243db2d3ce1f4ac7414bd14b044a2d272917316ab",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/MacCrashReport.swift",
+      "sha256": "8ab6ef8ded760d80d12de6445973dd603ff4f7afb3d965bbd2d31f9636f88bf5",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/MetricKitDiagnostics.swift",
+      "sha256": "96208145e5c56f3db8f04419220249b59b90db3198a574f37063df513f59f84a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/SessionJournal.swift",
+      "sha256": "7100773e66e254c4736fc179012addfc9d7edadfcda12bb40ac221cf0c8dee9b",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Incidents/SessionRecorder.swift",
+      "sha256": "018aa27b16d67b77ff560e0ca0f25be24bb562298f1b71f48c00059b022aabaf",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/Screenshots.swift",
+      "sha256": "b11c69225fb831865334cf4e491246a33412b270efe205702efaa10220821c83",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/SystemSnapshot.swift",
+      "sha256": "3b5c42114ab46d6a57cb5d2034ae89092580abd0d7535944a2da4fca771510c6",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Feedback/YourReportsView.swift",
+      "sha256": "403e2337ce194b56eedb9f6be9369a4c9e52f2decfbfacafe2275537b8a9885e",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Filmstrip/FilmstripCellView.swift",
+      "sha256": "ed282dfd6f040b2f874ee5a3d8154152f5e60a610979235b9cf113bd1152eacc",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Filmstrip/FilmstripMenu.swift",
+      "sha256": "255506f12c3db19d53c1a9828c53c50a8d8227dec6c99201bead8bcc44d7b549",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Filmstrip/FilmstripStripView+Drag.swift",
+      "sha256": "1aa63800a47122a5c2c2bbe087cf821966aba7a6e09e09a73eca23c05175d095",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Filmstrip/FilmstripStripView.swift",
+      "sha256": "ede4a14278466be3c6c2e4d612bac49630b84dc1c025972325127fb3b4a1a078",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Filmstrip/FilmstripView.swift",
+      "sha256": "7208bbc436540d6c2549ffd52196bd0b93f36d2a6d48994d1ac7582e704505ac",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Filmstrip/SensorDescriptionPresentation.swift",
+      "sha256": "c84414be5ec2eb6da1c87cfeb6853df30fd7653e2626df68a9430767a860c823",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/FocusStack/StackWorkspaceModel.swift",
+      "sha256": "5d3e52798dc925eaf0d3f5855730e2e3980dcd377f1f3219b55c000bc5835c31",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift",
+      "sha256": "443f3d5034c200cd159788c8ad9ead720456b82d37f1d33370c1ba9bcb0a8aae",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/BasicPanelView.swift",
+      "sha256": "1aa33af4701c98ab35168b1937d5a6bcf4194779c3394819afffd0b3889ca98c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/ColorGradingPanelView.swift",
+      "sha256": "f03948c1af477ebc14dd329d6a23ffb74031b9cf60e916764c48ae8944be0c40",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/ColorMixerPanelView.swift",
+      "sha256": "defa98da04b795dee65f13f54bb2921603bd09e72d0b10a34929ffbd98669bb0",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/HistogramGraphView.swift",
+      "sha256": "a5c501a4c212673fb7e91414e2dbca652761e5a26d740f24b776bc1252d8aca8",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/InspectorColumnView.swift",
+      "sha256": "a2d94140ebc857b0c95afdbe1bc12e0d6f119fe0efcf8bf74372cda17102729b",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/InspectorPanelsView.swift",
+      "sha256": "968ad6f51cc1d276109caafbb6e6e936627cdd8c56e38460b4582a80d5b0125a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/LabelledValuesView.swift",
+      "sha256": "ac3f0d30e2dc196e600f2c094a3254fa0e5e89fa711871169c12b8ac6dd7fde8",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/MasksPanelView.swift",
+      "sha256": "733c0e0421e36521f12e2752cc5138054a83e2bdee513553c3775f2782190f0d",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/PanelRows.swift",
+      "sha256": "0655c597f11b09cbe4c57836529c765cf393370b8705dc71e3fd04616e5a2c9f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/PanelSections.swift",
+      "sha256": "d47419e7ff03bbd6190d70b55738ddd250aeed1564e3534174e7ef918684eef0",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "sha256": "7e31ecc7bdfeedee0dccd64686d3c9c4c65093f1f59e7303619169fe593b6339",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/ToneCurvePanelView.swift",
+      "sha256": "f6df1375fc9e0a3b8c7edb5a0e8f6127708d10cdb1b8930f0d85173430736369",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/AppKit/ToolStripView.swift",
+      "sha256": "3c93b76178cf5597dfcd16643661f496f820f137fed5655843fcebb7efbca647",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/BasicPanel.swift",
+      "sha256": "067daa458261c5b1a1942398ea3a420e62399fc60e048cb83e1b4e37635f8662",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/BorderPanel.swift",
+      "sha256": "3e8afd6d33bd4f5cc039540b9417017967e32da563d4fedd1d44991b4a71b051",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/CameraProfileChooser.swift",
+      "sha256": "745b4d7d41b676ab9e4d1eb6f495416d901a5989984222105ad618ffdf95e280",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/CameraProfilePresentation.swift",
+      "sha256": "af68bfe5f8ae43851f7945396fbd533a2f2141907f3d299b277c1516509dc396",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/ColorPanels.swift",
+      "sha256": "a57422eb5228a38e970909d4e2b37688d0871db3d33638a49729a723461a8e62",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift",
+      "sha256": "856db1681e2dc3b4c7044009f4687b6631e045ad616244c14645825a56d872c9",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/DevelopLocalization.swift",
+      "sha256": "0f8d822f5092d720f07859656d88dace70cdc6484148f815480914ddeca862bd",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/FirmwareModelControls.swift",
+      "sha256": "8b9676101fa7185180312be9d6bf03336dcaa8b8f65f39910332f770817f5ea6",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/FoundThingText.swift",
+      "sha256": "a0bf16089c28552e9a3d2c9f3e93ad78936021031b253fce5b75bafa87cef527",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
+      "sha256": "ee4af9716004ab150303bd84329b66d20698f5fe62eed679c75c645be87098f7",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/HistogramView.swift",
+      "sha256": "878b2dbbf988a5ad421afe8f2bdcdfc8bd921c3f0c8fdf3a155b116ccd04edc8",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift",
+      "sha256": "fed8ee5cc5b8db2341c17a23475bf717ffb80bc9f70c431ed8ab5067cac8451c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/LensProfileMenus.swift",
+      "sha256": "3bfe61e09af7cfef558d1c934b8217ac4fc17deaeb8b7bf0e3e8d804ee800d48",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
+      "sha256": "f1c8ad03aaa70b71b501fc6a73214371cf56e3aafb15b81704e647392f774240",
+      "reviews": [
+        "source-audit-inventory.json"
+      ],
+      "integrationNotes": [
+        "Parent integration review: typed display projection; canonical state and identifiers retained."
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/MasksPanel.swift",
+      "sha256": "686bfc7f416f117127b416e77c9ed15a95c72c68cc40f68d8fa8fda98e5bdf63",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/MenuChoices.swift",
+      "sha256": "6185d06a4c21d8433c0a1fa4e8957d343b4850e8e2ffe45a59844bbe94d550ba",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/PanelSection.swift",
+      "sha256": "f441dbe189d537cf73f149b317a8bc286e65c5d18f5382f17d317c90d61c57f2",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift",
+      "sha256": "2f2d77d48c612fc8c2f8da0302d683cdc0ac531dff8547eeac47b04f871a3903",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/PointColorControls.swift",
+      "sha256": "ea4ec95d63312f3fcf4dabdebb5ed654f021f5ab00f47b04968503d07b0878de",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "sha256": "dcf121113ac58138917e6131b9acc6f251fb77106966e332a3ac156ac39db928",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift",
+      "sha256": "b579e27c323fa460b70bd958d7df54a678617358dee8d0db36855bb39e5660a6",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyModel.swift",
+      "sha256": "9603d0bd9c5ddd4d62901e98f257db42d6473fb8cf4c895c965f8f5c52dfcf91",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyWindowController.swift",
+      "sha256": "9c7181dd01b382b7b8314e595d05028e885af70db6802350e75432c4292fa9f8",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosFollower.swift",
+      "sha256": "4f35a262d63e78fc56e108ae519626bfd636b65a0f1d2c005b0418c5b8ef1971",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosImportModel.swift",
+      "sha256": "02378933c17b1c7919f2be5ef9f6db302080154f2af1de9f9ff5be276e0645c4",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosScreen.swift",
+      "sha256": "9edf23547c6f56ff28a4e479f747eed73622a88dbb33958aec37874e1cba950e",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosSource.swift",
+      "sha256": "643af3615cddce854faf3e98100dd184b2aedd1d57fef5143c4a44d387735153",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosViews.swift",
+      "sha256": "8e2760b1ce34922db8fdf99bc947ac0d5ad601b05849f2d5d375ed546e1233d1",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosWindowController.swift",
+      "sha256": "5d000f95e67b74e34306ff6ea27fd91bb623b36afc47c443425adc85598ecff3",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosWindowHarness.swift",
+      "sha256": "c29b417505cc74216485ce9a0954898e479119958822a5f0c96b3b6a30f5f0ce",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+CopyToFolder.swift",
+      "sha256": "495dd2bcc8d886872f9dbd11ea74157b8ede6de099a83acbd5df62e907755707",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/EditorModel+KeptInPhotos.swift",
+      "sha256": "bbe058acac121837bb45c089f064d6bf5f1d732e4abe29a0fdd37b0225e394ca",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/OriginalDownloads.swift",
+      "sha256": "09b7213092127a167108b244edd4364c37dcfd6f27a142336651bdfbba738735",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/PhotoKitImages.swift",
+      "sha256": "1f775bd1b382eb90ba8a1b08ff10a662e19726aa68e668b8f5f374750248a812",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/ApplePhotos/PhotoKitProbe.swift",
+      "sha256": "b31d39e7e6bc107ac5d9ead245b9939df75415c25a4b79dcdbbd2504d849722f",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/CollectionSheets.swift",
+      "sha256": "1c561656036bde3f787a90ecadf3c800206a542ba5a63a8f110566c5044c55f7",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/LargeListRows.swift",
+      "sha256": "a604ed462bd8b4f7bb6d403d6506b3575a2cd176158274872623b20bb9bb473a",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/LibraryCounts.swift",
+      "sha256": "e894fb8e38c149daf7aff3d9d9ad8e0f57f6f64f0c21560bac4d08f9ba0cc0fb",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/LibraryService+Summary.swift",
+      "sha256": "897cee417550ac8d7ef19ab3bc53f36300b61e8b15a4ebf0aef4d644e3257b06",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/LibrarySource.swift",
+      "sha256": "decc11312dc75a2c361c933165de089346e9b8a674b10a3688c3146db2210fa6",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/LibrarySourceList.swift",
+      "sha256": "0b6ba7081ee4e85ffa2551614b009a61332e128736d636d5d2dd205dcd508240",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/LibrarySources+ApplePhotos.swift",
+      "sha256": "a982c827fb8714983778395823b471b5c615b783ceb86ff7d3af69913397934f",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Changes.swift",
+      "sha256": "48321e0d6fed79be016f46b8cf739059c1cccbf40266ce2158fba8f1be4893f9",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/LibrarySources+Launch.swift",
+      "sha256": "52f6586c68c8909afbbef43fffa43da41df4a4cebbe2888fb8ee618c9e8f5c28",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/LibrarySources.swift",
+      "sha256": "09adf2affe6c572209ac534001fb9585bb28fc5da26c4edca3b697d2d7b1a798",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/SmartCollectionSheet.swift",
+      "sha256": "ab760dd0dd72108842b239ed59e5a68d90a304674137835659f2b1c92823474f",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/SmartRules.swift",
+      "sha256": "b7d0bfab89fc300837b347f8f7325155526350f19ca56dca5237be454ce4e8f4",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift",
+      "sha256": "ce813aeaefab9837761159ca428440f9ae795ba70b00a3175d035b3368918216",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Compare/ComparePhotoView.swift",
+      "sha256": "58ff03bdffc9ab74a5a19e41247055502afc2414c56e83d3f9f9c662a236cece",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Compare/EditorModel+LibraryCompare.swift",
+      "sha256": "e4b35e9d27f67c7217a57a6162e8a9714bc1602a03fc25576ea8fa8625a116c3",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Compare/LibraryCompareView.swift",
+      "sha256": "f59c5557f1b166d2d3c285e001cae26e2cb6ef889fd281c28117efe97325a038",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Compare/LibraryPhotoFrames.swift",
+      "sha256": "3b74526d65766f9aee4c1600a2d4a9d65d428ca72458f4a6c9106581609a98ab",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Compare/LibrarySurveyView.swift",
+      "sha256": "74b2d6a4950b433db2f81b6283d84110795e7e15b885a9fbe1a872bd416130ee",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/EditorModel+Filter.swift",
+      "sha256": "8001b07e70d30942a67481aa63066ca0ef71393512de0684b745caaebd5804a2",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/FilterAttributeRow.swift",
+      "sha256": "429f74a8734611d8ea86e0f866e8bf14d4a2784d1104c51ed7ece9a358a73216",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/FilterAttributes.swift",
+      "sha256": "692706cd9ee1ee65591e8cd251ff006b775463843e113b97fc863f344b7bf86c",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/FilterColumnRows.swift",
+      "sha256": "781fe785bc1bb7492c06a819ad1f9c6ff40601b2e898e497f46f6d4aa6787a5d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/FilterColumnsView.swift",
+      "sha256": "73e86ed0645c0c79c5705140571055c980f24f5e1f430f25894aedad27f126dc",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/FilterCompletionView.swift",
+      "sha256": "7990717f510d4acb78162a7b9566677f7adf7cbab4e487c983350fb450d995cc",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/FilterControls.swift",
+      "sha256": "cc64d4a2cc2984c9256a3c5939224fd4d9c539b9185d1f9bc7c04b284064eae1",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/FilterOffersView.swift",
+      "sha256": "34c30d0d934627420f5edeeee0c9ad00ff603dab92d01760cda855af709d3c09",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/FilterProposalsMenu.swift",
+      "sha256": "6849d18ca0a1357c2c53925bd47ea0d7e841d2f4bedfcd798682d3b018bf473a",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/FilterSearchField.swift",
+      "sha256": "42e931eda32b4b3bb7cb6269b2cb0eb335c229956fbbeadff38174854608b66b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/FolderLibrary+Filter.swift",
+      "sha256": "61de2d4635ced6864833c1a3a25e5542c3a2c2bdb13798063a25e94773ca02f7",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/LibraryFilter.swift",
+      "sha256": "083c9910c0115c70d4eba3de0daf526131ffe4533462ba2721ff2c134f4094ad",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBarView.swift",
+      "sha256": "3b52fc83cf3df5fe8cf1c3445146c1f4c54491b043b9d1357bb6434d9a47f633",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/LibraryFilterBars.swift",
+      "sha256": "2a0aa653bfc5e634620288c1c046d1a83827c4d1af48a695fe09cb2f93baf625",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Filter/LibraryFilters.swift",
+      "sha256": "e038b4502e90b000bb4b2998df269c9d17832eab13636e020abec21d47916c7b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/EditorModel+Grid.swift",
+      "sha256": "bc4e02c2a5d2c8197001d81163eec0e34f2dd5abb1b91bb306a93f23df5f161d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/GridBadges.swift",
+      "sha256": "5fe9fff6210d76e744963153f96035a66d031af78222bb442df547cfd5ae599d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/GridOrder.swift",
+      "sha256": "5225ea68c6fd6254447173162dae4b3b0a3daa5b5ff3c3bb4f3a62d4b68a3e64",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/GridThumbnails.swift",
+      "sha256": "b1fa94036f4098258b717927aca4ffc4f1330bb566a195b94bc4be9f56f9e9c0",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/KeywordPainter.swift",
+      "sha256": "c217df5a0e5c199cabe44ca3fef53193be0d0d6b82182db5016b50a82dfd18b9",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryDrag.swift",
+      "sha256": "8aa08db75254e77a23f2508df2dddc7d206bd42beb33d63483f2693e6edc2981",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridCell.swift",
+      "sha256": "f05bcccbefa3be1773197c283d451dc0337fba2e32c21945f7ef77b1676a7e61",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridContentView.swift",
+      "sha256": "0727fc579e54d6ebca2d83474956eb9c614034b37c9551c2e64fab346def7eb8",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridLayout.swift",
+      "sha256": "5677d30f2f98a7987ccd981afb8ecd9af209737f5912c3fcf215faf20be11445",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridMenu.swift",
+      "sha256": "14782b019fa9db0416b54f4c65e0c1fad06b6e7d5a7278dc98f963dc81b8bafe",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Drag.swift",
+      "sha256": "784eb0e3bf94ebfa76b7736609a8208435f22ac035ad62e34fd72a6e7e31db9b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Input.swift",
+      "sha256": "d8e55c22062dd497e095f69ff5bc9ed0937a90ad4a84e9a32a1b4d4b04f94b90",
+      "reviews": [
+        "shell-library-source-audit.json",
+        "library-tail-progress.md"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Painter.swift",
+      "sha256": "c6702f551ab6c36014a3524182e794dde1175901d2f9add95c636f4c25e74232",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+StackDrop.swift",
+      "sha256": "f1b8a78678c6a20fdc887e0d880f70dc713b37ed923648729579e75aa8818b21",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView+Thumbnails.swift",
+      "sha256": "a70b543aab993f0153b3ad23df8a1b85d02bff5334efacb95c9c8ea77f3dee25",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryGridView.swift",
+      "sha256": "d83bf5da2d25864d65901c7f85d97022f6d0d584ffd3e0e9b135e481c15b49a2",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryPanels+Tagging.swift",
+      "sha256": "e580dd6df269acc38228e37ea71eafc9f1078ad6a7776679bda80fb3f8f87aa6",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryToolbar.swift",
+      "sha256": "cc1013b5f7d2c9e5dbbcef998e0750dda1dd007c3c363ff71ce02c1acc13f681",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/LibraryViewState.swift",
+      "sha256": "f667e17d7a896bc9f86f5d6ccf953bb699846886bc7b062fb1928825d7ae56dd",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Grid/PhotoDetails.swift",
+      "sha256": "fee5cb1ee3513d4e1f0ba15b93ae561f9208d1151d2e990395e6e50d0f0d5496",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Groups/EditorModel+Groups.swift",
+      "sha256": "aad9dade3c82cbb3d6b41537abc3bf4556c82fe5190680a52032aae23a9c5813",
+      "reviews": [
+        "shell-library-source-audit.json",
+        "library-tail-progress.md"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Groups/EditorModel+SourceViews.swift",
+      "sha256": "22a7845968753fc0630c5e09f3e96cf7c025bb2626bfbcf99df2a95b5c5beb97",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Groups/GridSections.swift",
+      "sha256": "c8d1f414d15ce767217158f1b9ae4efc8c1369db6b996e257a8c48ead82e7443",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Groups/GroupHeaderCell.swift",
+      "sha256": "90dee7ac37505808996b07f9378ab2f34a6a1fc46afc5bde07ca38a4c4495efe",
+      "reviews": [
+        "shell-library-source-audit.json",
+        "library-tail-progress.md"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Groups/LibraryGroups.swift",
+      "sha256": "6eeae383ea08d3219dd2211ecc3564b925f9797bad43725f5f5751eea0ab0f69",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/EditorModel+Health.swift",
+      "sha256": "a071fc676a15b1631a78d07e257aa892c7af80662ef354bae6b337c9f8cb9327",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/EditorModel+HealthUndo.swift",
+      "sha256": "3af348cbaa0ad201764f5ff26bb29586d5055ce3dac760dff8bf7c7185e43a01",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/EditorModel+Missing.swift",
+      "sha256": "70248404be6d7e7d1de7c5a2574962f147e38ca5c0468ddbd5b775de8e3bc78b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/EditorModel+Unreadable.swift",
+      "sha256": "c0308302d662bdaf22999de0fdb93a52450e551744749c1073a90ae5c23304a9",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/HealthMark.swift",
+      "sha256": "544efd2faba49f7f948173067c0098d647ee031388a63046287bfc7624e3b1e2",
+      "reviews": [
+        "shell-library-source-audit.json",
+        "library-tail-progress.md"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/HealthProposals.swift",
+      "sha256": "d96b1f13c575e21396c1e798168c8466fa308bfba9f59fa968422b715f5721bb",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/HealthSheet.swift",
+      "sha256": "e8ae1e00435ee360ba4b7fdc87d9ea575dd0070c039cff2243c97f5f731bbac5",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/HealthWords.swift",
+      "sha256": "c2b6dbedac47b38afc364e0273dbf705a83bf334d83e46df77fb64f176a7db7d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Health/LocalizedHealthWords.swift",
+      "sha256": "326015bd350515c6fbb5cdf2c9f0db0f1ccf873ccfaa74bfd0518dfeef2baad4",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportActions.swift",
+      "sha256": "71614e25fc7d83af1f516db217ea22f6ed04c027012e5437e89036251d5ce1ce",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportCards.swift",
+      "sha256": "1ad7b2c231cdc1ec3839f07c63c5d6b3fcf7f77df15c14679517d52aa5f4cfb9",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportDestinationView.swift",
+      "sha256": "128be4120f84f40595a9a9cad31289c24b0d9d05db98e31a52e95ad61d007487",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportExample.swift",
+      "sha256": "33e8bf701d15ab6cc33ef4000149aef5563dc4cbe323428933b4b5e3f36e7ba2",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportGridView.swift",
+      "sha256": "8c49fabb382abafd741221b5428a105f4b2ac9cf47ed5c974a70344fbae39808",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportGroups.swift",
+      "sha256": "b0d418d9402c31c60fd5e42b8035adab3034c82b6ad869bce4098342348bd0bc",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportPreferences.swift",
+      "sha256": "88e971eb0335fbe292b3b366411658d200b9642b08254ce630ad70bdb48a4538",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportSourcesView.swift",
+      "sha256": "2489d9a936d46ab87f333f13195fd453f9aa41ebe71326cbede937b3825dc96f",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportThumbnails.swift",
+      "sha256": "73b8e9e04cb00784ec3f9519b73021378c45c9234796f59ff3bee1af33450bc5",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportWindowController.swift",
+      "sha256": "daa68c6e42995d25ffc4d413ff8529b411ea6ff7689ec80e2894b931bddaf613",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportWindowHarness.swift",
+      "sha256": "7d81f5275d217d020fea49cb25590cac7a8f119a11b3f12db82575e07942169e",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Import.swift",
+      "sha256": "876de842cea2695400529e1508b2d0ad913b127f9e774bf879823e5f7ac89f1b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel+Presets.swift",
+      "sha256": "bd379deb6c89c5df1d57f2ff742bc946e85e7fb4e698668b6e28e84076aa0d7a",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Import/ImportWindowModel.swift",
+      "sha256": "711d69217468f0a05ad6fff62a0eab49fef7698d465db19869e201f3609a6eb0",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Judging/FocusPeaking.swift",
+      "sha256": "e6c967a340d5b20ee4ffea0ba0d1b63e4d8fe12e7348d4ee9cef553159bbdf2a",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Judging/JudgingBar.swift",
+      "sha256": "9d760d64b3ccf08d4d074ded4ad5295ae1db940616de546f6be9d71dc1a40eb7",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Judging/JudgingCaches.swift",
+      "sha256": "96a47380689b1c707a38091bb06c224c67d624534950f1f8973762724fd270a3",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Judging/JudgingOverlay.swift",
+      "sha256": "2c35d109f1b1fe779d66ad3137901edf44c5fff5046a2a600411f56aed9d3d1a",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Judging/LibraryJudging.swift",
+      "sha256": "80775a5216d95c1029123df63ea6d81888d6c25dafcefb31fcc34f05d0f65ef6",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Judging/RawHistogramView.swift",
+      "sha256": "8ede367899c3be2f2d6bb5a789cccefd7a9b473a7d0432b5e86b533e09eb85ad",
+      "reviews": [
+        "source-audit-inventory.json",
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Judging/SensorClipping.swift",
+      "sha256": "2c563d36ce526df4cc6263b29292027579a97e93e1d1c099fd602ddb7cd4bcfc",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Labels/CullingProblemStrip.swift",
+      "sha256": "4fc57fff854600ec66f125e1c749d01b64169ac64979bb4d9ce06d93d6c63750",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Labels/CustomLabelsSheet.swift",
+      "sha256": "100be54b600ade2da864e617928434fb9fea6a1d826bed7c6e88fddb2fff6198",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/LibraryCore.swift",
+      "sha256": "85118306588600cfd341cc43272bc9a07d7bf1bb696e447508b958daf36b93ce",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/LibraryFolderList+Large.swift",
+      "sha256": "aeeed73f25b23b9f018c9829f92f203e1d3e698addcb6cfe38dc67d8fa7bc5c2",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/LibraryFolderList.swift",
+      "sha256": "179086b45c35c163f782a00e50014ea57a7b085a79a74ea892e72ead805bb0fe",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/LibraryHarness.swift",
+      "sha256": "d82dddc9f6b853c6952bc2e74b811510fce245dff44d91d1999ef765b9033cb7",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/LibraryLook.swift",
+      "sha256": "e0b0022e43bbcb67a76f6c44286d85c062eaebf3b7640a31c7737c8551bbf8d7",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/LibraryService.swift",
+      "sha256": "bb9471a45c98134f749e7b2f6b3102732a5ed26976252b106c1c439d78f451d0",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/LightroomConversionSheet.swift",
+      "sha256": "5edbc037f40be49c3c977b1f5693aa67011a5bf98d70818172afffd9234c4d1f",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/EditorModel+LightroomUndo.swift",
+      "sha256": "a211618d239310a1c4e970c2b20dc01c29c42575831401c3c4456db90a37e673",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomCatalogError+Presentation.swift",
+      "sha256": "30e5aa37bda2d474e487b989949db23ee7386e7ee1164c26bd62f831eb9c37aa",
+      "reviews": [
+        "migration-tail-progress.md"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel+Screen.swift",
+      "sha256": "e1c9ea444eb797eb4abcfee7fedc344d586255e006354d9effa4eb47573a2833",
+      "reviews": [
+        "shell-library-source-audit.json",
+        "migration-tail-progress.md"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomImportModel.swift",
+      "sha256": "3e753f1d3a5d43d8b69b79f64c5bead8cc941b10d065ef35075a05bf7f482a46",
+      "reviews": [
+        "shell-library-source-audit.json",
+        "migration-tail-progress.md"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomImportProgressView.swift",
+      "sha256": "67025c54906d2cef8a25d87284498ed64170bba54fa05afede879ccdc5f3cc76",
+      "reviews": [
+        "shell-library-source-audit.json",
+        "migration-tail-progress.md"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomImportResultView.swift",
+      "sha256": "ee02922c49b80284574b528a0ab9b8b553d24b929487fbbdcfc81acd180f7eef",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomImportReviewView.swift",
+      "sha256": "cebdadece2739e9d932893c5693c98f0b21f6a96a5ab01b64a7eb3a11c558d34",
+      "reviews": [
+        "shell-library-source-audit.json",
+        "migration-tail-progress.md"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomImportSamples.swift",
+      "sha256": "673d0a1fac8351cb6a974c635af71588eb31fe505cd04d079f6a5005ef2ba9ce",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomImportScreen.swift",
+      "sha256": "56354828602d9cf8d2ad19a902451bc872090361db8e14b33685d2e61b4f5b3d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomImportView.swift",
+      "sha256": "f7855969654c2547cb87bcc0d6e3f8d1b079647c0d04247acc0feb5525700312",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomSetup.swift",
+      "sha256": "65268d3a91977719e838a7201ca0cd049751cbb2189e4957886bcc598a2f9a4a",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomSetupHarness.swift",
+      "sha256": "3673daea250579aa4fb12d24341f24e0d4007a5d757a08a3d0a527324bdaa422",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomSetupScreen.swift",
+      "sha256": "6bfc792fe381fe946dd32439c255b5560546611a9fa23c6ec5d98c88bdfb53c4",
+      "reviews": [
+        "shell-library-source-audit.json",
+        "migration-tail-progress.md"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomWindowController.swift",
+      "sha256": "7a135073f46aab385637efa84abae707798a235af873de20aa9ca962b259305a",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Migration/LightroomWindowHarness.swift",
+      "sha256": "24c3370a3746504c01aa9b09807965e66e66da22cffa53a806dd22e7ade46b9e",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/MoveEdits/EditorModel+MoveEdits.swift",
+      "sha256": "2cee68383577dbb5f70a46c4dd478f745e61bb1a11d7dfd9008c9014a6948a90",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/MoveEdits/FolderLibrary+MoveEdits.swift",
+      "sha256": "0e6ee8bc102ace10b148256d25a46d4104330e6acdc3eabf5d531a21b2cdcf26",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/MoveEdits/MoveEditsModel.swift",
+      "sha256": "a1417b41729b9b15498d7e51e92dbe78187e487636a994b06ec1c2c8d11df338",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/MoveEdits/MoveEditsSheet.swift",
+      "sha256": "8e54fc3d61f9a24668683bdefbc731242867490b58a970d3a45f6f539e45c300",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/MoveEdits/SidecarMoveJob.swift",
+      "sha256": "8766362381c9d1a727a9f6ff5742f91a3c4607bdf6fd0c0be01205cd4637f314",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/KeywordDrag.swift",
+      "sha256": "3f2bc80288740068998a0402b020a4fb93c751fb3189b0c9f4b0920a60b65ff6",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/KeywordListPanelView.swift",
+      "sha256": "ae0d7f1f901f9213bd34ddecc1e96585b47c3fabf01c7b491c363671ba460709",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/KeywordPainterButton.swift",
+      "sha256": "0aa4430055ef6bedb8ad98b22de8486ccc08ada384ededc05c0121235c6538ce",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/KeywordingPanelView.swift",
+      "sha256": "35a45a640307ba6875eefa986a66b50957e80b9ed12c0e348daf91ae47cdca4a",
+      "reviews": [
+        "source-audit-inventory.json",
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/KeywordingViews.swift",
+      "sha256": "03754b8728b10493e9fb1b62b2916d57e5a7d052309abcc39a2b42ae58f517b6",
+      "reviews": [
+        "source-audit-inventory.json",
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/LibraryPanels+Changes.swift",
+      "sha256": "a57bfe574aee526ab941206819b5dc67c142fbed35b9bb60574ed249cdf5b7dc",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/LibraryPanels.swift",
+      "sha256": "1331be3ccfb39e6cc1589667011791f1ea52804f353a0d9b6e6fcd27972ba47f",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/LibraryService+Panels.swift",
+      "sha256": "0e67d83a0fb83aa82792fd4ebe1df5e943aff037ef5b8ee7c1eacd9bdd626cd7",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/MetadataPanelView.swift",
+      "sha256": "8a46e94a1646286759c691e014582b67764f21d1b477f3865aab4417b9456b3c",
+      "reviews": [
+        "source-audit-inventory.json",
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/PanelViews.swift",
+      "sha256": "b35a3bde0a89d887d93787f5a5adf090b66d943fd7528ffe9465b7b99564224e",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Panels/PhotoPanelView.swift",
+      "sha256": "01043f7c86dd4b1f9b1e2a0fe4bdf620d48a9f290322ee77a7a3a01dc6db9b85",
+      "reviews": [
+        "source-audit-inventory.json",
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Rename/EditorModel+Files.swift",
+      "sha256": "53dc079c877af0f381d313084795c926ea4c704ce7dae985b89aed8dc7cf9eef",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Rename/LibraryMoves.swift",
+      "sha256": "3eda40bbac6222b7ed2d0af3b820817d53d7c573d1f59ccce78437b69a3ba20e",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Rename/LibraryService+Files.swift",
+      "sha256": "979c8bdffc89c3fc312cb332871282014160e54de399954b970e4ea677b95142",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Rename/MoveToFolder.swift",
+      "sha256": "a4569cc51f268186a039dc4dba3629a3d193040eafc39226bf063f44efe95996",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Rename/NamingTemplateField.swift",
+      "sha256": "2ee991f1f81f1dc66cc3191f6527332caa98221ddc5eb31d233d53ae9d439e94",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Rename/RenameJob.swift",
+      "sha256": "7321d70c7e4c27a8156c01e26f5306922c9a94b657cd0ae4350967a3c6f0c50c",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Rename/RenameModel.swift",
+      "sha256": "f27525a8b8e13eb81d83ee73fa2ba4e4dce444f92a94f5ac83836eea14f8feab",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Rename/RenameSheet.swift",
+      "sha256": "254f81adb509211ad3232aea77f18c9d0b586b7f2048d522039dde471d03a68c",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Renders/EditDigest+Recipe.swift",
+      "sha256": "c799a7f2f9f51e090db1a3b157b940772a49ed91249c126d99edbe689eaeec33",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Renders/EditRenders+Rendering.swift",
+      "sha256": "d8799485a04f057f6615535d57043778207ef0fcd1169841f6d9558ddbdb4ff6",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Renders/EditRenders.swift",
+      "sha256": "9cce712677cf611bd789e5c964e552cdc84e74b5251f64a4ef2cb2dd92085a8d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/SidecarPlacement.swift",
+      "sha256": "4e974e47c3da6f69c51516f0ea6f6e3b173f90206282808593a31b1c9bc4605c",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/SoftFrames/EditorModel+SoftFrames.swift",
+      "sha256": "7adb4b50748a84a9f3f824cd4b03d8d15f72b0d2a7ebeb368a65f7f53ccfa982",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/SoftFrames/LibrarySoftFrames.swift",
+      "sha256": "cc096d56e5e9c96d149f3be8bcb08ec09de352b833a1d9c99d362a5af7f857f2",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Stacks/EditorModel+StackOrder.swift",
+      "sha256": "a765d417cb998b802d08833d7fef327131a6c9cd6d8c8975cc5dd07943325e83",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Stacks/EditorModel+Stacks.swift",
+      "sha256": "d36e7d87a2cf0fedc05e26add92853b99775af66bf66146ee5476d366e29f7e7",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Stacks/LibraryStackFinder.swift",
+      "sha256": "c72dbe3b8b472838ffceae3be566d3daecc1ee950c8ac2389adf6b4c6dc66bf9",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Stacks/LibraryStacks.swift",
+      "sha256": "f0020e44e3b35f5e04a67019962e0d8a302dee349f502ef6ef6a64b514ab3803",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/StoreThumbnails.swift",
+      "sha256": "e111f3faf72ef041e9589fc962dd3a08a8132c7abf4d7dd546931708eb339c69",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/EditorModel+MoveToTrash.swift",
+      "sha256": "cc8f9e884c80c912594e22dcb61fc4b20cef28fcb28f3ef71aa7265d7e4a467d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/EditorModel+PutBackUndo.swift",
+      "sha256": "62771414d740db85b2f52f990c219d1ddf6fd9fab9a524d2ddc37f90f3f10c7f",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/EditorModel+Trash.swift",
+      "sha256": "c0d3237050902aebabfde279992909cd45e9bab007a1276c529dc800678a1770",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/EditorModel+TrashVersions.swift",
+      "sha256": "17e371a8c463dfc451560eac643678565face6cc7b7e31be0165af1eb896882f",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/FolderLibrary+Trash.swift",
+      "sha256": "638a09120c21302b12790fcbc1eae328a6a91e7befcc53bd433d5e483480db3b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/LibraryService+Trash.swift",
+      "sha256": "f96eb95297028076c971098c412ac190609eb2c93557adf41d68a930382d36ac",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Trash/TrashMenu.swift",
+      "sha256": "9c351d0b9bf6a9fc4a2aa567ca087e8fe7c5d0daed3a2636dbfb0e396b1d0640",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Library/Versions/EditorModel+VersionNames.swift",
+      "sha256": "8e10a373118b63596a0e1c0d04d013e8d594f79015ce2383eb3e6cd55eb28ebb",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Localization/RedlampLocalization.swift",
+      "sha256": "a1e267d0c7c96b00f350f2cbcb6545728d51126de9e646c3435c133a60ff7a78",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift",
+      "sha256": "f8a362daf6796b4b9bb8c17a6e214f6002d1df037567c67a19ed03e7f68f73d1",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/BrushSettings.swift",
+      "sha256": "61301c735010fc560efad62efaf008b3e66f9c10bd85c79598f011008c4ce100",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/CameraCalibrations.swift",
+      "sha256": "0e4900ba000e6372cc9758090af61af3db4884b98ea286525c0cd3cb8b99834c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/CameraProfileIssueText.swift",
+      "sha256": "47ba7d88d51e90c6ab9ab069ab31add913ffe08165537d028dc242ca65f947f1",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/CullingChange.swift",
+      "sha256": "c3f72ac000269ac414473574a9ee4164f7bd941d164d347db15801d8a7c67439",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditingErrorPresentation.swift",
+      "sha256": "0b830f8e6790069a57387d7f795ef364b153160075034e338228baf3b3352bf8",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+AIMasks.swift",
+      "sha256": "fc86d178559a3bfb093ce80bc46df03f35657e9e0515dfcd03cbcbaf64ab9e67",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Border.swift",
+      "sha256": "6873b1c72f5cbec80ba998c9bebf7ed0110b177737e5c674f4180fcdd53e3040",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Brush.swift",
+      "sha256": "668da2ef84bbf3e78a6a0bc69729d17fd219a477cbf4152e7b288379f4b48dc9",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+BrushSize.swift",
+      "sha256": "29eba4d98fbbea055c950735c216580cec6e911be70b6eb2ac1630ab000258b4",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+CameraProfiles.swift",
+      "sha256": "2c233e4450aea0bad9789e8dd98f9d87aad6f4d37df3907bb54af88e09af7acc",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+CommandPalette.swift",
+      "sha256": "7fda963940f1d44793f754b70484f3354ee1c0bc2e0926ff659c434910036ef6",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Compare.swift",
+      "sha256": "b885b1000960d69e80400768e602d7b309e5db3924a752126a450024426b0bcd",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+CopySettings.swift",
+      "sha256": "b3c0f934000d56ed85e1b32851bc6ca1097dd2471d98c7307c7922fb40f5fd22",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Crop.swift",
+      "sha256": "7e2c8c208309951a1895178f3f1c00bc382f4622427b40c449c51b4f6a4555a1",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+CropAspects.swift",
+      "sha256": "432f49a184a2c20e7e624aa32027e9362690869293bde85cb2f4f329b8cc114c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+CropOverlays.swift",
+      "sha256": "d0daa9c80425ce5c0ba264e957e604e1541b3de0a343c42a5f038b74c97c7c27",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Culling.swift",
+      "sha256": "b2b604e5ded8b54aa5379bda325d70c6d89d0750632b2f6c5f7c0f7ab74a0649",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+EdgeBrush.swift",
+      "sha256": "0f7eec3ea8f49f575359c2dee0e93f1929624398e801637ec5af2ee33b810611",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Export.swift",
+      "sha256": "51091ef7c618a79eb8137a04f73740a87536f971a7fc7d82509b5ee60ef569ce",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Filmstrip.swift",
+      "sha256": "baed417b62c8872847994cefbff421abe2098032aef745b16302cbbd3be5122a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+FirmwareLook.swift",
+      "sha256": "a1e4410eb8f8748e805d501a0cae94a44ffca34d1aa02bc30202d3313f9f7d1b",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+FocusStack.swift",
+      "sha256": "d1f1d86b9333fc6bd5f8a52fcbf2a2b9014cf2a95af5615e5bc5765a38b99f88",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+GenerativeFill.swift",
+      "sha256": "d1edb97cff16d0efcf55b6323fb0167c843fb2f5a7ae612fd47b72d264cfa1ad",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift",
+      "sha256": "94ddd14247a32b71c510393325dadb5c0693f1444156a31bdbaae33120c53a3f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+History.swift",
+      "sha256": "09262a97714cff4e41280429c721cc62d48e61cba9694bf15c315707db998177",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+LandscapePicker.swift",
+      "sha256": "cd39e7bcb035557262ccf8876b9324eea01e2856724cbbade48f558038d2cf3f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+LensProfiles.swift",
+      "sha256": "0ca9e842430a57aec973c8c852608e8d78f71b4b779221e54c62bc1c1fe37ad4",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Library.swift",
+      "sha256": "39013c2757af19cb149318b63f53970f44ccf153c40587934593ca81cad0c2fa",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+LibraryUndo.swift",
+      "sha256": "657ef231bb9c5caad43b59908cf9103bd6f528f605fa284b6c3f61b56b33f56c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+LightroomEdits.swift",
+      "sha256": "31cf717232444ce66b678c7c5c86352900068ed8391b15a884474b2834e95f2c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+MaskEffects.swift",
+      "sha256": "d20573e486d853ee2970a4b434f7dfcaa5d1d75f80be4b2b93e9c40d7a82d626",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+MaskPresets.swift",
+      "sha256": "416103bd667a8ebe22f837fcf41e4963f82c635f6c7385133443f58bdb9d6bfb",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+MaskThumbnails.swift",
+      "sha256": "3f3187152349699bb8624b583b33b57d26fcc4f76a2f75895a5efa3f60b29147",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Masking.swift",
+      "sha256": "8172be009b0b80ae0ef4b4430915dc0ef059e7b46da98d08bf024cd28c5787ff",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Objects.swift",
+      "sha256": "f000c7174e3d6bfbdc21ff0ed9cabf2835dce067356af6afda07a98640ec6885",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Originals.swift",
+      "sha256": "08d2113b0b3c7f2e572066c52648b434e1d610f0e4a602ad8655a2ff8914d073",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+PeoplePicker.swift",
+      "sha256": "3fd642cbe33d1fff39a13c01bb20b3fff9c5a7c5d6958743507f408fdd444be8",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+PointColor.swift",
+      "sha256": "353e84c7373c17d3b7fc02e87d23c77f2525188e2e4fe5f6a6f9b4e7f48330e3",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Ranges.swift",
+      "sha256": "d713e9911b5456c33312fbf8091f2348ca0688f3dd14b3d5581cc854da4b3bf6",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Readout.swift",
+      "sha256": "706197ea1c69b655147c3d8795a7915d4f22f4ae13aa0ab09e855b8a763df102",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Recipes.swift",
+      "sha256": "2ae9b1fa86f43f832dba1571b690c3c48ff9b2d0b46a437e77f3a9860f431e8a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Reproduction.swift",
+      "sha256": "2f168ef3895ad16f9386b63b4dba08af77cf9951f042ea00397effbb2f3a0b8d",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
+      "sha256": "e4a4690ba7eee2fd561052ea6812ce96db4d8f3984d20feac92851e37d4b295c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Selection.swift",
+      "sha256": "2c93323a661853a7f792dee010a409e7e1a0f23291956fa711ef6eb9a9e2a923",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Shortcuts.swift",
+      "sha256": "8d75367f69e87d968d3640eb987817c477b333d55b32939671e9646877505e07",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Sync.swift",
+      "sha256": "2777c48dd3cbb18c047382244034ef163367ebaa48ac9506786152df5047b3bd",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel+Versions.swift",
+      "sha256": "02c0cf1128cbc22270f842af32ca3af4fb69eac22f0c704ab1c7b9d9a2e017ee",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorModel.swift",
+      "sha256": "73676819a469ce847ca59b59a28e09d0506e021e5779938711386501f7da7f4e",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/EditorTypes.swift",
+      "sha256": "cda297ea24cb8ee05a94524865f7228f19ac8236b3734541b3faa73087118188",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary+Collections.swift",
+      "sha256": "a721a540b65a650300042458f583cdabf1cca8ac1fa28f62b9c765a5a8f98d25",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary+Items.swift",
+      "sha256": "07d23f89261e17b720b5a9d69af068388a80cd99d45fdc5899ed33e4d3c0eee5",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary+Library.swift",
+      "sha256": "b9bbef27cf6228c3622ee80e4c77736e4e3ce6f5a02d5dc5a98dd19d9bd4284d",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary+Watching.swift",
+      "sha256": "49cd4f50b5e092428e13def4489654cbb7c42a55912d73ed7a9e98fe9d2b4fae",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary+WorkingSet.swift",
+      "sha256": "f9720b6f5f0599b87279544123c012500f9b837ac86df7b231ebdb2e39851ab5",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderLibrary.swift",
+      "sha256": "8a3e94f328af6657d3a4659cb2191738aa7f6eecf88229a73144555fbf112166",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/FolderSettingsCopy.swift",
+      "sha256": "0bac2aaaf2d45a2cfbd6f41643049298efa1b92c1b4b936d9c21f88da5f23063",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/GeneratedNames+Localization.swift",
+      "sha256": "a8632504e614673008271197c184391e4f1e6d3ca47928b72c0cb9ca0b9b51be",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/GeneratedNames.swift",
+      "sha256": "a83fe3bca6921fea213d12d87f9e2d466f7f08fe8c378c6ab8f5857aa2fcf173",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/MaskComputationError+Presentation.swift",
+      "sha256": "1121ec3b5afe64c2a1c9af69be3c92610caef1fac7f2eec307a3c105281b4091",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/ParameterNames.swift",
+      "sha256": "4871ac830bef9002693a85de92e7d7e50de6cf7cd4747c3790880358926ab562",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/SaveQueue.swift",
+      "sha256": "9be5b5aa4192047a8d6c86f4af6890018479218c0057f1e179e5372ddbcbee0c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/SearchMatcher.swift",
+      "sha256": "9ab890bb2cfe3f1372cc4a0f785d23c3a2f5b818f97138552431eaf26421cca0",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/SelectedPhotos.swift",
+      "sha256": "a0c7b452f3cb5fc7e9e37659481e77826dbae3dd66269a85e2b7923c16e5430f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/SettingsSync.swift",
+      "sha256": "94b2cf9777937a981383db4c0e50fa7fdcd40954699335cc88b3b8eeb0801216",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Model/ThumbnailLoader.swift",
+      "sha256": "1584b75412dfc7e57901b2dd04d6a7c3278c9b55395c41f693cf3cdc6098713f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/AppModule.swift",
+      "sha256": "cf7f15be1c3b3f7a56e67d05937861c52d6f3e7e0c7bf34d6026bf2fab982f8f",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/EditorModel+Modules.swift",
+      "sha256": "2c76b4d5cb69e830253c0fa4e8bfa29b2f402269c43954c7cfe0e9d1eb5e1950",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/LibraryColumns.swift",
+      "sha256": "6dacb534aab031604d30a75ba72ddeb17dd74914880a03ba416cc16a36001d66",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/LibraryLoupeView.swift",
+      "sha256": "675521d0c663b4197bdc4c2547bd7b3ccc2b0b0828712c5108f0526686cf5ea8",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/LibraryModuleView.swift",
+      "sha256": "7f911a2dc3d151b250b0ec8047f0db69fdd126edee7b91c89405d9fea786577d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/ModulePicker.swift",
+      "sha256": "13c1c2b68f958e04331437abc5e487c34ea7864e52c04f761f8a1b1f7c179d80",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/ModuleViews.swift",
+      "sha256": "959132472f791650a95c7530454786115bbd57a4cedb928fcf8cbf23dab78b81",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/NavigationPrefetch.swift",
+      "sha256": "c7e9094b24d08afe66a00e76d712f90bccb884f60f4420ef6971d2b6f321361d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/PhotoPreviews.swift",
+      "sha256": "ea83b8823f977a7b96fa675e804e7ddd76e991b5768372480ad7aa4fb08e01e5",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/PhotoSurround.swift",
+      "sha256": "82ae71ce154086e8770fad099539c026f906e28d038510b3c57cbd9e5e4cda63",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/ShortcutAction+Modules.swift",
+      "sha256": "90baf87d6e5f35da19fe0780180a31d0536d6c75245e6c2c8b2d178f4f592dd5",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Modules/UndoNotice.swift",
+      "sha256": "d62a956efd9651ba68d28e003eddccca90aafe6153783a94dd513095d2f112e3",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/AuxiliaryLocalization.swift",
+      "sha256": "68b546e208de24dadcb53c4a60f415da2649ea03b6ea7de3c59feb1b10a1e7cf",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/BaseLookBrowser.swift",
+      "sha256": "042a579b79ad10e594fca68e1740a0be90aba16f5f4c7054c3f6e9ca73d2a59a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/BaseLookFolders.swift",
+      "sha256": "cb71903a5bb7c7b963e5319c18e9cd3388ae272cf46b771cf19ad14245b228d7",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/BuiltInPresentation.swift",
+      "sha256": "077ff0aa23302c69fdf26108839ca52204636e9a9f071c4a87f83e55172e9c6e",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift",
+      "sha256": "47ee966080b6e250d88f06acf60b6a8d26aaa911171e89d250591a64f352e19f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/FirmwareFailurePresentation.swift",
+      "sha256": "303ac10c723fcbf967b6c616b410d1e182baea7c0f6203871bda743ed93b1bfe",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/LightroomNotePresentation.swift",
+      "sha256": "9231bc10be6567eff3314ad5d0e12707d05285ca1c126b0aef40cdf528c2ce5d",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/LookIconImage.swift",
+      "sha256": "a3192fef327d412b8d69fb1d3f4a8c14bba5bb34d3d41843089a140d5204231d",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeActions.swift",
+      "sha256": "97942a44a660bcb1ded5b20fb5c1b9aee5baee19d1eb81b1cdd4a781ab22d5e5",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeCatalog+Firmware.swift",
+      "sha256": "8761b78ef6231686875c65e8af8e06f55f813431562a4e6f159ac6b85004c52b",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeCatalog.swift",
+      "sha256": "f3a3fec5fb778e641041e1e1d70729100feb91b936507c44fadeec9404e50b2f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeImportErrorPresentation.swift",
+      "sha256": "286e61ac48ca88cf628d587873bfeaa206632b16da52075531267157bca375b4",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeImportPresentation.swift",
+      "sha256": "555c622f205c6cc9285ed98989827478e52602d2df051d541f2c77ab2300b758",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Recipes/RecipeImportSheet.swift",
+      "sha256": "a50841761a9987bff41b37d60e16559e7d62dc22c39efba4b82c762f88ae5e1d",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/AppDistribution.swift",
+      "sha256": "bead37bff4df22399b6f97ed4958942d142bb27bbfd4e4f907d177e28b8065f1",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/FirmwareModelSettings.swift",
+      "sha256": "63879a36a57f81a9f05d086f39883fa1a685c9a267dc343d6950ee15b4a3c607",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/ImportSettingsView.swift",
+      "sha256": "19e1e3d53fc1425211c473b0fd71499dcb1f5fc399a625ef9d5f1b182105e968",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/LibrarySettings.swift",
+      "sha256": "96ba37047078b7e6e0f873c24b100057ee3ad137a772abaee6579ef9b638bff8",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/ModelsSettings.swift",
+      "sha256": "7b3286890a8f053b38510ce610f4dd87815b7d2eb9fc29cf9e2bad9fbb5dc4dc",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/NamingPresets.swift",
+      "sha256": "a0b626545052353b700c5dd1170616d5b8ab4c9f043386b5d744340685026111",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/PrivacySettings.swift",
+      "sha256": "74d4e29196805676168b6c843c828f59be8f174ed95fd8985c3da36ec562fd25",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/SettingsView.swift",
+      "sha256": "115484f5e2adcb5904f4c246853a97313cb94926edf9ceacdf895a8c517c04d7",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/ShortcutEditor.swift",
+      "sha256": "48129b2c0a211991cacdcad832318a3c48b9b523c92814c6f5d6dd46db3defc1",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Settings/ShortcutsSettings.swift",
+      "sha256": "ba834c23a1c9b96fd9f2d80d6d64576ff2378064d134eafabc49e8f43ba8205a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/KeyCaps.swift",
+      "sha256": "f3e6b203fb46fcf3a8a8089095d354fcba581013d462ac144b2ed10343bf5667",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/KeyCombo+Event.swift",
+      "sha256": "873cd60fe25dcbf610b366b8b385feeed83edff49286bfda60f06f3889e06d43",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/KeyCombo+Storage.swift",
+      "sha256": "c3aa2078e3a153bb8f3c8299a30fb938e54ebf57bc277d0be2ab968c6bce3448",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/KeyRecorderView.swift",
+      "sha256": "394f05e783ced8fa1ae4f453c8b12ac37ac93485de00c643d793e57fc4093466",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/Keymap.swift",
+      "sha256": "2b6b8ab0d3f695c30686f84742f3f6a6a912d764eff8e9494082ea6f3f34d09c",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/KeymapPreset.swift",
+      "sha256": "94557daf477aee13f0309542adfbcaee63cdbeb839fd0c021c49fd531d111e2d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/MenuBarCollisions.swift",
+      "sha256": "f6b26760d156ec7946f0ef9dfa3b53e064fe7490d9869b2a1bb1d53b326890c7",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/MenuBarKeys.swift",
+      "sha256": "ba284ec1e30eb7db91ac103a7973b55bfad3a10c1eed700ee26cc793451593d9",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/MenuBarProbe.swift",
+      "sha256": "65ac34bf9c0db14cb0ef0f2a4fedb4bfc142eb3e72d1638f78663ceef653702e",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/MenuBarState.swift",
+      "sha256": "37542278d286f41a0c2816cec4922a029303785f7650c94b663add97bf599ff1",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/ModuleMenuKeys.swift",
+      "sha256": "2a1858c47a4e005b60e7840e0751ad435ccc913125e956ad00cc614c113ce6d4",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/QuitConfirmation.swift",
+      "sha256": "918784eb843ddf814eb27b542714dcb66774d29a5cb9f35f7579b8a79b53d972",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/ShortcutAction.swift",
+      "sha256": "4557c75be1cac6f5b6c090fdb630e5e2c6de4ac67f15336efbe1c2adaf2a4c3c",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/ShortcutKeymap.swift",
+      "sha256": "27676a9bc783864f6d5e591bedb19810dc5fc5f38684cd4ba3ddff6b8c809c58",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Shortcuts/ShortcutsSheet.swift",
+      "sha256": "23b50a59a0619d00f1ca4ae54f86ed687f06855b07c06186b8ed735dd1cb6c16",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/ApplePhotosRowViews.swift",
+      "sha256": "c6bae0f62c052048686916ade983fb6051a5545a0ebdce2be8b91f34d090e585",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/FolderCountView.swift",
+      "sha256": "6c441b386cf1f28c240cfac44435f69ef019b104519179007df8e96d9d8a616f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/FolderOutlineView.swift",
+      "sha256": "aabe484808aeafdb2ab8ef25c5fcbc6c436a8367ad1ac018118c46442cb55a31",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift",
+      "sha256": "cf02abb70422a67ae52835c05b3f2f3d9dd147d86196a3996f57a9938de46711",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/HistoryRowViews.swift",
+      "sha256": "505f2d8b10d759cd60cb62e78fc0fcf3576b49043c80f0db81f121d026ece18e",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/LibrarySourcesViews.swift",
+      "sha256": "d344ae25d379dd9a733ee15d392fc94f6b9c96a3987b7b8ef533164bc45164b5",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/NavigatorPanelView.swift",
+      "sha256": "3b4c7a2d12a731d44ac67242e2fe54484b7196e55119c6d6cd8bf9b4507d9e57",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift",
+      "sha256": "3310f185d2da6d9bf8961e0520ab5eca8eb9eb9fae4b8bf01ea7021fdd2085bc",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarColumnView.swift",
+      "sha256": "35fd414a423857571d0f07ca2aa1b62173b69e0162bb509c128e17e0f7043b46",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift",
+      "sha256": "803cffab978bd828553221dbe6cb26c5afd1c54f691ae0bcfbb3936c35c7488f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarOutlineView.swift",
+      "sha256": "2135eb141a61e566f6ff9fc85757e51fa2a7bf9783fb29f74822fbbb05efc39e",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SourceListSectionView.swift",
+      "sha256": "67dd15002d43b84b5bfc85ff0280c6f63599533fb1b6b7c60f65b0cf72247a89",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SourceOutlineView.swift",
+      "sha256": "81476c318165a1bb2aa727f9d5d03c4f3fe12321f40654122ab76e6567fbc4f6",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SourcePanels.swift",
+      "sha256": "013afcf8d87179333008b7bd7e3694db7e572a258511b25ed0b5d0150bb1f51e",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift",
+      "sha256": "8a496dd4a1622401e311f38459d0fdda1c19c98c9300e85d27b815129121cbaa",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/SymbolImageView.swift",
+      "sha256": "c70ff32e7be5e76f09f6950cb3f52039700bfb7226cba9f475a64a9eda946be2",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/AppKit/TrashRowViews.swift",
+      "sha256": "2f5d5abbaa0096134ef472342a18b69c5e983a0b64f48063d9c0dc99dcf54569",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/EditorModel+Drops.swift",
+      "sha256": "e8c9d57c1fbfd1f958aca72b396efa3a54be684a146abf808ee7c6d264fec9cb",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/EditorModel+Sources.swift",
+      "sha256": "d121382dec9ef5cea1a2d433da173908b5dbeb19ac1e9f8e3745cff7f2d7f6bd",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/FolderCounts.swift",
+      "sha256": "d748d5f7f28f8293659b2f50e00f8a07bbfccd669c0aaa81308030e0ccbc7255",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift",
+      "sha256": "8c6886fcdc3063d32e6b2f71ea9fa4a2fa96eeb510f2995c11743465b0e6bbe5",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Sidebar/SidebarView.swift",
+      "sha256": "1a71bb434da8ede70c1ed9323bf3e2a94e8d7fadb6cabc93506e3a9b14ecb9a0",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/FilmPages.swift",
+      "sha256": "a755cc29929afd8ac134eee995f6065c50cf18906f734a3c24bc415aa01e40f0",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/Welcome.swift",
+      "sha256": "f545b3fbd515943423203221f3abdd5a56947a88ecbe9d1ef4bd91ed987bb042",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/WelcomeModel.swift",
+      "sha256": "86ab92914e261583c6bd7532337de7af1f216efebd724a8bba2f8a699a81fb79",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/WelcomeView.swift",
+      "sha256": "f767a4f80bd13f80649d4b79b6fcfe0907611f9363c0a5b999c8dcb8b280682f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/Welcome/WelcomeWindowController.swift",
+      "sha256": "19a8af4c641a969dd0079a634c90b14fccfb779aee63bfe534f0fa4d3832ea50",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNew.swift",
+      "sha256": "c79765c1b682d81342ba60508d239679863f8c672ea4ca029290805db346ecc6",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewFeed.swift",
+      "sha256": "8bfe95ce3dc98c98633d2596c3fe4bd438ea2e9dc482f6574f13179032a12c79",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewModel.swift",
+      "sha256": "644f6288c96b5cc8f5119be1bd5a04d500e9d903b2e265cdac6b0da723bf025f",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewRelay.swift",
+      "sha256": "37ca5cfa55e6b7355a0ce9a78ad8eb865129301249387d78ccc19bc8104ade33",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewStore.swift",
+      "sha256": "11a51e9fc9d15fe03f1c42506e151cbf3126fcb4a416a35b6c5f68da71934864",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewView.swift",
+      "sha256": "296869f8656c7ec1763944d8db8f3a6717ff81c00813ba6e55f324e61f438be0",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampUI/Sources/WhatsNew/WhatsNewWindowController.swift",
+      "sha256": "9e1d1f6bdbaf089dd4cf03bda5bfbccdf06f7554273e81ec87f10524ce83df3b",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Binding/ParameterEditing.swift",
+      "sha256": "d4a8c79a6bc041329780855a0b543dad062c8b2685b124c9621063e45d27804a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Binding/Tracker.swift",
+      "sha256": "cbdcdb5bdd5721aa6fe450f46510ceef35acacaa9dc43287125a82838a321665",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/ClosureActions.swift",
+      "sha256": "a9f98f165cbc9c840b28a7a1c4f09f6abbcdfbc71893f6450a594e101c60906a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/ColumnView.swift",
+      "sha256": "08e6c07ebdb8e64830a4155dfd526b58cbaf6d089193c7f550fcc84309586562",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/ControlRowView.swift",
+      "sha256": "778a0069d8fc61b26a1c48bbd3ce437ca892e8f099c63c7f01429dfc296f00fe",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/LayerDrawnView.swift",
+      "sha256": "c5d4da0a32cb6b91db8b740cd65c95212ec7f2763f8c8dbc75ea7417eda45281",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/OverlayScrollView.swift",
+      "sha256": "ca79f43cb8586327b9228ac26e06164a62778b9a27cf7e5d62a03d628a20d425",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/OverlayScrollers.swift",
+      "sha256": "f1d7aa05ce51d7c485eb763024ea3e6b8d777c8485b224dd575bcad767efd2e8",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/PaddingView.swift",
+      "sha256": "9a69ec29bd6ed7db22d8efab98a170d85214d7e8f7a82123e9c9580064253c74",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/PanelColumnScrollView.swift",
+      "sha256": "c7ad1bf7bcf38a0acb9a4a464d54543a5012e15d2f2a627dae145e741acfa1db",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/PanelSectionView.swift",
+      "sha256": "cd4a5e5077250a88bfe1681d38b2a7f6187cd718beebe953719da47ba283f502",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/PixelGrid.swift",
+      "sha256": "b6f20218476acb6b470b04c925887670cbd810624b6f4b283b6d3358fc8f8e00",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/PixelSymbol.swift",
+      "sha256": "0000294373f98773423503d66ed8f6793f7e6187028aa4b54220ca5413180d54",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/SliderRowView.swift",
+      "sha256": "2fa114d417e559e83282944a2c21ab661a623a1a94fe0617eff38e1c1a4fea11",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/SliderTrackView.swift",
+      "sha256": "8211e0f449ef988ef2795c339479f6447f07d2d5f38a2ffac6eb9e71939a4f07",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift",
+      "sha256": "a92d2ddd8b5eb522ab9f150a50062e50d7be9503d9b18dbf32600ae7d07d62c2",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/Symbol.swift",
+      "sha256": "bdbed7fa042c03135711d0b5f7e07da3912d96fd5a7bd8edd5bc6762c38507e0",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/TextLine.swift",
+      "sha256": "5e802ac292315f7bb0fa0ccc16efccecb2cb4d37a58d609a9f9a4a0a9f251ec4",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/ValueFieldSpec.swift",
+      "sha256": "942507d29317dd7afc23f40727dfdcadaabfb7907d31d18f3a9946bc2ae30f28",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Controls/ValueFieldView.swift",
+      "sha256": "b680c33a0a772a341c316d9cfe77d0ee786a90a19780e390c571122d2f0aba16",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/DesignLocalization.swift",
+      "sha256": "8c00f92d74ac1804ba1299c8a26edfd8949e34d0ea4cb2c74747e98782846e0a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Diagnostics/MainThreadMonitor.swift",
+      "sha256": "9c114732459009b234e2e88033e3dedb005491659903efd9133854729d2d06d7",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Themes/ThemeCatalog.swift",
+      "sha256": "b3ee6f01c0cd2eef43225ff0345ed0a7e642abb751b65fab2470b302c943d1cd",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Themes/ThemeMapping.swift",
+      "sha256": "7ed9c48415a04d85d2a150684b527d32c1175bedfc5d198cc8a3f25687eff5ab",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/Brand.swift",
+      "sha256": "78a7dc994dfbfdb4983e8529111ad42266069d618c69fc30f44359fc09454e89",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/Metrics.swift",
+      "sha256": "fd27c93eb3e85466e5cf0247f6a9fb4b4d89faf92f3fb1a125e1e91fdd24246a",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/Notice.swift",
+      "sha256": "b6c7c3d24350f809fbba50b21aebef1b9a13c6bce67d092425a8a50cdc1e32cb",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/Palette.swift",
+      "sha256": "659039a322fa33a3a7613b456c7a7eeb56fca3b94a9e1f5b55f779ee0a1cdb77",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/RGBA.swift",
+      "sha256": "da23753dd5d6bc266f1c83de9a80b05902ad699c1b83c3d2d323c5a63523986c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/TrackGradients.swift",
+      "sha256": "27ea36d39e168e59a677efed73aa314e20c42104993f0c2660f491ea71c03b6c",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampDesign/Sources/Tokens/Typography.swift",
+      "sha256": "b0ec034710834a492a69a1c506193cd234e35c03f91a8e6ab8edb371d405c57b",
+      "reviews": [
+        "source-audit-inventory.json"
+      ]
+    },
+    {
+      "path": "packages/RedlampCanvas/Sources/CanvasController+Comparison.swift",
+      "sha256": "29c42cebf7858bda3651ae0ec50ca4b657e952d696b7b426527997973b9851bf",
+      "reviews": [
+        "parent source review"
+      ],
+      "note": "Only thread/shader names, canvas accessibility ID, programmer init error and numeric/symbolic readouts; human overlays are in audited UI Editor sources."
+    },
+    {
+      "path": "packages/RedlampCanvas/Sources/CanvasController.swift",
+      "sha256": "a20f53793a0c7917f21a425992f92e26630d6089974a3680b3776f7c836adbc2",
+      "reviews": [
+        "parent source review"
+      ],
+      "note": "Only thread/shader names, canvas accessibility ID, programmer init error and numeric/symbolic readouts; human overlays are in audited UI Editor sources."
+    },
+    {
+      "path": "packages/RedlampCanvas/Sources/CanvasMetalView+CoveredEvents.swift",
+      "sha256": "ec8af0ce55ed495bbed529b06ec65eafd8498a925d3e47fbb89c480a2b8fc3ac",
+      "reviews": [
+        "parent source review"
+      ],
+      "note": "Only thread/shader names, canvas accessibility ID, programmer init error and numeric/symbolic readouts; human overlays are in audited UI Editor sources."
+    },
+    {
+      "path": "packages/RedlampCanvas/Sources/CanvasMetalView+WheelZoom.swift",
+      "sha256": "b4c92559c4aa1b15bb999bd9e26957b16629834105ff22bc758ceac8fd30a96a",
+      "reviews": [
+        "parent source review"
+      ],
+      "note": "Only thread/shader names, canvas accessibility ID, programmer init error and numeric/symbolic readouts; human overlays are in audited UI Editor sources."
+    },
+    {
+      "path": "packages/RedlampCanvas/Sources/CanvasMetalView.swift",
+      "sha256": "285ec75df9d7eeba39fa9163ef4575b0fb0e9fff7cbaa29fe50013eb44c8343d",
+      "reviews": [
+        "parent source review"
+      ],
+      "note": "Only thread/shader names, canvas accessibility ID, programmer init error and numeric/symbolic readouts; human overlays are in audited UI Editor sources."
+    },
+    {
+      "path": "packages/RedlampCanvas/Sources/CanvasRenderer.swift",
+      "sha256": "6fb60316778bb72d90df82d785a3ec78fef231324c969abe5f609c264eb0f223",
+      "reviews": [
+        "parent source review"
+      ],
+      "note": "Only thread/shader names, canvas accessibility ID, programmer init error and numeric/symbolic readouts; human overlays are in audited UI Editor sources."
+    },
+    {
+      "path": "packages/RedlampCanvas/Sources/CanvasView.swift",
+      "sha256": "265238b29bfe694bb8dd2eb4e36fea210cfeada8553039e2e55abe060dd84672",
+      "reviews": [
+        "parent source review"
+      ],
+      "note": "Only thread/shader names, canvas accessibility ID, programmer init error and numeric/symbolic readouts; human overlays are in audited UI Editor sources."
+    },
+    {
+      "path": "apps/RedlampMac/Sources/AppCommands.swift",
+      "sha256": "8f1a84ac0ae5f66b98db4eea542841b4c7bb16530447c635d70b147c903e195b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/CameraBenchWindow.swift",
+      "sha256": "d7258dbe55497fe93558a7e8dae67f94f288494fedc2d0c6cce4aae38489fe32",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugDecodeCheck.swift",
+      "sha256": "8061782c215c7d851f5015b8cec0c7ecc8bee533bc434e603fe5174d4604ec5b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugDecoderProbe.swift",
+      "sha256": "a29fde5fac689cc15a4f8eceb052b8bfd2b2ec9c9397e5ec2d414493cda8580d",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugDrawCounter.swift",
+      "sha256": "b2cf775d27d504692b64f7b729e305b98f3465340a7c8f57c4a1f0118170ed44",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugFoldersPerformance.swift",
+      "sha256": "b7a2b5dd1700c2db82dd3e7effdf817c1749c3f676ad4d4ef956beb5351d1f13",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugLibraryPerformance+Phases.swift",
+      "sha256": "3433769a142136eafdd97c679da70f06e1eeb9b1c7fe47f13a57f055e338e9c6",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugLibraryPerformance+Relaunch.swift",
+      "sha256": "c491c9bc8547c430258bec33d1b5a77fb0d265b717589a039b21742e2b50f264",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugLibraryPerformance+Stalls.swift",
+      "sha256": "cc57932ae69ab7fcccc2ea9a5f00fd89af570f4de50cd7e63b5498726f7c6e85",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugLibraryPerformance.swift",
+      "sha256": "1ee94f572474bb5e2803030b2ee975625da8a7e0aad55ed7ca08ae06a47e093b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugMemory.swift",
+      "sha256": "7cd9364afe6ebcec5d85c03510e692c33fe0dac7b4b5fbae786f815f04145e52",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugMemoryPhases.swift",
+      "sha256": "016068367829326db831a98e902cfb2744b86b2040d8b9e782f9eff27cb4fe95",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugPerformance.swift",
+      "sha256": "3230a025c0fbf749ca752ec18952198be049e9a247e0210c4ca47fa0293d02ff",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugPhotosCensus.swift",
+      "sha256": "6286f287eb5d5e7afb8de3ecd690e53a58a1bf81e8ea499a2d5595f80e61e8d6",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugSnapshot+Sheets.swift",
+      "sha256": "b9a21f434cb7c625bc1fcf2f28a6337563f83b9b8613e6692b94e4bd49bfd80b",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/DebugSnapshot.swift",
+      "sha256": "abb54f83cd42782a996df8ffcdcf43ae8384ab9c318496e0ddfcd8a7e024388f",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/KeyboardShortcuts.swift",
+      "sha256": "80a3a559f5a74b3ca4d87e3f57ea4fd369e4b8da8bd179347bc39f45d322ecdc",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/RedlampApp.swift",
+      "sha256": "99844b60d3ab244d0e15b49adf9d0f353c6b9ddf89620ded493f8a0bf07bed6e",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/Updates.swift",
+      "sha256": "8aed52a2788a209678493b640e333c2b4cfa34f1a4c09fdc8441b29c88deb6b9",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/Sources/main.swift",
+      "sha256": "752b5ce7a13350a3767d354cab223371356c50441a087e69bd8755926553d8ea",
+      "reviews": [
+        "shell-library-source-audit.json"
+      ]
+    },
+    {
+      "path": "apps/RedlampMac/AppStore/Updates.swift",
+      "sha256": "f6b6abeced30f7f796eee646f8383731816ee9a0a896de083e8748f41e3c7643",
+      "reviews": [
+        "parent source review"
+      ],
+      "note": "Updater stub exposes no app-owned user-facing text."
+    }
+  ]
+}

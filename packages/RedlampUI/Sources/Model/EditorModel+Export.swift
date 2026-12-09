@@ -23,7 +23,10 @@ extension EditorModel {
         let core = settings.metadata == .none ? nil : library.service?.core
         let version = openVersion == nil ? nil : photoMetadata
         let files = engine.files
-        setExportStatus("Exporting \(info.fileName)…", clearAfter: nil)
+        setExportStatus(
+            String(localized: "Exporting \(info.fileName)…", table: "Auxiliary", bundle: RedlampLocalization.bundle),
+            clearAfter: nil,
+        )
         do {
             let image = try await engine.renderStill(request)
             try await Task.detached(priority: .userInitiated) {
@@ -43,7 +46,14 @@ extension EditorModel {
             setExportStatus(nil, clearAfter: nil)
             throw error
         }
-        setExportStatus("Exported \(url.lastPathComponent)", clearAfter: .seconds(3))
+        setExportStatus(
+            String(
+                localized: "Exported \(url.lastPathComponent)",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ),
+            clearAfter: .seconds(3),
+        )
     }
 
     /// The library's fields for `source`, which its export carries; nil when the library doesn't have it. A version's
@@ -124,8 +134,11 @@ extension EditorModel {
         }
         batchExport.refusing = { [weak self] file in
             guard self?.library.originals?.owns(file) == true else { return nil }
-            return "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export "
-                + "to in the Export dialog."
+            return String(
+                localized: "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         settingsSync.beforeWriting = { [weak self] url in await self?.batchExport.wait(for: url) }
     }

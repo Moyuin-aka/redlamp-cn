@@ -37,8 +37,16 @@ final class LibraryToolbarView: NSView, NSTextFieldDelegate, ThemeFollowing {
         value: 0, minValue: Double(MomentSetting.tightest), maxValue: Double(MomentSetting.loosest), target: nil,
         action: nil,
     )
-    private let tighter = NSTextField(labelWithString: "Tighter")
-    private let looser = NSTextField(labelWithString: "Looser")
+    private let tighter = NSTextField(labelWithString: String(
+        localized: "Tighter",
+        table: "LibraryUI",
+        bundle: RedlampLocalization.bundle,
+    ))
+    private let looser = NSTextField(labelWithString: String(
+        localized: "Looser",
+        table: "LibraryUI",
+        bundle: RedlampLocalization.bundle,
+    ))
     private let unpicked = NSButton(title: "", target: nil, action: nil)
     /// The moments-without-a-pick button's width, measured as its title changes, in steps of 40 points, so a
     /// count that changes as photos are picked doesn't lay the window out again.
@@ -66,12 +74,27 @@ final class LibraryToolbarView: NSView, NSTextFieldDelegate, ThemeFollowing {
         loupe.toolTip = Self.tip(.loupeView)
         compare.toolTip = Self.tip(.compareView)
         survey.toolTip = Self.tip(.surveyView)
-        develop.toolTip = "Open in Develop (\(ShortcutAction.editTool.combos.first?.display ?? ""))"
+        develop.toolTip = String(
+            localized: "Open in Develop (\(ShortcutAction.editTool.combos.first?.display ?? ""))",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         finder.toolTip = Self.tip(.showInFinder)
-        fit.toolTip = "Fit (\(ShortcutAction.toggleZoom.combos.first?.display ?? "") or a click)"
-        actual.toolTip = "1:1 (\(ShortcutAction.toggleZoom.combos.first?.display ?? "") or a click)"
-        size.toolTip = "Thumbnail Size (\(ShortcutAction.smallerThumbnails.combos.first?.display ?? "") and "
-            + "\(ShortcutAction.largerThumbnails.combos.first?.display ?? ""))"
+        fit.toolTip = String(
+            localized: "Fit (\(ShortcutAction.toggleZoom.combos.first?.display ?? "") or a click)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        actual.toolTip = String(
+            localized: "1:1 (\(ShortcutAction.toggleZoom.combos.first?.display ?? "") or a click)",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        size.toolTip = String(
+            localized: "Thumbnail Size (\(ShortcutAction.smallerThumbnails.combos.first?.display ?? "") and \(ShortcutAction.largerThumbnails.combos.first?.display ?? ""))",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         grid.onPress = { model.perform(.gridView) }
         loupe.onPress = { model.perform(.loupeView) }
         compare.onPress = { model.perform(.compareView) }
@@ -81,18 +104,29 @@ final class LibraryToolbarView: NSView, NSTextFieldDelegate, ThemeFollowing {
         fit.onPress = { model.setLoupeZoom(.fit) }
         actual.onPress = { model.setLoupeZoom(.actual) }
         for (style, button) in styles {
-            button.toolTip = "\(style.title) (\(ShortcutAction.cycleGridStyle.combos.first?.display ?? "") cycles)"
+            button.toolTip = String(
+                localized: "\(style.title) (\(ShortcutAction.cycleGridStyle.combos.first?.display ?? "") cycles)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             button.onPress = { model.setCellStyle(style) }
         }
         size.range = GridSize.range
         size.onChange = { model.setThumbnailSize($0) }
-        painterButton.toolTip = "\(Self.tip(.keywordPainter)): click or drag over photos to put keywords on them, ⌥ to take "
-            + "them off"
+        painterButton.toolTip = String(
+            localized: "\(Self.tip(.keywordPainter)): click or drag over photos to put keywords on them, ⌥ to take them off",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         painterButton.onPress = { model.perform(.keywordPainter) }
         paints.controlSize = .small
         paints.font = .systemFont(ofSize: NSFont.smallSystemFontSize)
         paints.delegate = self
-        paints.setAccessibilityLabel("Keywords to Paint")
+        paints.setAccessibilityLabel(String(
+            localized: "Keywords to Paint",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         paints.setAccessibilityIdentifier("library.toolbar.paints")
         moving.font = .systemFont(ofSize: NSFont.smallSystemFontSize)
         moving.textColor = LibraryLook.tokens.secondaryLabel.nsColor
@@ -104,7 +138,11 @@ final class LibraryToolbarView: NSView, NSTextFieldDelegate, ThemeFollowing {
         movingBar.minValue = 0
         movingBar.maxValue = 1
         movingBar.setAccessibilityIdentifier("library.toolbar.movingProgress")
-        movingStop.toolTip = "Stop after the photo in hand"
+        movingStop.toolTip = String(
+            localized: "Stop after the photo in hand",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         movingStop.onPress = { model.moveProgress.pressStop() }
         for view in [
             grid,
@@ -131,7 +169,11 @@ final class LibraryToolbarView: NSView, NSTextFieldDelegate, ThemeFollowing {
         }
         setAccessibilityElement(true)
         setAccessibilityRole(.toolbar)
-        setAccessibilityLabel("Library Toolbar")
+        setAccessibilityLabel(String(
+            localized: "Library Toolbar",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         setAccessibilityIdentifier("library.toolbar")
     }
 
@@ -160,8 +202,12 @@ final class LibraryToolbarView: NSView, NSTextFieldDelegate, ThemeFollowing {
             groupBy.addItem(withTitle: key.title)
             groupBy.lastItem?.representedObject = key.rawValue
         }
-        groupBy.toolTip = "Group By"
-        groupBy.setAccessibilityLabel("Group By")
+        groupBy.toolTip = String(localized: "Group By", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        groupBy.setAccessibilityLabel(String(
+            localized: "Group By",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         groupBy.setAccessibilityIdentifier("library.toolbar.groupBy")
         groupBy.onAction { [weak self] _ in
             guard let self, let raw = groupBy.selectedItem?.representedObject as? String,
@@ -173,8 +219,16 @@ final class LibraryToolbarView: NSView, NSTextFieldDelegate, ThemeFollowing {
         looseness.numberOfTickMarks = MomentSetting.loosest - MomentSetting.tightest + 1
         looseness.allowsTickMarkValuesOnly = true
         looseness.isContinuous = true
-        looseness.toolTip = "Moments: tighter splits at shorter pauses, looser only at longer ones"
-        looseness.setAccessibilityLabel("Tighter or Looser Moments")
+        looseness.toolTip = String(
+            localized: "Moments: tighter splits at shorter pauses, looser only at longer ones",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        looseness.setAccessibilityLabel(String(
+            localized: "Tighter or Looser Moments",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         looseness.setAccessibilityIdentifier("library.toolbar.looseness")
         looseness.onAction { [weak self] _ in
             guard let self else { return }
@@ -224,8 +278,17 @@ final class LibraryToolbarView: NSView, NSTextFieldDelegate, ThemeFollowing {
         let coverage = groups.coverage
         Self.set(unpicked, hidden: !moments || coverage == nil)
         if let coverage {
-            let title = "\(coverage.unpicked.formatted()) of \(coverage.moments.formatted()) "
-                + "\(coverage.moments == 1 ? "moment" : "moments") without a pick"
+            let title = coverage.moments == 1
+                ? String(
+                    localized: "\(coverage.unpicked.formatted()) of \(coverage.moments.formatted()) moment without a pick",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "\(coverage.unpicked.formatted()) of \(coverage.moments.formatted()) moments without a pick",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
             if unpicked.title != title {
                 unpicked.title = title
                 unpicked.setAccessibilityLabel(title)
@@ -305,9 +368,21 @@ final class LibraryToolbarView: NSView, NSTextFieldDelegate, ThemeFollowing {
         movingStop.isEnabled = shown.canStop
         if let title = shown.title {
             let progress = shown.progress
-            let text = shown.isStopping ? "\(title): stopping after the photo in hand…" : progress.map { progress in
-                let steps = "\(RenameModel.count(progress.done)) of \(RenameModel.count(progress.total)) steps"
-                return progress.isRollingBack ? "\(title): putting back, \(steps)" : "\(title): \(steps)"
+            let text = shown.isStopping ? String(
+                localized: "\(title): stopping after the photo in hand…",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : progress.map { progress in
+                let steps = String(
+                    localized: "\(RenameModel.count(progress.done)) of \(RenameModel.count(progress.total)) steps",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                return progress.isRollingBack ? String(
+                    localized: "\(title): putting back, \(steps)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ) : "\(title): \(steps)"
             } ?? "\(title)…"
             if moving.stringValue != text {
                 moving.stringValue = text
@@ -331,8 +406,12 @@ final class LibraryToolbarView: NSView, NSTextFieldDelegate, ThemeFollowing {
         painterButton.isEnabled = painter.isOn || painter.isAvailable
         Self.set(painterButton, hidden: !inGrid)
         Self.set(paints, hidden: !inGrid || !painter.isOn)
-        let placeholder = model.libraryPanels.activeSet.map { "Keywords, or those of “\($0.name)”" }
-            ?? "Keywords to paint"
+        let placeholder = model.libraryPanels.activeSet.map { String(
+            localized: "Keywords, or those of “\($0.name)”",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ) }
+            ?? String(localized: "Keywords to paint", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         if paints.placeholderString != placeholder {
             paints.placeholderString = placeholder
         }
@@ -603,7 +682,11 @@ final class ToolbarSlider: NSView, ThemeFollowing {
         followTheme()
         setAccessibilityElement(true)
         setAccessibilityRole(.slider)
-        setAccessibilityLabel("Thumbnail Size")
+        setAccessibilityLabel(String(
+            localized: "Thumbnail Size",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        ))
         setAccessibilityIdentifier(identifier)
     }
 

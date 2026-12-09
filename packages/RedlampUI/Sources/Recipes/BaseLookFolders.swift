@@ -22,6 +22,33 @@ struct LookEntry {
     /// What search matches, lowercased: the name, summary and folder, and a film stock's maker, format
     /// and kind.
     var text: String
+    var displaySummary: String?
+    var displayFolderName: String?
+    var localizedFolder: String {
+        displayFolderName ?? folder
+    }
+
+    var localizedName: String {
+        if let recipe, recipe.name == name {
+            return recipe.localizedName
+        }
+        return look.name == name ? look.localizedName : name
+    }
+
+    var localizedSummary: String? {
+        if let displaySummary {
+            return displaySummary
+        }
+        if look.isEmbedded, summary == "The look of the camera profile embedded in this file" {
+            return String(
+                localized: "The look of the camera profile embedded in this file",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        }
+        guard let recipe, recipe.summary == summary else { return look.localizedSummary(summary) }
+        return recipe.localizedSummary
+    }
 
     /// What its favourite is kept by: its recipe's id for a look a recipe stands for, so a film stock
     /// keeps the favourite the Film Looks window gave it, and the look's own id otherwise.
@@ -59,6 +86,10 @@ struct LookFolder {
     var name: String
     var entries: [LookEntry]
     var subfolders: [LookFolder] = []
+    var displayName: String?
+    var localizedName: String {
+        displayName ?? name
+    }
 
     var count: Int {
         entries.count + subfolders.reduce(0) { $0 + $1.count }
@@ -96,7 +127,7 @@ enum BaseLookFolders {
             folders.append(LookFolder(name: inThisPhoto, entries: [entry(
                 embedded, summary: "The look of the camera profile embedded in this file", folder: inThisPhoto,
                 kinds: [.profile],
-            )]))
+            )], displayName: auxiliaryText(inThisPhoto)))
         }
         folders += cameraProfileFolders(model)
         let groups = BaseLookGroups.current(in: recipes)
@@ -104,10 +135,14 @@ enum BaseLookFolders {
         func recipeFolder(_ name: String, kinds: Set<LookEntry.Kind>) -> LookFolder {
             LookFolder(name: name, entries: lookRecipes.filter { $0.lookFolder == name }.compactMap {
                 entry($0, folder: name, kinds: kinds)
-            })
+            }, displayName: auxiliaryText(name))
         }
         func packageFolder(_ name: String, from group: String, kinds: Set<LookEntry.Kind>) -> LookFolder {
-            LookFolder(name: name, entries: groups.looks(in: group).map { entry($0, folder: name, kinds: kinds) })
+            LookFolder(
+                name: name,
+                entries: groups.looks(in: group).map { entry($0, folder: name, kinds: kinds) },
+                displayName: auxiliaryText(name),
+            )
         }
         folders.append(packageFolder(BaseLookGroups.redlamp, from: BaseLookGroups.redlamp, kinds: [.profile]))
         folders.append(packageFolder(
@@ -124,12 +159,23 @@ enum BaseLookFolders {
         ))
         let hidden = recipes.hiddenFolders(in: .baseLooks)
         folders = folders.filter { $0.count > 0 && !hidden.contains($0.name) }
+        func presented(_ folder: LookFolder) -> LookFolder {
+            var folder = folder
+            folder.entries = folder.entries.map { entry in
+                var entry = entry
+                entry.displayFolderName = folder.localizedName
+                return entry
+            }
+            folder.subfolders = folder.subfolders.map(presented)
+            return folder
+        }
+        folders = folders.map(presented)
         var listed: Set<String> = []
         let favorite = folders.flatMap(\.allEntries).filter {
             recipes.isFavorite(id: $0.favoriteID) && listed.insert($0.favoriteID).inserted
         }
         if !favorite.isEmpty {
-            folders.insert(LookFolder(name: favorites, entries: favorite), at: 0)
+            folders.insert(LookFolder(name: favorites, entries: favorite, displayName: auxiliaryText(favorites)), at: 0)
         }
         return folders
     }
@@ -143,11 +189,15 @@ enum BaseLookFolders {
         return folders.filter { $0.name != favorites }.flatMap(\.allEntries).filter { entry in
             terms.allSatisfy { term in
                 switch term {
-                case "profile", "profiles": entry.kinds.contains(.profile)
-                case "film", "films": entry.kinds.contains(.film)
-                case "simulation", "simulations": entry.kinds.contains(.simulation)
+                case "profile", "profiles", "配置文件": entry.kinds.contains(.profile)
+                case "film", "films", "胶片": entry.kinds.contains(.film)
+                case "simulation", "simulations", "胶片模拟": entry.kinds.contains(.simulation)
                 case "lut", "luts", "cube": entry.kinds.contains(.lut)
-                default: entry.text.contains(term)
+                default:
+                    entry.text.contains(term)
+                        || entry.localizedName.lowercased().contains(term)
+                        || (entry.localizedSummary?.lowercased().contains(term) ?? false)
+                        || entry.localizedFolder.lowercased().contains(term)
                 }
             }
         }
@@ -183,9 +233,9 @@ enum BaseLookFolders {
             let folder = LookFolder(name: section.name, entries: section.looks.map { look in
                 entry(
                     look.reference, summary: look.summary, folder: section.name, kinds: [.profile],
-                    monochrome: look.isMonochrome,
+                    monochrome: look.isMonochrome, displaySummary: look.localizedSummary,
                 )
-            })
+            }, displayName: localizedCameraProfileSectionName(section.name, looks: section.looks))
             let isCreative = section.looks.allSatisfy {
                 if case .creative = $0.group {
                     true
@@ -200,7 +250,12 @@ enum BaseLookFolders {
             }
         }
         if !creative.isEmpty {
-            folders.append(LookFolder(name: Self.creative, entries: [], subfolders: creative))
+            folders.append(LookFolder(
+                name: Self.creative,
+                entries: [],
+                subfolders: creative,
+                displayName: auxiliaryText(Self.creative),
+            ))
         }
         return folders
     }
@@ -209,11 +264,12 @@ enum BaseLookFolders {
 
     private static func entry(
         _ look: BaseLookReference, summary: String?, folder: String, kinds: Set<LookEntry.Kind>,
-        monochrome: Bool = false,
+        monochrome: Bool = false, displaySummary: String? = nil,
     ) -> LookEntry {
         LookEntry(
             look: look, name: look.name, summary: summary, folder: folder, kinds: kinds,
             text: words([look.name, summary, folder, monochrome ? monochromeWords : nil]),
+            displaySummary: displaySummary,
         )
     }
 

@@ -45,11 +45,31 @@ struct SourceRow: Equatable {
 
 /// What the Library and Collections sections say when they have nothing to list.
 @_spi(Harness) public enum LibrarySourcesText {
-    public static let off = "The library is off, so Folders lists folders itself"
-    public static let opening = "Opening the library…"
-    public static let empty = "Photos show here once the library has indexed a folder"
-    public static let noCollections = "Collections you make show here: + in this panel's header makes one"
-    public static let targetHelp = "The target collection (+): Photo › Add to Target Collection puts photos in it"
+    public static let off = String(
+        localized: "The library is off, so Folders lists folders itself",
+        table: "Develop",
+        bundle: RedlampLocalization.bundle,
+    )
+    public static let opening = String(
+        localized: "Opening the library…",
+        table: "Develop",
+        bundle: RedlampLocalization.bundle,
+    )
+    public static let empty = String(
+        localized: "Photos show here once the library has indexed a folder",
+        table: "Develop",
+        bundle: RedlampLocalization.bundle,
+    )
+    public static let noCollections = String(
+        localized: "Collections you make show here: + in this panel's header makes one",
+        table: "Develop",
+        bundle: RedlampLocalization.bundle,
+    )
+    public static let targetHelp = String(
+        localized: "The target collection (+): Photo › Add to Target Collection puts photos in it",
+        table: "Develop",
+        bundle: RedlampLocalization.bundle,
+    )
 }
 
 extension SidebarCellView {
@@ -70,12 +90,20 @@ extension SidebarCellView {
             help += "\n" + LibrarySourcesText.targetHelp
         }
         let count = row.count.map { ", " + photos($0) } ?? ""
+        let description = row.isTarget ? String(
+            localized: "\(row.title + count), target collection",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) : row.title + count
         return FolderDecoration(
             name: row.title + (row.isTarget ? " +" : ""),
             nameTone: row.isShown ? .emphasized : .primary,
             help: help,
-            accessibilityLabel: row.title + count + (row.isTarget ? ", target collection" : "")
-                + (row.isShown ? ", shown" : ""),
+            accessibilityLabel: row.isShown ? String(
+                localized: "\(description), shown",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : description,
             symbol: symbol,
             iconTone: .primary,
             count: row.count?.formatted(),
@@ -84,9 +112,15 @@ extension SidebarCellView {
 
     /// Library Health's group: its checks are inside it.
     static let healthDecoration = FolderDecoration(
-        name: "Library Health", nameTone: .group,
-        help: "Checks that each list the photos needing a decision; each shows only while it finds something",
-        accessibilityLabel: "Library Health", symbol: "stethoscope", iconTone: .primary,
+        name: String(localized: "Library Health", table: "Develop", bundle: RedlampLocalization.bundle),
+        nameTone: .group,
+        help: String(
+            localized: "Checks that each list the photos needing a decision; each shows only while it finds something",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ),
+        accessibilityLabel: String(localized: "Library Health", table: "Develop", bundle: RedlampLocalization.bundle),
+        symbol: "stethoscope", iconTone: .primary,
     )
 
     /// A source's menu: its summary beside `anchor`, its row; choosing it as the target; and for the collection
@@ -94,7 +128,12 @@ extension SidebarCellView {
     static func sourceMenu(_ row: SourceRow, model: EditorModel, anchor: NSView) -> NSMenu {
         let sources = model.librarySources
         let menu = NSMenu()
-        menu.addItem(NSMenuItem(title: "Show") { sources.show(row.source) })
+        menu
+            .addItem(
+                NSMenuItem(title: String(localized: "Show", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                    sources.show(row.source)
+                },
+            )
         menu.addItem(afterMenu("Show Summary…") { [weak anchor] in
             guard let anchor else { return }
             sources.showSummary(of: row.source, relativeTo: anchor)
@@ -109,7 +148,11 @@ extension SidebarCellView {
             } else {
                 nil
             }
-            let item = NSMenuItem(title: "Set as Target Collection") { sources.setTarget(target) }
+            let item = NSMenuItem(title: String(
+                localized: "Set as Target Collection",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { sources.setTarget(target) }
             item.state = row.isTarget ? .on : .off
             menu.addItem(item)
         }
@@ -131,23 +174,35 @@ extension SidebarCellView {
             menu.addItem(afterMenu("Edit Smart Collection…") { SmartCollectionSheet.edit(path, model: model) })
         }
         menu.addItem(afterMenu("Rename…") { CollectionSheets.rename(path, model: model) })
-        let move = NSMenuItem(title: "Move To", action: nil, keyEquivalent: "")
+        let move = NSMenuItem(
+            title: String(localized: "Move To", table: "Develop", bundle: RedlampLocalization.bundle),
+            action: nil,
+            keyEquivalent: "",
+        )
         let places = NSMenu()
         for set in [nil] + sources.sets.map(Optional.some) where set != path.parent && !(set?.isWithin(path) ?? false) {
-            places.addItem(NSMenuItem(title: set?.displayName ?? "Top Level") { sources.move(path, into: set) })
+            places.addItem(NSMenuItem(title: set?.displayName ?? String(
+                localized: "Top Level",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )) { sources.move(path, into: set) })
         }
         move.submenu = places
         move.isEnabled = !places.items.isEmpty
         menu.addItem(move)
         menu.addItem(.separator())
-        menu.addItem(NSMenuItem(title: "Delete") { sources.delete(path) })
+        menu.addItem(NSMenuItem(title: String(
+            localized: "Delete",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )) { sources.delete(path) })
         return menu
     }
 
     /// An item whose sheet or popover opens once its menu has closed: one begun while the menu tracks doesn't
     /// show until it closes.
     static func afterMenu(_ title: String, _ open: @escaping @MainActor () -> Void) -> NSMenuItem {
-        NSMenuItem(title: title) {
+        NSMenuItem(title: developText(title)) {
             DispatchQueue.main.async {
                 MainActor.assumeIsolated(open)
             }
@@ -158,7 +213,11 @@ extension SidebarCellView {
     static func healthMenu(model: EditorModel) -> NSMenu {
         let sources = model.librarySources
         let menu = NSMenu()
-        let title = NSMenuItem(title: "Raw and JPEG Pairs", action: nil, keyEquivalent: "")
+        let title = NSMenuItem(
+            title: String(localized: "Raw and JPEG Pairs", table: "Develop", bundle: RedlampLocalization.bundle),
+            action: nil,
+            keyEquivalent: "",
+        )
         title.isEnabled = false
         menu.addItem(title)
         for (rule, name) in [

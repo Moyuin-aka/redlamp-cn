@@ -49,19 +49,47 @@ public enum LibrarySource: Sendable, Hashable {
 
     public var title: String {
         switch self {
-        case .allPhotographs: "All Photographs"
-        case .previousImport: "Previous Import"
-        case .marked: "Marked"
-        case .rejected: "Rejected"
-        case .health(.duplicates): "Exact Duplicates"
-        case .health(.pairs): "Raw and JPEG Pairs"
-        case .health(.damaged): "Damaged Files"
-        case .health(.missing): "Missing Photos"
-        case .health(.extensions): "Wrong Extensions"
-        case .unreadable: "Unreadable Files"
-        case .keptAnyway: "Kept Anyway"
+        case .allPhotographs: String(
+                localized: "All Photographs",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .previousImport: String(
+                localized: "Previous Import",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .marked: String(localized: "Marked", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .rejected: String(localized: "Rejected", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .health(.duplicates): String(
+                localized: "Exact Duplicates",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .health(.pairs): String(
+                localized: "Raw and JPEG Pairs",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .health(.damaged): String(
+                localized: "Damaged Files",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .health(.missing): String(
+                localized: "Missing Photos",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .health(.extensions): String(
+                localized: "Wrong Extensions",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .unreadable: String(localized: "Unreadable Files", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        case .keptAnyway: String(localized: "Kept Anyway", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case let .collection(path): path.name
-        case .applePhotos: "Apple Photos"
+        case .applePhotos: String(localized: "Apple Photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         }
     }
 
@@ -86,21 +114,68 @@ public enum LibrarySource: Sendable, Hashable {
     /// What it holds, for its row's help.
     var help: String {
         switch self {
-        case .allPhotographs: "Every photo in the library"
-        case .previousImport: "The photos the last import copied"
-        case .marked: "The photos marked with B: Redlamp's quick collection"
-        case .rejected: "The photos flagged as rejects"
-        case .health(.duplicates): "Copies of a photo, byte for byte, found from their full SHA-256"
-        case .health(.pairs): "The halves of raw and JPEG pairs the rule chosen for pairs would drop"
-        case .health(.damaged): "Files that can't be read, are empty or end early"
+        case .allPhotographs: String(
+                localized: "Every photo in the library",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .previousImport: String(
+                localized: "The photos the last import copied",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .marked: String(
+                localized: "The photos marked with B: Redlamp's quick collection",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .rejected: String(
+                localized: "The photos flagged as rejects",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .health(.duplicates): String(
+                localized: "Copies of a photo, byte for byte, found from their full SHA-256",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .health(.pairs): String(
+                localized: "The halves of raw and JPEG pairs the rule chosen for pairs would drop",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .health(.damaged): String(
+                localized: "Files that can't be read, are empty or end early",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case .health(.missing):
-            "Photos whose files went from their folders outside Redlamp, or that are no longer in Apple Photos, which "
-                + "no other list shows: Locate… finds a file again, and Remove from Library takes a photo out"
-        case .health(.extensions): "Files whose extension names another format than the one they hold"
-        case .unreadable: "Files whose read failed, which only their folders and Library Health show"
-        case .keptAnyway: "The photos Library Health's checks found that were kept anyway"
+            String(
+                localized: "Photos whose files went from their folders outside Redlamp, or that are no longer in Apple Photos, which no other list shows: Locate… finds a file again, and Remove from Library takes a photo out",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .health(.extensions): String(
+                localized: "Files whose extension names another format than the one they hold",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .unreadable: String(
+                localized: "Files whose read failed, which only their folders and Library Health show",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .keptAnyway: String(
+                localized: "The photos Library Health's checks found that were kept anyway",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         case let .collection(path): path.displayName
-        case .applePhotos: "Photos kept in Apple Photos, shown from Photos' own thumbnails"
+        case .applePhotos: String(
+                localized: "Photos kept in Apple Photos, shown from Photos' own thumbnails",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 

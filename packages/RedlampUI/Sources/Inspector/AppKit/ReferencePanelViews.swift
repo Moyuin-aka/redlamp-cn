@@ -34,14 +34,30 @@ import SwiftUI
             rows: [
                 rows.native(ParameterToggle(
                     parameter: .lensRemoveChromaticAberration,
-                    help: "Realign red and blue fringes at edges, from the lens profile or measured from the photo",
+                    help: String(
+                        localized: "Realign red and blue fringes at edges, from the lens profile or measured from the photo",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 ).padding(.top, 1)),
                 rows.native(ProfileCorrectionsToggle()),
                 rows.header("Profile", profile),
-                rows.controls("Setup", LensProfileSetupPicker()),
-                rows.controls("Make", LensProfilePicker(level: .make)),
-                rows.controls("Model", LensProfilePicker(level: .model)),
-                rows.controls("Profile", LensProfilePicker(level: .profile)),
+                rows.controls(
+                    String(localized: "Setup", table: "Develop", bundle: RedlampLocalization.bundle),
+                    LensProfileSetupPicker(),
+                ),
+                rows.controls(
+                    String(localized: "Make", table: "Develop", bundle: RedlampLocalization.bundle),
+                    LensProfilePicker(level: .make),
+                ),
+                rows.controls(
+                    String(localized: "Model", table: "Develop", bundle: RedlampLocalization.bundle),
+                    LensProfilePicker(level: .model),
+                ),
+                rows.controls(
+                    String(localized: "Profile", table: "Develop", bundle: RedlampLocalization.bundle),
+                    LensProfilePicker(level: .profile),
+                ),
             ] + rows.sliders(profile) + [rows.header("Defringe", LensPanel.defringe)] + rows.sliders(LensPanel.defringe)
                 + [rows.header("Manual", manual)] + rows.sliders(manual),
         )
@@ -50,7 +66,10 @@ import SwiftUI
     public static func transform(model: EditorModel) -> PanelSectionView {
         let rows = PanelRows(model: model)
         return rows.panel(.transform, rows: [
-            rows.controls("Upright", UprightButtons()),
+            rows.controls(
+                String(localized: "Upright", table: "Develop", bundle: RedlampLocalization.bundle),
+                UprightButtons(),
+            ),
             rows.header("Manual", PanelID.transform.parameters),
         ] + rows.sliders(PanelID.transform.parameters))
     }
@@ -69,7 +88,10 @@ import SwiftUI
             .effects,
             rows: [
                 rows.header("Post-Crop Vignetting", vignette),
-                rows.controls("Style", VignetteStylePicker()),
+                rows.controls(
+                    String(localized: "Style", table: "Develop", bundle: RedlampLocalization.bundle),
+                    VignetteStylePicker(),
+                ),
             ] + rows.sliders(vignette) + [rows.header("Grain", grain)] + rows.sliders(grain)
                 + [rows.header("Halation", halation)] + rows.sliders(halation)
                 + [rows.header("Bloom", bloom)] + rows.sliders(bloom)
@@ -84,7 +106,10 @@ import SwiftUI
     public static func border(model: EditorModel) -> PanelSectionView {
         let rows = PanelRows(model: model)
         return rows.panel(.border, rows: [
-            rows.controls("Style", BorderStylePicker()),
+            rows.controls(
+                String(localized: "Style", table: "Develop", bundle: RedlampLocalization.bundle),
+                BorderStylePicker(),
+            ),
             rows.native(BorderOptions()),
         ])
     }
@@ -97,7 +122,10 @@ import SwiftUI
             ("Blue Primary", [.calibrationBlueHue, .calibrationBlueSaturation]),
         ]
         return rows.panel(.calibration, rows: [
-            rows.controls("Process", ProcessVersion()),
+            rows.controls(
+                String(localized: "Process", table: "Develop", bundle: RedlampLocalization.bundle),
+                ProcessVersion(),
+            ),
             rows.header("Shadows", [.calibrationShadowsTint]),
             rows.slider(.calibrationShadowsTint),
         ] + primaries.flatMap { title, parameters in [rows.header(title, parameters)] + rows.sliders(parameters) })

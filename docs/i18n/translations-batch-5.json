@@ -1,0 +1,1013 @@
+[
+  {
+    "table": "Develop",
+    "key": " Colour fringe correction is included.",
+    "translation": " 包含色边校正。"
+  },
+  {
+    "table": "Develop",
+    "key": " Its licence: %@.",
+    "translation": " 其许可证：%@。"
+  },
+  {
+    "table": "Develop",
+    "key": " No lens correction is used.",
+    "translation": " 未应用镜头校正。"
+  },
+  {
+    "table": "Develop",
+    "key": " The lens correction carried by the %@ file is used instead.",
+    "translation": " 改为使用 %@ 文件中包含的镜头校正。"
+  },
+  {
+    "table": "Develop",
+    "key": " The lens profile for %@ is used instead.",
+    "translation": " 改为使用适用于 %@ 的镜头配置文件。"
+  },
+  {
+    "table": "Develop",
+    "key": " The profile was made with %@.",
+    "translation": "此配置文件使用 %@ 制作。"
+  },
+  {
+    "table": "Develop",
+    "key": "%@, in %@",
+    "translation": "%@，位于 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "A landscape crop.",
+    "translation": "横向裁剪。"
+  },
+  {
+    "table": "Develop",
+    "key": "A portrait crop.",
+    "translation": "纵向裁剪。"
+  },
+  {
+    "table": "Develop",
+    "key": "A square crop.",
+    "translation": "正方形裁剪。"
+  },
+  {
+    "table": "Develop",
+    "key": "Add to %@",
+    "translation": "添加到 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Aspect Ratios",
+    "translation": "长宽比"
+  },
+  {
+    "table": "Develop",
+    "key": "Create %@ Masks",
+    "translation": "创建 %@ 个蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Create Mask",
+    "translation": "创建蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "Distortion and vignetting corrections from a lens profile in %@.",
+    "translation": "使用 %@ 中镜头配置文件的畸变和暗角校正。"
+  },
+  {
+    "table": "Develop",
+    "key": "Distortion and vignetting corrections from the %@ file itself.",
+    "translation": "使用 %@ 文件本身的畸变和暗角校正。"
+  },
+  {
+    "table": "Develop",
+    "key": "Distortion and vignetting corrections from the lens profile for %@ in %@.",
+    "translation": "使用 %@ 中适用于 %@ 的镜头配置文件进行畸变和暗角校正。"
+  },
+  {
+    "table": "Develop",
+    "key": "Drawn",
+    "translation": "手绘"
+  },
+  {
+    "table": "Develop",
+    "key": "Everyone",
+    "translation": "所有人"
+  },
+  {
+    "table": "Develop",
+    "key": "Far",
+    "translation": "远"
+  },
+  {
+    "table": "Develop",
+    "key": "Finding %@…",
+    "translation": "正在查找 %@…"
+  },
+  {
+    "table": "Develop",
+    "key": "Input",
+    "translation": "输入"
+  },
+  {
+    "table": "Develop",
+    "key": "Intersect with %@",
+    "translation": "与 %@ 相交"
+  },
+  {
+    "table": "Develop",
+    "key": "Landscape · %@",
+    "translation": "风景 · %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Near",
+    "translation": "近"
+  },
+  {
+    "table": "Develop",
+    "key": "New Landscape Mask",
+    "translation": "新建风景蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "New People Mask",
+    "translation": "新建人物蒙版"
+  },
+  {
+    "table": "Develop",
+    "key": "O steps through these",
+    "translation": "按 O 可依次切换这些叠加层"
+  },
+  {
+    "table": "Develop",
+    "key": "Output",
+    "translation": "输出"
+  },
+  {
+    "table": "Develop",
+    "key": "Overlays to Cycle",
+    "translation": "循环切换的叠加层"
+  },
+  {
+    "table": "Develop",
+    "key": "People · %@",
+    "translation": "人物 · %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Person %@",
+    "translation": "人物 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Profile: %@",
+    "translation": "配置文件：%@"
+  },
+  {
+    "table": "Develop",
+    "key": "Profile: %@ (%@)",
+    "translation": "配置文件：%@（%@）"
+  },
+  {
+    "table": "Develop",
+    "key": "Subtract from %@",
+    "translation": "从 %@ 中减去"
+  },
+  {
+    "table": "Develop",
+    "key": "The lens",
+    "translation": "镜头"
+  },
+  {
+    "table": "Develop",
+    "key": "The lens profile",
+    "translation": "镜头配置文件"
+  },
+  {
+    "table": "Develop",
+    "key": "The lens profile in %@ for %@.",
+    "translation": "%@ 中适用于 %@ 的镜头配置文件。"
+  },
+  {
+    "table": "Develop",
+    "key": "The lens profile “%@” cannot be used on this photo.",
+    "translation": "镜头配置文件“%@”无法用于此照片。"
+  },
+  {
+    "table": "Develop",
+    "key": "The lens profile “%@” is not on this Mac.",
+    "translation": "此 Mac 上没有镜头配置文件“%@”。"
+  },
+  {
+    "table": "Develop",
+    "key": "The lens's maker",
+    "translation": "镜头制造商"
+  },
+  {
+    "table": "Develop",
+    "key": "Updating AI masks…",
+    "translation": "正在更新 AI 蒙版…"
+  },
+  {
+    "table": "Develop",
+    "key": "its lens",
+    "translation": "其镜头"
+  },
+  {
+    "table": "Develop",
+    "key": "the lens profile",
+    "translation": "镜头配置文件"
+  },
+  {
+    "table": "Design",
+    "key": "Appearance",
+    "translation": "外观"
+  },
+  {
+    "table": "Design",
+    "key": "Burnt Tape",
+    "translation": "烧灼胶带"
+  },
+  {
+    "table": "Design",
+    "key": "Checkboxes, segmented pickers and buttons take the theme's accent instead of the system one",
+    "translation": "复选框、分段选择器和按钮会使用主题的强调色，而非系统强调色"
+  },
+  {
+    "table": "Design",
+    "key": "Copper",
+    "translation": "铜色"
+  },
+  {
+    "table": "Design",
+    "key": "Dark",
+    "translation": "深色"
+  },
+  {
+    "table": "Design",
+    "key": "Dark or light half of the theme",
+    "translation": "主题的深色或浅色部分"
+  },
+  {
+    "table": "Design",
+    "key": "Everforest",
+    "translation": "Everforest"
+  },
+  {
+    "table": "Design",
+    "key": "How much of the blurred window background shows through the panels. 0 % paints them solid.",
+    "translation": "面板透出多少模糊窗口背景。0% 表示完全不透明。"
+  },
+  {
+    "table": "Design",
+    "key": "How much of the theme's hue to keep. 0 % keeps its tones in neutral grey.",
+    "translation": "保留多少主题色调。0% 表示仅保留明暗层次，颜色为中性灰。"
+  },
+  {
+    "table": "Design",
+    "key": "Light",
+    "translation": "浅色"
+  },
+  {
+    "table": "Design",
+    "key": "Monokai",
+    "translation": "Monokai"
+  },
+  {
+    "table": "Design",
+    "key": "Neon Dusk",
+    "translation": "Neon Dusk"
+  },
+  {
+    "table": "Design",
+    "key": "Ocean",
+    "translation": "Ocean"
+  },
+  {
+    "table": "Design",
+    "key": "One Dark",
+    "translation": "One Dark"
+  },
+  {
+    "table": "Design",
+    "key": "Phantom Frequency",
+    "translation": "Phantom Frequency"
+  },
+  {
+    "table": "Design",
+    "key": "Rosé Pine",
+    "translation": "Rosé Pine"
+  },
+  {
+    "table": "Design",
+    "key": "Sakura",
+    "translation": "Sakura"
+  },
+  {
+    "table": "Design",
+    "key": "The theme the panels are drawn in",
+    "translation": "面板使用的主题"
+  },
+  {
+    "table": "Design",
+    "key": "Theme",
+    "translation": "主题"
+  },
+  {
+    "table": "Design",
+    "key": "Tint native controls",
+    "translation": "为原生控件着色"
+  },
+  {
+    "table": "Design",
+    "key": "Transparency",
+    "translation": "透明度"
+  },
+  {
+    "table": "Design",
+    "key": "Velvet Static",
+    "translation": "Velvet Static"
+  },
+  {
+    "table": "Design",
+    "key": "Vinyl Noir",
+    "translation": "Vinyl Noir"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ %@",
+    "translation": "%@ %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ (%@ cycles)",
+    "translation": "%@（%@ 次循环）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ Apple Photos no longer has",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ Photos couldn’t give",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ an earlier import brought",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ copied as %@%@",
+    "translation": "%@ 已复制为 %@%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ copied as %@%@, ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ copied to a folder already",
+    "translation": "%@ 已复制到某个文件夹"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn't be written: %@",
+    "translation": "无法写入 %@：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ couldn’t be copied: %@",
+    "translation": "无法复制 %@：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ edited in Photos: each original, with Photos’ version stacked ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ from shared albums: reduced copies, not originals",
+    "translation": "%@ 来自共享相簿：仅为缩小副本，并非原片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ in folders, chosen with them, stay where %@",
+    "translation": "%@ 位于所选文件夹中，会留在 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ in more than one album: copied once",
+    "translation": "%@ 同时位于多个相簿中：仅复制一次"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ in the library",
+    "translation": "%@ 已在照片库中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ indexed; nothing was written",
+    "translation": "%@ 已完成索引；未写入任何内容"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ kept in Apple Photos",
+    "translation": "%@ 保留在 Apple 照片中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ left in Photos, as Review said",
+    "translation": "依照“审核”结果，%@ 留在“照片”中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ not picked in Photos",
+    "translation": "%@ 在“照片”中未标记为留用"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ placed only in Photos: the place stays there",
+    "translation": "%@ 仅在“照片”中设定了地点：地点信息保留在“照片”中"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ was disconnected",
+    "translation": "%@ 已断开连接"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ without Photos’ version: only the original",
+    "translation": "%@ 没有“照片”版本：仅有原片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, %@ and keywords on ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, %lld",
+    "translation": "%@，%lld"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, as you chose",
+    "translation": "%@，按你的选择"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, each kept together under one name",
+    "translation": "%@，每对都按同一名称放在一起"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@, flagged as picks",
+    "translation": "%@，已标记为留用"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %@ shown or picked in ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: %lld of %lld",
+    "translation": "%@：%lld / %lld"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: Include hidden photos brings them",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: Redlamp edits photos",
+    "translation": "%@：Redlamp 编辑照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: click or drag over photos to put keywords on them, ⌥ to take them off",
+    "translation": "%@：点按或在照片上拖动以添加关键词，按 ⌥ 可移除关键词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@: the frames shown or picked in Photos, stacked",
+    "translation": "%@：在“照片”中显示或标记为留用的帧，已堆叠"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld photos’ Lightroom edit converted.",
+    "translation": "已转换 %lld 张照片的 Lightroom 编辑。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%lld selected",
+    "translation": "已选中 %lld 项"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ edited in Photos stacked over the originals",
+    "translation": "，%@ 张在“照片”中编辑过的照片版本叠放在原片上"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ edited in Photos stacked with the originals",
+    "translation": "，%@ 张在“照片”中编辑过的照片版本与原片一同堆叠"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ of them DNG (ProRAW)",
+    "translation": "，其中 %@ 张为 DNG（ProRAW）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", in %@ parts of %@",
+    "translation": "，分为 %@ 部分，共 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "1 photo’s Lightroom edit converted.",
+    "translation": "已转换 1 张照片的 Lightroom 编辑。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "1:1 (%@ or a click)",
+    "translation": "1:1（%@ 或点按）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "; keyword list and collections defined",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A line for each code: the code, a tab, then its text.",
+    "translation": "每个代码占一行：先写代码，接着按 Tab，再写对应文本。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "A profile or Screen Time on this Mac keeps apps from reading Photos, so Redlamp can’t add its ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "AF Point: where the camera focused",
+    "translation": "自动对焦点：相机合焦的位置"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Accept Proposals",
+    "translation": "接受建议"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access for Redlamp in System Settings › Privacy & Security › Photos shows your albums.",
+    "translation": "前往“系统设置 › 隐私与安全性 › 照片”允许 Redlamp 访问，即可查看相簿。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access to Photos is limited for Redlamp: it can read only the photos chosen for it, and none of ",
+    "translation": "Redlamp 对“照片”的访问权限受限：只能读取你为其选定的照片，无法读取任何"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access to Photos is limited: Redlamp can read only the photos chosen for it, as one album. Full ",
+    "translation": null,
+    "needsRewrite": true
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Access to Photos was turned off for Redlamp, so it can’t see your albums.",
+    "translation": "Redlamp 对“照片”的访问权限已关闭，因此无法查看你的相簿。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add",
+    "translation": "添加"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Albums",
+    "translation": "添加相簿"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Group",
+    "translation": "添加组"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Keywords",
+    "translation": "添加关键词"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Rule",
+    "translation": "添加规则"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Add Rule Inside",
+    "translation": "在内部添加规则"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Added %@ to Folders: ",
+    "translation": "已将 %@ 添加到“文件夹”："
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Albums",
+    "translation": "相簿"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "All Photographs",
+    "translation": "所有照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Allow Access",
+    "translation": "允许访问"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Allow Redlamp to read Photos",
+    "translation": "允许 Redlamp 读取“照片”"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Apple Photos",
+    "translation": "Apple 照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Apply a Preset",
+    "translation": "应用预设"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "As Each Photo's File Records",
+    "translation": "按每张照片文件中的时区记录"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Attribute",
+    "translation": "属性"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Auto Advance in the Loupe: off",
+    "translation": "放大视图中自动前进：关闭"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Auto Advance in the Loupe: on",
+    "translation": "放大视图中自动前进：开启"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Auto Sync",
+    "translation": "自动同步"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Back",
+    "translation": "返回"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Back to what Redlamp found of Lightroom Classic",
+    "translation": "返回 Redlamp 在 Lightroom Classic 中找到的内容"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Cancel All",
+    "translation": "全部取消"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Cancel Import",
+    "translation": "取消导入"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Capture Time",
+    "translation": "拍摄时间"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Carried on: Low Power Mode is off",
+    "translation": "继续执行：低电量模式已关闭"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Carried on: the Mac has cooled down",
+    "translation": "继续执行：Mac 已冷却"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Catalog",
+    "translation": "目录"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Catalog:",
+    "translation": "目录："
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Change the stack's frames or method",
+    "translation": "更改堆叠的帧或方法"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Checking access to Photos…",
+    "translation": "正在检查“照片”访问权限…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose",
+    "translation": "选择"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a Lightroom Classic catalog, or a copy of one. It's read, never changed.",
+    "translation": "选择 Lightroom Classic 目录或其副本。目录只会被读取，不会被修改。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a folder in the library to copy %lld photos to.",
+    "translation": "选择照片库中的文件夹，以复制 %lld 张照片。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a folder in the library to copy the photo to.",
+    "translation": "选择照片库中的文件夹，以复制照片。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a folder in the library to move %lld photos to.",
+    "translation": "选择照片库中的文件夹，以移动 %lld 张照片。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose a folder in the library to move the photo to.",
+    "translation": "选择照片库中的文件夹，以移动照片。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose folders of photos to import from.",
+    "translation": "选择要从中导入照片的文件夹。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose the albums to add.",
+    "translation": "选择要添加的相簿。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose the albums to add: those In Library are kept already.",
+    "translation": "选择要添加的相簿：“照片库中”标记的相簿已保留。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose the albums to import.",
+    "translation": "选择要导入的相簿。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose the file of “%@” in the library's folders.",
+    "translation": "在照片库的文件夹中选择“%@”文件。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Chooses every album in this folder",
+    "translation": "选择此文件夹中的所有相簿"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose…",
+    "translation": "选择…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Choose… reads another catalog, or a copy of this one.",
+    "translation": "“选择…”可读取其他目录或此目录的副本。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Collections",
+    "translation": "收藏集"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Comes across",
+    "translation": "一并导入"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Compact",
+    "translation": "紧凑"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Compare",
+    "translation": "比较"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Completions",
+    "translation": "补全"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Continue",
+    "translation": "继续"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Continue asks macOS for access to Photos.",
+    "translation": "点按“继续”会请求 macOS 授予“照片”访问权限。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Convert Lightroom Edits",
+    "translation": "转换 Lightroom 编辑"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Converting…",
+    "translation": "正在转换…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copied",
+    "translation": "已复制"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copied %@%@",
+    "translation": "已复制 %@%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copied to %@",
+    "translation": "已复制到 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copies of a photo, byte for byte, found from their full SHA-256",
+    "translation": "通过完整 SHA-256 校验找到的逐字节相同照片副本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy",
+    "translation": "复制"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy %@",
+    "translation": "复制 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy 1 Photo",
+    "translation": "复制 1 张照片"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copy puts them in To’s folder by its templates. Photos is only read: nothing in it changes.",
+    "translation": "“复制”会根据目标文件夹模板将照片放入目标位置。“照片”只会被读取，不会有任何更改。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copying",
+    "translation": "正在复制"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Copying to %@",
+    "translation": "正在复制到 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Couldn't read “%@”: %@",
+    "translation": "无法读取“%@”：%@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counting what the albums chosen hold…",
+    "translation": "正在统计所选相簿中的内容…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counting what’s chosen. Nothing is copied until you copy.",
+    "translation": "正在统计所选内容。点按“复制”之前不会复制任何内容。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counting what’s chosen…",
+    "translation": "正在统计所选内容…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Counting…",
+    "translation": "正在统计…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Create",
+    "translation": "创建"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Create Version",
+    "translation": "创建版本"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Custom Labels…",
+    "translation": "自定义标签…"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Damaged Files",
+    "translation": "损坏的文件"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Day",
+    "translation": "日期"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Details",
+    "translation": "详细信息"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Dismiss",
+    "translation": "关闭"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Done",
+    "translation": "完成"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Done (%@)",
+    "translation": "完成（%@）"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Done shows the albums again.",
+    "translation": "点按“完成”可再次显示相簿。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Downloading %@ from iCloud",
+    "translation": "正在从 iCloud 下载 %@"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Downloading %lld of %lld from iCloud",
+    "translation": "正在从 iCloud 下载第 %lld 张，共 %lld 张"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each album becomes a collection, and Photos’ folders collection sets.",
+    "translation": "每个相簿都会变为一个收藏集，“照片”文件夹则会变为收藏集组。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each becomes a collection of the photos it holds now.",
+    "translation": "每个相簿都会变为包含其当前照片的收藏集。"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Each carries its edit, versions, history, keywords and collections from Redlamp",
+    "translation": "每个项目都会带上 Redlamp 中的编辑、版本、历史记录、关键词和收藏集"
+  }
+]

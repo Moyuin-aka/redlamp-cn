@@ -1,0 +1,30 @@
+[
+  {
+    "table": "Auxiliary",
+    "key": "%@ with a Lightroom edit; %@ to convert",
+    "translation": "%@ 包含 Lightroom 编辑；%@ 待转换",
+    "context": "Both placeholders are already localized quantity+noun phrases from number(count), e.g. 12 张照片. Adding 项 after either placeholder duplicates/misclassifies the unit.",
+    "source": "packages/RedlampUI/Sources/Model/EditorModel+LightroomEdits.swift:262-266"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos (%@ and %@ more)",
+    "translation": "%@ 张照片（%@ 及另外 %@ 张）",
+    "context": "Argument1 is photos.count; argument2 is a comma-joined filename list, not a quantity; argument3 is the remaining photo count. No classifier may follow the filename-list placeholder.",
+    "source": "packages/RedlampUI/Sources/Model/CullingChange.swift:253-260"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ left out",
+    "translation": "%@ 未包含",
+    "context": "Placeholder comes from settings(count), already 1 项设置 or N 项设置. The current extra 项 duplicates that noun phrase.",
+    "source": "packages/RedlampUI/Sources/Model/EditorModel+LightroomEdits.swift:69-74"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ approximated",
+    "translation": "近似处理：%@",
+    "context": "Shared key has two actual producers: RecipeImportPresentation passes a bare count; ProvenanceNotice passes settings(count), already quantity+noun. A labeled-value form supports both without adding a duplicate classifier; ordinary 近似处理 wording is retained. A source-level semantic key split is an alternative if retaining a classifier on the bare-count tally is preferred.",
+    "source": "packages/RedlampUI/Sources/Recipes/RecipeImportPresentation.swift:37; packages/RedlampUI/Sources/Model/EditorModel+LightroomEdits.swift:69-74"
+  }
+]

@@ -88,7 +88,11 @@ enum FilmstripMenu {
     /// For a photo kept in Apple Photos (LIB-62), or the selection it's in: Remove from Library…, and Move to Trash
     /// dimmed, which doesn't take it.
     private static func keptInPhotos(_ photo: URL, model: EditorModel) -> [NSMenuItem] {
-        let remove = NSMenuItem(title: "Remove from Library…") { model.removeKeptInApplePhotos(photo) }
+        let remove = NSMenuItem(title: String(
+            localized: "Remove from Library…",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )) { model.removeKeptInApplePhotos(photo) }
         remove.setAccessibilityIdentifier("library.menu.removeKeptInPhotos")
         let trash = NSMenuItem(title: ShortcutAction.moveToTrash.title, action: nil, keyEquivalent: "")
         if let (key, modifiers) = ShortcutAction.moveToTrash.combos.first?.menuKeyEquivalent {

@@ -1,0 +1,1434 @@
+[
+  {
+    "key": " Licences: %@.",
+    "source": " Licences: %@.",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "%@ has %@ edited settings: %@",
+    "source": "%@ has %@ edited settings: %@",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "%@ is laid out for reference and renders in %@.",
+    "source": "%@ is laid out for reference and renders in %@.",
+    "context": [
+      "DesignSystem/ParameterSlider.swift"
+    ]
+  },
+  {
+    "key": "%@ photos",
+    "source": "%@ photos",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "%@ steps",
+    "source": "%@ steps",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "Angle",
+    "source": "Angle",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Balance",
+    "source": "Balance",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Blending",
+    "source": "Blending",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Blue Shift",
+    "source": "Blue Shift",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Chrome FX Blue",
+    "source": "Chrome FX Blue",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Color Chrome",
+    "source": "Color Chrome",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Color Hue",
+    "source": "Color Hue",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Color Saturation",
+    "source": "Color Saturation",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Copying to %@",
+    "source": "Copying to %@",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "Darks",
+    "source": "Darks",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Density",
+    "source": "Density",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Distortion",
+    "source": "Distortion",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Double-click to reset. Shift-drag for fine control.",
+    "source": "Double-click to reset. Shift-drag for fine control.",
+    "context": [
+      "DesignSystem/ParameterSlider.swift"
+    ]
+  },
+  {
+    "key": "Double-click, or Option-click, to reset %@",
+    "source": "Double-click, or Option-click, to reset %@",
+    "context": [
+      "DesignSystem/ParameterSlider.swift"
+    ]
+  },
+  {
+    "key": "Dust",
+    "source": "Dust",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Dynamic Range",
+    "source": "Dynamic Range",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Edge",
+    "source": "Edge",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Feather",
+    "source": "Feather",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Flow",
+    "source": "Flow",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Gap",
+    "source": "Gap",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Green Amount",
+    "source": "Green Amount",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Green Hue High",
+    "source": "Green Hue High",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Green Hue Low",
+    "source": "Green Hue Low",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Height",
+    "source": "Height",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Highlights split",
+    "source": "Highlights split",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Horizontal",
+    "source": "Horizontal",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Hue Range",
+    "source": "Hue Range",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Hue Shift",
+    "source": "Hue Shift",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Hue Uniformity",
+    "source": "Hue Uniformity",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Include",
+    "source": "Include",
+    "context": [
+      "built-in UI choice"
+    ]
+  },
+  {
+    "key": "Leave out",
+    "source": "Leave out",
+    "context": [
+      "built-in UI choice"
+    ]
+  },
+  {
+    "key": "Lights",
+    "source": "Lights",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Luminance Shift",
+    "source": "Luminance Shift",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Luminance Uniformity",
+    "source": "Luminance Uniformity",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Midpoint",
+    "source": "Midpoint",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Midtones split",
+    "source": "Midtones split",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Moiré",
+    "source": "Moiré",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Moving to %@",
+    "source": "Moving to %@",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "No eyebrows were found",
+    "source": "No eyebrows were found",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/Masks.swift"
+    ]
+  },
+  {
+    "key": "No landscape regions were found in this photo.",
+    "source": "No landscape regions were found in this photo.",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift"
+    ]
+  },
+  {
+    "key": "No lens profile on this Mac fits this photo. Put LCP files in your Lens Profiles folder, or install Lightroom Classic or Camera Raw",
+    "source": "No lens profile on this Mac fits this photo. Put LCP files in your Lens Profiles folder, or install Lightroom Classic or Camera Raw",
+    "context": [
+      "manual presentation audit"
+    ]
+  },
+  {
+    "key": "No mountains were found",
+    "source": "No mountains were found",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/Masks.swift"
+    ]
+  },
+  {
+    "key": "No people were found in this photo.",
+    "source": "No people were found in this photo.",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift"
+    ]
+  },
+  {
+    "key": "No snapshots",
+    "source": "No snapshots",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/SidebarView.swift"
+    ]
+  },
+  {
+    "key": "Noise",
+    "source": "Noise",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Noise Reduction",
+    "source": "Noise Reduction",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift",
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
+    ]
+  },
+  {
+    "key": "None",
+    "source": "None",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BorderLayout.swift",
+      "packages/RedlampEngineAPI/Sources/ParameterID.swift",
+      "packages/RedlampUI/Sources/Inspector/FirmwareModelControls.swift"
+    ]
+  },
+  {
+    "key": "Not Now",
+    "source": "Not Now",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "O cycles the chosen overlays, ⇧O turns it",
+    "source": "O cycles the chosen overlays, ⇧O turns it",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+    ]
+  },
+  {
+    "key": "OK",
+    "source": "OK",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/BasicPanel.swift"
+    ]
+  },
+  {
+    "key": "OM System",
+    "source": "OM System",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/LensCorrection.swift"
+    ]
+  },
+  {
+    "key": "Off",
+    "source": "Off",
+    "context": [
+      "built-in choice presentation"
+    ]
+  },
+  {
+    "key": "On",
+    "source": "On",
+    "context": [
+      "built-in choice presentation"
+    ]
+  },
+  {
+    "key": "One side can be at most %@ times the other.",
+    "source": "One side can be at most %@ times the other.",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Opacity",
+    "source": "Opacity",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Open Film Looks",
+    "source": "Open Film Looks",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+    ]
+  },
+  {
+    "key": "Open Folder…",
+    "source": "Open Folder…",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Open a folder of photos to start editing",
+    "source": "Open a folder of photos to start editing",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Orange",
+    "source": "Orange",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterID.swift"
+    ]
+  },
+  {
+    "key": "Orange Saturation",
+    "source": "Orange Saturation",
+    "context": [
+      "packages/RedlampUI/Sources/Model/ParameterNames.swift"
+    ]
+  },
+  {
+    "key": "Orientation",
+    "source": "Orientation",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Outline what's chosen wherever it is in the photo; click one to remove it",
+    "source": "Outline what's chosen wherever it is in the photo; click one to remove it",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Overlay",
+    "source": "Overlay",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Overlay Options",
+    "source": "Overlay Options",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MasksPanel.swift"
+    ]
+  },
+  {
+    "key": "Overlay mode, color and opacity",
+    "source": "Overlay mode, color and opacity",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MasksPanel.swift"
+    ]
+  },
+  {
+    "key": "PARTS",
+    "source": "PARTS",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift"
+    ]
+  },
+  {
+    "key": "Paint into this brush",
+    "source": "Paint into this brush",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Paint over an edge to solve it again from the photo, hair by hair. [ and ] or ⌘-scroll change the size.",
+    "source": "Paint over an edge to solve it again from the photo, hair by hair. [ and ] or ⌘-scroll change the size.",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Paint over an edge to solve it again, hair by hair",
+    "source": "Paint over an edge to solve it again, hair by hair",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Panasonic",
+    "source": "Panasonic",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/LensCorrection.swift"
+    ]
+  },
+  {
+    "key": "Parametric Curve",
+    "source": "Parametric Curve",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Phase 3",
+    "source": "Phase 3",
+    "context": [
+      "packages/RedlampUI/Sources/Model/EditorTypes.swift"
+    ]
+  },
+  {
+    "key": "Photo",
+    "source": "Photo",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/BorderPanel.swift"
+    ]
+  },
+  {
+    "key": "Photo turns the canvas with the photo; Portrait keeps every photo of a set on a tall canvas",
+    "source": "Photo turns the canvas with the photo; Portrait keeps every photo of a set on a tall canvas",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/BorderPanel.swift"
+    ]
+  },
+  {
+    "key": "Photos Redlamp moves to the Trash show here until it's emptied",
+    "source": "Photos Redlamp moves to the Trash show here until it's emptied",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/TrashRowViews.swift"
+    ]
+  },
+  {
+    "key": "Photos show here once the library has indexed a folder",
+    "source": "Photos show here once the library has indexed a folder",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+    ]
+  },
+  {
+    "key": "Plain",
+    "source": "Plain",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BorderLayout.swift"
+    ]
+  },
+  {
+    "key": "Point Color",
+    "source": "Point Color",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift",
+      "packages/RedlampUI/Sources/Inspector/AppKit/MasksPanelView.swift",
+      "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+    ]
+  },
+  {
+    "key": "Point Color Selector: click a colour on the photo to add a swatch",
+    "source": "Point Color Selector: click a colour on the photo to add a swatch",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+    ]
+  },
+  {
+    "key": "Point Color Selector: click the photo to pick the selected swatch's colour again",
+    "source": "Point Color Selector: click the photo to pick the selected swatch's colour again",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+    ]
+  },
+  {
+    "key": "Point Curve",
+    "source": "Point Curve",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Portrait",
+    "source": "Portrait",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BorderLayout.swift",
+      "packages/RedlampUI/Sources/Inspector/BorderPanel.swift"
+    ]
+  },
+  {
+    "key": "Post-Crop Vignetting",
+    "source": "Post-Crop Vignetting",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
+    ]
+  },
+  {
+    "key": "Presence",
+    "source": "Presence",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift",
+      "packages/RedlampUI/Sources/Inspector/AppKit/BasicPanelView.swift",
+      "packages/RedlampUI/Sources/Inspector/BasicPanel.swift"
+    ]
+  },
+  {
+    "key": "Preview",
+    "source": "Preview",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Preview: %@",
+    "source": "Preview: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift",
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Previous",
+    "source": "Previous",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Print Border",
+    "source": "Print Border",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterID.swift"
+    ]
+  },
+  {
+    "key": "Process",
+    "source": "Process",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Process Version",
+    "source": "Process Version",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Profile",
+    "source": "Profile",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
+    ]
+  },
+  {
+    "key": "Profile Corrections",
+    "source": "Profile Corrections",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Profile can't be used: %@",
+    "source": "Profile can't be used: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Profile not on this Mac: %@",
+    "source": "Profile not on this Mac: %@",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Profile, film, simulation and LUT list a whole kind.",
+    "source": "Profile, film, simulation and LUT list a whole kind.",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift"
+    ]
+  },
+  {
+    "key": "Purple",
+    "source": "Purple",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterID.swift"
+    ]
+  },
+  {
+    "key": "Purple Amount",
+    "source": "Purple Amount",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Purple Hue High",
+    "source": "Purple Hue High",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Purple Hue Low",
+    "source": "Purple Hue Low",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Q",
+    "source": "Q",
+    "context": [
+      "packages/RedlampUI/Sources/Model/EditorTypes.swift"
+    ]
+  },
+  {
+    "key": "R",
+    "source": "R",
+    "context": [
+      "packages/RedlampUI/Sources/Model/EditorTypes.swift"
+    ]
+  },
+  {
+    "key": "RAW from most cameras (ARW, CR3, NEF, RAF, DNG…), plus JPEG, HEIC and TIFF.\nOr drop files and folders here.",
+    "source": "RAW from most cameras (ARW, CR3, NEF, RAF, DNG…), plus JPEG, HEIC and TIFF.\nOr drop files and folders here.",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "REGIONS",
+    "source": "REGIONS",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift"
+    ]
+  },
+  {
+    "key": "RESET %@",
+    "source": "RESET %@",
+    "context": [
+      "DesignSystem/ParameterSlider.swift"
+    ]
+  },
+  {
+    "key": "Radius",
+    "source": "Radius",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Range",
+    "source": "Range",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+    ]
+  },
+  {
+    "key": "Raw and JPEG Pairs",
+    "source": "Raw and JPEG Pairs",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+    ]
+  },
+  {
+    "key": "Read the licence",
+    "source": "Read the licence",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Realign red and blue fringes at edges, from the lens profile or measured from the photo",
+    "source": "Realign red and blue fringes at edges, from the lens profile or measured from the photo",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Recipe Amount",
+    "source": "Recipe Amount",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+    ]
+  },
+  {
+    "key": "Recipes",
+    "source": "Recipes",
+    "context": [
+      "packages/RedlampUI/Sources/Model/EditorTypes.swift",
+      "packages/RedlampUI/Sources/Sidebar/SidebarView.swift"
+    ]
+  },
+  {
+    "key": "Red",
+    "source": "Red",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Red Eye Correction",
+    "source": "Red Eye Correction",
+    "context": [
+      "packages/RedlampUI/Sources/Model/EditorTypes.swift"
+    ]
+  },
+  {
+    "key": "Red Primary",
+    "source": "Red Primary",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
+    ]
+  },
+  {
+    "key": "Red Shift",
+    "source": "Red Shift",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Redlamp",
+    "source": "Redlamp",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/LensCorrection.swift"
+    ]
+  },
+  {
+    "key": "Reference L*",
+    "source": "Reference L*",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CalibrationTargetPopover.swift"
+    ]
+  },
+  {
+    "key": "Refine",
+    "source": "Refine",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Refine Edge Brush",
+    "source": "Refine Edge Brush",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Refine Edges",
+    "source": "Refine Edges",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Refine Edges, Refine Edge Brush, Delete",
+    "source": "Refine Edges, Refine Edge Brush, Delete",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Region",
+    "source": "Region",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ToneCurvePanelView.swift",
+      "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift"
+    ]
+  },
+  {
+    "key": "Remove",
+    "source": "Remove",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/Retouch.swift",
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Remove All",
+    "source": "Remove All",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Remove Chromatic Aberration",
+    "source": "Remove Chromatic Aberration",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Remove Dust",
+    "source": "Remove Dust",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Remove Last",
+    "source": "Remove Last",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Remove Upright's perspective and rotation",
+    "source": "Remove Upright's perspective and rotation",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Remove everything outlined, as one step",
+    "source": "Remove everything outlined, as one step",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Remove fills the spot from the photo around it; Heal matches a source to the light around the spot; Clone copies it as it is",
+    "source": "Remove fills the spot from the photo around it; Heal matches a source to the light around the spot; Clone copies it as it is",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Remove from Base Looks",
+    "source": "Remove from Base Looks",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+    ]
+  },
+  {
+    "key": "Remove from Folders",
+    "source": "Remove from Folders",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+    ]
+  },
+  {
+    "key": "Remove this %@",
+    "source": "Remove this %@",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/HealOverlayView.swift"
+    ]
+  },
+  {
+    "key": "Rename, Duplicate, Save as Mask Preset, Delete",
+    "source": "Rename, Duplicate, Save as Mask Preset, Delete",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Rename…",
+    "source": "Rename…",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Repaint this spot with the image model, with %@ fills to choose from",
+    "source": "Repaint this spot with the image model, with %@ fills to choose from",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Report a Bug about edits not saving",
+    "source": "Report a Bug about edits not saving",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/SaveErrorBanner.swift"
+    ]
+  },
+  {
+    "key": "Report a Bug about this message",
+    "source": "Report a Bug about this message",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MasksPanel.swift"
+    ]
+  },
+  {
+    "key": "Report a Bug about this photo not opening",
+    "source": "Report a Bug about this photo not opening",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Report a Bug or Send Feedback",
+    "source": "Report a Bug or Send Feedback",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/EditorWindowController.swift"
+    ]
+  },
+  {
+    "key": "Report…",
+    "source": "Report…",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Reset",
+    "source": "Reset",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Reset %@",
+    "source": "Reset %@",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PanelSection.swift"
+    ]
+  },
+  {
+    "key": "Reset Adjustments",
+    "source": "Reset Adjustments",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Reset all settings (⇧⌘R)",
+    "source": "Reset all settings (⇧⌘R)",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Reset the mask's Curves",
+    "source": "Reset the mask's Curves",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Retry",
+    "source": "Retry",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/SaveErrorBanner.swift"
+    ]
+  },
+  {
+    "key": "Rotate",
+    "source": "Rotate",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Rotate Left (⌘[)",
+    "source": "Rotate Left (⌘[)",
+    "context": [
+      "manual presentation audit"
+    ]
+  },
+  {
+    "key": "Rotate Right (⌘])",
+    "source": "Rotate Right (⌘])",
+    "context": [
+      "manual presentation audit"
+    ]
+  },
+  {
+    "key": "Rotate and Flip",
+    "source": "Rotate and Flip",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Roughness",
+    "source": "Roughness",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Roundness",
+    "source": "Roundness",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "SELECT id, parent, path FROM folders",
+    "source": "SELECT id, parent, path FROM folders",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/FolderCounts.swift"
+    ]
+  },
+  {
+    "key": "Sample again",
+    "source": "Sample again",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Saturation",
+    "source": "Saturation",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Saturation Range",
+    "source": "Saturation Range",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Saturation Shift",
+    "source": "Saturation Shift",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Saturation Uniformity",
+    "source": "Saturation Uniformity",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Save",
+    "source": "Save",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Save Current Settings as Effect…",
+    "source": "Save Current Settings as Effect…",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Save Effect",
+    "source": "Save Effect",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Save Mask Preset",
+    "source": "Save Mask Preset",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Save as Mask Preset…",
+    "source": "Save as Mask Preset…",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Scale",
+    "source": "Scale",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Scratches",
+    "source": "Scratches",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Search Base Looks by name, maker or kind: kodak, slide, black and white. ",
+    "source": "Search Base Looks by name, maker or kind: kodak, slide, black and white. ",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift"
+    ]
+  },
+  {
+    "key": "Search recipes by name or tag. Lightroom's words work too: preset, profile, LUT.",
+    "source": "Search recipes by name or tag. Lightroom's words work too: preset, profile, LUT.",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift"
+    ]
+  },
+  {
+    "key": "Select a mask to edit its adjustments.",
+    "source": "Select a mask to edit its adjustments.",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Send Feedback…",
+    "source": "Send Feedback…",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Separate masks, one for each person",
+    "source": "Separate masks, one for each person",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift"
+    ]
+  },
+  {
+    "key": "Separate masks, one for each region",
+    "source": "Separate masks, one for each region",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift"
+    ]
+  },
+  {
+    "key": "Set Exposure so this patch reads its reference; nothing is kept for the camera",
+    "source": "Set Exposure so this patch reads its reference; nothing is kept for the camera",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CalibrationTargetPopover.swift"
+    ]
+  },
+  {
+    "key": "Set This Photo's Exposure",
+    "source": "Set This Photo's Exposure",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CalibrationTargetPopover.swift"
+    ]
+  },
+  {
+    "key": "Set as Target Collection",
+    "source": "Set as Target Collection",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+    ]
+  },
+  {
+    "key": "Set the mask's sliders and Curves from an effect, or keep them as one",
+    "source": "Set the mask's sliders and Curves from an effect, or keep them as one",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Set to %@",
+    "source": "Set to %@",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Setup",
+    "source": "Setup",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/LensProfileMenus.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Shade",
+    "source": "Shade",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/WhiteBalance.swift"
+    ]
+  },
+  {
+    "key": "Shadow",
+    "source": "Shadow",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/FirmwareModelControls.swift"
+    ]
+  },
+  {
+    "key": "Shadows",
+    "source": "Shadows",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Shadows Hue",
+    "source": "Shadows Hue",
+    "context": [
+      "packages/RedlampUI/Sources/Model/ParameterNames.swift"
+    ]
+  },
+  {
+    "key": "Shadows and reflections",
+    "source": "Shadows and reflections",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Shadows split",
+    "source": "Shadows split",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Shape",
+    "source": "Shape",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Sharpening",
+    "source": "Sharpening",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift",
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
+    ]
+  },
+  {
+    "key": "Sharpness",
+    "source": "Sharpness",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Shift",
+    "source": "Shift",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+    ]
+  },
+  {
+    "key": "Show",
+    "source": "Show",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+    ]
+  },
+  {
+    "key": "Show %@",
+    "source": "Show %@",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Show All Sections",
+    "source": "Show All Sections",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SourcePanels.swift"
+    ]
+  },
+  {
+    "key": "Show Clipping (J)",
+    "source": "Show Clipping (J)",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Show Filmstrip",
+    "source": "Show Filmstrip",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/EditorWindowController.swift"
+    ]
+  },
+  {
+    "key": "Show Luminance Map",
+    "source": "Show Luminance Map",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Show Overlay (O)",
+    "source": "Show Overlay (O)",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MasksPanel.swift"
+    ]
+  }
+]

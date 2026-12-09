@@ -1,0 +1,1002 @@
+[
+  {
+    "table": "Develop",
+    "key": "1 photo",
+    "translation": "1 张照片"
+  },
+  {
+    "table": "Develop",
+    "key": "1 step",
+    "translation": "1 个步骤"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ a second",
+    "translation": "每秒 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ left",
+    "translation": "还剩 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@, a version of %@",
+    "translation": "%@，%@ 的一个版本"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A photo can have up to %@ masks: delete one to make another.",
+    "translation": "每张照片最多可有 %@ 个蒙版；删除一个即可再创建一个。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "A version",
+    "translation": "一个版本"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Checks for updates and installs them.",
+    "translation": "检查并安装更新。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Colour profiles in libjxl.",
+    "translation": "libjxl 中的颜色配置文件。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Complex numbers for MLX Swift.",
+    "translation": "MLX Swift 的复数运算。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Compression in libjxl.",
+    "translation": "libjxl 中的压缩功能。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Crop with aspect presets and overlays, straighten with the level tool, rotate and flip.",
+    "translation": "使用长宽比预设和叠加层裁剪，通过水平校正工具拉直，并旋转和翻转。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Depth Range masks for photos without an embedded depth map.",
+    "translation": "为未嵌入深度图的照片创建深度范围蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Dismiss",
+    "translation": "关闭"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Evaluation: Objects and Sky with Segment Anything 2.1 base+, for the mask bench (MSK-40), set by REDLAMP_SAM_MODEL=sam2.1-baseplus.",
+    "translation": "评估用途：在蒙版测试台（MSK-40）中使用 Segment Anything 2.1 base+ 处理对象和天空，通过 REDLAMP_SAM_MODEL=sam2.1-baseplus 设置。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Evaluation: Objects and Sky with the largest Segment Anything 2.1, for the mask bench (MSK-40), set by REDLAMP_SAM_MODEL=sam2.1-large.",
+    "translation": "评估用途：在蒙版测试台（MSK-40）中使用最大的 Segment Anything 2.1 模型处理对象和天空，通过 REDLAMP_SAM_MODEL=sam2.1-large 设置。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Failed",
+    "translation": "失败"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Finding things named in words to remove: litter, signs, cables, cars, people, birds.",
+    "translation": "查找并移除用文字描述的内容：垃圾、标牌、电缆、汽车、人物、鸟类。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Generative Remove: fills areas too large for content-aware Remove, labelled as generated fill.",
+    "translation": "生成式移除：填充过大、无法使用内容识别移除的区域，并标记为生成式填充。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Heal and Clone spots, each copying from the best source nearby.",
+    "translation": "修复和克隆修复点；每个点都会从附近最佳来源复制内容。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Highway is available under the Apache-2.0 or the BSD-3-Clause; Redlamp uses it under the BSD-3-Clause.",
+    "translation": "Highway 可按 Apache-2.0 或 BSD-3-Clause 许可使用；Redlamp 按 BSD-3-Clause 许可使用。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its files come without a licence file. Its publisher releases it under the %@ licence, as the model's page says.",
+    "translation": "其文件不附带许可证文件。模型发布方在模型页面中声明其采用 %@ 许可证。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Its files come without a licence file. Its publisher releases it under the licence its page names, as the model's page says.",
+    "translation": "其文件不附带许可证文件。模型发布方在模型页面中声明其采用该页面所列的许可证。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Landscape masks (water, vegetation, mountains, architecture, natural and artificial ground) and the People parts Vision can't give: hair, facial hair, body skin and clothes.",
+    "translation": "风景蒙版（水面、植被、山脉、建筑、自然地面和人工地面），以及 Vision 无法提供的人物部位蒙版：头发、胡须、身体皮肤和衣物。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "LibRaw is available under the LGPL-2.1 or the CDDL-1.0; Redlamp uses it under the CDDL-1.0. Redlamp's copy is LibRaw with the changes its REDLAMP.md file lists. Its source code, as built into this app, is available from the link below, under the CDDL-1.0.",
+    "translation": "LibRaw 可按 LGPL-2.1 或 CDDL-1.0 许可使用；Redlamp 按 CDDL-1.0 许可使用。Redlamp 使用的 LibRaw 副本包含其 REDLAMP.md 文件中列出的更改。此应用中构建的源代码可通过下方链接获取，并遵循 CDDL-1.0。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Linear and radial gradients, brush, color and luminance range, and AI subject, sky, background and people masks.",
+    "translation": "线性和径向渐变、画笔、颜色和亮度范围，以及 AI 主体、天空、背景和人物蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Low Power Mode is on",
+    "translation": "低电量模式已开启"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "MLX Swift includes MLX and MLX C (MIT), metal-cpp (Apache-2.0), {fmt} (MIT), JSON for Modern C++ (MIT) and PocketFFT (BSD-3-Clause), each with its licence below.",
+    "translation": "MLX Swift 包含 MLX 和 MLX C（MIT）、metal-cpp（Apache-2.0）、{fmt}（MIT）、JSON for Modern C++（MIT）和 PocketFFT（BSD-3-Clause）；各自的许可证见下方。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Not stated",
+    "translation": "未说明"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Nothing done in the last minute",
+    "translation": "过去一分钟没有操作"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Nothing matches “%@”.",
+    "translation": "没有与“%@”匹配的内容。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Objects masks: click an object to select it, click again to add or remove parts. Sky masks too, with Depth Anything 3.",
+    "translation": "对象蒙版：点按对象以选中，再次点按可添加或移除部分。天空蒙版也可使用 Depth Anything 3。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Passed",
+    "translation": "通过"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Paused",
+    "translation": "已暂停"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Phase 3",
+    "translation": "阶段 3"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Reads raw files from cameras.",
+    "translation": "读取相机 RAW 文件。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Red Eye and Pet Eye correction.",
+    "translation": "红眼和宠物眼校正。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Redlamp is open source, under the Mozilla Public License 2.0 (MPL-2.0). You can get its source code, for this version and every other, from its repository on GitHub, and use, change and share it under the licence's terms, which follow.\n\nTwo files of Redlamp's source, its X-Trans demosaic (DemosaicXTrans.metal and XTransDemosaic.swift), are ported from LibRaw and are covered by the CDDL-1.0 instead; LibRaw's entry has that licence.",
+    "translation": "Redlamp 按 Mozilla Public License 2.0（MPL-2.0）开源。你可以从 GitHub 仓库获取此版本及其他所有版本的源代码，并根据下方许可证条款使用、修改和分享。\n\nRedlamp 源代码中的两个文件——X-Trans 去马赛克实现（DemosaicXTrans.metal 和 XTransDemosaic.swift）移植自 LibRaw，因此改为遵循 CDDL-1.0；LibRaw 条目中提供该许可证。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Runs Generative Remove's model on this Mac.",
+    "translation": "在此 Mac 上运行生成式移除模型。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Skipped",
+    "translation": "已跳过"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sky masks (with Segment Anything) and Depth Range masks, from one model.",
+    "translation": "使用同一个模型生成天空蒙版（通过 Segment Anything）和深度范围蒙版。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Sparkle's licence includes those of bsdiff, sais-lite, Ed25519 and SUSignatureVerifier, which it uses.",
+    "translation": "Sparkle 的许可证还包含其使用的 bsdiff、sais-lite、Ed25519 和 SUSignatureVerifier 的许可证。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Stages",
+    "translation": "阶段"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Stray hairs on the edges of Subject, Background and People masks.",
+    "translation": "主体、背景和人物蒙版边缘的零散发丝。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The %@ licence",
+    "translation": "%@ 许可证"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The Mac is cooling down",
+    "translation": "Mac 正在冷却"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The edges couldn't be refined: %@",
+    "translation": "无法优化边缘：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The editor's state and the messages on screen",
+    "translation": "编辑器状态和屏幕上的消息"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The framing differs",
+    "translation": "取景范围不同"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The model's page",
+    "translation": "模型页面"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The photo, its edit and its history",
+    "translation": "照片、编辑和历史记录"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The relay would have filed this issue, labelled %@.",
+    "translation": "中继本会提交此议题，并添加标签 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The report couldn't be saved: %@",
+    "translation": "无法保存报告：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The report, as it will appear on GitHub",
+    "translation": "报告在 GitHub 上的显示效果"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "The spot couldn't be filled: %@",
+    "translation": "无法填充修复点：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Themes and Appearance",
+    "translation": "主题和外观"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "There are no Lightroom presets or Fujifilm LUTs in this folder",
+    "translation": "此文件夹中没有 Lightroom 预设或 Fujifilm LUT"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "They look the same",
+    "translation": "外观看起来相同"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This build doesn't bundle the film stock tables.",
+    "translation": "此版本未附带胶片类型查找表。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This build has no hosted model, and the folder doesn't hold the model's files.",
+    "translation": "此版本没有托管模型，文件夹中也没有模型文件。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This camera still needs",
+    "translation": "此相机仍需"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This edit has settings this version doesn't know  ·  Changes won't be saved",
+    "translation": "此编辑包含当前版本不识别的设置 · 更改不会保存"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This isn't a Lightroom develop preset",
+    "translation": "这不是 Lightroom 显影预设"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This photo's edit file can't be read  ·  Changes won't be saved",
+    "translation": "无法读取此照片的编辑文件 · 更改不会保存"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "This photo's edit file is damaged  ·  Changes won't be saved",
+    "translation": "此照片的编辑文件已损坏 · 更改不会保存"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Thumbnails",
+    "translation": "缩略图"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Title",
+    "translation": "标题"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "To add a video, open the report on GitHub and drag the video into a comment. That needs a GitHub account.",
+    "translation": "若要添加视频，请在 GitHub 上打开报告并将视频拖入评论。这需要 GitHub 账户。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Tone",
+    "translation": "色调"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Tone Curve",
+    "translation": "色调曲线"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Toolbar",
+    "translation": "工具栏"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Tracked as %@",
+    "translation": "已跟踪为 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Trademarks",
+    "translation": "商标"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Trained on %@.",
+    "translation": "训练数据：%@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Transform and Upright",
+    "translation": "变换和透视校正"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Treatment",
+    "translation": "处理方式"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Treatment and Base Looks",
+    "translation": "处理方式和基础外观"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Try Again",
+    "translation": "重试"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Try another word, or choose Something Else › Not Sure.",
+    "translation": "试试其他词语，或选择“其他 › 不确定”。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Undo",
+    "translation": "撤销"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Undo %@",
+    "translation": "撤销 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Undo and Redo",
+    "translation": "撤销和重做"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Undo, the History panel, earlier sessions and snapshots.",
+    "translation": "撤销、历史记录面板、早期会话和快照。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Unflag",
+    "translation": "取消旗标"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Unmark",
+    "translation": "取消标记"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Unsupported Camera or Format",
+    "translation": "不支持的相机或格式"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Up to %@",
+    "translation": "最多 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Update AI Masks",
+    "translation": "更新 AI 蒙版"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Updates",
+    "translation": "更新"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Use %@",
+    "translation": "使用 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Values that can’t be read",
+    "translation": "无法读取的数值"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Vector code in libjxl.",
+    "translation": "libjxl 中的矢量代码。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Version %@",
+    "translation": "版本 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Version %@ (%@)",
+    "translation": "版本 %@（%@）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Viewing",
+    "translation": "查看"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Visualize Spots",
+    "translation": "可视化修复点"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Waiting to send",
+    "translation": "等待发送"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Warm light (indoors, under 4000 K)",
+    "translation": "暖光（室内，低于 4000 K）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Warning",
+    "translation": "警告"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Website and Documentation",
+    "translation": "网站和文档"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Weights: %@. Code: %@.",
+    "translation": "权重：%@。代码：%@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Welcome to Redlamp",
+    "translation": "欢迎使用 Redlamp"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What I did in the 15 minutes before it",
+    "translation": "问题发生前 15 分钟内我做了什么"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What I did in the last 15 minutes, and the editor's state",
+    "translation": "过去 15 分钟内我做了什么，以及编辑器状态"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What did you expect?",
+    "translation": "你原本期待什么？"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What happened, with the threads' stacks",
+    "translation": "发生了什么，以及线程堆栈"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What happened?",
+    "translation": "发生了什么？"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What went wrong, in a line",
+    "translation": "用一句话描述问题"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What were you doing?",
+    "translation": "你当时在做什么？"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What would you like to do?",
+    "translation": "你希望进行什么操作？"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What you did comes from Redlamp's activity log: the tools, panels and edits you used, the messages Redlamp showed and the photos you opened, named Photo A, Photo B. The log stays on this Mac and leaves it only in a report you send. Settings › Privacy turns it off.",
+    "translation": "你的操作信息来自 Redlamp 活动日志：你使用的工具、面板和编辑操作，Redlamp 显示的消息，以及你打开的照片（命名为“照片 A”“照片 B”）。日志保留在此 Mac 上，只有在你发送的报告中才会离开此 Mac。可在“设置 › 隐私”中关闭活动日志。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What you'd like, in a line",
+    "translation": "用一句话说明你的期望"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What's New in Redlamp",
+    "translation": "Redlamp 新内容"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What's New in Redlamp %@",
+    "translation": "Redlamp %@ 新内容"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What's Sent…",
+    "translation": "已发送的报告…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "What's sent",
+    "translation": "已发送内容"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Where Edits and Metadata Are Kept",
+    "translation": "编辑和元数据的保存位置"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "White Balance",
+    "translation": "白平衡"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "White level",
+    "translation": "白色色阶"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "With Redlamp’s look for an Adobe profile not on this Mac: %@",
+    "translation": "使用 Redlamp 外观代替此 Mac 上没有的 Adobe 配置文件：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "With a GitHub account, you're mentioned in the report and notified of replies. Either way, Help › Your Reports lists what you've sent, with a link to each report.",
+    "translation": "如果你有 GitHub 账户，报告中会提及你，并会通知你收到的回复。无论是否有账户，“帮助 › 你的报告”都会列出你发送的报告及其链接。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "With approximations: %@",
+    "translation": "近似处理：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "With settings left out: %@",
+    "translation": "未包含的设置：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "With the Adobe profile Lightroom used, from this Mac: %@",
+    "translation": "使用此 Mac 上 Lightroom 使用的 Adobe 配置文件：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Without what happened, the report needs your own words.",
+    "translation": "如果不包含“发生了什么”，请用自己的话描述问题。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Workspace",
+    "translation": "工作区"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Writes JPEG XL exports.",
+    "translation": "写入 JPEG XL 导出文件。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Yellow Label",
+    "translation": "黄色标签"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Yes, those too",
+    "translation": "是的，也包括那些"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your Reports",
+    "translation": "你的报告"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your Reports…",
+    "translation": "你的报告…"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your originals stay untouched",
+    "translation": "原片不会被更改"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your photos stay on this Mac. Only measurements are sent, and only when you choose to, after you've seen exactly what they are.",
+    "translation": "你的照片会留在此 Mac 上。只有测量数据会被发送，而且只有在你查看并确认具体内容后主动选择发送时才会发送。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your question or message",
+    "translation": "你的问题或留言"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your question, in a line",
+    "translation": "用一句话描述你的问题"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Your unsent report is back as you left it.",
+    "translation": "未发送的报告已恢复到你离开时的状态。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Zoom and Pan",
+    "translation": "缩放和平移"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Zoom, Before / After, clipping, overlays and the display.",
+    "translation": "缩放、修改前/后、溢出警告、叠加层和显示。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a %@×%@ image isn't a HaldCLUT (it must be level³ square)",
+    "translation": "%@×%@ 图像不是 HaldCLUT（必须是 level³ 的正方形图像）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a Mesh line gives the mesh size and output bits, as in Mesh 4 12",
+    "translation": "Mesh 行需包含网格尺寸和输出位数，例如 Mesh 4 12"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a newer version of Redlamp changed it since it opened",
+    "translation": "打开后，此文件已由较新版本的 Redlamp 更改"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a newer version of Redlamp edited it",
+    "translation": "此文件已由较新版本的 Redlamp 编辑"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a row isn't three numbers",
+    "translation": "一行内容不是三个数字"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "a row isn't three whole numbers",
+    "translation": "一行内容不是三个整数"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "about %@ h",
+    "translation": "约 %@ 小时"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "about %@ h %@ min",
+    "translation": "约 %@ 小时 %@ 分钟"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "about %@ minutes",
+    "translation": "约 %@ 分钟"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "about a minute",
+    "translation": "约一分钟"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "done",
+    "translation": "已完成"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "expected %@ values, found %@",
+    "translation": "应有 %@ 个数值，实际为 %@ 个"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "for %@",
+    "translation": "用于 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "generated.maskPrefix",
+    "translation": "蒙版 "
+  },
+  {
+    "table": "Auxiliary",
+    "key": "generated.versionPrefix",
+    "translation": "副本 "
+  },
+  {
+    "table": "Auxiliary",
+    "key": "iCloud Drive and External or Network Disks",
+    "translation": "iCloud Drive、外置磁盘或网络磁盘"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "it has settings this version doesn't know",
+    "translation": "它包含当前版本不识别的设置"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "it now has settings this version doesn't know",
+    "translation": "它现在包含当前版本不识别的设置"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its edit can't be read",
+    "translation": "无法读取其编辑"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its edit file changed and can't be read",
+    "translation": "其编辑文件已更改，无法读取"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its edit file changed and is damaged",
+    "translation": "其编辑文件已更改并损坏"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its edit file is damaged",
+    "translation": "其编辑文件已损坏"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "its folder can't be found",
+    "translation": "找不到其文件夹"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "kept until %@",
+    "translation": "保留至 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "less than 1 a second",
+    "translation": "不到每秒 1 次"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "less than a minute",
+    "translation": "不到一分钟"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "look tables must be 2 to 65 points per side, not %@",
+    "translation": "外观查找表每边必须为 2 到 65 个点，而不是 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "no LUT_3D_SIZE or LUT_1D_SIZE line",
+    "translation": "缺少 LUT_3D_SIZE 或 LUT_1D_SIZE 行"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "no line of input mesh points",
+    "translation": "缺少输入网格点行"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "not a .3dl file: %@",
+    "translation": "不是 .3dl 文件：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "not a .cube file: %@",
+    "translation": "不是 .cube 文件：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "permission denied",
+    "translation": "权限被拒绝"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.clamped-value",
+    "translation": "%@ 已限制为 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.excluded-value",
+    "translation": "%@ 不在包含的设置范围内，因此已丢弃"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.file-too-large",
+    "translation": "文件大于 16 MB"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.invalid-channel-curve",
+    "translation": "%@ 曲线无效"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.invalid-look-id",
+    "translation": "“%@”不是有效的基础外观 ID"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.invalid-point-curve",
+    "translation": "点曲线无效"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.invalid-recipe-id",
+    "translation": "“%@”不是有效的配方 ID（命名空间/名称，需小写）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.invalid-version",
+    "translation": "版本必须为 1 或更高"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.look-amount-not-number",
+    "translation": "基础外观强度不是数字"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.look-error",
+    "translation": "基础外观“%@”：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.look-parameters-out-of-range",
+    "translation": "基础外观“%@”的参数超出范围"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.missing-look",
+    "translation": "未包含基础外观“%@”；必须已安装"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.missing-name",
+    "translation": "配方未命名"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.newer-format",
+    "translation": "由较新版本的 Redlamp 写入（格式 %@）；某些设置可能会被忽略"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.newer-rendering",
+    "translation": "使用较新版本 Redlamp 的渲染效果进行调校；在此处显示效果可能不同"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.not-a-recipe",
+    "translation": "不是配方文件：%@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.reserved-look-namespace",
+    "translation": "redlamp/ 命名空间保留给随 Redlamp 提供的基础外观"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.reserved-recipe-namespace",
+    "translation": "redlamp/ 命名空间保留给随 Redlamp 提供的配方"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.shortened-name",
+    "translation": "名称已缩短至 %@ 个字符"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.too-many-looks",
+    "translation": "一个配方最多可包含 %@ 个基础外观"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.trimmed-tags",
+    "translation": "仅保留前 %@ 个标签"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.unknown-fields",
+    "translation": "需要较新版本的 Redlamp 才能支持 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.unknown-includes",
+    "translation": "需要较新版本的 Redlamp 才能支持 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.unknown-values",
+    "translation": "需要较新版本的 Redlamp 才能支持 %@；已原样保留"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.unsupported-look-space",
+    "translation": "基础外观“%@”使用 %@ 色彩空间，需要较新版本的 Redlamp"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.unsupported-value",
+    "translation": "%@ 不能包含在配方中，已丢弃"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "recipe.issue.value-not-number",
+    "translation": "%@ 不是数字"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "sRGB (most LUTs)",
+    "translation": "sRGB（大多数 LUT）"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "sent %@",
+    "translation": "已发送 %@"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "stopped",
+    "translation": "已停止"
+  }
+]

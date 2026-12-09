@@ -19,6 +19,15 @@ struct PeoplePicker: Equatable {
         !chosen.isEmpty && !parts.isEmpty && (mode.operation != .intersect || parts.count == 1)
     }
 
+    func localizedName(of person: PersonFound) -> String {
+        guard person.instance != nil, let index = people?.firstIndex(of: person) else { return String(
+            localized: "Everyone",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) }
+        return String(localized: "Person \(String(index + 1))", table: "Develop", bundle: RedlampLocalization.bundle)
+    }
+
     /// "Person 2", by where they are in the photo's list.
     func name(of person: PersonFound) -> String {
         guard person.instance != nil, let index = people?.firstIndex(of: person) else { return "Everyone" }
@@ -182,19 +191,23 @@ extension EditorModel {
         }
         guard currentVisit == visit else { return }
         guard !byPerson.isEmpty else {
-            maskMessage = MaskComputationError.notFound(parts[0]).description
+            maskMessage = MaskComputationError.notFound(parts[0]).localizedMessage
             return
         }
         if !missing.isEmpty {
-            maskMessage = "Not found: \(missing.map(\.name).joined(separator: ", "))."
+            maskMessage = String(
+                localized: "Not found: \(missing.map { developText($0.name) }.joined(separator: ", ")).",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
         }
 
         // "Face Skin"; nil for the whole person, or for several parts.
         let part = parts.count == 1 && parts[0] != .entirePerson ? parts[0].name : nil
         let title = part ?? "People"
         func name(of person: PersonFound) -> String {
-            let name = picker.name(of: person)
-            return part.map { "\($0) · \(name)" } ?? name
+            let name = picker.localizedName(of: person)
+            return part.map { "\(developText($0)) · \(name)" } ?? name
         }
         var next = recipe
         if let target, let index = next.masks.firstIndex(where: { $0.id == target }) {
@@ -217,7 +230,8 @@ extension EditorModel {
         } else {
             let components = people.flatMap { byPerson[$0.id] ?? [] }
             let mask = MaskLayer(
-                name: people.count == 1 && found.count > 1 ? name(of: people[0]) : title, components: components,
+                name: people.count == 1 && found.count > 1 ? name(of: people[0]) : developText(title),
+                components: components,
             )
             next.masks.append(mask)
             selectedMaskID = mask.id

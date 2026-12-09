@@ -1,0 +1,698 @@
+[
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.005",
+    "source": "The file states no white balance; Redlamp uses a neutral one.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.006",
+    "source": "The colour matrix and the camera's white balance are there.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.007",
+    "source": "Not measured for this sensor.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.008",
+    "source": "No empty strips along the edges.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.009",
+    "source": "Dark along the edges, as the camera's JPEG is: the lens's image circle, not the decode.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.010",
+    "source": "The default edit rendered.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.011",
+    "source": "Redlamp couldn't render the default edit.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.012",
+    "source": "The comparison couldn't be made.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.013",
+    "source": "The file embeds no JPEG to compare with.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.014",
+    "source": "The same way up as the camera's.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.015",
+    "source": "Too few midtones to compare.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.016",
+    "source": "The camera's JPEG is black and white.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.017",
+    "source": "Too few neutral areas to compare.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.018",
+    "source": "No white highlights to compare.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.019",
+    "source": "White where the camera's highlights are white.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.020",
+    "source": "Colours not compared.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.021",
+    "source": "The black level (%@) agrees with the sensor.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.022",
+    "source": "The black level may be wrong: the masked margins sit at %@, not the stated %@.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.023",
+    "source": "The black level may be wrong: many photosites sit %@%% of the range below it.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.024",
+    "source": "The black level may be wrong: the masked margins sit at %@, not the stated %@; many photosites sit %@%% of the range below it.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.025",
+    "source": "The white level (%@) is barely above black (%@).",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.026",
+    "source": "The white level is %@.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.027",
+    "source": "The white level is %@, where the highlights clip.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.028",
+    "source": "Photosites clip at %@ (LibRaw states %@), which Redlamp uses.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.029",
+    "source": "The camera's white balance looks implausible (red %@, blue %@).",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.030",
+    "source": "Redlamp's is turned %@° from the camera's.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.031",
+    "source": "Framed like the camera's (scale %@, offset %@).",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.032",
+    "source": "Framed differently from the camera's: scale %@, offset %@, aspect %@ against %@.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.033",
+    "source": "Framed differently from the camera's: scale %@, offset %@, aspect %@ against %@. Often the camera's own lens correction, which Redlamp doesn't read for every maker.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.034",
+    "source": "The same detail as the camera's (correlation %@).",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.035",
+    "source": "The detail doesn't match the camera's well (correlation %@).",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.036",
+    "source": "Brighter than the camera's by %@ stops in the midtones.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.037",
+    "source": "Darker than the camera's by %@ stops in the midtones.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.038",
+    "source": "Neutral where the camera's is (%@).",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.039",
+    "source": "A colour cast where the camera's is neutral (%@).",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.040",
+    "source": "Tinted where the camera's highlights are white (%@).",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.041",
+    "source": "Colours differ from the camera's by %@ on average, its picture style included.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.042",
+    "source": "Lines at the black level: %@ along the top.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.043",
+    "source": "Lines at the black level: %@ along the bottom.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.044",
+    "source": "Lines at the black level: %@ along the left.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.045",
+    "source": "Lines at the black level: %@ along the right.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.046",
+    "source": "Lines at the black level: %@ along the top, %@ along the bottom.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.047",
+    "source": "Lines at the black level: %@ along the top, %@ along the left.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.048",
+    "source": "Lines at the black level: %@ along the top, %@ along the right.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.049",
+    "source": "Lines at the black level: %@ along the bottom, %@ along the left.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.050",
+    "source": "Lines at the black level: %@ along the bottom, %@ along the right.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.051",
+    "source": "Lines at the black level: %@ along the left, %@ along the right.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.052",
+    "source": "Lines at the black level: %@ along the top, %@ along the bottom, %@ along the left.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.053",
+    "source": "Lines at the black level: %@ along the top, %@ along the bottom, %@ along the right.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.054",
+    "source": "Lines at the black level: %@ along the top, %@ along the left, %@ along the right.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.055",
+    "source": "Lines at the black level: %@ along the bottom, %@ along the left, %@ along the right.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.056",
+    "source": "Lines at the black level: %@ along the top, %@ along the bottom, %@ along the left, %@ along the right.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.057",
+    "source": "Redlamp couldn't open the file: %@.",
+    "context": []
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.058",
+    "source": "%@ aren't supported yet.",
+    "context": []
+  },
+  {
+    "table": "Palette",
+    "key": "type a value or a name",
+    "source": "type a value or a name",
+    "context": []
+  },
+  {
+    "table": "Palette",
+    "key": "Add %lld to It",
+    "source": "Add %lld to It",
+    "context": []
+  },
+  {
+    "table": "Palette",
+    "key": "Add to %lld",
+    "source": "Add to %lld",
+    "context": []
+  },
+  {
+    "table": "Palette",
+    "key": "exposure 0.7",
+    "source": "exposure 0.7",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "your Lens Profiles folder",
+    "source": "your Lens Profiles folder",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "your Camera Raw lens profiles",
+    "source": "your Camera Raw lens profiles",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Camera Raw's lens profiles",
+    "source": "Camera Raw's lens profiles",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "your Camera Raw",
+    "source": "your Camera Raw",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "lens profile",
+    "source": "lens profile",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks panel, with search.",
+    "source": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks panel, with search.",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Search recipes",
+    "source": "Search recipes",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Search Base Looks",
+    "source": "Search Base Looks",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Search Base Looks by name, maker or kind: kodak, slide, black and white. Profile, film, simulation and LUT list a whole kind.",
+    "source": "Search Base Looks by name, maker or kind: kodak, slide, black and white. Profile, film, simulation and LUT list a whole kind.",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. Double-click to reset.",
+    "source": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. Double-click to reset.",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them where they were, with their edits; emptying the Trash removes them for good.",
+    "source": "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them where they were, with their edits; emptying the Trash removes them for good.",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Recently Trashed",
+    "source": "Recently Trashed",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.trash",
+    "source": "trash",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.litter",
+    "source": "litter",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.plasticBag",
+    "source": "plastic bag",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.bottle",
+    "source": "bottle",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.can",
+    "source": "can",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.cigaretteButt",
+    "source": "cigarette butt",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.powerLine",
+    "source": "power line",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.cable",
+    "source": "cable",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.sign",
+    "source": "sign",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.trafficCone",
+    "source": "traffic cone",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.car",
+    "source": "car",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.person",
+    "source": "person",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.bird",
+    "source": "bird",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Remove from Favorites",
+    "source": "Remove from Favorites",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Add to Favorites",
+    "source": "Add to Favorites",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Hide “%@”",
+    "source": "Hide “%@”",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Show “%@”",
+    "source": "Show “%@”",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "1 new photo",
+    "source": "1 new photo",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "%@ new photos",
+    "source": "%@ new photos",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Import 1 New Photo",
+    "source": "Import 1 New Photo",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Import %@ New Photos",
+    "source": "Import %@ New Photos",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Adobe's camera profile for the %@, read from %@.",
+    "source": "Adobe's camera profile for the %@, read from %@.",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "A camera profile for the %@, read from %@.",
+    "source": "A camera profile for the %@, read from %@.",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "allows copying",
+    "source": "allows copying",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "may be embedded where it's used",
+    "source": "may be embedded where it's used",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "is never to be embedded",
+    "source": "is never to be embedded",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "has no restrictions",
+    "source": "has no restrictions",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": " Its embed policy %@; Redlamp never copies or embeds it.",
+    "source": " Its embed policy %@; Redlamp never copies or embeds it.",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Adobe's look over the camera's %@, read from %@.",
+    "source": "Adobe's look over the camera's %@, read from %@.",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "A look over the camera's %@, read from %@.",
+    "source": "A look over the camera's %@, read from %@.",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": " Redlamp leaves out what it sets besides its tables: %@.",
+    "source": " Redlamp leaves out what it sets besides its tables: %@.",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "mask.duplicateName",
+    "source": "%@ Copy",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Duplicate %@",
+    "source": "Duplicate %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Duplicate and Invert %@",
+    "source": "Duplicate and Invert %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Show Only %@",
+    "source": "Show Only %@",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "New Source",
+    "source": "New Source",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Add to Object",
+    "source": "Add to Object",
+    "context": []
+  },
+  {
+    "table": "Develop",
+    "key": "Spot %@",
+    "source": "Spot %@",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Original",
+    "source": "Original",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Quit Redlamp?",
+    "source": "Quit Redlamp?",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Quit",
+    "source": "Quit",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Cancel",
+    "source": "Cancel",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Don't ask again",
+    "source": "Don't ask again",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Redlamp's own keys, which are Lightroom Classic's.",
+    "source": "Redlamp's own keys, which are Lightroom Classic's.",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Stars on ⌃0 to ⌃5 as well as 0 to 5, labels on ⌘1 to ⌘5 and ⌘0, T for the mark, ⌘G to import, ⌘Y to copy, ⌘B to add to the target collection, ⌃⌘X to export and ⌘F for the filter bar. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "source": "Stars on ⌃0 to ⌃5 as well as 0 to 5, labels on ⌘1 to ⌘5 and ⌘0, T for the mark, ⌘G to import, ⌘Y to copy, ⌘B to add to the target collection, ⌃⌘X to export and ⌘F for the filter bar. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "context": []
+  },
+  {
+    "table": "Shell",
+    "key": "Stars on ⌘0 to ⌘5 and labels on ⌘6 to ⌘9 as well as the single keys, ⌥⌫ to reject, ⌘R to open in Develop, ⇧⌘R to rename, ⌘B for Survey, Space for full screen, ⌘= and ⌘- for the thumbnails and ⌘\\ for the grid's style. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "source": "Stars on ⌘0 to ⌘5 and labels on ⌘6 to ⌘9 as well as the single keys, ⌥⌫ to reject, ⌘R to open in Develop, ⇧⌘R to rename, ⌘B for Survey, Space for full screen, ⌘= and ⌘- for the thumbnails and ⌘\\ for the grid's style. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "context": []
+  }
+]

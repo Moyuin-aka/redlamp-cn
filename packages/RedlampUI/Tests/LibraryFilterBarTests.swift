@@ -319,3 +319,29 @@ extension LibraryFilterTests {
         try await shoot("nothing-found")
     }
 }
+
+@MainActor
+extension LibraryFilterTests {
+    @Test func `filter candidate keys stay with marked text and resume after composition`() async throws {
+        defer { cleanUp() }
+        let (model, _) = try await open()
+        let bar = LibraryFilterBarView(model: model)
+        let editor = NSTextView()
+        editor.setMarkedText(
+            "zhong",
+            selectedRange: NSRange(location: 5, length: 0),
+            replacementRange: NSRange(location: NSNotFound, length: 0),
+        )
+        for selector in [
+            #selector(NSResponder.moveUp(_:)),
+            #selector(NSResponder.moveDown(_:)),
+            #selector(NSResponder.insertTab(_:)),
+            #selector(NSResponder.insertNewline(_:)),
+            #selector(NSResponder.cancelOperation(_:)),
+        ] {
+            #expect(!bar.control(bar.field, textView: editor, doCommandBy: selector))
+        }
+        editor.unmarkText()
+        #expect(bar.control(bar.field, textView: editor, doCommandBy: #selector(NSResponder.cancelOperation(_:))))
+    }
+}

@@ -45,14 +45,26 @@ import SwiftUI
         PanelSection(panel: .lens) {
             ParameterToggle(
                 parameter: .lensRemoveChromaticAberration,
-                help: "Realign red and blue fringes at edges, from the lens profile or measured from the photo",
+                help: String(
+                    localized: "Realign red and blue fringes at edges, from the lens profile or measured from the photo",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ),
             )
             ProfileCorrectionsToggle()
             SubsectionHeader(title: "Profile", parameters: [.lensProfileDistortion, .lensProfileVignetting])
-            ControlRow(label: "Setup") { LensProfileSetupPicker() }
-            ControlRow(label: "Make") { LensProfilePicker(level: .make) }
-            ControlRow(label: "Model") { LensProfilePicker(level: .model) }
-            ControlRow(label: "Profile") { LensProfilePicker(level: .profile) }
+            ControlRow(label: String(localized: "Setup", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                LensProfileSetupPicker()
+            }
+            ControlRow(label: String(localized: "Make", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                LensProfilePicker(level: .make)
+            }
+            ControlRow(label: String(localized: "Model", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                LensProfilePicker(level: .model)
+            }
+            ControlRow(label: String(localized: "Profile", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                LensProfilePicker(level: .profile)
+            }
             ParameterSlider(parameter: .lensProfileDistortion)
             ParameterSlider(parameter: .lensProfileVignetting)
             SubsectionHeader(title: "Defringe", parameters: Self.defringe)
@@ -78,7 +90,7 @@ struct ParameterToggle: View {
     }
 
     var body: some View {
-        Toggle(parameter.spec.label, isOn: Binding(
+        Toggle(developText(parameter.spec.label), isOn: Binding(
             get: { Self.isOn(parameter, in: model) },
             set: { model.setValue(parameter, $0 ? 1 : 0) },
         ))
@@ -136,10 +148,13 @@ struct ProfileCorrectionsToggle: View {
     }
 
     private func toggle(_ lens: LensCorrection?, applies: Bool) -> some View {
-        Toggle("Enable Profile Corrections", isOn: Binding(
-            get: { Self.isOn(in: model) },
-            set: { model.setValue(.lensProfile, $0 ? 1 : 0) },
-        ))
+        Toggle(
+            String(localized: "Enable Profile Corrections", table: "Develop", bundle: RedlampLocalization.bundle),
+            isOn: Binding(
+                get: { Self.isOn(in: model) },
+                set: { model.setValue(.lensProfile, $0 ? 1 : 0) },
+            ),
+        )
         .disabled(!applies)
         .help(LensPanelText.help(lens, applies: applies))
         .font(Theme.labelFont)
@@ -157,50 +172,132 @@ enum LensPanelText {
 
     /// Enable Profile Corrections' help: where the correction comes from, or why there is none.
     static func help(_ lens: LensCorrection?, applies: Bool) -> String {
-        guard let lens else { return "This photo carries no lens correction" }
+        guard let lens else { return String(
+            localized: "This photo carries no lens correction",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) }
         guard applies else {
-            return "Edits made before process \(lens.process) render without this lens correction"
+            return String(
+                localized: "Edits made before process \(String(describing: lens.process)) render without this lens correction",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        let folder = (lens.profileFolder ?? .redlamp).name
-        let origin = switch (lens.source, lens.profileName) {
-        case let (.profile, name?): "the lens profile for \(name) in \(folder)" + madeOn(lens)
-        case (.profile, nil): "a lens profile in \(folder)" + madeOn(lens)
-        default: "the \(lens.source.name) file itself"
+        let folder = (lens.profileFolder ?? .redlamp).localizedName
+        let correction = switch (lens.source, lens.profileName) {
+        case let (.profile, name?):
+            String(
+                localized: "Distortion and vignetting corrections from the lens profile for \(name) in \(folder)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case (.profile, nil):
+            String(
+                localized: "Distortion and vignetting corrections from a lens profile in \(folder)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        default:
+            String(
+                localized: "Distortion and vignetting corrections from the \(lens.source.localizedName) file itself",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
-        return "Distortion and vignetting corrections from \(origin)"
-            + (lens.correctsColorFringes ? ", with its colour fringe correction" : "")
+        let fringes = lens.correctsColorFringes ? String(
+            localized: ", with its colour fringe correction",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        ) : ""
+        return correction + (lens.source == .profile ? madeOn(lens) : "") + fringes
     }
 
-    /// The lens a matched profile is for, and the folder it's in when that isn't Redlamp's; nil
-    /// for a correction the file carries.
+    /// The matched profile's user-supplied lens, folder and camera names remain unchanged.
     static func profile(_ lens: LensCorrection?) -> Note? {
         guard let lens, lens.source == .profile, let name = lens.profileName else { return nil }
         let folder = lens.profileFolder ?? .redlamp
         return Note(
-            text: "Profile: \(name)" + (folder == .redlamp ? "" : " (\(folder.shortName))"),
-            help: "The lens profile in \(folder.name) for \(name)" + madeOn(lens),
+            text: folder == .redlamp ? String(
+                localized: "Profile: \(name)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "Profile: \(name) (\(folder.localizedShortName))",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ),
+            help: String(
+                localized: "The lens profile in \(folder.localizedName) for \(name)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) + madeOn(lens),
         )
     }
 
-    /// The profile an edit names that it can't use, and what stands in for it (LNS-15).
     static func missing(_ choice: LensProfileChoice, onMac: Bool, standIn: LensCorrection?) -> Note {
-        let name = choice.name ?? choice.fileName ?? "the lens profile"
-        let using = switch standIn {
-        case nil: "no lens correction"
-        case let lens? where lens.source == .profile: "the lens profile for \(lens.profileName ?? "its lens")"
-        case let lens?: "the lens correction the \(lens.source.name) file carries"
+        let name = choice.name ?? choice.fileName ?? String(
+            localized: "the lens profile",
+            table: "Develop",
+            bundle: RedlampLocalization.bundle,
+        )
+        let replacement: String
+        switch standIn {
+        case nil:
+            replacement = String(
+                localized: "no lens correction",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case let lens? where lens.source == .profile:
+            let lensName = lens.profileName ?? String(
+                localized: "its lens",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+            replacement = String(
+                localized: "the lens profile for \(lensName)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case let lens?:
+            replacement = String(
+                localized: "the lens correction the \(lens.source.localizedName) file carries",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         return Note(
-            text: onMac ? "Profile can't be used: \(name)" : "Profile not on this Mac: \(name)",
-            help: "The lens profile “\(name)” " + (onMac ? "can't be used on this photo" : "isn't on this Mac")
-                + "; using \(using)",
+            text: onMac ? String(
+                localized: "Profile can't be used: \(name)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "Profile not on this Mac: \(name)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ),
+            help: onMac ? String(
+                localized: "The lens profile “\(name)” can't be used on this photo; using \(replacement)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: "The lens profile “\(name)” isn't on this Mac; using \(replacement)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ),
         )
     }
 
-    /// ", made on a Canon EOS 5D Mark III" for a profile made on another body than the photo's.
     private static func madeOn(_ lens: LensCorrection) -> String {
         lens.profileCamera.map { camera in
-            ", made on " + ("AEIOU".contains(camera.prefix(1).uppercased()) ? "an " : "a ") + camera
+            "AEIOU".contains(camera.prefix(1).uppercased()) ? String(
+                localized: ", made on an \(camera)",
+                table: "Develop", bundle: RedlampLocalization.bundle,
+            ) : String(
+                localized: ", made on a \(camera)",
+                table: "Develop", bundle: RedlampLocalization.bundle,
+            )
         } ?? ""
     }
 
@@ -210,8 +307,20 @@ enum LensPanelText {
         let files = issues.map { url, reasons in "\(url.lastPathComponent): \(reasons.joined(separator: "; "))" }
         return Note(
             text: issues
-                .count == 1 ? "1 lens profile couldn't be read" : "\(issues.count) lens profiles couldn't be read",
-            help: (["In your Lens Profiles folder:"] + files.sorted()).joined(separator: "\n"),
+                .count == 1 ? String(
+                    localized: "1 lens profile couldn't be read",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ) : String(
+                    localized: "\(String(describing: issues.count)) lens profiles couldn't be read",
+                    table: "Develop",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            help: ([String(
+                localized: "In your Lens Profiles folder:",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )] + files.sorted()).joined(separator: "\n"),
         )
     }
 }
@@ -225,17 +334,59 @@ struct UprightButtons: View {
     var body: some View {
         Grid(horizontalSpacing: 4, verticalSpacing: 4) {
             GridRow {
-                button("Off", "Remove Upright's perspective and rotation") { model.clearUpright() }
-                mode(.auto, "Level, verticals and perspective, balanced so the result still looks natural")
-                button("Guided", "Draw up to four guides along edges that should be vertical or horizontal") {
+                button(
+                    "Off",
+                    String(
+                        localized: "Remove Upright's perspective and rotation",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                ) { model.clearUpright() }
+                mode(
+                    .auto,
+                    String(
+                        localized: "Level, verticals and perspective, balanced so the result still looks natural",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                )
+                button(
+                    "Guided",
+                    String(
+                        localized: "Draw up to four guides along edges that should be vertical or horizontal",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                ) {
                     model.isPlacingGuides.toggle()
                 }
                 .tint(model.isPlacingGuides ? Color.accentColor : nil)
             }
             GridRow {
-                mode(.level, "Level the photo by its horizontal and vertical edges")
-                mode(.vertical, "Level the photo and make converging verticals parallel")
-                mode(.full, "Level the photo, make verticals parallel and horizontals level")
+                mode(
+                    .level,
+                    String(
+                        localized: "Level the photo by its horizontal and vertical edges",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                )
+                mode(
+                    .vertical,
+                    String(
+                        localized: "Level the photo and make converging verticals parallel",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                )
+                mode(
+                    .full,
+                    String(
+                        localized: "Level the photo, make verticals parallel and horizontals level",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                )
             }
         }
     }
@@ -257,8 +408,11 @@ struct UprightButtons: View {
 
 struct VignetteStylePicker: View {
     var body: some View {
-        Picker("Style", selection: .constant(0)) {
-            Text("Highlight Priority").tag(0)
+        Picker(
+            String(localized: "Style", table: "Develop", bundle: RedlampLocalization.bundle),
+            selection: .constant(0),
+        ) {
+            Text(String(localized: "Highlight Priority", table: "Develop", bundle: RedlampLocalization.bundle)).tag(0)
         }
         .labelsHidden()
         .controlSize(.small)
@@ -275,11 +429,11 @@ struct FrameStylePicker: View {
     }
 
     var body: some View {
-        Picker("Style", selection: Binding(
+        Picker(String(localized: "Style", table: "Develop", bundle: RedlampLocalization.bundle), selection: Binding(
             get: { Self.style(in: model) },
             set: { model.setValue(.frameStyle, Double($0)) },
         )) {
-            ForEach(FrameStyle.allCases, id: \.rawValue) { Text($0.name).tag($0.rawValue) }
+            ForEach(FrameStyle.allCases, id: \.rawValue) { Text(developText($0.name)).tag($0.rawValue) }
         }
         .labelsHidden()
         .controlSize(.small)
@@ -299,17 +453,36 @@ struct ProcessVersion: View {
         let current = EditRecipe.currentProcessVersion
         let version = Self.version(in: model)
         if version > current {
-            Text("Version \(version) (newer Redlamp)").font(Theme.labelFont).foregroundStyle(Theme.value)
+            Text(String(
+                localized: "Version \(String(describing: version)) (newer Redlamp)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )).font(Theme.labelFont).foregroundStyle(Theme.value)
         } else {
-            Picker("Process", selection: Binding(get: { version }, set: { model.setProcessVersion($0) })) {
+            Picker(
+                String(localized: "Process", table: "Develop", bundle: RedlampLocalization.bundle),
+                selection: Binding(get: { version }, set: { model.setProcessVersion($0) }),
+            ) {
                 ForEach((1 ... current).reversed(), id: \.self) { number in
-                    Text(number == current ? "Version \(number) (Current)" : "Version \(number)").tag(number)
+                    Text(number == current ? String(
+                        localized: "Version \(String(describing: number)) (Current)",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ) : String(
+                        localized: "Version \(String(describing: number))",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    )).tag(number)
                 }
             }
             .labelsHidden()
             .controlSize(.small)
             .disabled(model.info == nil)
-            .help("How the photo renders. Edits keep the version they were made with; newer versions render better")
+            .help(String(
+                localized: "How the photo renders. Edits keep the version they were made with; newer versions render better",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
     }
 }
@@ -319,7 +492,9 @@ struct ProcessVersion: View {
 
     public var body: some View {
         PanelSection(panel: .transform) {
-            ControlRow(label: "Upright") { UprightButtons() }
+            ControlRow(label: String(localized: "Upright", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                UprightButtons()
+            }
             SubsectionHeader(title: "Manual", parameters: PanelID.transform.parameters)
             ForEach(PanelID.transform.parameters, id: \.self) { ParameterSlider(parameter: $0) }
         }
@@ -334,7 +509,9 @@ struct ProcessVersion: View {
             SubsectionHeader(title: "Post-Crop Vignetting", parameters: [
                 .vignetteAmount, .vignetteMidpoint, .vignetteRoundness, .vignetteFeather, .vignetteHighlights,
             ])
-            ControlRow(label: "Style") { VignetteStylePicker() }
+            ControlRow(label: String(localized: "Style", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                VignetteStylePicker()
+            }
             ParameterSlider(parameter: .vignetteAmount)
             ParameterSlider(parameter: .vignetteMidpoint)
             ParameterSlider(parameter: .vignetteRoundness)
@@ -371,7 +548,9 @@ struct ProcessVersion: View {
 
     public var body: some View {
         PanelSection(panel: .calibration) {
-            ControlRow(label: "Process") { ProcessVersion() }
+            ControlRow(label: String(localized: "Process", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                ProcessVersion()
+            }
             SubsectionHeader(title: "Shadows", parameters: [.calibrationShadowsTint])
             ParameterSlider(parameter: .calibrationShadowsTint)
             SubsectionHeader(title: "Red Primary", parameters: [.calibrationRedHue, .calibrationRedSaturation])
@@ -464,13 +643,24 @@ struct InspectorFooter: View {
 
     var body: some View {
         HStack {
-            Button("Previous") { model.pasteFromPrevious() }
-                .disabled(model.previousSelection == nil || model.info == nil)
-                .help("Apply the previously viewed photo's settings (⌥⌘V)")
+            Button(String(localized: "Previous", table: "Develop", bundle: RedlampLocalization.bundle)) {
+                model.pasteFromPrevious()
+            }
+            .disabled(model.previousSelection == nil || model.info == nil)
+            .help(String(
+                localized: "Apply the previously viewed photo's settings (⌥⌘V)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
             Spacer()
-            Button("Reset") { model.resetAll() }
-                .disabled(model.info == nil)
-                .help("Reset all settings (⇧⌘R)")
+            Button(String(localized: "Reset", table: "Develop", bundle: RedlampLocalization.bundle)) { model.resetAll()
+            }
+            .disabled(model.info == nil)
+            .help(String(
+                localized: "Reset all settings (⇧⌘R)",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         .controlSize(.small)
         .padding(10)

@@ -1,0 +1,276 @@
+{
+  "table": "Design",
+  "entries": [
+    {
+      "key": "Appearance",
+      "english": "Appearance"
+    },
+    {
+      "key": "Burnt Tape",
+      "english": "Burnt Tape"
+    },
+    {
+      "key": "Catppuccin",
+      "english": "Catppuccin"
+    },
+    {
+      "key": "Checkboxes, segmented pickers and buttons take the theme's accent instead of the system one",
+      "english": "Checkboxes, segmented pickers and buttons take the theme's accent instead of the system one"
+    },
+    {
+      "key": "Components, applied top to bottom",
+      "english": "Components, applied top to bottom"
+    },
+    {
+      "key": "Copper",
+      "english": "Copper"
+    },
+    {
+      "key": "Dark",
+      "english": "Dark"
+    },
+    {
+      "key": "Dark or light half of the theme",
+      "english": "Dark or light half of the theme"
+    },
+    {
+      "key": "Dracula",
+      "english": "Dracula"
+    },
+    {
+      "key": "Everforest",
+      "english": "Everforest"
+    },
+    {
+      "key": "Gruvbox",
+      "english": "Gruvbox"
+    },
+    {
+      "key": "How much of the blurred window background shows through the panels. 0 % paints them solid.",
+      "english": "How much of the blurred window background shows through the panels. 0 % paints them solid."
+    },
+    {
+      "key": "How much of the theme's hue to keep. 0 % keeps its tones in neutral grey.",
+      "english": "How much of the theme's hue to keep. 0 % keeps its tones in neutral grey."
+    },
+    {
+      "key": "Kanagawa",
+      "english": "Kanagawa"
+    },
+    {
+      "key": "Light",
+      "english": "Light"
+    },
+    {
+      "key": "Monokai",
+      "english": "Monokai"
+    },
+    {
+      "key": "Moonlight",
+      "english": "Moonlight"
+    },
+    {
+      "key": "Neon Dusk",
+      "english": "Neon Dusk"
+    },
+    {
+      "key": "Neutral",
+      "english": "Neutral"
+    },
+    {
+      "key": "Nord",
+      "english": "Nord"
+    },
+    {
+      "key": "Ocean",
+      "english": "Ocean"
+    },
+    {
+      "key": "One Dark",
+      "english": "One Dark"
+    },
+    {
+      "key": "Phantom Frequency",
+      "english": "Phantom Frequency"
+    },
+    {
+      "key": "Point Color",
+      "english": "Point Color"
+    },
+    {
+      "key": "Redlamp",
+      "english": "Redlamp"
+    },
+    {
+      "key": "Region",
+      "english": "Region"
+    },
+    {
+      "key": "Rosé Pine",
+      "english": "Rosé Pine"
+    },
+    {
+      "key": "Sakura",
+      "english": "Sakura"
+    },
+    {
+      "key": "Solarized",
+      "english": "Solarized"
+    },
+    {
+      "key": "The theme the panels are drawn in",
+      "english": "The theme the panels are drawn in"
+    },
+    {
+      "key": "Theme",
+      "english": "Theme"
+    },
+    {
+      "key": "Tint",
+      "english": "Tint"
+    },
+    {
+      "key": "Tint native controls",
+      "english": "Tint native controls"
+    },
+    {
+      "key": "Tokyo Night",
+      "english": "Tokyo Night"
+    },
+    {
+      "key": "Transparency",
+      "english": "Transparency"
+    },
+    {
+      "key": "Velvet Static",
+      "english": "Velvet Static"
+    },
+    {
+      "key": "Vinyl Noir",
+      "english": "Vinyl Noir"
+    },
+    {
+      "key": "Midtones",
+      "english": "Midtones"
+    },
+    {
+      "key": "Global",
+      "english": "Global"
+    },
+    {
+      "key": "Shift",
+      "english": "Shift",
+      "context": "Canonical PointColorGroup title; localized only in shared subsection header display, never in id or reset name."
+    },
+    {
+      "key": "Uniformity",
+      "english": "Uniformity",
+      "context": "Canonical PointColorGroup title; localized only in shared subsection header display, never in id or reset name."
+    },
+    {
+      "key": "Range",
+      "english": "Range",
+      "context": "Canonical PointColorGroup title; localized only in shared subsection header display, never in id or reset name."
+    },
+    {
+      "key": "Base Look",
+      "english": "Base Look",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Basic Tone",
+      "english": "Basic Tone",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Camera Recipe Settings",
+      "english": "Camera Recipe Settings",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Crop",
+      "english": "Crop",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Crop and Straighten",
+      "english": "Crop and Straighten",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Dust and Scratches",
+      "english": "Dust and Scratches",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Halation and Bloom",
+      "english": "Halation and Bloom",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Heal and Clone",
+      "english": "Heal and Clone",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Manual Distortion and Vignetting",
+      "english": "Manual Distortion and Vignetting",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Parametric Curve",
+      "english": "Parametric Curve",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Point Curve",
+      "english": "Point Curve",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Process Version",
+      "english": "Process Version",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Profile Corrections",
+      "english": "Profile Corrections",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Remove",
+      "english": "Remove",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Rotate and Flip",
+      "english": "Rotate and Flip",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Treatment",
+      "english": "Treatment",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Treatment and Base Look",
+      "english": "Treatment and Base Look",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Upright and Transform",
+      "english": "Upright and Transform",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "Vignette",
+      "english": "Vignette",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    },
+    {
+      "key": "White Balance",
+      "english": "White Balance",
+      "context": "SettingsItem/SettingsGroup fixed checklist labels"
+    }
+  ]
+}

@@ -91,7 +91,7 @@ struct BaseLookBrowser: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 14) {
                 ForEach(sections, id: \.name) { section in
-                    Text(section.name).font(.headline)
+                    Text(auxiliaryText(section.name)).font(.headline)
                     LazyVGrid(columns: Self.columns, alignment: .leading, spacing: 10) {
                         ForEach(section.looks, id: \.self) { look in
                             tile(look)
@@ -101,12 +101,23 @@ struct BaseLookBrowser: View {
                 slotSwitches
                 Divider()
                 HStack(alignment: .firstTextBaseline) {
-                    Text("Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo.")
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
-                        .fixedSize(horizontal: false, vertical: true)
+                    Text(String(
+                        localized: "Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    ))
+                    .font(.caption)
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
                     Spacer()
-                    Link("Get Them from Fujifilm…", destination: FujifilmLUT.downloadPage).font(.caption)
+                    Link(
+                        String(
+                            localized: "Get Them from Fujifilm…",
+                            table: "Auxiliary",
+                            bundle: RedlampLocalization.bundle,
+                        ),
+                        destination: FujifilmLUT.downloadPage,
+                    ).font(.caption)
                 }
             }
             .padding(14)
@@ -126,17 +137,23 @@ struct BaseLookBrowser: View {
         let imported = library.importedSlotLooks
         let slots = FilmSlot.allCases.filter { imported[$0] != nil }
         if !slots.isEmpty {
-            Text("Recipe Cards").font(.headline)
-            Text("Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look.")
-                .font(.caption)
-                .foregroundStyle(.secondary)
-                .fixedSize(horizontal: false, vertical: true)
+            Text(String(localized: "Recipe Cards", table: "Auxiliary", bundle: RedlampLocalization.bundle))
+                .font(.headline)
+            Text(String(
+                localized: "Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
+            .font(.caption)
+            .foregroundStyle(.secondary)
+            .fixedSize(horizontal: false, vertical: true)
             ForEach(slots, id: \.self) { slot in
                 Toggle(isOn: Binding(
                     get: { !library.slotsKeepingRedlampLooks.contains(slot) },
                     set: { model.recipes.setUsesImportedLook(slot, $0) },
                 )) {
-                    Text("\(slot.name): \(imported[slot]?.name ?? "")").font(.caption).lineLimit(1)
+                    Text(verbatim: "\(auxiliaryText(slot.name)): \(imported[slot]?.name ?? "")").font(.caption)
+                        .lineLimit(1)
                 }
                 .toggleStyle(.switch)
                 .controlSize(.mini)
@@ -167,9 +184,9 @@ struct BaseLookBrowser: View {
                     Image(nsImage: icon).padding(3)
                 }
             }
-            Text(look.name).font(.caption).lineLimit(1)
+            Text(look.localizedName).font(.caption).lineLimit(1)
         }
-        .help(look.summary ?? look.name)
+        .help(look.localizedSummary ?? look.localizedName)
         .contentShape(Rectangle())
         .onTapGesture { model.setBaseLook(look.reference) }
         .onHover { inside in

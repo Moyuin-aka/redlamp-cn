@@ -45,6 +45,7 @@
             + TrashScenarios.all
             + MenuBarScenarios.all
             + ShortcutScenarios.all
+            + LocalizationScenarios.all
             + ForeignInputScenarios.all
             + SoakScenarios.all + PerformanceScenarios.all + PanelPerformanceScenarios.all
             + LibrarySourcesPerformanceScenarios.all

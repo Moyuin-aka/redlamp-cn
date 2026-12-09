@@ -1,3 +1,4 @@
+import Foundation
 import RedlampEngineAPI
 
 /// The glyphs the inspector's choice menus show beside each option.
@@ -80,6 +81,20 @@ extension CurveChannel: MenuChoice {
 }
 
 extension Treatment: MenuChoice {
+    var localizedName: String {
+        switch self {
+        case .color:
+            String(
+                localized: "treatment.color",
+                defaultValue: "Color",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .blackAndWhite:
+            developText(name)
+        }
+    }
+
     var symbol: String {
         switch self {
         case .color: "paintpalette"

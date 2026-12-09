@@ -353,6 +353,10 @@ final class CameraProfileLooks: @unchecked Sendable {
                 descriptor: CameraProfileLook(
                     reference: reference, group: Self.group(profile.source, look: nil),
                     summary: Self.summary(profile),
+                    presentation: .cameraProfile(
+                        isAdobe: profile.source != .own, cameraModel: profile.dcp.cameraModel,
+                        folder: profile.url.deletingLastPathComponent().path, embedPolicy: profile.dcp.embedPolicy,
+                    ),
                 ),
             ))
         }
@@ -375,6 +379,10 @@ final class CameraProfileLooks: @unchecked Sendable {
                     reference: reference, group: Self.group(item.source, look: look),
                     summary: Self.summary(item, base: base.dcp), isMonochrome: look.convertsToGrayscale,
                     leftOut: look.leftOut,
+                    presentation: .look(
+                        isAdobe: look.cluster == "Adobe", baseName: base.dcp.name,
+                        folder: item.url.deletingLastPathComponent().path, leftOut: look.leftOut,
+                    ),
                 ),
             ))
         }

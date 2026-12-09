@@ -1,0 +1,210 @@
+[
+  {
+    "table": "Develop",
+    "key": "Make",
+    "translation": "厂商",
+    "context": "Lens/camera manufacturer and model selector; checked source usage."
+  },
+  {
+    "table": "Develop",
+    "key": "Model",
+    "translation": "型号",
+    "context": "Lens/camera manufacturer and model selector; checked source usage."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Make",
+    "translation": "厂商",
+    "context": "Lens/camera manufacturer and model selector; checked source usage."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Model",
+    "translation": "型号",
+    "context": "Lens/camera manufacturer and model selector; checked source usage."
+  },
+  {
+    "table": "Develop",
+    "key": "Amount",
+    "translation": "强度",
+    "context": "Verified ParameterSpec strength and brush-density labels; no concentration uses."
+  },
+  {
+    "table": "Develop",
+    "key": "Density",
+    "translation": "密度",
+    "context": "Verified ParameterSpec strength and brush-density labels; no concentration uses."
+  },
+  {
+    "table": "Design",
+    "key": "Amount",
+    "translation": "强度",
+    "context": "Verified ParameterSpec strength and brush-density labels; no concentration uses."
+  },
+  {
+    "table": "Design",
+    "key": "Density",
+    "translation": "密度",
+    "context": "Verified ParameterSpec strength and brush-density labels; no concentration uses."
+  },
+  {
+    "table": "Develop",
+    "key": "Landscape",
+    "translation": "风景",
+    "context": "MaskKind.landscape; border orientation has its own semantic key."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Reproduction",
+    "translation": "翻拍",
+    "context": "Base look for copying artwork from a target; not software reproduction."
+  },
+  {
+    "table": "Palette",
+    "key": "Color",
+    "translation": "彩色",
+    "context": "Command palette treatment choice only; opposite B&W."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Aperture",
+    "translation": "光圈",
+    "context": "NamingTemplateField.aperture, FilterColumnRows.aperture and SmartRules.aperture camera metadata; not Apple Aperture product."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "compare.select",
+    "translation": "选定照片",
+    "context": "Compare reference/candidate roles; makeCandidateSelect changes comparison reference, without changing rating/flag."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Candidate",
+    "translation": "候选照片",
+    "context": "Compare reference/candidate roles; makeCandidateSelect changes comparison reference, without changing rating/flag."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Make Select",
+    "translation": "设为选定照片",
+    "context": "Compare reference/candidate roles; makeCandidateSelect changes comparison reference, without changing rating/flag."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "Make Select (%@)",
+    "translation": "设为选定照片（%@）",
+    "context": "Compare reference/candidate roles; makeCandidateSelect changes comparison reference, without changing rating/flag."
+  },
+  {
+    "table": "Shortcuts",
+    "key": "Make Select",
+    "translation": "设为选定照片",
+    "context": "Compare reference/candidate roles; makeCandidateSelect changes comparison reference, without changing rating/flag."
+  },
+  {
+    "table": "Shortcuts",
+    "key": "Swap Select and Candidate",
+    "translation": "交换选定照片与候选照片",
+    "context": "Compare reference/candidate roles; makeCandidateSelect changes comparison reference, without changing rating/flag."
+  },
+  {
+    "table": "Shell",
+    "key": "Spotlight",
+    "translation": "聚焦",
+    "context": "macOS keyboard shortcut reserved-use UI label."
+  },
+  {
+    "table": "Shell",
+    "key": "Mission Control",
+    "translation": "调度中心",
+    "context": "macOS keyboard shortcut reserved-use UI label."
+  },
+  {
+    "table": "Develop",
+    "key": "parameter.groupedName",
+    "translation": "%@%@",
+    "context": "Built-in grouped parameter names: keep canonical English space, join translated Chinese components without a space."
+  },
+  {
+    "table": "Auxiliary",
+    "key": "Healed %@ of dust in %@.",
+    "translation": "已在%2$@中修复%1$@。",
+    "context": "Arguments already contain localized count+noun phrases (dust specks, photos); do not duplicate units."
+  },
+  {
+    "table": "Develop",
+    "key": "%@ masks use %@, a %@ download. It runs on this Mac; your photos are never uploaded. You can remove it in Settings › Models.",
+    "translation": "%@蒙版使用%@（下载大小 %@）。模型在此 Mac 上运行，照片绝不会上传。可在“设置 › 模型”中移除。",
+    "context": "First argument is MaskKind display name, not a numeric count."
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ (%@ cycles)",
+    "translation": "%@（按 %@ 循环切换）",
+    "context": "第一项是网格样式标题，第二项是 cycleGridStyle 的键位显示（例如 J 或自定义组合键），不是循环次数。",
+    "source": "packages/RedlampUI/Sources/Library/Grid/LibraryToolbar.swift:83"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ edited in Photos stacked over the originals",
+    "translation": "，在“照片”中编辑过的%@叠放在原片上",
+    "context": "参数来自 libraryCount(edits, \"version\")，已包含数量和本地化版本单位；不能再添加“张”或重复“照片版本”。",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosScreen.swift:487"
+  },
+  {
+    "table": "LibraryUI",
+    "key": ", %@ edited in Photos stacked with the originals",
+    "translation": "，在“照片”中编辑过的%@与原片一同堆叠",
+    "context": "参数来自 libraryCount(edits, \"version\")，已包含数量和本地化版本单位；不能再添加“张”或重复“照片版本”。",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyModel.swift:545"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ edited in Photos: each original, with Photos’ version stacked with it",
+    "translation": "%@在“照片”中编辑过：每张原片与“照片”版本一起堆叠",
+    "context": "参数来自 libraryCount(report.edited, \"photo\")，已是完整的数量加照片单位；原译文再次附加“张照片”。",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosCopyModel.swift:395"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "%@ edited in Photos: each original, with Photos’ version stacked over it",
+    "translation": "%@在“照片”中编辑过：每张原片上都叠放着“照片”版本",
+    "context": "参数来自 libraryCount(report.edited, \"photo\")，已是完整的数量加照片单位；原译文再次附加“张照片”。",
+    "source": "packages/RedlampUI/Sources/Library/ApplePhotos/ApplePhotosScreen.swift:292"
+  },
+  {
+    "table": "LibraryUI",
+    "key": "; %@ without a capture time",
+    "translation": "；%@没有拍摄时间",
+    "context": "count(summary.undated, \"photo\") 调用 libraryCount，参数已包含数量和照片单位；不能再追加“张”。",
+    "source": "packages/RedlampUI/Sources/Library/Collections/SourceSummaryView.swift:23"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ with a Lightroom edit; %@ to convert",
+    "translation": "%@ 包含 Lightroom 编辑；%@ 待转换",
+    "context": "Both placeholders are already localized quantity+noun phrases from number(count), e.g. 12 张照片. Adding 项 after either placeholder duplicates/misclassifies the unit.",
+    "source": "packages/RedlampUI/Sources/Model/EditorModel+LightroomEdits.swift:262-266"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ photos (%@ and %@ more)",
+    "translation": "%@ 张照片（%@ 及另外 %@ 张）",
+    "context": "Argument1 is photos.count; argument2 is a comma-joined filename list, not a quantity; argument3 is the remaining photo count. No classifier may follow the filename-list placeholder.",
+    "source": "packages/RedlampUI/Sources/Model/CullingChange.swift:253-260"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ left out",
+    "translation": "%@ 未包含",
+    "context": "Placeholder comes from settings(count), already 1 项设置 or N 项设置. The current extra 项 duplicates that noun phrase.",
+    "source": "packages/RedlampUI/Sources/Model/EditorModel+LightroomEdits.swift:69-74"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "%@ approximated",
+    "translation": "近似处理：%@",
+    "context": "Shared key has two actual producers: RecipeImportPresentation passes a bare count; ProvenanceNotice passes settings(count), already quantity+noun. A labeled-value form supports both without adding a duplicate classifier; ordinary 近似处理 wording is retained. A source-level semantic key split is an alternative if retaining a classifier on the bare-count tally is preferred.",
+    "source": "packages/RedlampUI/Sources/Recipes/RecipeImportPresentation.swift:37; packages/RedlampUI/Sources/Model/EditorModel+LightroomEdits.swift:69-74"
+  }
+]

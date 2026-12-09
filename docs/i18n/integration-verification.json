@@ -1,0 +1,71 @@
+{
+  "implementationCommit": "2c9134134b0c7ca8e80ac66f6708767e4a8a61e2",
+  "catalogCommit": "0d337b0c",
+  "checks": {
+    "catalogs": {
+      "status": "PASS",
+      "catalogs": 11,
+      "entries": 4513,
+      "scope": "en/zh-Hans units, duplicate keys, types/indexed placeholders and literal percent escapes"
+    },
+    "nativeLiteralKeys": {
+      "status": "PASS",
+      "calls": 2257,
+      "missing": 0,
+      "scope": "Non-interpolated explicit Swift localization keys, parsed by Swift"
+    },
+    "dynamicLookups": {
+      "status": "PASS",
+      "mode": "catalogs-only",
+      "producerGroups": 44,
+      "declaredKeys": 1583,
+      "reviewedHelperSites": 236,
+      "scope": "Reviewed declared domains, source digests and call-site drift, not formal dataflow analysis"
+    },
+    "foundationFormatting": {
+      "status": "PASS",
+      "executions": 1858,
+      "failures": 0,
+      "scope": "Native Foundation format execution, not app/catalog compilation"
+    },
+    "swiftSyntax": {
+      "status": "PASS",
+      "changedFiles": 293,
+      "scope": "Swift6 parsing only, not app type checking"
+    },
+    "enginePurity": {
+      "status": "PASS"
+    },
+    "focusRings": {
+      "status": "PASS",
+      "hostingViews": 25,
+      "scenes": 2
+    },
+    "pythonCompile": {
+      "status": "PASS"
+    },
+    "gitWhitespace": {
+      "status": "PASS"
+    },
+    "fullBuildAndSuites": {
+      "status": "NOT RUN",
+      "reason": "build-mac hostname unresolved; local mise/Xcode and build inputs unavailable"
+    },
+    "swiftFormatAndTuist": {
+      "status": "NOT RUN",
+      "reason": "mise unavailable"
+    },
+    "guiAndRealIME": {
+      "status": "NOT RUN",
+      "reason": "No build of the changed app; installed prior Redlamp is not evidence"
+    }
+  },
+  "validatorHashes": {
+    "scripts/check-localization.py": "a1575575eb61bb3d779d7683b45f046bfbc1faf7518f03665bdb242c913ae6a7",
+    "scripts/check-localization-literals.py": "daf3830681b3658dbc1413dbfbfc39026d5bb083b0072d2936655824e1b69e12",
+    "scripts/check-localization-formats.py": "0e583f48ccf54136b9694eed05a0d2f8e46a52f95186e1963adc06cd185e0eb8",
+    "docs/i18n/validate-dynamic-lookups.py": "5a6deec757b947dd0115b531edfd237efe552d18cd537f3c9355b8ad8c2bc14c"
+  },
+  "independentProbes": "See verification-evidence.json and inspector-handoff.json; baseline hashes and exact limited scopes are retained.",
+  "remainingRequirement": "Full build/runtime acceptance requires repaired toolchain/build-Mac availability."
+}

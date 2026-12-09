@@ -11,8 +11,8 @@ public enum AdjustmentSearch {
             parameter
         }
 
-        /// Where the slider lives, for the second line.
-        public var context: String {
+        /// The original context remains an exact English search alias.
+        public var englishContext: String {
             if let band = ColorBand.allCases.first(where: {
                 [$0.hueParameter, $0.saturationParameter, $0.luminanceParameter].contains(parameter)
             }) {
@@ -28,6 +28,24 @@ public enum AdjustmentSearch {
             }
             return panel.title
         }
+
+        /// Where the slider lives, for the second line.
+        public var context: String {
+            if let band = ColorBand.allCases.first(where: {
+                [$0.hueParameter, $0.saturationParameter, $0.luminanceParameter].contains(parameter)
+            }) {
+                return "\(developText(panel.title)), \(developText(band.name))"
+            }
+            if let range = GradingRange.allCases.first(where: {
+                [$0.hueParameter, $0.saturationParameter, $0.luminanceParameter].contains(parameter)
+            }) {
+                return "\(developText(panel.title)), \(developText(range.name))"
+            }
+            if let group = AdjustmentSearch.groups[parameter] {
+                return "\(developText(panel.title)), \(developText(group))"
+            }
+            return developText(panel.title)
+        }
     }
 
     /// Live sliders in the Develop panels, in panel order.
@@ -36,8 +54,9 @@ public enum AdjustmentSearch {
     }
 
     static func searchTerms(_ result: Result) -> [String] {
-        [result.parameter.spec.label, result.parameter.displayName, result.context]
+        [result.parameter.spec.label, result.parameter.displayName, result.englishContext]
             + (synonyms[result.parameter] ?? [])
+            + [result.parameter.localizedDisplayName, developText(result.parameter.spec.label), result.context]
     }
 
     /// Groups within a panel, for the context line.

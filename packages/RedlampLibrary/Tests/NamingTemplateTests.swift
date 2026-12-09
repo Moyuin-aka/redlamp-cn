@@ -289,3 +289,38 @@ struct NamingTemplateTests {
         #expect(NamingField.allCases.allSatisfy { (try? Self.parse($0.example)) != nil })
     }
 }
+
+extension NamingTemplateTests {
+    @Test func `presentation metadata preserves canonical errors and user token payloads`() throws {
+        let token = "私有Token_甲"
+        let error = try #require(Self.error("{\(token)}"))
+        #expect(error.range == 1 ..< token.count + 1)
+        #expect(error.message == "\(token) isn't a token")
+        #expect(error.presentation?.key == "%@ isn't a token")
+        #expect(error.presentation?.arguments == [token])
+        #expect(error.presentation?.suggestion == nil)
+
+        let canonical = NamingTemplateError(range: error.range, message: error.message)
+        #expect(error == canonical)
+        #expect(Set([error, canonical]).count == 1)
+        #expect(canonical.presentation == nil)
+    }
+
+    @Test func `date format error metadata preserves its source character and range`() throws {
+        let error = try #require(Self.error("{date:yyyyQQ}"))
+        #expect(error.range == 10 ..< 12)
+        #expect(error
+            .message == "Q isn't part of a date: use yyyy, MM, dd, HH, mm, ss or SSS, and put text in 'quotes'")
+        #expect(error.presentation?
+            .key == "%@ isn't part of a date: use yyyy, MM, dd, HH, mm, ss or SSS, and put text in 'quotes'")
+        #expect(error.presentation?.arguments == ["Q"])
+    }
+
+    @Test func `suggested token metadata retains canonical suggestion behavior`() throws {
+        let error = try #require(Self.error("{camra}"))
+        #expect(error.message == "camra isn't a token; did you mean camera?")
+        #expect(error.range == 1 ..< 6)
+        #expect(error.presentation?.arguments == ["camra"])
+        #expect(error.presentation?.suggestion == "camera")
+    }
+}

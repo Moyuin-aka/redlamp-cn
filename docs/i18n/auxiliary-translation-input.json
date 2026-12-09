@@ -1,0 +1,3907 @@
+{
+  "table": "Auxiliary",
+  "entries": [
+    {
+      "key": " · %@ frames couldn't be read, left out",
+      "english": " · %@ frames couldn't be read, left out",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": " · 1 frame couldn't be read, left out",
+      "english": " · 1 frame couldn't be read, left out",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": " · depth confident over %.0f%%",
+      "english": " · depth confident over %.0f%%",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": " · focus breathing %.1f%%",
+      "english": " · focus breathing %.1f%%",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": " · merged in %.0f s",
+      "english": " · merged in %.0f s",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "%@ AI masks couldn't be updated and kept their previous result.",
+      "english": "%@ AI masks couldn't be updated and kept their previous result.",
+      "sources": [
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "%@ can't start over: %@",
+      "english": "%@ can't start over: %@",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "%@ changed: tones no longer as measured",
+      "english": "%@ changed: tones no longer as measured",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "%@ couldn't be downloaded: %@",
+      "english": "%@ couldn't be downloaded: %@",
+      "sources": [
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "%@ couldn't be read, so the merge left it out — click to leave it out of the stack",
+      "english": "%@ couldn't be read, so the merge left it out — click to leave it out of the stack",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "%@ footage",
+      "english": "%@ footage",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "%@ masks aren't available on this device yet.",
+      "english": "%@ masks aren't available on this device yet.",
+      "sources": [
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "%@ masks need the SAM 3 evaluation model.",
+      "english": "%@ masks need the SAM 3 evaluation model.",
+      "sources": [
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "%@ merge",
+      "english": "%@ merge",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "%@ more",
+      "english": "%@ more",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "%@ of %@ frames",
+      "english": "%@ of %@ frames",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "%@ of %@ tested",
+      "english": "%@ of %@ tested",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "%@ replies",
+      "english": "%@ replies",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "%@ simulations read from %@",
+      "english": "%@ simulations read from %@",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "%@ strokes",
+      "english": "%@ strokes",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "%@ — click to include",
+      "english": "%@ — click to include",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "%@ — click to leave out",
+      "english": "%@ — click to leave out",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "%@, for %@. You can read the report before you send it.",
+      "english": "%@, for %@. You can read the report before you send it.",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "%@. You can read the report before you send it.",
+      "english": "%@. You can read the report before you send it.",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "1 reply",
+      "english": "1 reply",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "1 stroke",
+      "english": "1 stroke",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "A Photo Won't Open",
+      "english": "A Photo Won't Open",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "A portrait frame",
+      "english": "A portrait frame",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "A report on a crash or a hang is a bug",
+      "english": "A report on a crash or a hang is a bug",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "AI Model Downloads",
+      "english": "AI Model Downloads",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "About what I was doing just now",
+      "english": "About what I was doing just now",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Acknowledgements",
+      "english": "Acknowledgements",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsWindowController.swift",
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Acknowledgements…",
+      "english": "Acknowledgements…",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Add",
+      "english": "Add",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Add Image…",
+      "english": "Add Image…",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Add to Favourites",
+      "english": "Add to Favourites",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Adds the last things you did, from the activity this report includes",
+      "english": "Adds the last things you did, from the activity this report includes",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Adobe Camera Profiles",
+      "english": "Adobe Camera Profiles",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Aligning frames…",
+      "english": "Aligning frames…",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Alignment",
+      "english": "Alignment",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "All",
+      "english": "All",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "And %@ more",
+      "english": "And %@ more",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Anything to add (optional)",
+      "english": "Anything to add (optional)",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Apart from your camera's picture style, do these look like the same photos?",
+      "english": "Apart from your camera's picture style, do these look like the same photos?",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Applied to this photo",
+      "english": "Applied to this photo",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "Applying Recipes",
+      "english": "Applying Recipes",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Apps and services",
+      "english": "Apps and services",
+      "sources": [
+        "Acknowledgements or recipe import section"
+      ]
+    },
+    {
+      "key": "Asks redlamp.app every few hours how your reports are doing",
+      "english": "Asks redlamp.app every few hours how your reports are doing",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Attached: %@",
+      "english": "Attached: %@",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Auto",
+      "english": "Auto",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Auto Settings",
+      "english": "Auto Settings",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Auto Sync",
+      "english": "Auto Sync",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Auto: detail from the sharpest frames near the depth map · Smooth: clean surfaces · Detail: hair and bristles, more halos",
+      "english": "Auto: detail from the sharpest frames near the depth map · Smooth: clean surfaces · Detail: hair and bristles, more halos",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Back",
+      "english": "Back",
+      "sources": [
+        "packages/RedlampUI/Sources/WhatsNew/WhatsNewView.swift"
+      ]
+    },
+    {
+      "key": "Background",
+      "english": "Background",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Base ISO (200 or lower)",
+      "english": "Base ISO (200 or lower)",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "Base Look",
+      "english": "Base Look",
+      "sources": [
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Base Looks Panel",
+      "english": "Base Looks Panel",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Base Looks and Recipes: profiles, film stocks, LUTs, presets and the Film Looks window.",
+      "english": "Base Looks and Recipes: profiles, film stocks, LUTs, presets and the Film Looks window.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Before",
+      "english": "Before",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "Before / After",
+      "english": "Before / After",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Before you send a report",
+      "english": "Before you send a report",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Black & White",
+      "english": "Black & White",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "Black level",
+      "english": "Black level",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Bloom",
+      "english": "Bloom",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Border",
+      "english": "Border",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift",
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Brush",
+      "english": "Brush",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Bug",
+      "english": "Bug",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift"
+      ]
+    },
+    {
+      "key": "Built In",
+      "english": "Built In",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "Calibrated for %@ from a target",
+      "english": "Calibrated for %@ from a target",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Calibrated for %@ from a target, %@",
+      "english": "Calibrated for %@ from a target, %@",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Calibration and Process Version",
+      "english": "Calibration and Process Version",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Camera Bench",
+      "english": "Camera Bench",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchWindowController.swift"
+      ]
+    },
+    {
+      "key": "Camera Recipe",
+      "english": "Camera Recipe",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Cameras and their log formats",
+      "english": "Cameras and their log formats",
+      "sources": [
+        "Acknowledgements or recipe import section"
+      ]
+    },
+    {
+      "key": "Cancel",
+      "english": "Cancel",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look.",
+      "english": "Cards that name these slots use the LUTs you imported. Turn one off to use Redlamp's own look.",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/BaseLookBrowser.swift"
+      ]
+    },
+    {
+      "key": "Changes on Disk",
+      "english": "Changes on Disk",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Check All",
+      "english": "Check All",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Check None",
+      "english": "Check None",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Check Now",
+      "english": "Check Now",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Check for replies and changes",
+      "english": "Check for replies and changes",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Checked by redlamp.app (a dry run; nothing kept).",
+      "english": "Checked by redlamp.app (a dry run; nothing kept).",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Choose .cube or .3dl look tables, graded HaldCLUT images, or the folder of Fujifilm's LUTs",
+      "english": "Choose .cube or .3dl look tables, graded HaldCLUT images, or the folder of Fujifilm's LUTs",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Choose Photos or a Folder…",
+      "english": "Choose Photos or a Folder…",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Choose an answer",
+      "english": "Choose an answer",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Choose an area…",
+      "english": "Choose an area…",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Choose recipes, Lightroom presets, or folders of them",
+      "english": "Choose recipes, Lightroom presets, or folders of them",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Cinema",
+      "english": "Cinema",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "Clear",
+      "english": "Clear",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Click a card's star to keep it here.",
+      "english": "Click a card's star to keep it here.",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "Click to apply %@",
+      "english": "Click to apply %@",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Clipped highlights (a bright sky or a lamp)",
+      "english": "Clipped highlights (a bright sky or a lamp)",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "Clipping and Sensor Clipping",
+      "english": "Clipping and Sensor Clipping",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Clone",
+      "english": "Clone",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Closed",
+      "english": "Closed",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift"
+      ]
+    },
+    {
+      "key": "Closed as a duplicate",
+      "english": "Closed as a duplicate",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift"
+      ]
+    },
+    {
+      "key": "Closed as completed",
+      "english": "Closed as completed",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift"
+      ]
+    },
+    {
+      "key": "Closed as not planned",
+      "english": "Closed as not planned",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift"
+      ]
+    },
+    {
+      "key": "Collections and Smart Collections",
+      "english": "Collections and Smart Collections",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Color Assessment View",
+      "english": "Color Assessment View",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Color Chrome",
+      "english": "Color Chrome",
+      "sources": [
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Color Grading",
+      "english": "Color Grading",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift",
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Color Mixer",
+      "english": "Color Mixer",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift",
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Color Range",
+      "english": "Color Range",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Colour Negative",
+      "english": "Colour Negative",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "Colour matrix",
+      "english": "Colour matrix",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Colours",
+      "english": "Colours",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Colours Look Wrong When a Photo Opens",
+      "english": "Colours Look Wrong When a Photo Opens",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Combining Masks",
+      "english": "Combining Masks",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Command Palette",
+      "english": "Command Palette",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Command-Line Tool",
+      "english": "Command-Line Tool",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Completed",
+      "english": "Completed",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift"
+      ]
+    },
+    {
+      "key": "Continue",
+      "english": "Continue",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift",
+        "packages/RedlampUI/Sources/WhatsNew/WhatsNewView.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Copy",
+      "english": "Copy",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Copy Link",
+      "english": "Copy Link",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Copy Settings",
+      "english": "Copy Settings",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Copy, Paste & Sync",
+      "english": "Copy, Paste & Sync",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Copying, pasting and syncing settings between photos.",
+      "english": "Copying, pasting and syncing settings between photos.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Couldn't import",
+      "english": "Couldn't import",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeImportSheet.swift"
+      ]
+    },
+    {
+      "key": "Crashes",
+      "english": "Crashes",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Create",
+      "english": "Create",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Creating and Exporting Recipes",
+      "english": "Creating and Exporting Recipes",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Crop & Straighten",
+      "english": "Crop & Straighten",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Crop and Aspect Ratio",
+      "english": "Crop and Aspect Ratio",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Crop, straighten, rotate and flip.",
+      "english": "Crop, straighten, rotate and flip.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Debug build: sending is a dry run, and files nothing.",
+      "english": "Debug build: sending is a dry run, and files nothing.",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Default rendering",
+      "english": "Default rendering",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Delete",
+      "english": "Delete",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Demosaic Artefacts",
+      "english": "Demosaic Artefacts",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Depth",
+      "english": "Depth",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Depth Map",
+      "english": "Depth Map",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Depth Range",
+      "english": "Depth Range",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Detail",
+      "english": "Detail",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift",
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift",
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Develop",
+      "english": "Develop",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Developing…",
+      "english": "Developing…",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Display Colour and HDR",
+      "english": "Display Colour and HDR",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Done",
+      "english": "Done",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift",
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift",
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Downloadable Models",
+      "english": "Downloadable Models",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "Downloading from iCloud",
+      "english": "Downloading from iCloud",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Downloading from iCloud, %@ of %@ MB",
+      "english": "Downloading from iCloud, %@ of %@ MB",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Downloading from iCloud, %@%%",
+      "english": "Downloading from iCloud, %@%%",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Downloading the model…",
+      "english": "Downloading the model…",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "Dry run: nothing was filed",
+      "english": "Dry run: nothing was filed",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Duplicate",
+      "english": "Duplicate",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift"
+      ]
+    },
+    {
+      "key": "Each edit is kept in a small file beside its photo. There's nothing to import, and nothing leaves your Mac.",
+      "english": "Each edit is kept in a small file beside its photo. There's nothing to import, and nothing leaves your Mac.",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "Earlier Sessions",
+      "english": "Earlier Sessions",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Edges",
+      "english": "Edges",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Edited in a newer version of Redlamp  ·  Changes won't be saved",
+      "english": "Edited in a newer version of Redlamp  ·  Changes won't be saved",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "Edits Not Saved",
+      "english": "Edits Not Saved",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Edits from another Mac couldn't be merged here  ·  They're kept as they are",
+      "english": "Edits from another Mac couldn't be merged here  ·  They're kept as they are",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Edits to %@ can't be saved: %@",
+      "english": "Edits to %@ can't be saved: %@",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Effects",
+      "english": "Effects",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift",
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Every time",
+      "english": "Every time",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift"
+      ]
+    },
+    {
+      "key": "Everything you know",
+      "english": "Everything you know",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "Export",
+      "english": "Export",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Export Dialog",
+      "english": "Export Dialog",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Export Looks Different from the Editor",
+      "english": "Export Looks Different from the Editor",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Export Presets and Export with Previous",
+      "english": "Export Presets and Export with Previous",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Exported %@",
+      "english": "Exported %@",
+      "sources": [
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "Exporting %@…",
+      "english": "Exporting %@…",
+      "sources": [
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "Exporting Several Photos",
+      "english": "Exporting Several Photos",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Exposure",
+      "english": "Exposure",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Favorites and Search",
+      "english": "Favorites and Search",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Favourites",
+      "english": "Favourites",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "File names (otherwise Photo A, Photo B)",
+      "english": "File names (otherwise Photo A, Photo B)",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "File on GitHub Instead…",
+      "english": "File on GitHub Instead…",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Film Looks",
+      "english": "Film Looks",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "Film Looks Window",
+      "english": "Film Looks Window",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Film Styles",
+      "english": "Film Styles",
+      "sources": [
+        "BaseLookGroups fixed categories"
+      ]
+    },
+    {
+      "key": "Film stock tables are missing",
+      "english": "Film stock tables are missing",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Films and papers",
+      "english": "Films and papers",
+      "sources": [
+        "Acknowledgements or recipe import section"
+      ]
+    },
+    {
+      "key": "Filmstrip and Selecting Photos",
+      "english": "Filmstrip and Selecting Photos",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Filter Bar and Sorting",
+      "english": "Filter Bar and Sorting",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Find Adjustment",
+      "english": "Find Adjustment",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Find and Remove All",
+      "english": "Find and Remove All",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Firmware Film Model",
+      "english": "Firmware Film Model",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Focus Stacking",
+      "english": "Focus Stacking",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Folders Panel",
+      "english": "Folders Panel",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Formats and Quality",
+      "english": "Formats and Quality",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Frame under cursor",
+      "english": "Frame under cursor",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Framing",
+      "english": "Framing",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Free and open source",
+      "english": "Free and open source",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "Freezes",
+      "english": "Freezes",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Fujifilm's LUTs",
+      "english": "Fujifilm's LUTs",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Fujifilm's own LUTs are recognised and set up for you: choose the unzipped folder you downloaded.",
+      "english": "Fujifilm's own LUTs are recognised and set up for you: choose the unzipped folder you downloaded.",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo.",
+      "english": "Fujifilm's own film-simulation LUTs import from the Base Looks panel and work on any photo.",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/BaseLookBrowser.swift"
+      ]
+    },
+    {
+      "key": "General Feedback",
+      "english": "General Feedback",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "General feedback, the website and docs, and the command-line tool.",
+      "english": "General feedback, the website and docs, and the command-line tool.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Generative Remove",
+      "english": "Generative Remove",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Get Them from Fujifilm…",
+      "english": "Get Them from Fujifilm…",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/BaseLookBrowser.swift",
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "GitHub username",
+      "english": "GitHub username",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Give a sample on raw.pixls.us",
+      "english": "Give a sample on raw.pixls.us",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Grain",
+      "english": "Grain",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Grid",
+      "english": "Grid",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Hair masks need a photo with its own hair matte, such as an iPhone portrait.",
+      "english": "Hair masks need a photo with its own hair matte, such as an iPhone portrait.",
+      "sources": [
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "Halation",
+      "english": "Halation",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Hardness",
+      "english": "Hardness",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Hardness %@%%",
+      "english": "Hardness %@%%",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Haven't tried",
+      "english": "Haven't tried",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift"
+      ]
+    },
+    {
+      "key": "Heal",
+      "english": "Heal",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Healed %@ specks of dust in %@ photos.",
+      "english": "Healed %@ specks of dust in %@ photos.",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Healing",
+      "english": "Healing",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Hearing back",
+      "english": "Hearing back",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Help › Your Reports lists it with its status, and links to it. You don't need a GitHub account to read it or its replies.",
+      "english": "Help › Your Reports lists it with its status, and links to it. You don't need a GitHub account to read it or its replies.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "High ISO (3200 or higher)",
+      "english": "High ISO (3200 or higher)",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "Highlights",
+      "english": "Highlights",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Highlights and Clipped Areas",
+      "english": "Highlights and Clipped Areas",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Histogram",
+      "english": "Histogram",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "History & Snapshots",
+      "english": "History & Snapshots",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "History Panel",
+      "english": "History Panel",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Hot Pixels and Banding",
+      "english": "Hot Pixels and Banding",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Hover to preview in the editor, click to apply, hold ⌥ to compare with the photo before.",
+      "english": "Hover to preview in the editor, click to apply, hold ⌥ to compare with the photo before.",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "How could it work?",
+      "english": "How could it work?",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "How often?",
+      "english": "How often?",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "I read every report. It's how Redlamp gets better.",
+      "english": "I read every report. It's how Redlamp gets better.",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "Idea",
+      "english": "Idea",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift"
+      ]
+    },
+    {
+      "key": "Images lose their metadata, location included, before they're sent. To show a video, add it to the report on GitHub once it's sent.",
+      "english": "Images lose their metadata, location included, before they're sent. To show a video, add it to the report on GitHub once it's sent.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Import Photos",
+      "english": "Import Photos",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Importing Presets and LUTs",
+      "english": "Importing Presets and LUTs",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "In Use",
+      "english": "In Use",
+      "sources": [
+        "BaseLookGroups fixed categories"
+      ]
+    },
+    {
+      "key": "In the darkroom, there's one light you can work by. It shows you everything, and harms nothing. Redlamp: a raw photo editor for the Mac.",
+      "english": "In the darkroom, there's one light you can work by. It shows you everything, and harms nothing. Redlamp: a raw photo editor for the Mac.",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Include this screenshot of Redlamp's window",
+      "english": "Include this screenshot of Redlamp's window",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Included with your report",
+      "english": "Included with your report",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Info Overlay",
+      "english": "Info Overlay",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Insert Recent Steps",
+      "english": "Insert Recent Steps",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Installed",
+      "english": "Installed",
+      "sources": [
+        "BaseLookGroups fixed categories"
+      ]
+    },
+    {
+      "key": "It shows your photo and its file name, as they were when you opened this, and it will be public.",
+      "english": "It shows your photo and its file name, as they were when you opened this, and it will be public.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "It's early, and you can help",
+      "english": "It's early, and you can help",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog.",
+      "english": "It's kept in Apple Photos, so it can't be exported beside its original: choose a folder to export to in the Export dialog.",
+      "sources": [
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "Its edit, snapshots and history are removed. The photo and its other versions stay.",
+      "english": "Its edit, snapshots and history are removed. The photo and its other versions stay.",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Its licence comes with its files when it downloads.",
+      "english": "Its licence comes with its files when it downloads.",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "Its licence, which came with its files:",
+      "english": "Its licence, which came with its files:",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "Its source code, as built",
+      "english": "Its source code, as built",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "JPEG, HEIC, TIFF and PNG",
+      "english": "JPEG, HEIC, TIFF and PNG",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Keep the report and send it the next time Redlamp can reach redlamp.app",
+      "english": "Keep the report and send it the next time Redlamp can reach redlamp.app",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Keeps it in Help › Your Reports for 30 days",
+      "english": "Keeps it in Help › Your Reports for 30 days",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/Incidents/IncidentBanner.swift"
+      ]
+    },
+    {
+      "key": "Keyboard Shortcuts",
+      "english": "Keyboard Shortcuts",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Keywords and the Keyword List",
+      "english": "Keywords and the Keyword List",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Kind",
+      "english": "Kind",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Landscape",
+      "english": "Landscape",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Lens Corrections",
+      "english": "Lens Corrections",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Library",
+      "english": "Library",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Library Health",
+      "english": "Library Health",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Library Panel",
+      "english": "Library Panel",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Library and Develop Modules",
+      "english": "Library and Develop Modules",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Licence and Source Code",
+      "english": "Licence and Source Code",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "Lights Out and Full Screen",
+      "english": "Lights Out and Full Screen",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Linear Gradient",
+      "english": "Linear Gradient",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "List",
+      "english": "List",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Local Adjustments",
+      "english": "Local Adjustments",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Look tables are for",
+      "english": "Look tables are for",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Loupe",
+      "english": "Loupe",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Luminance Range",
+      "english": "Luminance Range",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Mask Presets",
+      "english": "Mask Presets",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Masking",
+      "english": "Masking",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Masks and local adjustments: AI masks, brushes, gradients and ranges.",
+      "english": "Masks and local adjustments: AI masks, brushes, gradients and ranges.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Measurements only: no pixels, file names, paths, GPS, serial numbers, owner fields or capture times. The contributor ID is random, kept on this Mac, and only counts contributors.",
+      "english": "Measurements only: no pixels, file names, paths, GPS, serial numbers, owner fields or capture times. The contributor ID is random, kept on this Mac, and only counts contributors.",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Memory, Heat and Battery",
+      "english": "Memory, Heat and Battery",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Merge",
+      "english": "Merge",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Merging",
+      "english": "Merging",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Merging…",
+      "english": "Merging…",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Metadata",
+      "english": "Metadata",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Metadata, Presets and Capture Time",
+      "english": "Metadata, Presets and Capture Time",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Method",
+      "english": "Method",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Name",
+      "english": "Name",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Name to credit (optional)",
+      "english": "Name to credit (optional)",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Navigator",
+      "english": "Navigator",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Neutrals",
+      "english": "Neutrals",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "New",
+      "english": "New",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "New Recipe",
+      "english": "New Recipe",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "New in %@",
+      "english": "New in %@",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Next",
+      "english": "Next",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "No %@ was found in this photo.",
+      "english": "No %@ was found in this photo.",
+      "sources": [
+        "Model presentation errors",
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "No %@ were found in this photo.",
+      "english": "No %@ were found in this photo.",
+      "sources": [
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "No JPEG in the file",
+      "english": "No JPEG in the file",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "No dust found in the same place in two or more photos.",
+      "english": "No dust found in the same place in two or more photos.",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "No favourites yet",
+      "english": "No favourites yet",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "No people were found in this photo.",
+      "english": "No people were found in this photo.",
+      "sources": [
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "No raw files found.",
+      "english": "No raw files found.",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "No subscription and no cloud, and the code is open for anyone to read and improve.",
+      "english": "No subscription and no cloud, and the code is open for anyone to read and improve.",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "No, only this one",
+      "english": "No, only this one",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift"
+      ]
+    },
+    {
+      "key": "Noise Reduction",
+      "english": "Noise Reduction",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "None in this build",
+      "english": "None in this build",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "Not Now",
+      "english": "Not Now",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/Incidents/IncidentBanner.swift"
+      ]
+    },
+    {
+      "key": "Not Sure",
+      "english": "Not Sure",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Not a raw photo: shown in its file's own light",
+      "english": "Not a raw photo: shown in its file's own light",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Not calibrated: exposure estimated for %@",
+      "english": "Not calibrated: exposure estimated for %@",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Not calibrated: typical exposure",
+      "english": "Not calibrated: typical exposure",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Not downloaded: this photo's original is only in iCloud",
+      "english": "Not downloaded: this photo's original is only in iCloud",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Not found: %@.",
+      "english": "Not found: %@.",
+      "sources": [
+        "Model display-only producer audit",
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Not planned",
+      "english": "Not planned",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift"
+      ]
+    },
+    {
+      "key": "Not rendered",
+      "english": "Not rendered",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Not reported yet",
+      "english": "Not reported yet",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Not sure",
+      "english": "Not sure",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "Notes",
+      "english": "Notes",
+      "sources": [
+        "Acknowledgements or recipe import section"
+      ]
+    },
+    {
+      "key": "Nothing sent from this Mac yet. Reports you send appear here.",
+      "english": "Nothing sent from this Mac yet. Reports you send appear here.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Nothing was found to select there.",
+      "english": "Nothing was found to select there.",
+      "sources": [
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "OK",
+      "english": "OK",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeImportSheet.swift"
+      ]
+    },
+    {
+      "key": "Objects",
+      "english": "Objects",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Once",
+      "english": "Once",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift"
+      ]
+    },
+    {
+      "key": "Opacity",
+      "english": "Opacity",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Open",
+      "english": "Open",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift"
+      ]
+    },
+    {
+      "key": "Open a photo to see it in each film.",
+      "english": "Open a photo to see it in each film.",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Open on GitHub",
+      "english": "Open on GitHub",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Opening photos: camera support, colours on open, and raw artefacts.",
+      "english": "Opening photos: camera support, colours on open, and raw artefacts.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Opens",
+      "english": "Opens",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Opens GitHub's new-issue page and copies the whole report; needs a GitHub account",
+      "english": "Opens GitHub's new-issue page and copies the whole report; needs a GitHub account",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Opens the report, to read before you send it",
+      "english": "Opens the report, to read before you send it",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/Incidents/IncidentBanner.swift"
+      ]
+    },
+    {
+      "key": "Optional",
+      "english": "Optional",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Optional. Anything you remember about what led to it helps.",
+      "english": "Optional. Anything you remember about what led to it helps.",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Or click a frame below to paint from it",
+      "english": "Or click a frame below to paint from it",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Orientation",
+      "english": "Orientation",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Other photos too?",
+      "english": "Other photos too?",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Output",
+      "english": "Output",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Overlay and Mask List",
+      "english": "Overlay and Mask List",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Overlays and Guides",
+      "english": "Overlays and Guides",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Page %@ of %@",
+      "english": "Page %@ of %@",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Paint a frame, or another method's result, over the merge",
+      "english": "Paint a frame, or another method's result, over the merge",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Paint from",
+      "english": "Paint from",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Panels and Layout",
+      "english": "Panels and Layout",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Panels, sliders, shortcuts, the command palette, themes, settings and updates.",
+      "english": "Panels, sliders, shortcuts, the command palette, themes, settings and updates.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Paste",
+      "english": "Paste",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Paste and Paste from Previous",
+      "english": "Paste and Paste from Previous",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Paths, folder names, location and serial numbers are never included.",
+      "english": "Paths, folder names, location and serial numbers are never included.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "People",
+      "english": "People",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Performance & Stability",
+      "english": "Performance & Stability",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Person and Object Picks",
+      "english": "Person and Object Picks",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Phone DNGs and ProRAW",
+      "english": "Phone DNGs and ProRAW",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Photos & Cameras",
+      "english": "Photos & Cameras",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Photos are named Photo A, Photo B. Paths, folder names, location and serial numbers are never included.",
+      "english": "Photos are named Photo A, Photo B. Paths, folder names, location and serial numbers are never included.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Photos that help most",
+      "english": "Photos that help most",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Please keep it friendly and constructive. Saying what you saw, and what you expected instead, helps most.",
+      "english": "Please keep it friendly and constructive. Saying what you saw, and what you expected instead, helps most.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Point Color",
+      "english": "Point Color",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Point Color in Masks",
+      "english": "Point Color in Masks",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Presence",
+      "english": "Presence",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift",
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Preview the Report…",
+      "english": "Preview the Report…",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Previous and Reset",
+      "english": "Previous and Reset",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Question",
+      "english": "Question",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift"
+      ]
+    },
+    {
+      "key": "Radial Gradient",
+      "english": "Radial Gradient",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Ratings, Flags, Labels and Marks",
+      "english": "Ratings, Flags, Labels and Marks",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Read its licence",
+      "english": "Read its licence",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "Read-Only or Conflicting Edits",
+      "english": "Read-Only or Conflicting Edits",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Reading %@ of %@ files…",
+      "english": "Reading %@ of %@ files…",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Ready: %@ simulations.",
+      "english": "Ready: %@ simulations.",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "Recipe Cards",
+      "english": "Recipe Cards",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/BaseLookBrowser.swift"
+      ]
+    },
+    {
+      "key": "Recipes & Looks",
+      "english": "Recipes & Looks",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Red Eye Correction",
+      "english": "Red Eye Correction",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Redlamp Reproduction and Calibrate from Target",
+      "english": "Redlamp Reproduction and Calibrate from Target",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Redlamp display (Rec.2020)",
+      "english": "Redlamp display (Rec.2020)",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Redlamp is an alpha, and only a handful of cameras have been checked properly, so your photos are the best test it can have. Edit them the way you normally would, and tell me what breaks, what looks wrong and what you miss.",
+      "english": "Redlamp is an alpha, and only a handful of cameras have been checked properly, so your photos are the best test it can have. Edit them the way you normally would, and tell me what breaks, what looks wrong and what you miss.",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Redlamp is made by one person, and every report is read by that person. Bugs get looked into, and ideas shape what comes next.",
+      "english": "Redlamp is made by one person, and every report is read by that person. Bugs get looked into, and ideas shape what comes next.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Redlamp quit unexpectedly",
+      "english": "Redlamp quit unexpectedly",
+      "sources": [
+        "Incident.headline presentation"
+      ]
+    },
+    {
+      "key": "Redlamp sends it the next time it can reach redlamp.app. Until then it waits in Your Reports.",
+      "english": "Redlamp sends it the next time it can reach redlamp.app. Until then it waits in Your Reports.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Redlamp stopped responding",
+      "english": "Redlamp stopped responding",
+      "sources": [
+        "Incident.headline presentation"
+      ]
+    },
+    {
+      "key": "Redlamp's has artefacts",
+      "english": "Redlamp's has artefacts",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "Redlamp's log",
+      "english": "Redlamp's log",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Redlamp's rendering, left, and your camera's JPEG",
+      "english": "Redlamp's rendering, left, and your camera's JPEG",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Redlamp's source code on GitHub",
+      "english": "Redlamp's source code on GitHub",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "Redlamp's tests have no sample of this camera yet. If you're willing to give one photo to the public domain, raw.pixls.us collects them, and it can join the tests.",
+      "english": "Redlamp's tests have no sample of this camera yet. If you're willing to give one photo to the public domain, raw.pixls.us collects them, and it can join the tests.",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Reference frame: the narrowest view, which sets the framing",
+      "english": "Reference frame: the narrowest view, which sets the framing",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Refine Edges and Edge Brush",
+      "english": "Refine Edges and Edge Brush",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Remove",
+      "english": "Remove",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Remove Dust",
+      "english": "Remove Dust",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Remove from Favourites",
+      "english": "Remove from Favourites",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Remove from List",
+      "english": "Remove from List",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift",
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Remove “%@”?",
+      "english": "Remove “%@”?",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Remove, Heal and Clone, person and object picks, Find, and Remove Dust.",
+      "english": "Remove, Heal and Clone, person and object picks, Find, and Remove Dust.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Removed",
+      "english": "Removed",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackHistory.swift"
+      ]
+    },
+    {
+      "key": "Removes it from this list. Nothing is sent.",
+      "english": "Removes it from this list. Nothing is sent.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Rename and Move",
+      "english": "Rename and Move",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Report This Problem…",
+      "english": "Report This Problem…",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift",
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Reports are posted on GitHub, in Redlamp's public issues, where anyone can read them. You'll see everything a report holds before you send it, and nothing that names you, your files or where they are goes with it unless you add it.",
+      "english": "Reports are posted on GitHub, in Redlamp's public issues, where anyone can read them. You'll see everything a report holds before you send it, and nothing that names you, your files or where they are goes with it unless you add it.",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Reports are public. Please be kind: a person reads every one.",
+      "english": "Reports are public. Please be kind: a person reads every one.",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Reports sent from this Mac. Each opens on GitHub, where anyone can read it and its replies, with or without an account.",
+      "english": "Reports sent from this Mac. Each opens on GitHub, where anyone can read it and its replies, with or without an account.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Reproduction",
+      "english": "Reproduction",
+      "sources": [
+        "BaseLookGroups fixed categories"
+      ]
+    },
+    {
+      "key": "Reset Contributor ID",
+      "english": "Reset Contributor ID",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Retouch",
+      "english": "Retouch",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Review Report…",
+      "english": "Review Report…",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift",
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift",
+        "packages/RedlampUI/Sources/Feedback/Incidents/IncidentBanner.swift"
+      ]
+    },
+    {
+      "key": "Rotate and Flip",
+      "english": "Rotate and Flip",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Save Report…",
+      "english": "Save Report…",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Saved %@; sends when redlamp.app can be reached",
+      "english": "Saved %@; sends when redlamp.app can be reached",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "Saved, to send later",
+      "english": "Saved, to send later",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Saves the report as a folder: report.md, its screenshots and diagnostics.json.",
+      "english": "Saves the report as a folder: report.md, its screenshots and diagnostics.json.",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Saving & Files",
+      "english": "Saving & Files",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Saving edits: sidecar files, conflicts, iCloud Drive and other disks.",
+      "english": "Saving edits: sidecar files, conflicts, iCloud Drive and other disks.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Screenshots",
+      "english": "Screenshots",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Search, for example “object selector” or “export”",
+      "english": "Search, for example “object selector” or “export”",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/AreaPicker.swift"
+      ]
+    },
+    {
+      "key": "Send Now",
+      "english": "Send Now",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Send Report",
+      "english": "Send Report",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Send Results",
+      "english": "Send Results",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Send When Online",
+      "english": "Send When Online",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Sent",
+      "english": "Sent",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Sent. Thank you (%@).",
+      "english": "Sent. Thank you (%@).",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Settings",
+      "english": "Settings",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Settings to include",
+      "english": "Settings to include",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "Sharpening",
+      "english": "Sharpening",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Show",
+      "english": "Show",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "Show Photos in Subfolders",
+      "english": "Show Photos in Subfolders",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Show which frame is sharpest where (dark: first frame, light: last)",
+      "english": "Show which frame is sharpest where (dark: first frame, light: last)",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Sidecar Files",
+      "english": "Sidecar Files",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Size",
+      "english": "Size",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Size and Resizing",
+      "english": "Size and Resizing",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Skip",
+      "english": "Skip",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "Sky",
+      "english": "Sky",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Slide",
+      "english": "Slide",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "Sliders and Value Fields",
+      "english": "Sliders and Value Fields",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Slow Folders and Thumbnails",
+      "english": "Slow Folders and Thumbnails",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Slow or Laggy Editing",
+      "english": "Slow or Laggy Editing",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Smooth",
+      "english": "Smooth",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Snapshots",
+      "english": "Snapshots",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Something else in %@",
+      "english": "Something else in %@",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Sometimes",
+      "english": "Sometimes",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift"
+      ]
+    },
+    {
+      "key": "Source",
+      "english": "Source",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Speed, crashes, freezes, memory and heat.",
+      "english": "Speed, crashes, freezes, memory and heat.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Stack Detection",
+      "english": "Stack Detection",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Stack Workspace and Retouch",
+      "english": "Stack Workspace and Retouch",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Stack detection, merging and the Stack workspace.",
+      "english": "Stack detection, merging and the Stack workspace.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Stacks, Bursts and Raw and JPEG Pairs",
+      "english": "Stacks, Bursts and Raw and JPEG Pairs",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Start Editing",
+      "english": "Start Editing",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "Start Over",
+      "english": "Start Over",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Steps to reproduce",
+      "english": "Steps to reproduce",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Straighten and Angle",
+      "english": "Straighten and Angle",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Subject",
+      "english": "Subject",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Suggested from what you were doing. Change it if it's about something else.",
+      "english": "Suggested from what you were doing. Change it if it's about something else.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Sync Settings",
+      "english": "Sync Settings",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Test",
+      "english": "Test",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchWindowController.swift"
+      ]
+    },
+    {
+      "key": "Test Other Photos…",
+      "english": "Test Other Photos…",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Test Your Camera",
+      "english": "Test Your Camera",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Testing %@ of %@ photos…",
+      "english": "Testing %@ of %@ photos…",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Thank you for helping make Redlamp better.",
+      "english": "Thank you for helping make Redlamp better.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Thank you for trying it,",
+      "english": "Thank you for trying it,",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "Thank you. Report #%@ is on GitHub.",
+      "english": "Thank you. Report #%@ is on GitHub.",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "The Base Look's Amount, as in Basic",
+      "english": "The Base Look's Amount, as in Basic",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "The Develop panels, sliders and shortcuts, as in Lightroom.",
+      "english": "The Develop panels, sliders and shortcuts, as in Lightroom.",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "The Develop panels: white balance, tone, colour, detail, lens, transform and effects.",
+      "english": "The Develop panels: white balance, tone, colour, detail, lens, transform and effects.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "The Export dialog: formats, sizes, metadata and presets, for one photo or several.",
+      "english": "The Export dialog: formats, sizes, metadata and presets, for one photo or several.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "The Library module: the grid, the loupe, folders, the filmstrip, thumbnails, ratings and flags.",
+      "english": "The Library module: the grid, the loupe, folders, the filmstrip, thumbnails, ratings and flags.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "The Mac and the Redlamp build",
+      "english": "The Mac and the Redlamp build",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "The activity log is off in Settings › Privacy, so nothing you did goes with this report.",
+      "english": "The activity log is off in Settings › Privacy, so nothing you did goes with this report.",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "The bench checks how Redlamp opens your camera's raw files, and compares Redlamp's rendering of each with the JPEG your camera saved inside it. It picks up to eight photos for each camera and raw mode it finds.",
+      "english": "The bench checks how Redlamp opens your camera's raw files, and compares Redlamp's rendering of each with the JPEG your camera saved inside it. It picks up to eight photos for each camera and raw mode it finds.",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "The bench couldn't start: %@",
+      "english": "The bench couldn't start: %@",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "The brightness differs",
+      "english": "The brightness differs",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "The calibration couldn't be forgotten: %@",
+      "english": "The calibration couldn't be forgotten: %@",
+      "sources": [
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "The calibration couldn't be kept: %@",
+      "english": "The calibration couldn't be kept: %@",
+      "sources": [
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "The colours differ",
+      "english": "The colours differ",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "The dust found couldn't be healed.",
+      "english": "The dust found couldn't be healed.",
+      "sources": [
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "The edge couldn't be refined: %@",
+      "english": "The edge couldn't be refined: %@",
+      "sources": [
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "The edges couldn't be refined: %@",
+      "english": "The edges couldn't be refined: %@",
+      "sources": [
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "The editor's state and the messages on screen",
+      "english": "The editor's state and the messages on screen",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "The framing differs",
+      "english": "The framing differs",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "The model's page",
+      "english": "The model's page",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "The photo, its edit and its history",
+      "english": "The photo, its edit and its history",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "The relay would have filed this issue, labelled %@.",
+      "english": "The relay would have filed this issue, labelled %@.",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "The report couldn't be saved: %@",
+      "english": "The report couldn't be saved: %@",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "The report, as it will appear on GitHub",
+      "english": "The report, as it will appear on GitHub",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "The spot couldn't be filled: %@",
+      "english": "The spot couldn't be filled: %@",
+      "sources": [
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "Themes and Appearance",
+      "english": "Themes and Appearance",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "They look the same",
+      "english": "They look the same",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "This build doesn't bundle the film stock tables.",
+      "english": "This build doesn't bundle the film stock tables.",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/FilmCatalogView.swift"
+      ]
+    },
+    {
+      "key": "This build has no hosted model, and the folder doesn't hold the model's files.",
+      "english": "This build has no hosted model, and the folder doesn't hold the model's files.",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "This camera still needs",
+      "english": "This camera still needs",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "This edit has settings this version doesn't know  ·  Changes won't be saved",
+      "english": "This edit has settings this version doesn't know  ·  Changes won't be saved",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "This photo's edit file can't be read  ·  Changes won't be saved",
+      "english": "This photo's edit file can't be read  ·  Changes won't be saved",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "This photo's edit file is damaged  ·  Changes won't be saved",
+      "english": "This photo's edit file is damaged  ·  Changes won't be saved",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
+        "Model presentation errors"
+      ]
+    },
+    {
+      "key": "Thumbnails",
+      "english": "Thumbnails",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Title",
+      "english": "Title",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "To add a video, open the report on GitHub and drag the video into a comment. That needs a GitHub account.",
+      "english": "To add a video, open the report on GitHub and drag the video into a comment. That needs a GitHub account.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Tone",
+      "english": "Tone",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift",
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Tone Curve",
+      "english": "Tone Curve",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift",
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Toolbar",
+      "english": "Toolbar",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Tracked as %@",
+      "english": "Tracked as %@",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "Trademarks",
+      "english": "Trademarks",
+      "sources": [
+        "packages/RedlampUI/Sources/Acknowledgements/AcknowledgementsView.swift"
+      ]
+    },
+    {
+      "key": "Transform and Upright",
+      "english": "Transform and Upright",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Treatment",
+      "english": "Treatment",
+      "sources": [
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "Treatment and Base Looks",
+      "english": "Treatment and Base Looks",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Try Again",
+      "english": "Try Again",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Try another word, or choose Something Else › Not Sure.",
+      "english": "Try another word, or choose Something Else › Not Sure.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/AreaPicker.swift"
+      ]
+    },
+    {
+      "key": "Undo",
+      "english": "Undo",
+      "sources": [
+        "packages/RedlampUI/Sources/FocusStack/StackWorkspaceView.swift"
+      ]
+    },
+    {
+      "key": "Undo and Redo",
+      "english": "Undo and Redo",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Undo, the History panel, earlier sessions and snapshots.",
+      "english": "Undo, the History panel, earlier sessions and snapshots.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Unsupported Camera or Format",
+      "english": "Unsupported Camera or Format",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Up to %@",
+      "english": "Up to %@",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Update AI Masks",
+      "english": "Update AI Masks",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Updates",
+      "english": "Updates",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Use %@",
+      "english": "Use %@",
+      "sources": [
+        "Auxiliary view template audit"
+      ]
+    },
+    {
+      "key": "Version %@",
+      "english": "Version %@",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Version %@ (%@)",
+      "english": "Version %@ (%@)",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "Viewing",
+      "english": "Viewing",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Visualize Spots",
+      "english": "Visualize Spots",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Waiting to send",
+      "english": "Waiting to send",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Warm light (indoors, under 4000 K)",
+      "english": "Warm light (indoors, under 4000 K)",
+      "sources": [
+        "packages/RedlampEngineAPI/Sources/CameraBenchReport.swift"
+      ]
+    },
+    {
+      "key": "Warning",
+      "english": "Warning",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Website and Documentation",
+      "english": "Website and Documentation",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Welcome to Redlamp",
+      "english": "Welcome to Redlamp",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeWindowController.swift",
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "What I did in the 15 minutes before it",
+      "english": "What I did in the 15 minutes before it",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "What I did in the last 15 minutes, and the editor's state",
+      "english": "What I did in the last 15 minutes, and the editor's state",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "What did you expect?",
+      "english": "What did you expect?",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "What happened, with the threads' stacks",
+      "english": "What happened, with the threads' stacks",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "What happened?",
+      "english": "What happened?",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "What went wrong, in a line",
+      "english": "What went wrong, in a line",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "What were you doing?",
+      "english": "What were you doing?",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "What would you like to do?",
+      "english": "What would you like to do?",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "What you did comes from Redlamp's activity log: the tools, panels and edits you used, the messages Redlamp showed and the photos you opened, named Photo A, Photo B. The log stays on this Mac and leaves it only in a report you send. Settings › Privacy turns it off.",
+      "english": "What you did comes from Redlamp's activity log: the tools, panels and edits you used, the messages Redlamp showed and the photos you opened, named Photo A, Photo B. The log stays on this Mac and leaves it only in a report you send. Settings › Privacy turns it off.",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "What you'd like, in a line",
+      "english": "What you'd like, in a line",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "What's New in Redlamp",
+      "english": "What's New in Redlamp",
+      "sources": [
+        "packages/RedlampUI/Sources/WhatsNew/WhatsNewWindowController.swift",
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "What's New in Redlamp %@",
+      "english": "What's New in Redlamp %@",
+      "sources": [
+        "manual Auxiliary template audit"
+      ]
+    },
+    {
+      "key": "What's Sent…",
+      "english": "What's Sent…",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "What's sent",
+      "english": "What's sent",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Where Edits and Metadata Are Kept",
+      "english": "Where Edits and Metadata Are Kept",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "White Balance",
+      "english": "White Balance",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift",
+        "packages/RedlampRecipes/Sources/Recipe.swift"
+      ]
+    },
+    {
+      "key": "White level",
+      "english": "White level",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "With a GitHub account, you're mentioned in the report and notified of replies. Either way, Help › Your Reports lists what you've sent, with a link to each report.",
+      "english": "With a GitHub account, you're mentioned in the report and notified of replies. Either way, Help › Your Reports lists what you've sent, with a link to each report.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Without what happened, the report needs your own words.",
+      "english": "Without what happened, the report needs your own words.",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Workspace",
+      "english": "Workspace",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Yes, those too",
+      "english": "Yes, those too",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackReport.swift"
+      ]
+    },
+    {
+      "key": "Your Reports",
+      "english": "Your Reports",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/YourReportsView.swift"
+      ]
+    },
+    {
+      "key": "Your Reports…",
+      "english": "Your Reports…",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift",
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Your originals stay untouched",
+      "english": "Your originals stay untouched",
+      "sources": [
+        "packages/RedlampUI/Sources/Welcome/WelcomeView.swift"
+      ]
+    },
+    {
+      "key": "Your photos stay on this Mac. Only measurements are sent, and only when you choose to, after you've seen exactly what they are.",
+      "english": "Your photos stay on this Mac. Only measurements are sent, and only when you choose to, after you've seen exactly what they are.",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    },
+    {
+      "key": "Your question or message",
+      "english": "Your question or message",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Your question, in a line",
+      "english": "Your question, in a line",
+      "sources": [
+        "manual complete UI template"
+      ]
+    },
+    {
+      "key": "Your unsent report is back as you left it.",
+      "english": "Your unsent report is back as you left it.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackSheet.swift"
+      ]
+    },
+    {
+      "key": "Zoom and Pan",
+      "english": "Zoom and Pan",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "Zoom, Before / After, clipping, overlays and the display.",
+      "english": "Zoom, Before / After, clipping, overlays and the display.",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "a newer version of Redlamp changed it since it opened",
+      "english": "a newer version of Redlamp changed it since it opened",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "a newer version of Redlamp edited it",
+      "english": "a newer version of Redlamp edited it",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "for %@",
+      "english": "for %@",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "iCloud Drive and External or Network Disks",
+      "english": "iCloud Drive and External or Network Disks",
+      "sources": [
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift"
+      ]
+    },
+    {
+      "key": "it has settings this version doesn't know",
+      "english": "it has settings this version doesn't know",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "it now has settings this version doesn't know",
+      "english": "it now has settings this version doesn't know",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "its edit can't be read",
+      "english": "its edit can't be read",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "its edit file changed and can't be read",
+      "english": "its edit file changed and can't be read",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "its edit file changed and is damaged",
+      "english": "its edit file changed and is damaged",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "its edit file is damaged",
+      "english": "its edit file is damaged",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "its folder can't be found",
+      "english": "its folder can't be found",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "kept until %@",
+      "english": "kept until %@",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "permission denied",
+      "english": "permission denied",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "sRGB (most LUTs)",
+      "english": "sRGB (most LUTs)",
+      "sources": [
+        "packages/RedlampUI/Sources/Recipes/RecipeActions.swift"
+      ]
+    },
+    {
+      "key": "sent %@",
+      "english": "sent %@",
+      "sources": [
+        "Auxiliary presentation helper audit"
+      ]
+    },
+    {
+      "key": "the disk is full",
+      "english": "the disk is full",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "the disk is read-only",
+      "english": "the disk is read-only",
+      "sources": [
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift",
+        "packages/RedlampUI/Sources/Model/EditorModel+Saving.swift"
+      ]
+    },
+    {
+      "key": "this camera",
+      "english": "this camera",
+      "sources": [
+        "Model display-only producer audit",
+        "Model display-only producer audit",
+        "Model display-only producer audit"
+      ]
+    },
+    {
+      "key": "• Each raw mode your camera offers, such as compressed, uncompressed or a crop mode",
+      "english": "• Each raw mode your camera offers, such as compressed, uncompressed or a crop mode",
+      "sources": [
+        "packages/RedlampUI/Sources/CameraBench/CameraBenchView.swift"
+      ]
+    }
+  ]
+}

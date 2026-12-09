@@ -43,9 +43,32 @@ extension EditorModel {
         panel.canChooseFiles = false
         panel.canCreateDirectories = true
         panel.allowsMultipleSelection = false
-        panel.prompt = copying ? "Copy" : "Move"
-        panel.message = "Choose a folder in the library to \(copying ? "copy" : "move") "
-            + "\(count == 1 ? "the photo" : "\(count) photos") to."
+        panel.prompt = copying
+            ? String(localized: "Copy", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            : String(localized: "Move", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        panel.message = copying
+            ? (count == 1
+                ? String(
+                    localized: "Choose a folder in the library to copy the photo to.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Choose a folder in the library to copy \(count) photos to.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
+            : (count == 1
+                ? String(
+                    localized: "Choose a folder in the library to move the photo to.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Choose a folder in the library to move \(count) photos to.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
         panel.directoryURL = folder
         let delegate = MoveFolderPanel(roots: library.roots.map(\.url))
         panel.delegate = delegate

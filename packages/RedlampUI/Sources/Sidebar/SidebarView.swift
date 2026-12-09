@@ -29,7 +29,7 @@ import SwiftUI
 
     public var body: some View {
         List {
-            Section("Recipes") {
+            Section(String(localized: "Recipes", table: "Develop", bundle: RedlampLocalization.bundle)) {
                 ForEach(model.recipes.sections, id: \.name) { group in
                     DisclosureGroup(
                         isExpanded: Binding(
@@ -47,14 +47,14 @@ import SwiftUI
                             RecipeRow(recipe: recipe)
                         }
                     } label: {
-                        Label(group.name, systemImage: "folder")
+                        Label(localizedRecipeSectionName(group.name, recipes: group.recipes), systemImage: "folder")
                     }
                 }
             }
 
             Section {
                 if model.snapshots.isEmpty {
-                    Text("No snapshots")
+                    Text(String(localized: "No snapshots", table: "Develop", bundle: RedlampLocalization.bundle))
                         .foregroundStyle(Theme.tertiaryLabel)
                 }
                 ForEach(model.snapshots) { snapshot in
@@ -65,12 +65,15 @@ import SwiftUI
                     }
                     .buttonStyle(.plain)
                     .contextMenu {
-                        Button("Delete Snapshot", role: .destructive) { model.deleteSnapshot(snapshot) }
+                        Button(
+                            String(localized: "Delete Snapshot", table: "Develop", bundle: RedlampLocalization.bundle),
+                            role: .destructive,
+                        ) { model.deleteSnapshot(snapshot) }
                     }
                 }
             } header: {
                 HStack {
-                    Text("Snapshots")
+                    Text(String(localized: "Snapshots", table: "Develop", bundle: RedlampLocalization.bundle))
                     Spacer()
                     Button {
                         model.createSnapshot()
@@ -79,7 +82,11 @@ import SwiftUI
                     }
                     .buttonStyle(.plain)
                     .disabled(model.info == nil)
-                    .help("Create Snapshot (⌘N)")
+                    .help(String(
+                        localized: "Create Snapshot (⌘N)",
+                        table: "Develop",
+                        bundle: RedlampLocalization.bundle,
+                    ))
                 }
             }
 
@@ -106,7 +113,7 @@ import SwiftUI
                 }
             } header: {
                 HStack {
-                    Text("History")
+                    Text(String(localized: "History", table: "Develop", bundle: RedlampLocalization.bundle))
                     Spacer()
                     Button {
                         model.clearHistory()
@@ -115,7 +122,7 @@ import SwiftUI
                     }
                     .buttonStyle(.plain)
                     .disabled(model.history.count <= 1 && model.earlierSessions.isEmpty)
-                    .help("Clear History")
+                    .help(String(localized: "Clear History", table: "Develop", bundle: RedlampLocalization.bundle))
                 }
             }
         }
@@ -132,7 +139,7 @@ private struct RecipeRow: View {
     @State private var hovering = false
 
     var body: some View {
-        Text(recipe.name)
+        Text(recipe.localizedName)
             .foregroundStyle(hovering ? Theme.labelHover : Theme.label)
             .frame(maxWidth: .infinity, alignment: .leading)
             .contentShape(Rectangle())
@@ -145,7 +152,11 @@ private struct RecipeRow: View {
                 guard model.info != nil else { return }
                 model.applyRecipe(recipe)
             }
-            .help("Hover to preview, click to apply")
+            .help(String(
+                localized: "Hover to preview, click to apply",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            ))
     }
 }
 
@@ -157,7 +168,7 @@ private struct HistoryRow: View {
     var body: some View {
         HStack(spacing: 8) {
             Label {
-                Text(step.title)
+                Text(step.localizedTitle)
                     .foregroundStyle(isFuture ? Theme.tertiaryLabel : (isCurrent ? Theme.labelHover : Theme.label))
                     .lineLimit(1)
             } icon: {
@@ -166,10 +177,10 @@ private struct HistoryRow: View {
                     .foregroundStyle(isFuture ? Theme.tertiaryLabel : Theme.secondaryLabel)
             }
             Spacer(minLength: 8)
-            if let after = step.after {
+            if let after = step.localizedAfter {
                 let shown = Text(after).foregroundStyle(isFuture ? Theme.tertiaryLabel : Theme.label)
                 Group {
-                    if let before = step.before {
+                    if let before = step.localizedBefore {
                         let was = Text(before).foregroundStyle(isFuture ? Theme.tertiaryLabel : Theme.secondaryLabel)
                         Text("\(was)\(Text(" → ").foregroundStyle(Theme.tertiaryLabel))\(shown)")
                     } else {
@@ -180,7 +191,7 @@ private struct HistoryRow: View {
                 .lineLimit(1)
             }
         }
-        .help(step.name)
+        .help(step.localizedName)
         .listRowBackground(isCurrent ? RoundedRectangle(cornerRadius: 5).fill(Theme.selection) : nil)
     }
 }
@@ -200,13 +211,13 @@ private struct HistoryRow: View {
     public var body: some View {
         VStack(spacing: 6) {
             HStack(spacing: 10) {
-                Text("NAVIGATOR")
+                Text(String(localized: "NAVIGATOR", table: "Develop", bundle: RedlampLocalization.bundle))
                     .font(Theme.sectionFont)
                     .tracking(0.6)
                     .foregroundStyle(Theme.secondaryLabel)
                 Spacer()
-                zoomButton("Fit", .fit)
-                zoomButton("Fill", .fill)
+                zoomButton(String(localized: "Fit", table: "Develop", bundle: RedlampLocalization.bundle), .fit)
+                zoomButton(String(localized: "Fill", table: "Develop", bundle: RedlampLocalization.bundle), .fill)
                 zoomButton("1:1", .oneToOne)
                 NavigatorRatioMenu()
             }
@@ -296,6 +307,6 @@ struct NavigatorRatioMenu: View {
         .fixedSize()
         .font(Theme.captionFont)
         .foregroundStyle(model.canvas.zoom == .scale(ratio) ? Theme.labelHover : Theme.secondaryLabel)
-        .help("Zoom ratio")
+        .help(String(localized: "Zoom ratio", table: "Develop", bundle: RedlampLocalization.bundle))
     }
 }

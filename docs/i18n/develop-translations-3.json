@@ -1,0 +1,1634 @@
+[
+  {
+    "key": " Licences: %@.",
+    "source": " Licences: %@.",
+    "translation": " 许可证：%@。",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "%@ has %@ edited settings: %@",
+    "source": "%@ has %@ edited settings: %@",
+    "translation": "%@ 有 %@ 项已编辑设置：%@",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "%@ is laid out for reference and renders in %@.",
+    "source": "%@ is laid out for reference and renders in %@.",
+    "translation": "%@ 以参考布局显示，并使用 %@ 渲染。",
+    "context": [
+      "DesignSystem/ParameterSlider.swift"
+    ]
+  },
+  {
+    "key": "%@ photos",
+    "source": "%@ photos",
+    "translation": "%@ 张照片",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "%@ steps",
+    "source": "%@ steps",
+    "translation": "%@ 个步骤",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "Angle",
+    "source": "Angle",
+    "translation": "角度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Balance",
+    "source": "Balance",
+    "translation": "平衡",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Blending",
+    "source": "Blending",
+    "translation": "混合",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Blue Shift",
+    "source": "Blue Shift",
+    "translation": "蓝色偏移",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Chrome FX Blue",
+    "source": "Chrome FX Blue",
+    "translation": "Chrome FX Blue",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Color Chrome",
+    "source": "Color Chrome",
+    "translation": "Color Chrome",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Color Hue",
+    "source": "Color Hue",
+    "translation": "颜色色相",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Color Saturation",
+    "source": "Color Saturation",
+    "translation": "颜色饱和度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Copying to %@",
+    "source": "Copying to %@",
+    "translation": "正在复制到 %@",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "Darks",
+    "source": "Darks",
+    "translation": "暗部",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Density",
+    "source": "Density",
+    "translation": "浓度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Distortion",
+    "source": "Distortion",
+    "translation": "畸变",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Double-click to reset. Shift-drag for fine control.",
+    "source": "Double-click to reset. Shift-drag for fine control.",
+    "translation": "双击可重置。按住 Shift 并拖动可精细调整。",
+    "context": [
+      "DesignSystem/ParameterSlider.swift"
+    ]
+  },
+  {
+    "key": "Double-click, or Option-click, to reset %@",
+    "source": "Double-click, or Option-click, to reset %@",
+    "translation": "双击或按住 Option 点按以重置 %@",
+    "context": [
+      "DesignSystem/ParameterSlider.swift"
+    ]
+  },
+  {
+    "key": "Dust",
+    "source": "Dust",
+    "translation": "灰尘",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Dynamic Range",
+    "source": "Dynamic Range",
+    "translation": "动态范围",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Edge",
+    "source": "Edge",
+    "translation": "边缘",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Feather",
+    "source": "Feather",
+    "translation": "羽化",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Flow",
+    "source": "Flow",
+    "translation": "流量",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Gap",
+    "source": "Gap",
+    "translation": "间距",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Green Amount",
+    "source": "Green Amount",
+    "translation": "绿色强度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Green Hue High",
+    "source": "Green Hue High",
+    "translation": "绿色高色色相",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Green Hue Low",
+    "source": "Green Hue Low",
+    "translation": "绿色低色色相",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Height",
+    "source": "Height",
+    "translation": "高度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Highlights split",
+    "source": "Highlights split",
+    "translation": "高光分割",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Horizontal",
+    "source": "Horizontal",
+    "translation": "水平",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Hue Range",
+    "source": "Hue Range",
+    "translation": "色相范围",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Hue Shift",
+    "source": "Hue Shift",
+    "translation": "色相偏移",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Hue Uniformity",
+    "source": "Hue Uniformity",
+    "translation": "色相均匀度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Include",
+    "source": "Include",
+    "translation": "包含",
+    "context": [
+      "built-in UI choice"
+    ]
+  },
+  {
+    "key": "Leave out",
+    "source": "Leave out",
+    "translation": "排除",
+    "context": [
+      "built-in UI choice"
+    ]
+  },
+  {
+    "key": "Lights",
+    "source": "Lights",
+    "translation": "亮部",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Luminance Shift",
+    "source": "Luminance Shift",
+    "translation": "亮度偏移",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Luminance Uniformity",
+    "source": "Luminance Uniformity",
+    "translation": "亮度均匀度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Midpoint",
+    "source": "Midpoint",
+    "translation": "中点",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Midtones split",
+    "source": "Midtones split",
+    "translation": "中间调分割",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Moiré",
+    "source": "Moiré",
+    "translation": "摩尔纹",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Moving to %@",
+    "source": "Moving to %@",
+    "translation": "正在移动到 %@",
+    "context": [
+      "manual complete-template audit"
+    ]
+  },
+  {
+    "key": "No eyebrows were found",
+    "source": "No eyebrows were found",
+    "translation": "未找到眉毛",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/Masks.swift"
+    ]
+  },
+  {
+    "key": "No landscape regions were found in this photo.",
+    "source": "No landscape regions were found in this photo.",
+    "translation": "此照片中未找到风景区域。",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift"
+    ]
+  },
+  {
+    "key": "No lens profile on this Mac fits this photo. Put LCP files in your Lens Profiles folder, or install Lightroom Classic or Camera Raw",
+    "source": "No lens profile on this Mac fits this photo. Put LCP files in your Lens Profiles folder, or install Lightroom Classic or Camera Raw",
+    "translation": "此 Mac 上没有适用于此照片的镜头配置文件。请将 LCP 文件放入“镜头配置文件”文件夹，或安装 Lightroom Classic 或 Camera Raw。",
+    "context": [
+      "manual presentation audit"
+    ]
+  },
+  {
+    "key": "No mountains were found",
+    "source": "No mountains were found",
+    "translation": "未找到山脉",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/Masks.swift"
+    ]
+  },
+  {
+    "key": "No people were found in this photo.",
+    "source": "No people were found in this photo.",
+    "translation": "此照片中未找到人物。",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift"
+    ]
+  },
+  {
+    "key": "No snapshots",
+    "source": "No snapshots",
+    "translation": "没有快照",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/SidebarView.swift"
+    ]
+  },
+  {
+    "key": "Noise",
+    "source": "Noise",
+    "translation": "噪点",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Noise Reduction",
+    "source": "Noise Reduction",
+    "translation": "降噪",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift",
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
+    ]
+  },
+  {
+    "key": "None",
+    "source": "None",
+    "translation": "无",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BorderLayout.swift",
+      "packages/RedlampEngineAPI/Sources/ParameterID.swift",
+      "packages/RedlampUI/Sources/Inspector/FirmwareModelControls.swift"
+    ]
+  },
+  {
+    "key": "Not Now",
+    "source": "Not Now",
+    "translation": "暂不",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "O cycles the chosen overlays, ⇧O turns it",
+    "source": "O cycles the chosen overlays, ⇧O turns it",
+    "translation": "按 O 循环切换所选叠加层，按 ⇧O 开启或关闭叠加层",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+    ]
+  },
+  {
+    "key": "OK",
+    "source": "OK",
+    "translation": "好",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/BasicPanel.swift"
+    ]
+  },
+  {
+    "key": "OM System",
+    "source": "OM System",
+    "translation": "OM System",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/LensCorrection.swift"
+    ]
+  },
+  {
+    "key": "Off",
+    "source": "Off",
+    "translation": "关闭",
+    "context": [
+      "built-in choice presentation"
+    ]
+  },
+  {
+    "key": "On",
+    "source": "On",
+    "translation": "开启",
+    "context": [
+      "built-in choice presentation"
+    ]
+  },
+  {
+    "key": "One side can be at most %@ times the other.",
+    "source": "One side can be at most %@ times the other.",
+    "translation": "一边最长不得超过另一边的 %@ 倍。",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Opacity",
+    "source": "Opacity",
+    "translation": "不透明度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Open Film Looks",
+    "source": "Open Film Looks",
+    "translation": "打开胶片外观",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+    ]
+  },
+  {
+    "key": "Open Folder…",
+    "source": "Open Folder…",
+    "translation": "打开文件夹…",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Open a folder of photos to start editing",
+    "source": "Open a folder of photos to start editing",
+    "translation": "打开一个照片文件夹以开始编辑",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Orange",
+    "source": "Orange",
+    "translation": "橙色",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterID.swift"
+    ]
+  },
+  {
+    "key": "Orange Saturation",
+    "source": "Orange Saturation",
+    "translation": "橙色饱和度",
+    "context": [
+      "packages/RedlampUI/Sources/Model/ParameterNames.swift"
+    ]
+  },
+  {
+    "key": "Orientation",
+    "source": "Orientation",
+    "translation": "方向",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Outline what's chosen wherever it is in the photo; click one to remove it",
+    "source": "Outline what's chosen wherever it is in the photo; click one to remove it",
+    "translation": "在照片中勾勒所选内容的位置；点按可移除",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Overlay",
+    "source": "Overlay",
+    "translation": "叠加层",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Overlay Options",
+    "source": "Overlay Options",
+    "translation": "叠加层选项",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MasksPanel.swift"
+    ]
+  },
+  {
+    "key": "Overlay mode, color and opacity",
+    "source": "Overlay mode, color and opacity",
+    "translation": "叠加模式、颜色和不透明度",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MasksPanel.swift"
+    ]
+  },
+  {
+    "key": "PARTS",
+    "source": "PARTS",
+    "translation": "部件",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift"
+    ]
+  },
+  {
+    "key": "Paint into this brush",
+    "source": "Paint into this brush",
+    "translation": "在此画笔区域内绘制",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Paint over an edge to solve it again from the photo, hair by hair. [ and ] or ⌘-scroll change the size.",
+    "source": "Paint over an edge to solve it again from the photo, hair by hair. [ and ] or ⌘-scroll change the size.",
+    "translation": "沿边缘涂抹以根据照片重新逐发丝修复。按 [ 和 ] 或按住 ⌘ 滚动可调整画笔大小。",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Paint over an edge to solve it again, hair by hair",
+    "source": "Paint over an edge to solve it again, hair by hair",
+    "translation": "沿边缘涂抹以逐发丝重新修复",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Panasonic",
+    "source": "Panasonic",
+    "translation": "Panasonic",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/LensCorrection.swift"
+    ]
+  },
+  {
+    "key": "Parametric Curve",
+    "source": "Parametric Curve",
+    "translation": "参数曲线",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Phase 3",
+    "source": "Phase 3",
+    "translation": "阶段 3",
+    "context": [
+      "packages/RedlampUI/Sources/Model/EditorTypes.swift"
+    ]
+  },
+  {
+    "key": "Photo",
+    "source": "Photo",
+    "translation": "照片",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/BorderPanel.swift"
+    ]
+  },
+  {
+    "key": "Photo turns the canvas with the photo; Portrait keeps every photo of a set on a tall canvas",
+    "source": "Photo turns the canvas with the photo; Portrait keeps every photo of a set on a tall canvas",
+    "translation": "“照片”会随照片旋转画布；“纵向”会让同一组中的每张照片都保持纵向画布。",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/BorderPanel.swift"
+    ]
+  },
+  {
+    "key": "Photos Redlamp moves to the Trash show here until it's emptied",
+    "source": "Photos Redlamp moves to the Trash show here until it's emptied",
+    "translation": "Redlamp 移到废纸篓的照片会显示在此处，直到废纸篓清空",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/TrashRowViews.swift"
+    ]
+  },
+  {
+    "key": "Photos show here once the library has indexed a folder",
+    "source": "Photos show here once the library has indexed a folder",
+    "translation": "照片库完成文件夹索引后，照片会显示在此处",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+    ]
+  },
+  {
+    "key": "Plain",
+    "source": "Plain",
+    "translation": "普通",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BorderLayout.swift"
+    ]
+  },
+  {
+    "key": "Point Color",
+    "source": "Point Color",
+    "translation": "点颜色",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift",
+      "packages/RedlampUI/Sources/Inspector/AppKit/MasksPanelView.swift",
+      "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+    ]
+  },
+  {
+    "key": "Point Color Selector: click a colour on the photo to add a swatch",
+    "source": "Point Color Selector: click a colour on the photo to add a swatch",
+    "translation": "点颜色选择器：点按照片中的颜色以添加色板",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+    ]
+  },
+  {
+    "key": "Point Color Selector: click the photo to pick the selected swatch's colour again",
+    "source": "Point Color Selector: click the photo to pick the selected swatch's colour again",
+    "translation": "点颜色选择器：点按照片以重新取样所选色板的颜色",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+    ]
+  },
+  {
+    "key": "Point Curve",
+    "source": "Point Curve",
+    "translation": "点曲线",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Portrait",
+    "source": "Portrait",
+    "translation": "纵向",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/BorderLayout.swift",
+      "packages/RedlampUI/Sources/Inspector/BorderPanel.swift"
+    ]
+  },
+  {
+    "key": "Post-Crop Vignetting",
+    "source": "Post-Crop Vignetting",
+    "translation": "裁剪后晕影",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
+    ]
+  },
+  {
+    "key": "Presence",
+    "source": "Presence",
+    "translation": "质感",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift",
+      "packages/RedlampUI/Sources/Inspector/AppKit/BasicPanelView.swift",
+      "packages/RedlampUI/Sources/Inspector/BasicPanel.swift"
+    ]
+  },
+  {
+    "key": "Preview",
+    "source": "Preview",
+    "translation": "预览",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Preview: %@",
+    "source": "Preview: %@",
+    "translation": "预览：%@",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift",
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Previous",
+    "source": "Previous",
+    "translation": "上一个",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Print Border",
+    "source": "Print Border",
+    "translation": "打印边框",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterID.swift"
+    ]
+  },
+  {
+    "key": "Process",
+    "source": "Process",
+    "translation": "处理",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Process Version",
+    "source": "Process Version",
+    "translation": "处理版本",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Profile",
+    "source": "Profile",
+    "translation": "配置文件",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
+    ]
+  },
+  {
+    "key": "Profile Corrections",
+    "source": "Profile Corrections",
+    "translation": "配置文件校正",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Profile can't be used: %@",
+    "source": "Profile can't be used: %@",
+    "translation": "无法使用配置文件：%@",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Profile not on this Mac: %@",
+    "source": "Profile not on this Mac: %@",
+    "translation": "此 Mac 上没有此配置文件：%@",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Profile, film, simulation and LUT list a whole kind.",
+    "source": "Profile, film, simulation and LUT list a whole kind.",
+    "translation": "“配置文件”、“胶片”、“模拟”和“LUT”会列出整个类别。",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift"
+    ]
+  },
+  {
+    "key": "Purple",
+    "source": "Purple",
+    "translation": "紫色",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterID.swift"
+    ]
+  },
+  {
+    "key": "Purple Amount",
+    "source": "Purple Amount",
+    "translation": "紫色强度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Purple Hue High",
+    "source": "Purple Hue High",
+    "translation": "紫色高色色相",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Purple Hue Low",
+    "source": "Purple Hue Low",
+    "translation": "紫色低色色相",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Q",
+    "source": "Q",
+    "translation": "Q",
+    "context": [
+      "packages/RedlampUI/Sources/Model/EditorTypes.swift"
+    ]
+  },
+  {
+    "key": "R",
+    "source": "R",
+    "translation": "R",
+    "context": [
+      "packages/RedlampUI/Sources/Model/EditorTypes.swift"
+    ]
+  },
+  {
+    "key": "RAW from most cameras (ARW, CR3, NEF, RAF, DNG…), plus JPEG, HEIC and TIFF.\nOr drop files and folders here.",
+    "source": "RAW from most cameras (ARW, CR3, NEF, RAF, DNG…), plus JPEG, HEIC and TIFF.\nOr drop files and folders here.",
+    "translation": "支持大多数相机的 RAW 格式（ARW、CR3、NEF、RAF、DNG…），以及 JPEG、HEIC 和 TIFF。\n也可以将文件和文件夹拖放到此处。",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "REGIONS",
+    "source": "REGIONS",
+    "translation": "区域",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift"
+    ]
+  },
+  {
+    "key": "RESET %@",
+    "source": "RESET %@",
+    "translation": "重置 %@",
+    "context": [
+      "DesignSystem/ParameterSlider.swift"
+    ]
+  },
+  {
+    "key": "Radius",
+    "source": "Radius",
+    "translation": "半径",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Range",
+    "source": "Range",
+    "translation": "范围",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+    ]
+  },
+  {
+    "key": "Raw and JPEG Pairs",
+    "source": "Raw and JPEG Pairs",
+    "translation": "RAW 与 JPEG 配对",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+    ]
+  },
+  {
+    "key": "Read the licence",
+    "source": "Read the licence",
+    "translation": "阅读许可证",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Realign red and blue fringes at edges, from the lens profile or measured from the photo",
+    "source": "Realign red and blue fringes at edges, from the lens profile or measured from the photo",
+    "translation": "根据镜头配置文件或从照片中测得的数值，重新对齐边缘的红蓝色边",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Recipe Amount",
+    "source": "Recipe Amount",
+    "translation": "配方强度",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+    ]
+  },
+  {
+    "key": "Recipes",
+    "source": "Recipes",
+    "translation": "配方",
+    "context": [
+      "packages/RedlampUI/Sources/Model/EditorTypes.swift",
+      "packages/RedlampUI/Sources/Sidebar/SidebarView.swift"
+    ]
+  },
+  {
+    "key": "Red",
+    "source": "Red",
+    "translation": "红色",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Red Eye Correction",
+    "source": "Red Eye Correction",
+    "translation": "红眼校正",
+    "context": [
+      "packages/RedlampUI/Sources/Model/EditorTypes.swift"
+    ]
+  },
+  {
+    "key": "Red Primary",
+    "source": "Red Primary",
+    "translation": "红色原色",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
+    ]
+  },
+  {
+    "key": "Red Shift",
+    "source": "Red Shift",
+    "translation": "红色偏移",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Redlamp",
+    "source": "Redlamp",
+    "translation": "Redlamp",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/LensCorrection.swift"
+    ]
+  },
+  {
+    "key": "Reference L*",
+    "source": "Reference L*",
+    "translation": "参考 L*",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CalibrationTargetPopover.swift"
+    ]
+  },
+  {
+    "key": "Refine",
+    "source": "Refine",
+    "translation": "优化",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Refine Edge Brush",
+    "source": "Refine Edge Brush",
+    "translation": "边缘优化画笔",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Refine Edges",
+    "source": "Refine Edges",
+    "translation": "优化边缘",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Refine Edges, Refine Edge Brush, Delete",
+    "source": "Refine Edges, Refine Edge Brush, Delete",
+    "translation": "优化边缘、边缘优化画笔、删除",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Region",
+    "source": "Region",
+    "translation": "区域",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ToneCurvePanelView.swift",
+      "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift"
+    ]
+  },
+  {
+    "key": "Remove",
+    "source": "Remove",
+    "translation": "移除",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/Retouch.swift",
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Remove All",
+    "source": "Remove All",
+    "translation": "全部移除",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Remove Chromatic Aberration",
+    "source": "Remove Chromatic Aberration",
+    "translation": "移除色差",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Remove Dust",
+    "source": "Remove Dust",
+    "translation": "移除灰尘",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Remove Last",
+    "source": "Remove Last",
+    "translation": "移除上一个",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Remove Upright's perspective and rotation",
+    "source": "Remove Upright's perspective and rotation",
+    "translation": "移除 Upright 的透视校正和旋转",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Remove everything outlined, as one step",
+    "source": "Remove everything outlined, as one step",
+    "translation": "一次操作移除所有轮廓所示内容",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Remove fills the spot from the photo around it; Heal matches a source to the light around the spot; Clone copies it as it is",
+    "source": "Remove fills the spot from the photo around it; Heal matches a source to the light around the spot; Clone copies it as it is",
+    "translation": "“移除”用修复点周围的照片内容填充；“修复”匹配来源与修复点周围的光照；“克隆”按原样复制来源。",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Remove from Base Looks",
+    "source": "Remove from Base Looks",
+    "translation": "从基础外观中移除",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarCellView.swift"
+    ]
+  },
+  {
+    "key": "Remove from Folders",
+    "source": "Remove from Folders",
+    "translation": "从文件夹中移除",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/FolderRowViews.swift"
+    ]
+  },
+  {
+    "key": "Remove this %@",
+    "source": "Remove this %@",
+    "translation": "移除此%@",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/HealOverlayView.swift"
+    ]
+  },
+  {
+    "key": "Rename, Duplicate, Save as Mask Preset, Delete",
+    "source": "Rename, Duplicate, Save as Mask Preset, Delete",
+    "translation": "重命名、复制、另存为蒙版预设、删除",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Rename…",
+    "source": "Rename…",
+    "translation": "重命名…",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Repaint this spot with the image model, with %@ fills to choose from",
+    "source": "Repaint this spot with the image model, with %@ fills to choose from",
+    "translation": "使用图像模型重新绘制此区域，并提供 %@ 个填充结果供选择",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Report a Bug about edits not saving",
+    "source": "Report a Bug about edits not saving",
+    "translation": "报告编辑无法保存的问题",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/SaveErrorBanner.swift"
+    ]
+  },
+  {
+    "key": "Report a Bug about this message",
+    "source": "Report a Bug about this message",
+    "translation": "报告此消息的问题",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MasksPanel.swift"
+    ]
+  },
+  {
+    "key": "Report a Bug about this photo not opening",
+    "source": "Report a Bug about this photo not opening",
+    "translation": "报告此照片无法打开的问题",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Report a Bug or Send Feedback",
+    "source": "Report a Bug or Send Feedback",
+    "translation": "报告问题或发送反馈",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/EditorWindowController.swift"
+    ]
+  },
+  {
+    "key": "Report…",
+    "source": "Report…",
+    "translation": "报告…",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Reset",
+    "source": "Reset",
+    "translation": "重置",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/CropToolPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Reset %@",
+    "source": "Reset %@",
+    "translation": "重置 %@",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PanelSection.swift"
+    ]
+  },
+  {
+    "key": "Reset Adjustments",
+    "source": "Reset Adjustments",
+    "translation": "重置调整",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Reset all settings (⇧⌘R)",
+    "source": "Reset all settings (⇧⌘R)",
+    "translation": "重置所有设置（⇧⌘R）",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Reset the mask's Curves",
+    "source": "Reset the mask's Curves",
+    "translation": "重置蒙版曲线",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Retry",
+    "source": "Retry",
+    "translation": "重试",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/SaveErrorBanner.swift"
+    ]
+  },
+  {
+    "key": "Rotate",
+    "source": "Rotate",
+    "translation": "旋转",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Rotate Left (⌘[)",
+    "source": "Rotate Left (⌘[)",
+    "translation": "向左旋转（⌘[）",
+    "context": [
+      "manual presentation audit"
+    ]
+  },
+  {
+    "key": "Rotate Right (⌘])",
+    "source": "Rotate Right (⌘])",
+    "translation": "向右旋转（⌘]）",
+    "context": [
+      "manual presentation audit"
+    ]
+  },
+  {
+    "key": "Rotate and Flip",
+    "source": "Rotate and Flip",
+    "translation": "旋转和翻转",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift"
+    ]
+  },
+  {
+    "key": "Roughness",
+    "source": "Roughness",
+    "translation": "粗糙度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Roundness",
+    "source": "Roundness",
+    "translation": "圆度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "SELECT id, parent, path FROM folders",
+    "source": "SELECT id, parent, path FROM folders",
+    "doNotTranslate": true,
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/FolderCounts.swift"
+    ]
+  },
+  {
+    "key": "Sample again",
+    "source": "Sample again",
+    "translation": "重新取样",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Saturation",
+    "source": "Saturation",
+    "translation": "饱和度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Saturation Range",
+    "source": "Saturation Range",
+    "translation": "饱和度范围",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Saturation Shift",
+    "source": "Saturation Shift",
+    "translation": "饱和度偏移",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Saturation Uniformity",
+    "source": "Saturation Uniformity",
+    "translation": "饱和度均匀度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Save",
+    "source": "Save",
+    "translation": "保存",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Save Current Settings as Effect…",
+    "source": "Save Current Settings as Effect…",
+    "translation": "将当前设置保存为效果…",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Save Effect",
+    "source": "Save Effect",
+    "translation": "保存效果",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Save Mask Preset",
+    "source": "Save Mask Preset",
+    "translation": "保存蒙版预设",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Save as Mask Preset…",
+    "source": "Save as Mask Preset…",
+    "translation": "另存为蒙版预设…",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Scale",
+    "source": "Scale",
+    "translation": "缩放",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Scratches",
+    "source": "Scratches",
+    "translation": "划痕",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Search Base Looks by name, maker or kind: kodak, slide, black and white. ",
+    "source": "Search Base Looks by name, maker or kind: kodak, slide, black and white. ",
+    "translation": "按名称、制作方或类型搜索基础外观：kodak、幻灯片、黑白。",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift"
+    ]
+  },
+  {
+    "key": "Search recipes by name or tag. Lightroom's words work too: preset, profile, LUT.",
+    "source": "Search recipes by name or tag. Lightroom's words work too: preset, profile, LUT.",
+    "translation": "按名称或标签搜索配方。也支持 Lightroom 术语：preset、profile、LUT。",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SidebarListView.swift"
+    ]
+  },
+  {
+    "key": "Select a mask to edit its adjustments.",
+    "source": "Select a mask to edit its adjustments.",
+    "translation": "选择蒙版以编辑其调整。",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Send Feedback…",
+    "source": "Send Feedback…",
+    "translation": "发送反馈…",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Separate masks, one for each person",
+    "source": "Separate masks, one for each person",
+    "translation": "为每个人分别创建蒙版",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PeoplePickerView.swift"
+    ]
+  },
+  {
+    "key": "Separate masks, one for each region",
+    "source": "Separate masks, one for each region",
+    "translation": "为每个区域分别创建蒙版",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/LandscapePickerView.swift"
+    ]
+  },
+  {
+    "key": "Set Exposure so this patch reads its reference; nothing is kept for the camera",
+    "source": "Set Exposure so this patch reads its reference; nothing is kept for the camera",
+    "translation": "调整曝光，使此色块达到参考值；不会保存相机校准",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CalibrationTargetPopover.swift"
+    ]
+  },
+  {
+    "key": "Set This Photo's Exposure",
+    "source": "Set This Photo's Exposure",
+    "translation": "设置此照片的曝光",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CalibrationTargetPopover.swift"
+    ]
+  },
+  {
+    "key": "Set as Target Collection",
+    "source": "Set as Target Collection",
+    "translation": "设为目标收藏集",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+    ]
+  },
+  {
+    "key": "Set the mask's sliders and Curves from an effect, or keep them as one",
+    "source": "Set the mask's sliders and Curves from an effect, or keep them as one",
+    "translation": "将效果中的滑块和曲线设置应用到蒙版，或将它们作为整体保留",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Set to %@",
+    "source": "Set to %@",
+    "translation": "设为 %@",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Setup",
+    "source": "Setup",
+    "translation": "设置",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/LensProfileMenus.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift"
+    ]
+  },
+  {
+    "key": "Shade",
+    "source": "Shade",
+    "translation": "阴处",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/WhiteBalance.swift"
+    ]
+  },
+  {
+    "key": "Shadow",
+    "source": "Shadow",
+    "translation": "阴影",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/FirmwareModelControls.swift"
+    ]
+  },
+  {
+    "key": "Shadows",
+    "source": "Shadows",
+    "translation": "阴影",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Shadows Hue",
+    "source": "Shadows Hue",
+    "translation": "阴影色相",
+    "context": [
+      "packages/RedlampUI/Sources/Model/ParameterNames.swift"
+    ]
+  },
+  {
+    "key": "Shadows and reflections",
+    "source": "Shadows and reflections",
+    "translation": "阴影和倒影",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/HealToolPanel.swift"
+    ]
+  },
+  {
+    "key": "Shadows split",
+    "source": "Shadows split",
+    "translation": "阴影分割",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Shape",
+    "source": "Shape",
+    "translation": "形状",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Sharpening",
+    "source": "Sharpening",
+    "translation": "锐化",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/SettingsSelection.swift",
+      "packages/RedlampUI/Sources/Inspector/AppKit/ReferencePanelViews.swift",
+      "packages/RedlampUI/Sources/Inspector/ReferencePanels.swift",
+      "packages/RedlampUI/Sources/Model/AdjustmentSearch.swift"
+    ]
+  },
+  {
+    "key": "Sharpness",
+    "source": "Sharpness",
+    "translation": "锐度",
+    "context": [
+      "packages/RedlampEngineAPI/Sources/ParameterSpec.swift (ParameterCatalog labels only)"
+    ]
+  },
+  {
+    "key": "Shift",
+    "source": "Shift",
+    "translation": "偏移",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/PointColorControls.swift"
+    ]
+  },
+  {
+    "key": "Show",
+    "source": "Show",
+    "translation": "显示",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SourceRowViews.swift"
+    ]
+  },
+  {
+    "key": "Show %@",
+    "source": "Show %@",
+    "translation": "显示 %@",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Show All Sections",
+    "source": "Show All Sections",
+    "translation": "显示所有分区",
+    "context": [
+      "packages/RedlampUI/Sources/Sidebar/AppKit/SourcePanels.swift"
+    ]
+  },
+  {
+    "key": "Show Clipping (J)",
+    "source": "Show Clipping (J)",
+    "translation": "显示溢出警告（J）",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/CanvasArea.swift"
+    ]
+  },
+  {
+    "key": "Show Filmstrip",
+    "source": "Show Filmstrip",
+    "translation": "显示胶片栏",
+    "context": [
+      "packages/RedlampUI/Sources/Editor/EditorWindowController.swift"
+    ]
+  },
+  {
+    "key": "Show Luminance Map",
+    "source": "Show Luminance Map",
+    "translation": "显示亮度映射",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift"
+    ]
+  },
+  {
+    "key": "Show Overlay (O)",
+    "source": "Show Overlay (O)",
+    "translation": "显示叠加层（O）",
+    "context": [
+      "packages/RedlampUI/Sources/Inspector/MasksPanel.swift"
+    ]
+  }
+]

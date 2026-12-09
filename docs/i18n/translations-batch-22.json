@@ -1,0 +1,814 @@
+[
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.005",
+    "source": "The file states no white balance; Redlamp uses a neutral one.",
+    "context": [],
+    "translation": "文件未记录白平衡；Redlamp 使用中性白平衡。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.006",
+    "source": "The colour matrix and the camera's white balance are there.",
+    "context": [],
+    "translation": "文件包含颜色矩阵和相机白平衡。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.007",
+    "source": "Not measured for this sensor.",
+    "context": [],
+    "translation": "未对该传感器进行测量。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.008",
+    "source": "No empty strips along the edges.",
+    "context": [],
+    "translation": "边缘没有空白带。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.009",
+    "source": "Dark along the edges, as the camera's JPEG is: the lens's image circle, not the decode.",
+    "context": [],
+    "translation": "边缘较暗，与相机 JPEG 一致：这是镜头成像圈所致，并非解码问题。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.010",
+    "source": "The default edit rendered.",
+    "context": [],
+    "translation": "已渲染默认编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.011",
+    "source": "Redlamp couldn't render the default edit.",
+    "context": [],
+    "translation": "Redlamp 无法渲染默认编辑。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.012",
+    "source": "The comparison couldn't be made.",
+    "context": [],
+    "translation": "无法进行比较。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.013",
+    "source": "The file embeds no JPEG to compare with.",
+    "context": [],
+    "translation": "文件中没有内嵌 JPEG 可供比较。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.014",
+    "source": "The same way up as the camera's.",
+    "context": [],
+    "translation": "方向与相机拍摄的图像一致。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.015",
+    "source": "Too few midtones to compare.",
+    "context": [],
+    "translation": "中间调不足，无法比较。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.016",
+    "source": "The camera's JPEG is black and white.",
+    "context": [],
+    "translation": "相机 JPEG 为黑白图像。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.017",
+    "source": "Too few neutral areas to compare.",
+    "context": [],
+    "translation": "中性色区域太少，无法比较。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.018",
+    "source": "No white highlights to compare.",
+    "context": [],
+    "translation": "没有白色高光可供比较。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.019",
+    "source": "White where the camera's highlights are white.",
+    "context": [],
+    "translation": "相机高光为白色的区域也呈白色。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.020",
+    "source": "Colours not compared.",
+    "context": [],
+    "translation": "未比较颜色。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.021",
+    "source": "The black level (%@) agrees with the sensor.",
+    "context": [],
+    "translation": "黑电平（%@）与传感器数据一致。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.022",
+    "source": "The black level may be wrong: the masked margins sit at %@, not the stated %@.",
+    "context": [],
+    "translation": "黑电平可能不正确：遮罩边缘为 %@，而非标称值 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.023",
+    "source": "The black level may be wrong: many photosites sit %@%% of the range below it.",
+    "context": [],
+    "translation": "黑电平可能不正确：许多感光点的数值比它低 %@%% 的范围。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.024",
+    "source": "The black level may be wrong: the masked margins sit at %@, not the stated %@; many photosites sit %@%% of the range below it.",
+    "context": [],
+    "translation": "黑电平可能不正确：遮罩边缘为 %@，而非标称值 %@；许多感光点的数值比它低 %@%% 的范围。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.025",
+    "source": "The white level (%@) is barely above black (%@).",
+    "context": [],
+    "translation": "白电平（%@）仅略高于黑电平（%@）。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.026",
+    "source": "The white level is %@.",
+    "context": [],
+    "translation": "白电平为 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.027",
+    "source": "The white level is %@, where the highlights clip.",
+    "context": [],
+    "translation": "白电平为 %@，该处高光会溢出。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.028",
+    "source": "Photosites clip at %@ (LibRaw states %@), which Redlamp uses.",
+    "context": [],
+    "translation": "感光点在 %@ 处溢出（LibRaw 报告为 %@）；Redlamp 使用此值。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.029",
+    "source": "The camera's white balance looks implausible (red %@, blue %@).",
+    "context": [],
+    "translation": "相机白平衡似乎不合理（红色 %@，蓝色 %@）。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.030",
+    "source": "Redlamp's is turned %@° from the camera's.",
+    "context": [],
+    "translation": "Redlamp 的白平衡相对相机旋转了 %@°。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.031",
+    "source": "Framed like the camera's (scale %@, offset %@).",
+    "context": [],
+    "translation": "取景与相机一致（缩放 %@，偏移 %@）。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.032",
+    "source": "Framed differently from the camera's: scale %@, offset %@, aspect %@ against %@.",
+    "context": [],
+    "translation": "取景与相机不同：缩放 %@，偏移 %@，长宽比 %@（相机为 %@）。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.033",
+    "source": "Framed differently from the camera's: scale %@, offset %@, aspect %@ against %@. Often the camera's own lens correction, which Redlamp doesn't read for every maker.",
+    "context": [],
+    "translation": "取景与相机不同：缩放 %@，偏移 %@，长宽比 %@（相机为 %@）。这通常是相机自身镜头校正所致，Redlamp 尚不能读取所有厂商的配置文件。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.034",
+    "source": "The same detail as the camera's (correlation %@).",
+    "context": [],
+    "translation": "细节与相机相同（相关系数 %@）。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.035",
+    "source": "The detail doesn't match the camera's well (correlation %@).",
+    "context": [],
+    "translation": "细节与相机不太匹配（相关系数 %@）。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.036",
+    "source": "Brighter than the camera's by %@ stops in the midtones.",
+    "context": [],
+    "translation": "中间调比相机亮 %@ 档。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.037",
+    "source": "Darker than the camera's by %@ stops in the midtones.",
+    "context": [],
+    "translation": "中间调比相机暗 %@ 档。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.038",
+    "source": "Neutral where the camera's is (%@).",
+    "context": [],
+    "translation": "相机呈中性色的区域也呈中性色（%@）。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.039",
+    "source": "A colour cast where the camera's is neutral (%@).",
+    "context": [],
+    "translation": "相机呈中性色的区域出现了色偏（%@）。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.040",
+    "source": "Tinted where the camera's highlights are white (%@).",
+    "context": [],
+    "translation": "相机高光为白色的区域带有色调（%@）。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.041",
+    "source": "Colours differ from the camera's by %@ on average, its picture style included.",
+    "context": [],
+    "translation": "包括相机图片风格在内，颜色与相机平均相差 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.042",
+    "source": "Lines at the black level: %@ along the top.",
+    "context": [],
+    "translation": "黑电平处有线条：上边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.043",
+    "source": "Lines at the black level: %@ along the bottom.",
+    "context": [],
+    "translation": "黑电平处有线条：下边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.044",
+    "source": "Lines at the black level: %@ along the left.",
+    "context": [],
+    "translation": "黑电平处有线条：左边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.045",
+    "source": "Lines at the black level: %@ along the right.",
+    "context": [],
+    "translation": "黑电平处有线条：右边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.046",
+    "source": "Lines at the black level: %@ along the top, %@ along the bottom.",
+    "context": [],
+    "translation": "黑电平处有线条：上边缘 %@，下边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.047",
+    "source": "Lines at the black level: %@ along the top, %@ along the left.",
+    "context": [],
+    "translation": "黑电平处有线条：上边缘 %@，左边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.048",
+    "source": "Lines at the black level: %@ along the top, %@ along the right.",
+    "context": [],
+    "translation": "黑电平处有线条：上边缘 %@，右边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.049",
+    "source": "Lines at the black level: %@ along the bottom, %@ along the left.",
+    "context": [],
+    "translation": "黑电平处有线条：下边缘 %@，左边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.050",
+    "source": "Lines at the black level: %@ along the bottom, %@ along the right.",
+    "context": [],
+    "translation": "黑电平处有线条：下边缘 %@，右边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.051",
+    "source": "Lines at the black level: %@ along the left, %@ along the right.",
+    "context": [],
+    "translation": "黑电平处有线条：左边缘 %@，右边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.052",
+    "source": "Lines at the black level: %@ along the top, %@ along the bottom, %@ along the left.",
+    "context": [],
+    "translation": "黑电平处有线条：上边缘 %@，下边缘 %@，左边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.053",
+    "source": "Lines at the black level: %@ along the top, %@ along the bottom, %@ along the right.",
+    "context": [],
+    "translation": "黑电平处有线条：上边缘 %@，下边缘 %@，右边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.054",
+    "source": "Lines at the black level: %@ along the top, %@ along the left, %@ along the right.",
+    "context": [],
+    "translation": "黑电平处有线条：上边缘 %@，左边缘 %@，右边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.055",
+    "source": "Lines at the black level: %@ along the bottom, %@ along the left, %@ along the right.",
+    "context": [],
+    "translation": "黑电平处有线条：下边缘 %@，左边缘 %@，右边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.056",
+    "source": "Lines at the black level: %@ along the top, %@ along the bottom, %@ along the left, %@ along the right.",
+    "context": [],
+    "translation": "黑电平处有线条：上边缘 %@，下边缘 %@，左边缘 %@，右边缘 %@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.057",
+    "source": "Redlamp couldn't open the file: %@.",
+    "context": [],
+    "translation": "Redlamp 无法打开文件：%@。"
+  },
+  {
+    "table": "Auxiliary",
+    "key": "cameraBench.summary.058",
+    "source": "%@ aren't supported yet.",
+    "context": [],
+    "translation": "目前尚不支持 %@。"
+  },
+  {
+    "table": "Palette",
+    "key": "type a value or a name",
+    "source": "type a value or a name",
+    "context": [],
+    "translation": "输入数值或名称"
+  },
+  {
+    "table": "Palette",
+    "key": "Add %lld to It",
+    "source": "Add %lld to It",
+    "context": [],
+    "translation": "将 %lld 加到其中"
+  },
+  {
+    "table": "Palette",
+    "key": "Add to %lld",
+    "source": "Add to %lld",
+    "context": [],
+    "translation": "添加到 %lld"
+  },
+  {
+    "table": "Palette",
+    "key": "exposure 0.7",
+    "source": "exposure 0.7",
+    "context": [],
+    "translation": "exposure 0.7"
+  },
+  {
+    "table": "Develop",
+    "key": "your Lens Profiles folder",
+    "source": "your Lens Profiles folder",
+    "context": [],
+    "translation": "你的 Lens Profiles 文件夹"
+  },
+  {
+    "table": "Develop",
+    "key": "your Camera Raw lens profiles",
+    "source": "your Camera Raw lens profiles",
+    "context": [],
+    "translation": "你的 Camera Raw 镜头配置文件"
+  },
+  {
+    "table": "Develop",
+    "key": "Camera Raw's lens profiles",
+    "source": "Camera Raw's lens profiles",
+    "context": [],
+    "translation": "Camera Raw 的镜头配置文件"
+  },
+  {
+    "table": "Develop",
+    "key": "your Camera Raw",
+    "source": "your Camera Raw",
+    "context": [],
+    "translation": "你的 Camera Raw 文件夹"
+  },
+  {
+    "table": "Develop",
+    "key": "lens profile",
+    "source": "lens profile",
+    "context": [],
+    "translation": "镜头配置文件"
+  },
+  {
+    "table": "Develop",
+    "key": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks panel, with search.",
+    "source": "The look under every slider (Lightroom: Profile). Every look, film stock and LUT is in the Base Looks panel, with search.",
+    "context": [],
+    "translation": "每个滑块下方的外观（Lightroom 中称为“配置文件”）。所有外观、胶片类型和 LUT 都位于“基础外观”面板中，并可搜索。"
+  },
+  {
+    "table": "Develop",
+    "key": "Search recipes",
+    "source": "Search recipes",
+    "context": [],
+    "translation": "搜索配方"
+  },
+  {
+    "table": "Develop",
+    "key": "Search Base Looks",
+    "source": "Search Base Looks",
+    "context": [],
+    "translation": "搜索基础外观"
+  },
+  {
+    "table": "Develop",
+    "key": "Search Base Looks by name, maker or kind: kodak, slide, black and white. Profile, film, simulation and LUT list a whole kind.",
+    "source": "Search Base Looks by name, maker or kind: kodak, slide, black and white. Profile, film, simulation and LUT list a whole kind.",
+    "context": [],
+    "translation": "按名称、制作方或类型搜索基础外观：kodak、slide、black and white。输入 Profile、film、simulation 或 LUT 可列出整个类别。"
+  },
+  {
+    "table": "Develop",
+    "key": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. Double-click to reset.",
+    "source": "Strength of “%@”. 0 leaves the photo as it was; 200 goes twice as far. Double-click to reset.",
+    "context": [],
+    "translation": "“%@”的强度。0 表示保持照片原样；200 表示效果加倍。双击可重置。"
+  },
+  {
+    "table": "Develop",
+    "key": "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them where they were, with their edits; emptying the Trash removes them for good.",
+    "source": "The photos Redlamp moved to the Trash that are still there. Put Back (⌘⌫) puts them where they were, with their edits; emptying the Trash removes them for good.",
+    "context": [],
+    "translation": "Redlamp 移到废纸篓且仍在其中的照片。“放回”（⌘⌫）可连同编辑一起还原到原位置；清空废纸篓后将无法恢复。"
+  },
+  {
+    "table": "Develop",
+    "key": "Recently Trashed",
+    "source": "Recently Trashed",
+    "context": [],
+    "translation": "最近删除"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.trash",
+    "source": "trash",
+    "context": [],
+    "translation": "废纸篓"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.litter",
+    "source": "litter",
+    "context": [],
+    "translation": "垃圾"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.plasticBag",
+    "source": "plastic bag",
+    "context": [],
+    "translation": "塑料袋"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.bottle",
+    "source": "bottle",
+    "context": [],
+    "translation": "瓶子"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.can",
+    "source": "can",
+    "context": [],
+    "translation": "罐子"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.cigaretteButt",
+    "source": "cigarette butt",
+    "context": [],
+    "translation": "烟头"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.powerLine",
+    "source": "power line",
+    "context": [],
+    "translation": "电线"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.cable",
+    "source": "cable",
+    "context": [],
+    "translation": "缆线"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.sign",
+    "source": "sign",
+    "context": [],
+    "translation": "标牌"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.trafficCone",
+    "source": "traffic cone",
+    "context": [],
+    "translation": "交通锥"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.car",
+    "source": "car",
+    "context": [],
+    "translation": "汽车"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.person",
+    "source": "person",
+    "context": [],
+    "translation": "人物"
+  },
+  {
+    "table": "Develop",
+    "key": "findThing.bird",
+    "source": "bird",
+    "context": [],
+    "translation": "鸟类"
+  },
+  {
+    "table": "Develop",
+    "key": "Remove from Favorites",
+    "source": "Remove from Favorites",
+    "context": [],
+    "translation": "从收藏夹中移除"
+  },
+  {
+    "table": "Develop",
+    "key": "Add to Favorites",
+    "source": "Add to Favorites",
+    "context": [],
+    "translation": "添加到收藏夹"
+  },
+  {
+    "table": "Develop",
+    "key": "Hide “%@”",
+    "source": "Hide “%@”",
+    "context": [],
+    "translation": "隐藏“%@”"
+  },
+  {
+    "table": "Develop",
+    "key": "Show “%@”",
+    "source": "Show “%@”",
+    "context": [],
+    "translation": "显示“%@”"
+  },
+  {
+    "table": "Develop",
+    "key": "1 new photo",
+    "source": "1 new photo",
+    "context": [],
+    "translation": "1 张新照片"
+  },
+  {
+    "table": "Develop",
+    "key": "%@ new photos",
+    "source": "%@ new photos",
+    "context": [],
+    "translation": "%@ 张新照片"
+  },
+  {
+    "table": "Develop",
+    "key": "Import 1 New Photo",
+    "source": "Import 1 New Photo",
+    "context": [],
+    "translation": "导入 1 张新照片"
+  },
+  {
+    "table": "Develop",
+    "key": "Import %@ New Photos",
+    "source": "Import %@ New Photos",
+    "context": [],
+    "translation": "导入 %@ 张新照片"
+  },
+  {
+    "table": "Develop",
+    "key": "Adobe's camera profile for the %@, read from %@.",
+    "source": "Adobe's camera profile for the %@, read from %@.",
+    "context": [],
+    "translation": "从 %@ 读取的 %@ Adobe 相机配置文件。"
+  },
+  {
+    "table": "Develop",
+    "key": "A camera profile for the %@, read from %@.",
+    "source": "A camera profile for the %@, read from %@.",
+    "context": [],
+    "translation": "从 %@ 读取的 %@ 相机配置文件。"
+  },
+  {
+    "table": "Develop",
+    "key": "allows copying",
+    "source": "allows copying",
+    "context": [],
+    "translation": "允许复制"
+  },
+  {
+    "table": "Develop",
+    "key": "may be embedded where it's used",
+    "source": "may be embedded where it's used",
+    "context": [],
+    "translation": "可嵌入到使用它的文件中"
+  },
+  {
+    "table": "Develop",
+    "key": "is never to be embedded",
+    "source": "is never to be embedded",
+    "context": [],
+    "translation": "不得嵌入"
+  },
+  {
+    "table": "Develop",
+    "key": "has no restrictions",
+    "source": "has no restrictions",
+    "context": [],
+    "translation": "没有限制"
+  },
+  {
+    "table": "Develop",
+    "key": " Its embed policy %@; Redlamp never copies or embeds it.",
+    "source": " Its embed policy %@; Redlamp never copies or embeds it.",
+    "context": [],
+    "translation": " 嵌入策略为 %@；Redlamp 绝不会复制或嵌入此文件。"
+  },
+  {
+    "table": "Develop",
+    "key": "Adobe's look over the camera's %@, read from %@.",
+    "source": "Adobe's look over the camera's %@, read from %@.",
+    "context": [],
+    "translation": "从 %@ 读取的 Adobe 外观，应用于相机配置文件 %@。"
+  },
+  {
+    "table": "Develop",
+    "key": "A look over the camera's %@, read from %@.",
+    "source": "A look over the camera's %@, read from %@.",
+    "context": [],
+    "translation": "从 %@ 读取的外观，应用于相机配置文件 %@。"
+  },
+  {
+    "table": "Develop",
+    "key": " Redlamp leaves out what it sets besides its tables: %@.",
+    "source": " Redlamp leaves out what it sets besides its tables: %@.",
+    "context": [],
+    "translation": " Redlamp 会忽略其查找表以外的设置：%@。"
+  },
+  {
+    "table": "Develop",
+    "key": "mask.duplicateName",
+    "source": "%@ Copy",
+    "context": [],
+    "translation": "%@ 副本"
+  },
+  {
+    "table": "Develop",
+    "key": "Duplicate %@",
+    "source": "Duplicate %@",
+    "context": [],
+    "translation": "复制 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Duplicate and Invert %@",
+    "source": "Duplicate and Invert %@",
+    "context": [],
+    "translation": "复制并反转 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "Show Only %@",
+    "source": "Show Only %@",
+    "context": [],
+    "translation": "仅显示 %@"
+  },
+  {
+    "table": "Develop",
+    "key": "New Source",
+    "source": "New Source",
+    "context": [],
+    "translation": "新来源"
+  },
+  {
+    "table": "Develop",
+    "key": "Add to Object",
+    "source": "Add to Object",
+    "context": [],
+    "translation": "添加到对象选择"
+  },
+  {
+    "table": "Develop",
+    "key": "Spot %@",
+    "source": "Spot %@",
+    "context": [],
+    "translation": "修复点 %@"
+  },
+  {
+    "table": "Shell",
+    "key": "Original",
+    "source": "Original",
+    "context": [],
+    "translation": "原片"
+  },
+  {
+    "table": "Shell",
+    "key": "Quit Redlamp?",
+    "source": "Quit Redlamp?",
+    "context": [],
+    "translation": "要退出 Redlamp 吗？"
+  },
+  {
+    "table": "Shell",
+    "key": "Quit",
+    "source": "Quit",
+    "context": [],
+    "translation": "退出"
+  },
+  {
+    "table": "Shell",
+    "key": "Cancel",
+    "source": "Cancel",
+    "context": [],
+    "translation": "取消"
+  },
+  {
+    "table": "Shell",
+    "key": "Don't ask again",
+    "source": "Don't ask again",
+    "context": [],
+    "translation": "不再询问"
+  },
+  {
+    "table": "Shell",
+    "key": "Redlamp's own keys, which are Lightroom Classic's.",
+    "source": "Redlamp's own keys, which are Lightroom Classic's.",
+    "context": [],
+    "translation": "Redlamp 自有快捷键，与 Lightroom Classic 相同。"
+  },
+  {
+    "table": "Shell",
+    "key": "Stars on ⌃0 to ⌃5 as well as 0 to 5, labels on ⌘1 to ⌘5 and ⌘0, T for the mark, ⌘G to import, ⌘Y to copy, ⌘B to add to the target collection, ⌃⌘X to export and ⌘F for the filter bar. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "source": "Stars on ⌃0 to ⌃5 as well as 0 to 5, labels on ⌘1 to ⌘5 and ⌘0, T for the mark, ⌘G to import, ⌘Y to copy, ⌘B to add to the target collection, ⌃⌘X to export and ⌘F for the filter bar. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "context": [],
+    "translation": "评级可用 ⌃0 至 ⌃5 或 0 至 5，颜色标签可用 ⌘1 至 ⌘5 或 ⌘0，T 用于标记，⌘G 导入，⌘Y 复制，⌘B 添加到目标收藏集，⌃⌘X 导出，⌘F 显示筛选栏。显影面板快捷键改为 ⌃⌘1 至 ⌃⌘9。"
+  },
+  {
+    "table": "Shell",
+    "key": "Stars on ⌘0 to ⌘5 and labels on ⌘6 to ⌘9 as well as the single keys, ⌥⌫ to reject, ⌘R to open in Develop, ⇧⌘R to rename, ⌘B for Survey, Space for full screen, ⌘= and ⌘- for the thumbnails and ⌘\\ for the grid's style. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "source": "Stars on ⌘0 to ⌘5 and labels on ⌘6 to ⌘9 as well as the single keys, ⌥⌫ to reject, ⌘R to open in Develop, ⇧⌘R to rename, ⌘B for Survey, Space for full screen, ⌘= and ⌘- for the thumbnails and ⌘\\ for the grid's style. The Develop panels move to ⌃⌘1 to ⌃⌘9.",
+    "context": [],
+    "translation": "评级可用 ⌘0 至 ⌘5，颜色标签可用 ⌘6 至 ⌘9 或单键，⌥⌫ 标记为排除，⌘R 在显影中打开，⇧⌘R 重命名，⌘B 开启多图对比，空格键切换全屏，⌘= 和 ⌘- 调整缩略图大小，⌘\\ 切换网格样式。显影面板快捷键改为 ⌃⌘1 至 ⌃⌘9。"
+  }
+]
