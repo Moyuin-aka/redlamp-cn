@@ -400,6 +400,8 @@ extension ShortcutAction {
         case .toggleStack, .stackPhotos, .unstackPhotos, .moveToStackTop, .openAllStacks,
              .closeAllStacks, .removeFromStack, .splitStack, .moveUpInStack, .moveDownInStack:
             [String(localized: "Stacking", table: "Shell", bundle: RedlampLocalization.bundle)]
+        case .cycleDevelopBackground, .cycleDevelopBackgroundBack:
+            [String(localized: "Background Color", table: "Shell", bundle: RedlampLocalization.bundle)]
         default:
             []
         }

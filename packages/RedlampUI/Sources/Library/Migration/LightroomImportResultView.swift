@@ -26,7 +26,11 @@ struct LightroomImportResultView: View {
                         bundle: RedlampLocalization.bundle,
                     ))
                     .accessibilityValue(
-                        "\(ProgressText.count(undoing.done)) of \(ProgressText.count(undoing.total, "photo"))",
+                        String(
+                            localized: "\(ProgressText.count(undoing.done)) of \(RedlampLocalization.libraryCount(undoing.total, "photo"))",
+                            table: "LibraryUI",
+                            bundle: RedlampLocalization.bundle,
+                        ),
                     )
             }
             VStack(alignment: .leading, spacing: 3) {

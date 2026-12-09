@@ -438,7 +438,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "混色器面板"
+            "value": "颜色混合器面板"
           }
         }
       }
@@ -931,7 +931,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "导出关键字…"
+            "value": "导出关键词…"
           }
         }
       }
@@ -1322,7 +1322,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "导入关键字…"
+            "value": "导入关键词…"
           }
         }
       }
@@ -1458,7 +1458,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "关键字喷涂工具"
+            "value": "关键词喷涂工具"
           }
         }
       }
@@ -1475,7 +1475,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "关键字集：关键字 %lld"
+            "value": "关键词集：关键词 %lld"
           }
         }
       }
@@ -1662,7 +1662,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "亮度范围蒙版"
+            "value": "明度范围蒙版"
           }
         }
       }
@@ -1956,6 +1956,22 @@
         }
       }
     },
+    "Next Background Color": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next Background Color"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下一个背景颜色"
+          }
+        }
+      }
+    },
     "Next Before / After Layout": {
       "extractionState": "manual",
       "localizations": {
@@ -2190,6 +2206,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "粘贴上一张的设置"
+          }
+        }
+      }
+    },
+    "Previous Background Color": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previous Background Color"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一个背景颜色"
           }
         }
       }

@@ -429,12 +429,12 @@ struct AppCommands: Commands {
                 .disabled(shown.isModalDialogOpen)
             }
         }
-        Menu("Background Color") {
+        Menu(String(localized: "Background Color", table: "Shell", bundle: RedlampLocalization.bundle)) {
             item(.cycleDevelopBackground)
             item(.cycleDevelopBackgroundBack)
             Divider()
             ForEach(DevelopBackground.allCases, id: \.self) { background in
-                Toggle(background.title, isOn: Binding(
+                Toggle(RedlampLocalization.shellTitle(background.title), isOn: Binding(
                     get: { menu.shown.developBackground == background },
                     set: { isOn in
                         if isOn {

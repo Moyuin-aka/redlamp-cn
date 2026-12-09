@@ -283,6 +283,7 @@
         "Hair",
         "Heal",
         "Healing",
+        "High",
         "Highlights",
         "History",
         "Hue",
@@ -300,6 +301,7 @@
         "Level",
         "Linear Gradient",
         "Lips",
+        "Low",
         "Luminance",
         "Luminance Map",
         "Luminance Range",
@@ -314,6 +316,7 @@
         "None",
         "Object",
         "Objects",
+        "Off",
         "Orange",
         "Parametric",
         "People",
@@ -340,6 +343,7 @@
         "Snapshots",
         "Snow",
         "Spot",
+        "Standard",
         "Subject",
         "Subtract",
         "Teeth",
@@ -372,7 +376,7 @@
       "sourceDigests": {
         "packages/RedlampEngineAPI/Sources/ParameterID.swift": "32a88cb7b4494fc143cf1f7a0771396451284b289dcb1d565c743cdf450a0a99",
         "packages/RedlampEngineAPI/Sources/Geometry.swift": "9bc5e09245eaa79cee793e1f794ddb6732a9f9f6e64faaf06252442621037d0a",
-        "packages/RedlampEngineAPI/Sources/Rendering.swift": "a9020db56defa2faf4649557f90f34b48296294e7f984f7f41299431c070dc24",
+        "packages/RedlampEngineAPI/Sources/Rendering.swift": "27cfd8260204abfb066df233e72fa772e3ddd193b2e5a7486e7a4752d8bf3129",
         "packages/RedlampEngineAPI/Sources/Retouch.swift": "0770273a9a27c3d36f05d0a51189957cdbbf03ba4d4c70924531d8ecfb4d6446",
         "packages/RedlampEngineAPI/Sources/BorderLayout.swift": "9a058910d462144a27f07a3da17926fccbe3c1f4e5a78c427498aff72679eadc",
         "packages/RedlampEngineAPI/Sources/Masks.swift": "b9381b6adba472cb5dc806196c1dd72c8ebf0ac853961747a0b27c99c691003e",
@@ -1089,6 +1093,7 @@
         "Not Sure",
         "Objects",
         "Opening photos: camera support, colours on open, and raw artefacts.",
+        "Output Sharpening",
         "Overlay and Mask List",
         "Overlays and Guides",
         "Panels and Layout",
@@ -1165,7 +1170,7 @@
         "packages/RedlampUI/Sources/Feedback/FeedbackArea.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift": "c57428274ed282f04cbdcedd93817e0a40969916da2ad4bd45de829850405df8",
+        "packages/RedlampUI/Sources/Feedback/FeedbackAreaCatalog.swift": "52d694bd5dc18eaee9b976bbff367469411a605520df92781403e943f2bfd497",
         "packages/RedlampUI/Sources/Feedback/FeedbackArea.swift": "b859ba59b4fb44d3b7ae5b2de12b2c068f8bd3e4120c9ba16132c3ce9d1a67dc"
       },
       "boundary": "Encoded titles, summaries, issue label IDs and canonical path remain unchanged; localized aliases append to search."
@@ -2311,7 +2316,7 @@
         "packages/RedlampUI/Sources/Shortcuts/Keymap.swift"
       ],
       "sourceDigests": {
-        "packages/RedlampUI/Sources/Shortcuts/Keymap.swift": "2b6b8ab0d3f695c30686f84742f3f6a6a912d764eff8e9494082ea6f3f34d09c"
+        "packages/RedlampUI/Sources/Shortcuts/Keymap.swift": "5d53c07babe4aee5b1fb361ef97e98d8221313e8e3e5c8c982d3e4913e91c28a"
       },
       "boundary": "Display-only Settings conflict projection; Keymap reserved data and bindings unchanged."
     }
@@ -3254,6 +3259,15 @@
       "table": "Auxiliary",
       "argument": "stage.state.word",
       "policy": "Stage state or PauseReason enum display label; canonical log formatters are unchanged."
+    },
+    {
+      "id": "cc610d28c5f25173",
+      "path": "packages/RedlampUI/Sources/Editor/CanvasArea.swift",
+      "line": 513,
+      "helper": "RedlampLocalization.shellTitle",
+      "table": "Shell",
+      "argument": "layout.title",
+      "policy": "Keymap.reserved canonical action-use label; encoded bindings remain unchanged."
     },
     {
       "id": "9af47c2fcfa13bdb",

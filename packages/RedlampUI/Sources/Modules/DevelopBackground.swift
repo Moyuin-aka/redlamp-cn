@@ -59,9 +59,13 @@ final class DevelopBackgroundPreference: NSObject {
 
     /// The menu a right-click on the canvas outside the photo opens.
     func menu() -> NSMenu {
-        let menu = NSMenu(title: "Background")
+        let menu = NSMenu(title: String(localized: "Background", table: "Shell", bundle: RedlampLocalization.bundle))
         for (index, choice) in DevelopBackground.allCases.enumerated() {
-            let item = NSMenuItem(title: choice.title, action: #selector(choose(_:)), keyEquivalent: "")
+            let item = NSMenuItem(
+                title: RedlampLocalization.shellTitle(choice.title),
+                action: #selector(choose(_:)),
+                keyEquivalent: "",
+            )
             item.target = self
             item.tag = index
             item.state = choice == background ? .on : .off

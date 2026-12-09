@@ -39,7 +39,11 @@ public final class CameraBenchWindowController: NSWindowController, NSWindowDele
         panel.canChooseFiles = true
         panel.allowsMultipleSelection = true
         panel.prompt = String(localized: "Test", table: "Auxiliary", bundle: RedlampLocalization.bundle)
-        panel.message = "Choose raw photos from your camera, or a folder of them."
+        panel.message = String(
+            localized: "Choose raw photos from your camera, or a folder of them.",
+            table: "Auxiliary",
+            bundle: RedlampLocalization.bundle,
+        )
         panel.beginSheetModal(for: window) { [weak self] response in
             guard response == .OK, let urls = self.map({ _ in panel.urls }) else { return }
             MainActor.assumeIsolated { self?.model.test(urls) }

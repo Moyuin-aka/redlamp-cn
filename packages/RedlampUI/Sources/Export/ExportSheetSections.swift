@@ -320,7 +320,7 @@ struct ExportSizeSection: View {
                 selection: $sizing.mode,
             ) {
                 ForEach(ExportSizing.Mode.allCases, id: \.self) { mode in
-                    Text(mode.name).tag(mode)
+                    Text(RedlampLocalization.exportTitle(mode.name)).tag(mode)
                     if mode == .full {
                         Divider()
                     }

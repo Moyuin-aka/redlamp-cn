@@ -38,7 +38,7 @@ enum CustomLabelsSheet {
                 let name = NSTextField(labelWithString: label.name)
                 name.lineBreakMode = .byTruncatingMiddle
                 name.widthAnchor.constraint(lessThanOrEqualToConstant: 150).isActive = true
-                let count = NSTextField(labelWithString: LibraryPanels.count(label.photos))
+                let count = NSTextField(labelWithString: RedlampLocalization.libraryCount(label.photos, "photo"))
                 count.textColor = .secondaryLabelColor
                 rows.addArrangedSubview(NSStackView(views: [popUp, name, count]))
                 choices.append((label, popUp))
@@ -58,8 +58,17 @@ enum CustomLabelsSheet {
             NSStackView(views: [name, color]),
         )
         let reached = reached(from: photo, in: model)
+        let selectPrompt = String(
+            localized: "Select the photos to give it to.",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         let note = NSTextField(labelWithString: reached > 0
-            ? "OK gives it to \(LibraryPanels.count(reached))." : "Select the photos to give it to.")
+            ? String(
+                localized: "OK gives it to \(RedlampLocalization.libraryCount(reached, "photo")).",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : selectPrompt)
         note.textColor = .secondaryLabelColor
         sheet.add(nil, note)
         let problem = NSTextField(labelWithString: "")
@@ -73,12 +82,16 @@ enum CustomLabelsSheet {
             let typed = name.stringValue.trimmingCharacters(in: .whitespacesAndNewlines)
             if !typed.isEmpty {
                 if let label = MetadataField.colorLabel(named: typed) {
-                    problem.stringValue = "\(typed) is the \(label.rawValue.capitalized) label: choose it from Set "
-                        + "Color Label."
+                    let colorTitle = RedlampLocalization.libraryTitle(label.rawValue.capitalized)
+                    problem.stringValue = String(
+                        localized: "\(typed) is the \(colorTitle) label: choose it from Set Color Label.",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
                     return false
                 }
                 guard model.giveCustomLabel(typed, color: chosen(color), to: photo) else {
-                    problem.stringValue = "Select the photos to give it to."
+                    problem.stringValue = selectPrompt
                     return false
                 }
             }
@@ -104,7 +117,7 @@ enum CustomLabelsSheet {
         let popUp = NSPopUpButton()
         popUp.addItem(withTitle: String(localized: "None", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         for choice in LabelColor.palette {
-            popUp.addItem(withTitle: choice.name)
+            popUp.addItem(withTitle: choice.isKnown ? RedlampLocalization.libraryTitle(choice.name) : choice.name)
             popUp.lastItem?.image = GridBadges.swatch(choice.nsColor ?? GridBadges.neutral)
             popUp.lastItem?.representedObject = choice.rawValue
         }
@@ -112,7 +125,7 @@ enum CustomLabelsSheet {
             if let place = LabelColor.palette.firstIndex(of: color) {
                 popUp.selectItem(at: place + 1)
             } else {
-                popUp.addItem(withTitle: color.name)
+                popUp.addItem(withTitle: color.isKnown ? RedlampLocalization.libraryTitle(color.name) : color.name)
                 popUp.lastItem?.representedObject = color.rawValue
                 popUp.select(popUp.lastItem)
             }

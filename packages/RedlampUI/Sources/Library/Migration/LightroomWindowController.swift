@@ -213,9 +213,14 @@ public final class LightroomWindowController: NSWindowController, NSWindowDelega
             button.isHidden = false
         }
         buttons.first { $0.kind == .undo }?.button.toolTip = model.lastImport.map { record in
-            "Takes back the import of \(LightroomImportModel.count(record.photos, "photo")) from "
-                + "“\(URL(fileURLWithPath: record.catalog).deletingPathExtension().lastPathComponent)”, "
-                + LightroomSetupScreen.day(record.date)
+            let photos = RedlampLocalization.libraryCount(record.photos, "photo")
+            let catalog = URL(fileURLWithPath: record.catalog).deletingPathExtension().lastPathComponent
+            let day = LightroomSetupScreen.day(record.date)
+            return String(
+                localized: "Takes back the import of \(photos) from “\(catalog)”, \(day)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if closedWhileBusy, !model.isBusy, Self.current === self {
             Self.current = nil

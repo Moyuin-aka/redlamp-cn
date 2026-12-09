@@ -510,7 +510,7 @@ public struct CompareLayoutPicker: View {
             ),
         ) {
             ForEach(CompareLayout.allCases) { layout in
-                Label(layout.title, systemImage: layout.symbol).tag(layout)
+                Label(RedlampLocalization.shellTitle(layout.title), systemImage: layout.symbol).tag(layout)
             }
         }
         .pickerStyle(.inline)

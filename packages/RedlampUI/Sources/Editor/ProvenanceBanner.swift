@@ -44,10 +44,16 @@ struct ProvenanceBanner: View {
     private func details(_ notice: ProvenanceNotice) -> some View {
         VStack(alignment: .leading, spacing: 8) {
             if !notice.leftOut.isEmpty {
-                section("Left out", notice.leftOut)
+                section(
+                    String(localized: "Left out", table: "Develop", bundle: RedlampLocalization.bundle),
+                    notice.leftOut,
+                )
             }
             if !notice.approximated.isEmpty {
-                section("Approximated", notice.approximated)
+                section(
+                    String(localized: "Approximated", table: "Develop", bundle: RedlampLocalization.bundle),
+                    notice.approximated,
+                )
             }
             if notice.canConvertAgain {
                 Divider()

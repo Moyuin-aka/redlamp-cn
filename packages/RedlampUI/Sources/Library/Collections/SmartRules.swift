@@ -353,7 +353,7 @@ public extension SmartRules {
 
     static func title(of field: Field) -> String {
         switch field {
-        case .text: "Any Text"
+        case .text: String(localized: "Any Text", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         case let .filter(field): RedlampLocalization.libraryTitle(title(of: field))
         }
     }
