@@ -306,6 +306,22 @@
         }
       }
     },
+    "%@ (with %@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (with %@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（附带 %@）"
+          }
+        }
+      }
+    },
     "%@ Name": {
       "extractionState": "manual",
       "localizations": {
@@ -2602,6 +2618,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@: %@；无法还原，将保留在操作日志中，等待下次启动处理"
+          }
+        }
+      }
+    },
+    "%@: %lld of %@ verified": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: %lld of %@ verified"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@：已校验 %lld / %@"
           }
         }
       }
@@ -9831,6 +9863,22 @@
         }
       }
     },
+    "Import Photos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import Photos"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入照片"
+          }
+        }
+      }
+    },
     "Import Presets": {
       "extractionState": "manual",
       "localizations": {
@@ -9861,6 +9909,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "从 %@ 导入"
+          }
+        }
+      }
+    },
+    "Import from Lightroom Classic": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Import from Lightroom Classic"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从 Lightroom Classic 导入"
           }
         }
       }
@@ -18535,6 +18599,22 @@
         }
       }
     },
+    "Stop Rolling Back": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop Rolling Back"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停止回滚"
+          }
+        }
+      }
+    },
     "Stop after the photo being written; the files written stay": {
       "extractionState": "manual",
       "localizations": {
@@ -19380,6 +19460,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "备份位置必须与目标位置不同。"
+          }
+        }
+      }
+    },
+    "The card was taken out.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The card was taken out."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存储卡已拔出。"
           }
         }
       }

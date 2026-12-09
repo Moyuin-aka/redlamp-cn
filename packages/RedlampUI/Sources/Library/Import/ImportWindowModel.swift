@@ -728,7 +728,11 @@ extension ImportWindowModel {
                 localized: "Ejected.",
                 table: "LibraryUI",
                 bundle: RedlampLocalization.bundle,
-            ) : problem
+            ) : (problem == "The card was taken out." ? String(
+                localized: "The card was taken out.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ) : problem)
         }
         guard source.isListed else { return String(
             localized: "Listing…",

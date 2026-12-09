@@ -303,7 +303,7 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
         }
         updatePresets()
         ejects.state = model.preferences.ejectsAfterImport ? .on : .off
-        let lines = model.destinationLines
+        let lines = model.localizedDestinationLines
         destinations.stringValue = lines.joined(separator: "\n")
         destinations.isHidden = lines.isEmpty
         let busy = model.phase == .copying || model.phase == .planning
