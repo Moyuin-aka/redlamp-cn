@@ -311,6 +311,7 @@ struct ExportSizeSection: View {
     let photoSize: PixelSize?
     var bordered = false
     @Binding var sizing: ExportSizing
+    @Binding var sharpening: OutputSharpening
 
     var body: some View {
         Section {
@@ -383,6 +384,18 @@ struct ExportSizeSection: View {
                     Text(readout(photoSize)).monospacedDigit().foregroundStyle(.secondary)
                 }
             }
+            if sizing.mode != .full {
+                Picker(
+                    String(localized: "Sharpening", table: "Export", bundle: RedlampLocalization.bundle),
+                    selection: $sharpening,
+                ) {
+                    ForEach(OutputSharpening.allCases, id: \.self) {
+                        Text(RedlampLocalization.exportTitle($0.name)).tag($0)
+                    }
+                }
+                .pickerStyle(.segmented)
+                .automationIdentifier("export.sharpening")
+            }
             field(
                 String(localized: "Resolution", table: "Export", bundle: RedlampLocalization.bundle),
                 value: $sizing.ppi,
@@ -393,8 +406,9 @@ struct ExportSizeSection: View {
         } footer: {
             Text(String(localized: """
             Exports are developed at full resolution and reduced last, so sharpening and texture \
-            look the same at every size. They are never enlarged. Resolution only tells print \
-            layouts how large to place the photo.
+            look the same at every size. Sharpening adds crispness for the screen once a photo is \
+            reduced; a photo exported at full size is left as it is. Exports are never enlarged. \
+            Resolution only tells print layouts how large to place the photo.
             """, table: "Export", bundle: RedlampLocalization.bundle))
                 .formFooter()
         }
