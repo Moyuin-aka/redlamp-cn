@@ -3914,6 +3914,22 @@
         }
       }
     },
+    "AF point": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AF point"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动对焦点"
+          }
+        }
+      }
+    },
     "Accept Proposals": {
       "extractionState": "manual",
       "localizations": {
@@ -4472,6 +4488,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "已由先前的导入带入：%@"
+          }
+        }
+      }
+    },
+    "Already edited in Redlamp": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Already edited in Redlamp"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已在 Redlamp 中编辑"
           }
         }
       }
@@ -5803,6 +5835,22 @@
         }
       }
     },
+    "Choose a folder in Folders, or one inside it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a folder in Folders, or one inside it."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请选择“文件夹”列表中的文件夹或其子文件夹。"
+          }
+        }
+      }
+    },
     "Choose a folder in the library to copy %lld photos to.": {
       "extractionState": "manual",
       "localizations": {
@@ -6682,6 +6730,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "副本名称"
+          }
+        }
+      }
+    },
+    "Copy into a Folder": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy into a Folder"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制到文件夹"
           }
         }
       }
@@ -16150,6 +16214,22 @@
         }
       }
     },
+    "Reading the Lightroom edits of %@…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading the Lightroom edits of %@…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在读取 %@ 的 Lightroom 编辑…"
+          }
+        }
+      }
+    },
     "Reading the catalog…": {
       "extractionState": "manual",
       "localizations": {
@@ -16371,6 +16451,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "在你允许访问之前，Redlamp 无法读取"
+          }
+        }
+      }
+    },
+    "Redlamp doesn't have permission to write in “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp doesn't have permission to write in “%@”"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp 没有权限写入“%@”"
           }
         }
       }
@@ -20165,6 +20261,22 @@
         }
       }
     },
+    "The photos couldn't be read: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The photos couldn't be read: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取照片：%@"
+          }
+        }
+      }
+    },
     "The photos couldn’t be counted: %@": {
       "extractionState": "manual",
       "localizations": {
@@ -20365,6 +20477,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "结果"
+          }
+        }
+      }
+    },
+    "The server doesn't let Redlamp write in “%@”": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The server doesn't let Redlamp write in “%@”"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "服务器不允许 Redlamp 写入“%@”"
           }
         }
       }
@@ -21402,6 +21530,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "版本，作为虚拟副本"
+          }
+        }
+      }
+    },
+    "Waiting for the library to open": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for the library to open"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待打开图库"
+          }
+        }
+      }
+    },
+    "Waiting for the library's index, which is being updated for this version of Redlamp": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for the library's index, which is being updated for this version of Redlamp"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待图库索引更新以适配当前版本的 Redlamp"
           }
         }
       }
@@ -23246,6 +23406,22 @@
         }
       }
     },
+    "focus peaking": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "focus peaking"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "峰值对焦"
+          }
+        }
+      }
+    },
     "focus-stack suggestion": {
       "extractionState": "manual",
       "localizations": {
@@ -24103,6 +24279,22 @@
       },
       "comment": "Built-in counted Lightroom setup/import unit, presentation only."
     },
+    "loupe at %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "loupe at %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放大镜倍率 %@"
+          }
+        }
+      }
+    },
     "macOS 27 would add ": {
       "extractionState": "manual",
       "localizations": {
@@ -24392,6 +24584,22 @@
         }
       }
     },
+    "no sensor data": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "no sensor data"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无传感器数据"
+          }
+        }
+      }
+    },
     "none": {
       "extractionState": "manual",
       "localizations": {
@@ -24439,6 +24647,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "尚未与 Lightroom 对照检查"
+          }
+        }
+      }
+    },
+    "nothing clipped on the sensor": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "nothing clipped on the sensor"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "传感器无高光溢出"
           }
         }
       }
@@ -25180,6 +25404,22 @@
         }
       }
     },
+    "sensor clipping marked": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sensor clipping marked"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已标记传感器高光溢出"
+          }
+        }
+      }
+    },
     "sequence takes its digits and what it counts in, as in {sequence:4:folder}": {
       "extractionState": "manual",
       "localizations": {
@@ -25605,6 +25845,22 @@
         }
       }
     },
+    "the folder isn't in the library any more": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the folder isn't in the library any more"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "该文件夹已不在图库中"
+          }
+        }
+      }
+    },
     "the keywords and collections of “%@” imported": {
       "extractionState": "manual",
       "localizations": {
@@ -25773,6 +26029,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "从未读取该照片，因此无法匹配"
+          }
+        }
+      }
+    },
+    "the raw couldn't be read": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "the raw couldn't be read"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取 RAW 文件"
           }
         }
       }
@@ -26442,6 +26714,22 @@
         }
       }
     },
+    "“%@” is on a disk that's read-only": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” is on a disk that's read-only"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@”位于只读磁盘上"
+          }
+        }
+      }
+    },
     "“%@” isn't in the library any more, so nothing was moved": {
       "extractionState": "manual",
       "localizations": {
@@ -26455,6 +26743,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "“%@”已不在照片库中，因此未移动任何内容"
+          }
+        }
+      }
+    },
+    "“%@” isn't there: its disk may not be connected": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” isn't there: its disk may not be connected"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到“%@”：对应磁盘可能未连接"
           }
         }
       }

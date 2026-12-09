@@ -428,7 +428,9 @@ final class HistogramGraphView: LayerDrawnView, NSViewToolTipOwner {
         point _: NSPoint,
         userData _: UnsafeMutableRawPointer?,
     ) -> String {
-        showClipping ? "Hide clipping (J)" : "Show clipping (J)"
+        showClipping
+            ? String(localized: "Hide clipping (J)", table: "Develop", bundle: RedlampLocalization.bundle)
+            : String(localized: "Show clipping (J)", table: "Develop", bundle: RedlampLocalization.bundle)
     }
 }
 

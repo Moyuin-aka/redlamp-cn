@@ -94,8 +94,16 @@ public extension FolderLibrary {
     var libraryWaiting: String? {
         guard let service, service.state == .opening else { return nil }
         return service.isUpdatingIndex
-            ? "Waiting for the library's index, which is being updated for this version of Redlamp"
-            : "Waiting for the library to open"
+            ? String(
+                localized: "Waiting for the library's index, which is being updated for this version of Redlamp",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "Waiting for the library to open",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     /// The store's thumbnails and the content key of a photo shown from the library, or from Recently

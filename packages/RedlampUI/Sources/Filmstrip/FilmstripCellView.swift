@@ -158,7 +158,9 @@ final class FilmstripCellView: NSView {
 
     /// The tooltip and what VoiceOver reads after the name, as the grid's cells say them.
     private func describe() {
-        let suggested = isFocusSuggested ? "suggested for a focus stack" : nil
+        let suggested = isFocusSuggested
+            ? String(localized: "suggested for a focus stack", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            : nil
         toolTip = [item?.title, suggested].compactMap(\.self).joined(separator: ", ")
         setAccessibilityValue(suggested)
     }

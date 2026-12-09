@@ -94,7 +94,11 @@ enum SidecarMoveJob {
     /// What went wrong, in words: an error's own description rather than its domain and code.
     static func describe(_ error: any Error) -> String {
         if case LibrarySidecarsError.noSuchRoot = error {
-            return "the folder isn't in the library any more"
+            return String(
+                localized: "the folder isn't in the library any more",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         let cocoa = error as NSError
         guard error is LocalizedError || [NSCocoaErrorDomain, NSPOSIXErrorDomain].contains(cocoa.domain) else {
@@ -127,10 +131,26 @@ enum SidecarMoveJob {
         let name = folder.lastPathComponent
         return switch LibrarySidecars.writeAccess(in: folder, probing: probing) {
         case .writable: nil
-        case .missing: "“\(name)” isn't there: its disk may not be connected"
-        case .readOnly: "“\(name)” is on a disk that's read-only"
-        case .notPermitted: "Redlamp doesn't have permission to write in “\(name)”"
-        case .refused: "The server doesn't let Redlamp write in “\(name)”"
+        case .missing: String(
+                localized: "“\(name)” isn't there: its disk may not be connected",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .readOnly: String(
+                localized: "“\(name)” is on a disk that's read-only",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .notPermitted: String(
+                localized: "Redlamp doesn't have permission to write in “\(name)”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .refused: String(
+                localized: "The server doesn't let Redlamp write in “\(name)”",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
     }
 }

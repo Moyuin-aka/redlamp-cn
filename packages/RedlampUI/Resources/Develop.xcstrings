@@ -3119,6 +3119,38 @@
       },
       "extractionState": "manual"
     },
+    "Click on the photo to select tones like the one there.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click on the photo to select tones like the one there."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在照片上点按以选取相近影调区域。"
+          }
+        }
+      }
+    },
+    "Click or drag on the photo to sample a color. Shift-click adds a sample (up to 5).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click or drag on the photo to sample a color. Shift-click adds a sample (up to 5)."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在照片上点按或拖动以取样颜色，按住 Shift 点按可追加取样（最多 5 个）。"
+          }
+        }
+      }
+    },
     "Click picks": {
       "localizations": {
         "en": {
@@ -4699,6 +4731,22 @@
         }
       },
       "extractionState": "manual"
+    },
+    "Drag on the photo to draw the radial gradient. Shift keeps it circular.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag on the photo to draw the radial gradient. Shift keeps it circular."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在照片上拖动以绘制径向渐变，按住 Shift 可保持正圆。"
+          }
+        }
+      }
     },
     "Drag the spot or its source to move it, or its handle to resize it.": {
       "localizations": {
@@ -7234,6 +7282,54 @@
       },
       "extractionState": "manual"
     },
+    "Keep Both": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Both"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "两者均保留"
+          }
+        }
+      }
+    },
+    "Keep the JPEG": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep the JPEG"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅保留 JPEG"
+          }
+        }
+      }
+    },
+    "Keep the Raw": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep the Raw"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "仅保留 RAW"
+          }
+        }
+      }
+    },
     "Keep this camera's exposure anchor, give it to this photo and set Exposure to 0": {
       "localizations": {
         "en": {
@@ -9289,6 +9385,22 @@
         }
       },
       "extractionState": "manual"
+    },
+    "Paint on the photo. Hold Option to erase; [ and ] or ⌘-scroll change the size, with Shift the feather. Hold Space to move the photo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paint on the photo. Hold Option to erase; [ and ] or ⌘-scroll change the size, with Shift the feather. Hold Space to move the photo."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在照片上涂抹。按住 Option 可擦除；按 [ 和 ] 或 ⌘+滚轮调节画笔大小，配合 Shift 调节羽化；按住空格键平移照片。"
+          }
+        }
+      }
     },
     "Paint over an edge to solve it again from the photo, hair by hair. [ and ] or ⌘-scroll change the size.": {
       "localizations": {
@@ -14085,6 +14197,22 @@
       },
       "extractionState": "manual"
     },
+    "Where it ends": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where it ends"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "范围终点"
+          }
+        }
+      }
+    },
     "Where it stops being full": {
       "localizations": {
         "en": {
@@ -14101,6 +14229,38 @@
         }
       },
       "extractionState": "manual"
+    },
+    "Where it's full from": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where it's full from"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完全生效起点"
+          }
+        }
+      }
+    },
+    "Where the range starts": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where the range starts"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "范围起点"
+          }
+        }
+      }
     },
     "White": {
       "localizations": {

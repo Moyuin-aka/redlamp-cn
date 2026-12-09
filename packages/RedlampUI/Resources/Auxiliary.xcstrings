@@ -4600,6 +4600,22 @@
         }
       }
     },
+    "Finding things needs %@, from Settings › Models.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finding things needs %@, from Settings › Models."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查找对象需要 %@，请在“设置 › 模型”中下载。"
+          }
+        }
+      }
+    },
     "Firmware Film Model": {
       "localizations": {
         "en": {
@@ -4719,6 +4735,38 @@
         }
       },
       "extractionState": "manual"
+    },
+    "Found %lld: click one to remove it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Found %lld: click one to remove it."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找到 %lld 处：点按任意一项即可移除。"
+          }
+        }
+      }
+    },
+    "Found 1: click it to remove it.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Found 1: click it to remove it."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找到 1 处：点按即可移除。"
+          }
+        }
+      }
     },
     "Frame under cursor": {
       "localizations": {
@@ -5261,6 +5309,38 @@
           "stringUnit": {
             "state": "translated",
             "value": "已在%2$@中修复%1$@。"
+          }
+        }
+      }
+    },
+    "Healed %lld specks of dust.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Healed %lld specks of dust."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已修复 %lld 处尘点。"
+          }
+        }
+      }
+    },
+    "Healed 1 speck of dust.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Healed 1 speck of dust."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已修复 1 处尘点。"
           }
         }
       }
@@ -7344,6 +7424,22 @@
       },
       "extractionState": "manual"
     },
+    "No dust found.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No dust found."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未检测到尘点。"
+          }
+        }
+      }
+    },
     "No favourites yet": {
       "localizations": {
         "en": {
@@ -7374,6 +7470,22 @@
           "stringUnit": {
             "state": "translated",
             "value": "没有打开的图像。"
+          }
+        }
+      }
+    },
+    "No one is there.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No one is there."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "该位置未检测到人物。"
           }
         }
       }
@@ -7820,6 +7932,22 @@
         }
       }
     },
+    "Nothing found.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing found."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未检测到可移除对象。"
+          }
+        }
+      }
+    },
     "Nothing matches “%@”.": {
       "extractionState": "manual",
       "localizations": {
@@ -7853,6 +7981,22 @@
         }
       },
       "extractionState": "manual"
+    },
+    "Nothing was found there.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing was found there."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "该位置未检测到对象。"
+          }
+        }
+      }
     },
     "Nothing was found to select there.": {
       "localizations": {
@@ -8550,6 +8694,54 @@
       },
       "extractionState": "manual"
     },
+    "Picking objects isn't available for this photo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picking objects isn't available for this photo."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此照片无法使用对象选取。"
+          }
+        }
+      }
+    },
+    "Picking objects needs %@, from Settings › Models.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picking objects needs %@, from Settings › Models."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选取对象需要 %@，请在“设置 › 模型”中下载。"
+          }
+        }
+      }
+    },
+    "Picking people isn't available for this photo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Picking people isn't available for this photo."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此照片无法使用人物选取。"
+          }
+        }
+      }
+    },
     "Please keep it friendly and constructive. Saying what you saw, and what you expected instead, helps most.": {
       "localizations": {
         "en": {
@@ -9077,6 +9269,22 @@
         }
       },
       "extractionState": "manual"
+    },
+    "Redlamp couldn't reach redlamp.app: %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp couldn't reach redlamp.app: %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redlamp 无法连接到 redlamp.app：%@"
+          }
+        }
+      }
     },
     "Redlamp couldn't reach the model's files; turn this off and on to try again.": {
       "extractionState": "manual",
@@ -9791,6 +9999,22 @@
         }
       },
       "extractionState": "manual"
+    },
+    "Removing it needs %@, from Settings › Models.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Removing it needs %@, from Settings › Models."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除该对象需要 %@，请在“设置 › 模型”中下载。"
+          }
+        }
+      }
     },
     "Rename and Move": {
       "localizations": {
@@ -11612,6 +11836,22 @@
       },
       "extractionState": "manual"
     },
+    "The report couldn't be filed (%lld): %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The report couldn't be filed (%lld): %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法提交反馈报告（%lld）：%@"
+          }
+        }
+      }
+    },
     "The report couldn't be saved: %@": {
       "localizations": {
         "en": {
@@ -11629,6 +11869,22 @@
       },
       "extractionState": "manual"
     },
+    "The report was sent, but the reply couldn't be read.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The report was sent, but the reply couldn't be read."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "反馈报告已发送，但无法读取服务器响应。"
+          }
+        }
+      }
+    },
     "The report, as it will appear on GitHub": {
       "localizations": {
         "en": {
@@ -11645,6 +11901,38 @@
         }
       },
       "extractionState": "manual"
+    },
+    "The results couldn't be sent (%lld): %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The results couldn't be sent (%lld): %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法发送测试结果（%lld）：%@"
+          }
+        }
+      }
+    },
+    "The results were sent, but the reply couldn't be read.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The results were sent, but the reply couldn't be read."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "测试结果已发送，但无法读取服务器响应。"
+          }
+        }
+      }
     },
     "The size Camera Raw crops to; Redlamp sets the size when exporting.": {
       "extractionState": "manual",

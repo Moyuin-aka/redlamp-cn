@@ -386,7 +386,7 @@
         "packages/RedlampUI/Sources/Model/EditorTypes.swift": "7c051d797bc2f2628643575e44b59bc9d2f1703e0cc7b2103112340f76f1667e",
         "packages/RedlampUI/Sources/Model/EditorModel+CropOverlays.swift": "d0daa9c80425ce5c0ba264e957e604e1541b3de0a343c42a5f038b74c97c7c27",
         "packages/RedlampUI/Sources/Model/EditorModel+Objects.swift": "f000c7174e3d6bfbdc21ff0ed9cabf2835dce067356af6afda07a98640ec6885",
-        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift": "046149728a79d97712ff013473e444a1ca3aac4ce768f8221233d22f7c5b6357",
+        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift": "53e6cbf2b74892a1a0a6f3c582f742ec093c5fc6e7c5c819d4cccd8944174d9c",
         "packages/RedlampUI/Sources/Inspector/ToneCurvePanel.swift": "673e8e20b56c8d887b2a5bf7ad2d391d65ce52167b6450aa65b024745d482d37",
         "packages/RedlampUI/Sources/Inspector/ColorPanels.swift": "567ace25ab1fa9a645a4f437cf9e1cb9fc16fa0ec788ba22e12caebc16d5226c"
       },
@@ -566,7 +566,7 @@
       "sourceDigests": {
         "packages/RedlampUI/Sources/Sidebar/HistoryAction+Symbol.swift": "81077aff985f0c8534542212c43ddc2ccbfd1204cd110bf30c8a72cb493e2537",
         "packages/RedlampUI/Sources/Model/EditorModel+Masking.swift": "e569e5db873ab425724e62e03d449e0c74d1edb5946c4dfcca7429895f7d4f22",
-        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift": "046149728a79d97712ff013473e444a1ca3aac4ce768f8221233d22f7c5b6357"
+        "packages/RedlampUI/Sources/Model/EditorModel+Heal.swift": "53e6cbf2b74892a1a0a6f3c582f742ec093c5fc6e7c5c819d4cccd8944174d9c"
       },
       "boundary": "Typed retouch enum/spot labels or exact snapshot mask-name matches. Prefix ambiguity and deleted/unknown payloads stay raw. Canonical history producers are unchanged."
     },
@@ -878,7 +878,7 @@
         "packages/RedlampUI/Sources/Inspector/AppKit/PanelRows.swift": "4bdbfc9c8e0fc51c45aeecfbc9532ca533a939d66827bbfbb4c6eee0c663f232",
         "packages/RedlampUI/Sources/DesignSystem/ParameterSlider.swift": "d878565c0cef81df008b7b4ef248926807874804a94fd047fdd93c643508ce8c",
         "packages/RedlampUI/Sources/Inspector/PointColorControls.swift": "f3850f5fc031166460839cc0e65ea5265d86afaf64ef00864c331ce816b1f2eb",
-        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift": "95cc5f00ad2c9da6c907555b1d2a05f8d6da6b4949561310253a547924998789",
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift": "fee7014d8562be1f9f10394cafbecd9cde5bbad7800941c1fda65b6ba53deb05",
         "packages/RedlampUI/Sources/Inspector/AppKit/MasksPanelView.swift": "2a9b7d3b247fe8823be6045215fe2ee61b0e286e97bd770df95b7d79190c9786",
         "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift": "b3adc52da1628ea9f72fc5e7f7f5f6d723aabfd6dcc8dc04e490b0541055f9c7",
         "packages/RedlampDesign/Sources/Controls/SliderRowView.swift": "884a1aa2650962943ec2f3024d16b86d4fc2f05c6f837d20fdd5d254c01c9068",
@@ -931,7 +931,7 @@
         "packages/RedlampUI/Sources/Inspector/AppKit/PanelRows.swift": "4bdbfc9c8e0fc51c45aeecfbc9532ca533a939d66827bbfbb4c6eee0c663f232",
         "packages/RedlampUI/Sources/DesignSystem/ParameterSlider.swift": "d878565c0cef81df008b7b4ef248926807874804a94fd047fdd93c643508ce8c",
         "packages/RedlampUI/Sources/Inspector/PointColorControls.swift": "f3850f5fc031166460839cc0e65ea5265d86afaf64ef00864c331ce816b1f2eb",
-        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift": "95cc5f00ad2c9da6c907555b1d2a05f8d6da6b4949561310253a547924998789",
+        "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift": "fee7014d8562be1f9f10394cafbecd9cde5bbad7800941c1fda65b6ba53deb05",
         "packages/RedlampUI/Sources/Inspector/AppKit/MasksPanelView.swift": "2a9b7d3b247fe8823be6045215fe2ee61b0e286e97bd770df95b7d79190c9786",
         "packages/RedlampDesign/Sources/Controls/SubsectionHeaderView.swift": "b3adc52da1628ea9f72fc5e7f7f5f6d723aabfd6dcc8dc04e490b0541055f9c7",
         "packages/RedlampDesign/Sources/Controls/SliderRowView.swift": "884a1aa2650962943ec2f3024d16b86d4fc2f05c6f837d20fdd5d254c01c9068",
@@ -3911,7 +3911,7 @@
     {
       "id": "b215252e324e30ca",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1268,
+      "line": 1283,
       "helper": "developText",
       "table": "Develop",
       "argument": "landscape.name",
@@ -3920,7 +3920,7 @@
     {
       "id": "c4328e74e4f940c0",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1272,
+      "line": 1287,
       "helper": "developText",
       "table": "Develop",
       "argument": "component.kind?.name ?? \"Newer Component\"",
@@ -3929,7 +3929,7 @@
     {
       "id": "26f75c02daa8a896",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1279,
+      "line": 1294,
       "helper": "developText",
       "table": "Develop",
       "argument": "part.name",
@@ -3938,7 +3938,7 @@
     {
       "id": "56623df99e2f278c",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1281,
+      "line": 1296,
       "helper": "developText",
       "table": "Develop",
       "argument": "part.name",
@@ -3947,7 +3947,7 @@
     {
       "id": "a32aa914d6c31bf3",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1304,
+      "line": 1319,
       "helper": "developText",
       "table": "Develop",
       "argument": "component.operation.name",
@@ -3956,7 +3956,7 @@
     {
       "id": "fb8eb6a01b2e52a8",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1308,
+      "line": 1323,
       "helper": "developText",
       "table": "Develop",
       "argument": "component.operation.name",
@@ -3965,7 +3965,7 @@
     {
       "id": "aaa4b4c38d69877e",
       "path": "packages/RedlampUI/Sources/Inspector/MaskingPanel.swift",
-      "line": 1407,
+      "line": 1422,
       "helper": "developText",
       "table": "Develop",
       "argument": "operation.name",

@@ -316,7 +316,12 @@ final class LibraryLoupeView: NSView, ThemeFollowing {
 
     private func updateMark() {
         let marked = showsUneditedPreview
-        let value = ((marked ? ["Unedited preview"] : []) + judging.spoken).joined(separator: ", ")
+        let previewLabel = String(
+            localized: "Unedited preview",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
+        let value = ((marked ? [previewLabel] : []) + judging.spoken).joined(separator: ", ")
         setAccessibilityValue(value.isEmpty ? nil : value)
         let size = GridBadges.Kind.uneditedPreview.size
         let visible = photo.frame.intersection(bounds)

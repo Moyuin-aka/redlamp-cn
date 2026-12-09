@@ -221,9 +221,9 @@ extension SidebarCellView {
         title.isEnabled = false
         menu.addItem(title)
         for (rule, name) in [
-            (PairRule.keepBoth, "Keep Both"),
-            (.keepRaw, "Keep the Raw"),
-            (.keepJPEG, "Keep the JPEG"),
+            (PairRule.keepBoth, String(localized: "Keep Both", table: "Develop", bundle: RedlampLocalization.bundle)),
+            (.keepRaw, String(localized: "Keep the Raw", table: "Develop", bundle: RedlampLocalization.bundle)),
+            (.keepJPEG, String(localized: "Keep the JPEG", table: "Develop", bundle: RedlampLocalization.bundle)),
         ] {
             let item = NSMenuItem(title: name) { sources.setPairRule(rule) }
             item.state = sources.pairRule == rule ? .on : .off

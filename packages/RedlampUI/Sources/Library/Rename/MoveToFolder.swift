@@ -112,7 +112,9 @@ extension EditorModel {
         in folder: URL, copying: Bool, progress: (@MainActor @Sendable (FileProgress) -> Void)?,
         done: (@MainActor () -> Void)? = nil, stop: FileStop?,
     ) async -> String? {
-        guard library.service?.isReady == true else { return "The library isn't open" }
+        guard library.service?.isReady == true else {
+            return String(localized: "The library isn't open", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        }
         return await place(
             selectedIndexIDs(), in: folder, copying: copying, progress: progress, done: done, stop: stop,
         )
@@ -141,8 +143,16 @@ final class MoveFolderPanel: NSObject, NSOpenSavePanelDelegate {
     func panel(_: Any, validate url: URL) throws {
         guard Self.isInLibrary(url, roots: roots.map { URL(fileURLWithPath: $0, isDirectory: true) }) else {
             throw CocoaError(.fileWriteNoPermission, userInfo: [
-                NSLocalizedDescriptionKey: "\(url.lastPathComponent) isn't in the library's folders",
-                NSLocalizedRecoverySuggestionErrorKey: "Choose a folder in Folders, or one inside it.",
+                NSLocalizedDescriptionKey: String(
+                    localized: "\(url.lastPathComponent) isn't in the library's folders",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+                NSLocalizedRecoverySuggestionErrorKey: String(
+                    localized: "Choose a folder in Folders, or one inside it.",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
             ])
         }
     }

@@ -135,11 +135,25 @@ public extension EditorModel {
             await refreshAvailableMasks()
         }
         guard availableAIMaskKinds.contains(request.kind) else {
-            pickMessage = "Picking \(pick.name.lowercased())s isn't available for this photo."
+            pickMessage = pick == .person
+                ? String(
+                    localized: "Picking people isn't available for this photo.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
+                : String(
+                    localized: "Picking objects isn't available for this photo.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
             return
         }
         if let model = await engine.modelNeeded(for: request.kind) {
-            pickMessage = "Picking objects needs \(model.name), from Settings › Models."
+            pickMessage = String(
+                localized: "Picking objects needs \(model.name), from Settings › Models.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
             return
         }
         guard currentVisit == visit else { return }
@@ -149,7 +163,13 @@ public extension EditorModel {
             let found = try await engine.computeMasks(request)
             guard currentVisit == visit else { return }
             guard let picked = choose(found) else {
-                pickMessage = pick == .person ? "No one is there." : "Nothing was found there."
+                pickMessage = pick == .person
+                    ? String(localized: "No one is there.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+                    : String(
+                        localized: "Nothing was found there.",
+                        table: "Auxiliary",
+                        bundle: RedlampLocalization.bundle,
+                    )
                 return
             }
             let mask = removesShadows ? await engine.withShadowAndReflection(picked) : picked
@@ -347,7 +367,11 @@ public extension EditorModel {
         guard info != nil, !isFindingThings else { return }
         findMessage = nil
         if let model = await engine.modelNeededToFind() {
-            findMessage = "Finding things needs \(model.name), from Settings › Models."
+            findMessage = String(
+                localized: "Finding things needs \(model.name), from Settings › Models.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
             return
         }
         if thingsToFind.isEmpty {
@@ -362,13 +386,21 @@ public extension EditorModel {
             guard currentVisit == visit else { return }
             foundThings = found
             findMessage = switch found.count {
-            case 0: "Nothing found."
-            case 1: "Found 1: click it to remove it."
-            default: "Found \(found.count): click one to remove it."
+            case 0: String(localized: "Nothing found.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            case 1: String(
+                    localized: "Found 1: click it to remove it.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
+            default: String(
+                    localized: "Found \(found.count): click one to remove it.",
+                    table: "Auxiliary",
+                    bundle: RedlampLocalization.bundle,
+                )
             }
         } catch {
             guard currentVisit == visit else { return }
-            findMessage = (error as? MaskComputationError)?.description ?? "\(error)"
+            findMessage = (error as? MaskComputationError)?.localizedMessage ?? "\(error)"
         }
     }
 
@@ -410,7 +442,11 @@ public extension EditorModel {
     private func foundSpot(_ found: FoundThing) async -> RetouchSpot? {
         guard info != nil, !isPickingRegion else { return nil }
         if let model = await engine.modelNeeded(for: .objects) {
-            findMessage = "Removing it needs \(model.name), from Settings › Models."
+            findMessage = String(
+                localized: "Removing it needs \(model.name), from Settings › Models.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
             return nil
         }
         guard let visit = currentVisit else { return nil }
@@ -428,7 +464,7 @@ public extension EditorModel {
             )
         } catch {
             guard currentVisit == visit else { return nil }
-            findMessage = (error as? MaskComputationError)?.description ?? "\(error)"
+            findMessage = (error as? MaskComputationError)?.localizedMessage ?? "\(error)"
             return nil
         }
     }
@@ -504,7 +540,7 @@ public extension EditorModel {
         let found = await engine.detectDust(recipe: recipe, sensitivity: 50)
         guard currentVisit == visit else { return }
         guard !found.isEmpty else {
-            dustMessage = "No dust found."
+            dustMessage = String(localized: "No dust found.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
             return
         }
         var spots: [RetouchSpot] = []
@@ -518,7 +554,13 @@ public extension EditorModel {
         next.spots += spots
         commit(next, .retouch, "Remove Dust")
         selectedSpotID = nil
-        dustMessage = spots.count == 1 ? "Healed 1 speck of dust." : "Healed \(spots.count) specks of dust."
+        dustMessage = spots.count == 1
+            ? String(localized: "Healed 1 speck of dust.", table: "Auxiliary", bundle: RedlampLocalization.bundle)
+            : String(
+                localized: "Healed \(spots.count) specks of dust.",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            )
     }
 
     /// Remove Dust across the selection: the specks found in the same place on the sensor in

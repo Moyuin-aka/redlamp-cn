@@ -73,7 +73,11 @@ final class RenameModel {
             job = try await read()
             setPhase(.ready)
         } catch {
-            setPhase(.failed("The photos couldn't be read: \(String(describing: error))"))
+            setPhase(.failed(String(
+                localized: "The photos couldn't be read: \(String(describing: error))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )))
         }
     }
 
