@@ -14,18 +14,23 @@
 <p align="center"><b>面向 Mac、iPad 和 iPhone 的原生开源 RAW 照片编辑器，为熟悉 Lightroom 的摄影师提供熟悉的工作流程。</b></p>
 
 <p align="center">
-  <a href="https://github.com/pdcgomes/redlamp/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://img.shields.io/github/actions/workflow/status/pdcgomes/redlamp/ci.yml?branch=main&style=flat&label=CI&logo=githubactions&logoColor=white&labelColor=57504E" alt="上游 main 分支的 CI 状态"></a>
-  <a href="https://github.com/pdcgomes/redlamp/releases/latest"><img src="https://img.shields.io/github/v/release/pdcgomes/redlamp?style=flat&label=release&color=E0402E&labelColor=57504E" alt="上游最新版本"></a>
+  <a href="https://github.com/Moyuin-aka/redlamp-cn/releases/latest"><img src="https://img.shields.io/github/v/release/Moyuin-aka/redlamp-cn?include_prereleases&style=flat&label=%E4%B8%AD%E6%96%87%E7%89%88%E4%B8%8B%E8%BD%BD&color=E0402E&labelColor=57504E" alt="中文版最新 DMG 发布"></a>
+  <a href="https://github.com/pdcgomes/redlamp/releases/latest"><img src="https://img.shields.io/github/v/release/pdcgomes/redlamp?style=flat&label=upstream&color=57504E&labelColor=1A1414" alt="上游最新版本"></a>
   <a href="#installation"><img src="https://img.shields.io/badge/macOS-26%2B%20%C2%B7%20Apple%20Silicon-1A1414?style=flat&logo=apple&logoColor=white&labelColor=57504E" alt="macOS 26 或更新版本，Apple Silicon"></a>
   <a href="#architecture"><img src="https://img.shields.io/badge/Swift-6.2-1A1414?style=flat&logo=swift&logoColor=white&labelColor=57504E" alt="Swift 6.2"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/pdcgomes/redlamp?style=flat&color=1A1414&labelColor=57504E" alt="许可证：MPL-2.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Moyuin-aka/redlamp-cn?style=flat&color=1A1414&labelColor=57504E" alt="许可证：MPL-2.0"></a>
   <br>
-  <a href="https://redlamp.app"><img src="https://img.shields.io/badge/website-redlamp.app-1A1414?style=flat&labelColor=57504E" alt="Redlamp 官网"></a>
+  <a href="https://redlamp.app"><img src="https://img.shields.io/badge/upstream-redlamp.app-1A1414?style=flat&labelColor=57504E" alt="Redlamp 上游官网"></a>
   <a href="https://discord.gg/4VZpxpgRCA"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=flat&logo=discord&logoColor=white&labelColor=57504E" alt="加入 Redlamp 的 Discord 社区"></a>
-  <a href="https://ko-fi.com/pdcgomes"><img src="https://img.shields.io/badge/support-Ko--fi-E0402E?style=flat&logo=kofi&logoColor=white&labelColor=57504E" alt="通过 Ko-fi 支持 Redlamp 上游作者"></a>
+  <a href="https://ko-fi.com/pdcgomes"><img src="https://img.shields.io/badge/support%20upstream-Ko--fi-E0402E?style=flat&logo=kofi&logoColor=white&labelColor=57504E" alt="通过 Ko-fi 支持 Redlamp 上游作者"></a>
 </p>
 
-> **关于本中文版：** 本文对应英文 README 标注的 2026 年 11 月 2 日状态，保留英文界面名称，便于对照操作。目前添加的是简体中文文档，应用界面尚未汉化。官网、发布版本、徽章和赞助链接均指向上游项目；链接到的其他文档可能仍为英文。
+> **关于本仓库（`redlamp-cn`）：** 本仓库是开源项目 [pdcgomes/redlamp](https://github.com/pdcgomes/redlamp) 的**持续维护简体中文汉化版本**（非官方社区本地化分支），与上游保持相同的 **MPL-2.0** 开源协议并持续同步上游最新功能与修复。
+>
+> - **完整中文界面**：已覆盖 macOS 应用全模块（菜单栏、图库、显影、蒙版、修复、导出、SD 卡导入、Apple 照片与 Lightroom 迁移、命令面板、快捷键与设置等，共 4,650+ 条本地化词条），统一采用国内摄影与 Lightroom / 暗房常见专业术语（如暗角、去边、明度/色彩降噪、红/绿/蓝原色、原照设置、背阴、景深堆栈、锉边片夹、正片负冲、跳漂等），并保留中英文双语搜索与中文输入法兼容。
+> - **直接下载 DMG**：可前往本仓库 [Releases 页面](https://github.com/Moyuin-aka/redlamp-cn/releases/latest)下载最新简体中文版 `.dmg` 安装包（见下方[安装说明](#installation)）。
+> - **独立维护与反馈说明**：本项目与上游 Redlamp 作者无从属关系。如遇到**汉化文案、术语建议或本中文版构建问题**，请在 [Moyuin-aka/redlamp-cn/issues](https://github.com/Moyuin-aka/redlamp-cn/issues) 提交，请勿将汉化相关问题提交给上游仓库。
+> - **上游同步状态**：当前已同步至上游 `pdcgomes/redlamp` 最新 `main` 分支（含导出输出锐化、显影背景颜色切换及近期导入/图库改进）。
 
 Redlamp 使用 Swift 和 Metal，从零为 Apple Silicon 构建。它专注于照片的*显影与调整*，以原生体验和快速响应为目标。
 
@@ -1073,9 +1078,26 @@ Mac 优先：阶段 1–4 在 macOS 构建编辑器与引擎，核心功能完�
 
 ## 安装
 
-Redlamp 运行于 **macOS 26 或更新版本的 Apple Silicon Mac**。可下载上游[最新发布版](https://github.com/pdcgomes/redlamp/releases/latest)（已签名、公证的 `Redlamp.app`），用 Homebrew 安装，或从源码构建。下载后先移入“应用程序”再打开；从“下载”或磁盘映像直接运行的副本无法自更新。
+Redlamp 运行于 **macOS 26 或更新版本的 Apple Silicon Mac**。
 
-### Homebrew
+### 下载简体中文版 DMG（推荐）
+
+前往本仓库的 **[GitHub Releases](https://github.com/Moyuin-aka/redlamp-cn/releases/latest)** 下载最新的简体中文版 `.dmg` 安装包（基于 Release 构建，随上游版本持续跟进更新）：
+
+1. 打开下载的 `.dmg`，将 `Redlamp.app` 拖入「应用程序（`/Applications`）」文件夹。
+2. 由于本社区汉化构建采用本地 ad-hoc 签名（未经 Apple 公证），首次打开前请在终端执行以下命令解除 macOS 隔离属性：
+
+```bash
+xattr -cr /Applications/Redlamp.app
+```
+
+3. 启动 `Redlamp.app`。当 macOS 系统语言为简体中文时会自动显示中文界面；如需单独切换中文/英文，可在「系统设置 → 通用 → 语言与地区 → 应用程序」中为 Redlamp 指定 **简体中文** 或 **English**。
+
+> **说明：** 中文版构建默认不启用上游 Sparkle 自动更新（避免被上游英文版覆盖）；后续有新版中文构建时，在本仓库 Releases 下载新 `.dmg` 覆盖安装即可。你的照片编辑全部保存在原片旁的 `.redlamp` 附属文件中，升级或卸载不会影响原片与编辑记录。
+
+### 上游英文原版（Homebrew / 官方 Release）
+
+如需安装上游作者官方签名公证的英文版，可前往上游[最新发布版](https://github.com/pdcgomes/redlamp/releases/latest)或通过 Homebrew 安装：
 
 ```bash
 brew tap pdcgomes/redlamp https://github.com/pdcgomes/redlamp
@@ -1098,12 +1120,12 @@ brew uninstall --zap --cask redlamp  # also remove your recipes, looks and prefe
 
 更新后，新版本第一次启动会从 redlamp.app 获取 What's New，之后最多每天一次；请求不发送用户、Mac 或照片信息，下载完整列表后在本地按版本选择。Settings › About 可关闭；源码构建只从 Help 菜单显示。
 
-### 从源码构建
+### 从源码构建中文版
 
-需要 **Xcode 26** 或更新版本及 [**mise**](https://mise.jdx.dev)。以下克隆命令沿用上游地址；构建本 fork 时使用本 fork 的仓库地址，已在本仓库中则直接从 `mise install` 开始。
+需要 **Xcode 26** 或更新版本及 [**mise**](https://mise.jdx.dev)。构建本简体中文版可克隆本仓库，若已在本仓库目录中则直接从 `mise install` 开始：
 
 ```bash
-git clone https://github.com/pdcgomes/redlamp.git && cd redlamp
+git clone https://github.com/Moyuin-aka/redlamp-cn.git && cd redlamp-cn
 mise install                                   # Tuist, SwiftFormat, SwiftLint at pinned versions
 mise run generate                              # builds vendored LibRaw, then generates Redlamp.xcworkspace
 CONFIGURATION=Release mise run build           # the app

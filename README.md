@@ -9,7 +9,9 @@
   </picture>
 </h1>
 
-<p align="center">English · <a href="README.zh-CN.md">简体中文</a></p>
+<p align="center"><a href="README.zh-CN.md"><b>简体中文说明与下载</b></a> · English</p>
+
+> **About this fork (`redlamp-cn`):** This repository is a **continuously maintained, unofficial Simplified Chinese localization fork** of [pdcgomes/redlamp](https://github.com/pdcgomes/redlamp), released under the same **MPL-2.0** license. It tracks upstream updates, provides full Simplified Chinese UI localization using standard photography terminology, and publishes macOS `.dmg` builds on [GitHub Releases](https://github.com/Moyuin-aka/redlamp-cn/releases/latest). Please report localization or fork-specific issues in [redlamp-cn Issues](https://github.com/Moyuin-aka/redlamp-cn/issues) rather than upstream. See [README.zh-CN.md](README.zh-CN.md) for Chinese installation and usage notes.
 
 <p align="center"><b>A native, open-source RAW photo editor for Mac, iPad, and iPhone that anyone who knows Lightroom will find familiar.</b></p>
 
