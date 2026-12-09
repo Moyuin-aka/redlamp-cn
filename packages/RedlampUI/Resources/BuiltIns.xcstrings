@@ -668,7 +668,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "漂白旁路：银色调、低饱和、高反差。"
+            "value": "跳漂工艺：银色调、低饱和、高反差。"
           }
         }
       }
@@ -940,7 +940,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "夜间 CineStill：明显光晕、泛光和少许灰尘"
+            "value": "夜间 CineStill：明显光晕、柔光与少许尘点"
           }
         }
       }
@@ -1052,7 +1052,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "电影负片 · 漂白旁路拷贝胶片 · ISO 500"
+            "value": "电影负片印制于拷贝胶片，跳漂工艺 · ISO 500"
           }
         }
       }
@@ -1516,7 +1516,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "交叉冲洗"
+            "value": "正片负冲"
           }
         }
       }
@@ -1532,7 +1532,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "交叉冲洗的 Provia，带有光晕和冷色漏光，适合霓虹夜景"
+            "value": "正片负冲的 Provia，带有光晕与冷色漏光，适合霓虹夜景"
           }
         }
       }
@@ -2028,7 +2028,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "镂空底片夹"
+            "value": "锉边片夹"
           }
         }
       }
@@ -3596,7 +3596,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Provia 100F · 交叉冲洗"
+            "value": "Provia 100F · 正片负冲"
           }
         }
       }
@@ -5132,7 +5132,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Velvia 50 · 交叉冲洗"
+            "value": "Velvia 50 · 正片负冲"
           }
         }
       }
@@ -5276,7 +5276,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vision3 500T · 2383 漂白旁路"
+            "value": "Vision3 500T · 2383 跳漂"
           }
         }
       }

@@ -7,7 +7,10 @@ import RedlampLibrary
 /// or rolls back lets that carry on, and asking again shows it; closed otherwise, it lets its sources go.
 @MainActor
 public final class ImportWindowController: NSWindowController, NSWindowDelegate {
-    public nonisolated static let title = "Import Photos"
+    public nonisolated static var title: String {
+        String(localized: "Import Photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+    }
+
     /// The window open now.
     @_spi(Harness) public private(set) static var current: ImportWindowController?
 
@@ -122,14 +125,20 @@ public final class ImportWindowController: NSWindowController, NSWindowDelegate 
         bar.orientation = .horizontal
         bar.spacing = 12
         bar.edgeInsets = NSEdgeInsets(top: 12, left: 16, bottom: 14, right: 16)
-        status.setContentHuggingPriority(.defaultLow, for: .horizontal)
+        // The line takes the bar's room, so the buttons stay at its trailing edge.
+        status.setContentHuggingPriority(.init(1), for: .horizontal)
         status.setContentCompressionResistancePriority(.defaultLow, for: .horizontal)
         progress.widthAnchor.constraint(equalToConstant: 160).isActive = true
 
-        let content = NSStackView(views: [split, NSBox.separator, bar])
+        let separator = NSBox.separator
+        let content = NSStackView(views: [split, separator, bar])
         content.orientation = .vertical
         content.spacing = 0
-        content.alignment = .width
+        content.alignment = .leading
+        // A stack view leaves its views their width: these take the window's, however it's resized.
+        for view in [split, separator, bar] {
+            view.widthAnchor.constraint(equalTo: content.widthAnchor).isActive = true
+        }
         split.setContentHuggingPriority(.defaultLow, for: .vertical)
         return content
     }
@@ -198,9 +207,13 @@ public final class ImportWindowController: NSWindowController, NSWindowDelegate 
         let blocker = model.importBlocker
         importButton.isEnabled = blocker == nil
         importButton.toolTip = blocker
-        importButton.title = model.phase == .finished ? "Import Again" : "Import"
+        importButton.title = model.phase == .finished
+            ? String(localized: "Import Again", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            : String(localized: "Import", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         cancelButton.isHidden = !model.isBusy
-        cancelButton.title = model.phase == .rollingBack ? "Stop Rolling Back" : "Cancel Import"
+        cancelButton.title = model.phase == .rollingBack
+            ? String(localized: "Stop Rolling Back", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            : String(localized: "Cancel Import", table: "LibraryUI", bundle: RedlampLocalization.bundle)
         resumeButton.isHidden = model.interrupted.isEmpty || model.isBusy
         rollBackButton.isHidden = model.rollBackTarget == nil || model.isBusy
         if model.phase == .copying, let progress = model.progress, progress.photos > 0 {
@@ -270,7 +283,17 @@ public final class ImportWindowController: NSWindowController, NSWindowDelegate 
         panel.canChooseFiles = false
         panel.canCreateDirectories = true
         panel.prompt = String(localized: "Choose", table: "LibraryUI", bundle: RedlampLocalization.bundle)
-        panel.message = backup ? "Choose where the backup copies go." : "Choose where the photos are copied to."
+        panel.message = backup
+            ? String(
+                localized: "Choose where the backup copies go.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+            : String(
+                localized: "Choose where the photos are copied to.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         panel.directoryURL = backup ? model.settings.backup : model.settings.destination
         panel.beginSheetModal(for: window) { [weak self] response in
             guard let self else { return }

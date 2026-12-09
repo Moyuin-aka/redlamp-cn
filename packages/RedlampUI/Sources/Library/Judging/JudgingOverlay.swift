@@ -588,22 +588,43 @@ final class JudgingOverlay {
         var parts: [String] = []
         if isShown, model.showRawClipping, let url {
             if !SupportedFormats.isRaw(url) {
-                parts.append("no sensor data")
+                parts.append(String(
+                    localized: "no sensor data",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
             } else if let marks {
                 parts.append(drawn.clipping || drawn.region || marks.image != nil
-                    ? "sensor clipping marked" : "nothing clipped on the sensor")
+                    ? String(
+                        localized: "sensor clipping marked",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    )
+                    : String(
+                        localized: "nothing clipped on the sensor",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ))
             } else if clippingFailed == shownPhoto {
-                parts.append("the raw couldn't be read")
+                parts.append(String(
+                    localized: "the raw couldn't be read",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
             }
         }
         if drawn.peaking {
-            parts.append("focus peaking")
+            parts.append(String(localized: "focus peaking", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         }
         if drawn.afPoints {
-            parts.append("AF point")
+            parts.append(String(localized: "AF point", table: "LibraryUI", bundle: RedlampLocalization.bundle))
         }
         if lens.isShown, let magnification = model.libraryJudging.magnification {
-            parts.append("loupe at \(magnification.title)")
+            parts.append(String(
+                localized: "loupe at \(magnification.title)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
         return parts
     }

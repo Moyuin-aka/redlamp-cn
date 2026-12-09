@@ -1526,7 +1526,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "步幅 %lld"
+            "value": "步骤 %lld"
           }
         }
       }

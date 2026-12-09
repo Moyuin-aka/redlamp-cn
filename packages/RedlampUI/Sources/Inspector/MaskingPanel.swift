@@ -419,10 +419,26 @@ struct DrawingHint: View {
             )
         }
         return switch model.drawingKind {
-        case .radial: "Drag on the photo to draw the radial gradient. Shift keeps it circular."
-        case .brush: "Paint on the photo. Hold Option to erase; [ and ] or ⌘-scroll change the size, with Shift the feather. Hold Space to move the photo."
-        case .colorRange: "Click or drag on the photo to sample a color. Shift-click adds a sample (up to 5)."
-        case .luminanceRange: "Click on the photo to select tones like the one there."
+        case .radial: String(
+                localized: "Drag on the photo to draw the radial gradient. Shift keeps it circular.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .brush: String(
+                localized: "Paint on the photo. Hold Option to erase; [ and ] or ⌘-scroll change the size, with Shift the feather. Hold Space to move the photo.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .colorRange: String(
+                localized: "Click or drag on the photo to sample a color. Shift-click adds a sample (up to 5).",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
+        case .luminanceRange: String(
+                localized: "Click on the photo to select tones like the one there.",
+                table: "Develop",
+                bundle: RedlampLocalization.bundle,
+            )
         case .objects: model.objectSelection == .rectangle
             ? String(
                 localized: "Click an object, or drag a box around it, to select it. Click again to add to it, Option-click to take away.",
@@ -975,11 +991,10 @@ struct RangeBar: View {
 
     private static let stopSpec = FieldSpec(range: 0 ... 100)
     private static let stopNames = [
-        "Where the range starts", "Where it's full from", String(
-            localized: "Where it stops being full",
-            table: "Develop",
-            bundle: RedlampLocalization.bundle,
-        ), "Where it ends",
+        String(localized: "Where the range starts", table: "Develop", bundle: RedlampLocalization.bundle),
+        String(localized: "Where it's full from", table: "Develop", bundle: RedlampLocalization.bundle),
+        String(localized: "Where it stops being full", table: "Develop", bundle: RedlampLocalization.bundle),
+        String(localized: "Where it ends", table: "Develop", bundle: RedlampLocalization.bundle),
     ]
 
     var body: some View {

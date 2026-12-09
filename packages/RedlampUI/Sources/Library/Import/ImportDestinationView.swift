@@ -50,7 +50,7 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
         target: nil,
         action: nil,
     )
-    private let keywords = NSTokenField()
+    private let keywords = GrowingTokenField()
     private let presets = NSPopUpButton()
     private let presetNote = ImportDestinationViewController.note("")
     private let ejects = NSButton(
@@ -141,6 +141,7 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
             table: "LibraryUI",
             bundle: RedlampLocalization.bundle,
         )
+        keywords.lines = 2
         keywords.setAccessibilityIdentifier("import.keywords")
         presets.target = self
         presets.action = #selector(presetChosen)
@@ -302,7 +303,7 @@ final class ImportDestinationViewController: NSViewController, NSTextFieldDelega
         }
         updatePresets()
         ejects.state = model.preferences.ejectsAfterImport ? .on : .off
-        let lines = model.destinationLines
+        let lines = model.localizedDestinationLines
         destinations.stringValue = lines.joined(separator: "\n")
         destinations.isHidden = lines.isEmpty
         let busy = model.phase == .copying || model.phase == .planning

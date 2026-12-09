@@ -13,7 +13,10 @@ import UniformTypeIdentifiers
 /// forward. Closing it while it imports lets the import carry on.
 @MainActor
 public final class LightroomWindowController: NSWindowController, NSWindowDelegate {
-    public nonisolated static let title = "Import from Lightroom Classic"
+    public nonisolated static var title: String {
+        String(localized: "Import from Lightroom Classic", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+    }
+
     /// The window open now.
     @_spi(Harness) public private(set) static var current: LightroomWindowController?
     /// The window's content as it opens, 628 points high with the title bar, and the window at its smallest: within
@@ -194,7 +197,11 @@ public final class LightroomWindowController: NSWindowController, NSWindowDelega
     // MARK: - The model
 
     private func changed() {
-        catalogLabel.stringValue = model.catalogURL?.path ?? "No catalog chosen"
+        catalogLabel.stringValue = model.catalogURL?.path ?? String(
+            localized: "No catalog chosen",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         chooseButton.isEnabled = !model.isBusy
         let screen = model.screen
         if shown.screen != screen {
@@ -213,9 +220,14 @@ public final class LightroomWindowController: NSWindowController, NSWindowDelega
             button.isHidden = false
         }
         buttons.first { $0.kind == .undo }?.button.toolTip = model.lastImport.map { record in
-            "Takes back the import of \(LightroomImportModel.count(record.photos, "photo")) from "
-                + "“\(URL(fileURLWithPath: record.catalog).deletingPathExtension().lastPathComponent)”, "
-                + LightroomSetupScreen.day(record.date)
+            let photos = RedlampLocalization.libraryCount(record.photos, "photo")
+            let catalog = URL(fileURLWithPath: record.catalog).deletingPathExtension().lastPathComponent
+            let day = LightroomSetupScreen.day(record.date)
+            return String(
+                localized: "Takes back the import of \(photos) from “\(catalog)”, \(day)",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
         }
         if closedWhileBusy, !model.isBusy, Self.current === self {
             Self.current = nil

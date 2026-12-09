@@ -293,7 +293,7 @@ private struct FilmstripSync: View {
             ProgressView(value: Double(progress.done), total: Double(max(progress.total, 1)))
                 .frame(width: 80)
             Text(String(
-                localized: "\(progress.title): \(progress.done) of \(progress.total)",
+                localized: "\(progress.localizedTitle): \(progress.done) of \(progress.total)",
                 table: "LibraryUI",
                 bundle: RedlampLocalization.bundle,
             ))

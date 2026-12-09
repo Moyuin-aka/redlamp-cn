@@ -151,6 +151,7 @@ public enum ShortcutAction: String, CaseIterable, Sendable, Identifiable {
     case beforeAfter, nextCompareLayout, previousCompareLayout
     case toggleZoom, zoomIn, zoomOut
     case clipping, rawClipping, colorAssessment, labReadout, infoOverlay, lightsOut, fullScreenPreview, toggleToolbar
+    case cycleDevelopBackground, cycleDevelopBackgroundBack
 
     // Panels
     case toggleSidePanels, toggleAllPanels, toggleFilmstrip, toggleLeftPanel, toggleRightPanel
@@ -217,7 +218,8 @@ public enum ShortcutAction: String, CaseIterable, Sendable, Identifiable {
             .library
         case .beforeAfter, .nextCompareLayout, .previousCompareLayout,
              .toggleZoom, .zoomIn, .zoomOut, .clipping, .rawClipping, .colorAssessment, .labReadout, .infoOverlay,
-             .lightsOut, .fullScreenPreview, .toggleToolbar:
+             .lightsOut, .fullScreenPreview, .toggleToolbar, .cycleDevelopBackground,
+             .cycleDevelopBackgroundBack:
             .view
         case .toggleSidePanels, .toggleAllPanels, .toggleFilmstrip, .toggleLeftPanel, .toggleRightPanel,
              .panelBasic, .panelToneCurve, .panelColorMixer, .panelColorGrading, .panelDetail,
@@ -356,6 +358,8 @@ public enum ShortcutAction: String, CaseIterable, Sendable, Identifiable {
         case .labReadout: "Show L*a*b* Values"
         case .infoOverlay: "Cycle Info Overlay"
         case .lightsOut: "Cycle Lights Out"
+        case .cycleDevelopBackground: "Next Background Color"
+        case .cycleDevelopBackgroundBack: "Previous Background Color"
         case .fullScreenPreview: "Full Screen Preview"
         case .toggleToolbar: "Show / Hide Toolbar"
         case .toggleSidePanels: "Hide Side Panels"
@@ -540,6 +544,8 @@ public enum ShortcutAction: String, CaseIterable, Sendable, Identifiable {
         case .labReadout: []
         case .infoOverlay: [.char("i")]
         case .lightsOut: [.char("l")]
+        case .cycleDevelopBackground: [.char("l", option: true)]
+        case .cycleDevelopBackgroundBack: [.char("l", shift: true, option: true)]
         case .fullScreenPreview: [.char("f")]
         case .toggleToolbar: [.char("t"), KeyCombo(.function(5))]
         case .toggleSidePanels: [KeyCombo(.tab)]
@@ -572,8 +578,10 @@ public enum ShortcutAction: String, CaseIterable, Sendable, Identifiable {
         case .syncSettingsAgain: [.char("s", shift: true, option: true, command: true)]
         case .undoSync: []
         case .toggleAutoSync: [.char("a", shift: true, option: true, command: true)]
-        // Lightroom's ⌘A and ⌘D with Option: without it they would take Select All from text fields.
-        case .selectAllPhotos: [.char("a", option: true, command: true)]
+        // Lightroom's ⌘A and ⌘D with Option, which their menu items carry: the Edit menu's Select All carries ⌘A, and
+        // keeps it for text fields. ⌘A is Select All Photos' as well wherever else the editor has the keys
+        // (`Keymap.sharedWithText`, #543).
+        case .selectAllPhotos: [.char("a", option: true, command: true), .char("a", command: true)]
         case .deselectOtherPhotos: [.char("d", option: true, command: true)]
         case .pasteSettings: [.char("v", shift: true, command: true)]
         case .pastePrevious: [.char("v", option: true, command: true)]

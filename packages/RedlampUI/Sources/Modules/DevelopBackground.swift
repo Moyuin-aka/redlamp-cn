@@ -1,0 +1,90 @@
+import AppKit
+import Observation
+import RedlampCanvas
+
+/// The grey around the photo in Develop, as Lightroom's right-click on the canvas chooses it. The Library's views
+/// keep `PhotoSurround`'s dark grey.
+public enum DevelopBackground: String, CaseIterable, Sendable {
+    case white, lightGray, gray, mediumGray, darkGray, black
+
+    public var title: String {
+        switch self {
+        case .white: "White"
+        case .lightGray: "Light Gray"
+        case .gray: "Gray"
+        case .mediumGray: "Medium Gray"
+        case .darkGray: "Dark Gray"
+        case .black: "Black"
+        }
+    }
+
+    /// The grey `step` places after this one in the menu, round its end: ⌥L's step forward and ⇧⌥L's back.
+    func neutral(after step: Int) -> DevelopBackground {
+        let all = Self.allCases
+        let index = all.firstIndex(of: self) ?? 0
+        return all[((index + step) % all.count + all.count) % all.count]
+    }
+
+    /// Linear, as the canvas clears to it: Lightroom's greys (sRGB #ffffff, #e3e3e3, #bbbbbb, #777777, #1f1f1f and
+    /// #010101), its dark grey being the canvas's own.
+    var level: Double {
+        switch self {
+        case .white: 1
+        case .lightGray: 0.7682
+        case .gray: 0.4969
+        case .mediumGray: 0.1845
+        case .darkGray: CanvasMetalView.defaultSurround
+        case .black: 0.0003
+        }
+    }
+}
+
+/// Develop's background, saved in user defaults as it changes; `shared` is the app's.
+@MainActor @Observable
+final class DevelopBackgroundPreference: NSObject {
+    static let shared = DevelopBackgroundPreference()
+    static let defaultsKey = "app.redlamp.developBackground"
+
+    var background: DevelopBackground {
+        didSet { defaults.set(background.rawValue, forKey: Self.defaultsKey) }
+    }
+
+    @ObservationIgnored private let defaults: UserDefaults
+
+    init(defaults: UserDefaults = .standard) {
+        self.defaults = defaults
+        background = defaults.string(forKey: Self.defaultsKey).flatMap(DevelopBackground.init) ?? .darkGray
+        super.init()
+    }
+
+    /// The menu a right-click on the canvas outside the photo opens.
+    func menu() -> NSMenu {
+        let menu = NSMenu(title: String(localized: "Background", table: "Shell", bundle: RedlampLocalization.bundle))
+        for (index, choice) in DevelopBackground.allCases.enumerated() {
+            let item = NSMenuItem(
+                title: RedlampLocalization.shellTitle(choice.title),
+                action: #selector(choose(_:)),
+                keyEquivalent: "",
+            )
+            item.target = self
+            item.tag = index
+            item.state = choice == background ? .on : .off
+            menu.addItem(item)
+        }
+        return menu
+    }
+
+    @objc private func choose(_ sender: NSMenuItem) {
+        background = DevelopBackground.allCases[sender.tag]
+    }
+}
+
+public extension EditorModel {
+    /// View › Background Color, and a right-click on the canvas outside the photo: the grey around the photo in
+    /// Develop. The app's, kept across launches; dark grey at first. Lights Out and the Color Assessment View
+    /// replace it while they're on.
+    var developBackground: DevelopBackground {
+        get { DevelopBackgroundPreference.shared.background }
+        set { DevelopBackgroundPreference.shared.background = newValue }
+    }
+}

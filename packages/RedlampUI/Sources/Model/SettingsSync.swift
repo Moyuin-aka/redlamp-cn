@@ -122,6 +122,40 @@ public final class SettingsSync {
         public var title: String
         public var done: Int
         public var total: Int
+
+        var localizedTitle: String {
+            Self.localize(title)
+        }
+
+        private static func localize(_ canonical: String) -> String {
+            if canonical.hasPrefix("Undo ") {
+                let inner = String(canonical.dropFirst("Undo ".count))
+                return String(
+                    localized: "Undo \(localize(inner))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+            }
+            if canonical.hasPrefix("Apply ") {
+                let name = String(canonical.dropFirst("Apply ".count))
+                return String(
+                    localized: "Apply \(name)",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
+            }
+            let known: Set = [
+                "Sync Settings",
+                "Paste Settings",
+                "Paste from Previous",
+                "Remove Dust",
+                "Finding Dust",
+                "Update AI Masks",
+                "Auto Sync",
+                "Convert Lightroom Edits",
+            ]
+            return known.contains(canonical) ? RedlampLocalization.libraryTitle(canonical) : canonical
+        }
     }
 
     public private(set) var progress: Progress?

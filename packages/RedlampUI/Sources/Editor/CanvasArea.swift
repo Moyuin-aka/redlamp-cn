@@ -31,9 +31,11 @@ import UniformTypeIdentifiers
                             ? .sample : .zoom),
                     surround: model.colorAssessment
                         ? CanvasMetalView.assessmentSurround
+                        : model.lightsOut == 0 ? model.developBackground.level
                         : PhotoSurround.level(lightsOut: model.lightsOut),
                     whiteFrame: model.colorAssessment ? CanvasMetalView.assessmentFrame : 0,
                     forwardsCoveredEvents: model.commandPalette == nil,
+                    surroundMenu: { DevelopBackgroundPreference.shared.menu() },
                     onSample: { model.sampleEyedropper(at: $0) },
                     onHover: { model.hoverReadout(at: $0) },
                     onCommandScroll: { model.scrollSizedBrush(by: $0, feather: $1) },
@@ -508,7 +510,7 @@ public struct CompareLayoutPicker: View {
             ),
         ) {
             ForEach(CompareLayout.allCases) { layout in
-                Label(layout.title, systemImage: layout.symbol).tag(layout)
+                Label(RedlampLocalization.shellTitle(layout.title), systemImage: layout.symbol).tag(layout)
             }
         }
         .pickerStyle(.inline)

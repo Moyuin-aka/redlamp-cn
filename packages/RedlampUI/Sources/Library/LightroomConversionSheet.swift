@@ -17,7 +17,11 @@ struct LightroomConversionSheet: View {
                 .font(.headline)
             switch conversion.stage {
             case .reading:
-                ProgressView("Reading the Lightroom edits of \(conversion.localizedSubject)…")
+                ProgressView(String(
+                    localized: "Reading the Lightroom edits of \(conversion.localizedSubject)…",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ))
                 buttons { cancel }
             case let .report(scan):
                 report(scan)
@@ -99,7 +103,14 @@ struct LightroomConversionSheet: View {
                         names(LightroomXMPScan.title(of: reason.reason), reason.photos)
                     }
                     if !scan.edited.isEmpty {
-                        names("Already edited in Redlamp", scan.edited)
+                        names(
+                            String(
+                                localized: "Already edited in Redlamp",
+                                table: "LibraryUI",
+                                bundle: RedlampLocalization.bundle,
+                            ),
+                            scan.edited,
+                        )
                     }
                     Text(String(
                         localized: "Nothing of Lightroom’s is written: the photos and their XMP stay as they are.",

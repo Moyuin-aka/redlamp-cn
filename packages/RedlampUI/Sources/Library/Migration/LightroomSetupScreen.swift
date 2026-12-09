@@ -92,7 +92,14 @@ final class LightroomSetupScreen: NSObject {
     init(editor: EditorModel?) {
         self.editor = editor
         backButton = NSButton(
-            image: NSImage(systemSymbolName: "chevron.backward", accessibilityDescription: "Back") ?? NSImage(),
+            image: NSImage(
+                systemSymbolName: "chevron.backward",
+                accessibilityDescription: String(
+                    localized: "Back",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                ),
+            ) ?? NSImage(),
             target: nil, action: nil,
         )
         super.init()
@@ -876,26 +883,66 @@ final class LightroomSetupScreen: NSObject {
         let actions: [(String, String, Selector, String)] = switch part {
         case .catalog: [
                 (
-                    "review", "Review…", #selector(reviewCatalog),
-                    "Shows what the catalog would bring across before anything is written, then imports it",
+                    "review",
+                    String(localized: "Review…", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                    #selector(reviewCatalog),
+                    String(
+                        localized: "Shows what the catalog would bring across before anything is written, then imports it",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 ),
-                ("choose", "Choose…", #selector(askForCatalog), "Choose another Lightroom Classic catalog, or a copy"),
+                (
+                    "choose",
+                    String(localized: "Choose…", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                    #selector(askForCatalog),
+                    String(
+                        localized: "Choose another Lightroom Classic catalog, or a copy",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                ),
             ]
         case .presets: [
                 (
-                    "import", "Import Presets", #selector(importFoundPresets),
-                    "Brings these presets in as recipes in the Recipes panel, with a report of how their settings "
-                        + "came across",
+                    "import",
+                    String(localized: "Import Presets", table: "LibraryUI", bundle: RedlampLocalization.bundle),
+                    #selector(importFoundPresets),
+                    String(
+                        localized: "Brings these presets in as recipes in the Recipes panel, with a report of how their settings came across",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 ),
             ]
         case .profiles: [
                 (
-                    "choose", "Choose Camera Profiles…", #selector(chooseCameraProfiles),
-                    "Adobe camera profiles (.dcp) and profiles (.xmp) from anywhere on this Mac, read where they are",
+                    "choose",
+                    String(
+                        localized: "Choose Camera Profiles…",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    #selector(chooseCameraProfiles),
+                    String(
+                        localized: "Adobe camera profiles (.dcp) and profiles (.xmp) from anywhere on this Mac, read where they are",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 ),
                 (
-                    "open", "Open Lens Profiles Folder", #selector(openLensProfiles),
-                    "Lens profiles you put in Redlamp's Lens Profiles folder are used on this Mac",
+                    "open",
+                    String(
+                        localized: "Open Lens Profiles Folder",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
+                    #selector(openLensProfiles),
+                    String(
+                        localized: "Lens profiles you put in Redlamp's Lens Profiles folder are used on this Mac",
+                        table: "LibraryUI",
+                        bundle: RedlampLocalization.bundle,
+                    ),
                 ),
             ]
         }

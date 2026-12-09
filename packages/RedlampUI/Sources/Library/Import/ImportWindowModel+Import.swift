@@ -396,6 +396,20 @@ extension ImportWindowModel {
         guard let verified, let total, phase == .copying || phase == .finished, rollback == nil else { return [] }
         return roots.map { "\($0.lastPathComponent): \(verified) of \(Self.count(total, "photo")) verified" }
     }
+
+    var localizedDestinationLines: [String] {
+        let roots = [settings.destination] + (settings.backup.map { [$0] } ?? [])
+        let verified = progress?.done ?? outcome?.verified
+        let total = progress?.photos ?? outcome?.photos
+        guard let verified, let total, phase == .copying || phase == .finished, rollback == nil else { return [] }
+        return roots.map { root in
+            String(
+                localized: "\(root.lastPathComponent): \(verified) of \(RedlampLocalization.libraryCount(total, "photo")) verified",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
+        }
+    }
 }
 
 /// The latest of something told often from other threads, taken on the main thread now and then.

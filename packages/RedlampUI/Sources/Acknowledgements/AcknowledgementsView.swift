@@ -207,7 +207,11 @@ struct AcknowledgementsView: View {
     private func texts(_ texts: [Acknowledgements.LicenceText]) -> some View {
         ForEach(texts) { text in
             Text(text.localizedTitle).font(.headline).padding(.top, 8)
-            licence(text.contents(in: model.bundle) ?? "This build is missing \(text.file).")
+            licence(text.contents(in: model.bundle) ?? String(
+                localized: "This build is missing \(text.file).",
+                table: "Auxiliary",
+                bundle: RedlampLocalization.bundle,
+            ))
         }
     }
 

@@ -29,7 +29,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "水绿色"
+            "value": "浅绿色"
           }
         }
       },
@@ -46,7 +46,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "泛光"
+            "value": "柔光"
           }
         }
       },
@@ -80,7 +80,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "蓝色原色"
+            "value": "蓝原色"
           }
         }
       },
@@ -131,7 +131,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "颜色细节"
+            "value": "色彩细节"
           }
         }
       },
@@ -148,7 +148,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "彩色降噪"
+            "value": "色彩降噪"
           }
         }
       },
@@ -165,7 +165,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "颜色平滑度"
+            "value": "色彩平滑度"
           }
         }
       },
@@ -182,7 +182,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "去除色边"
+            "value": "去边"
           }
         }
       },
@@ -250,7 +250,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "灰尘与划痕"
+            "value": "蒙尘与划痕"
           }
         }
       },
@@ -352,7 +352,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "绿色原色"
+            "value": "绿原色"
           }
         }
       },
@@ -420,7 +420,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "亮度对比度"
+            "value": "明度对比度"
           }
         }
       },
@@ -437,7 +437,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "亮度细节"
+            "value": "明度细节"
           }
         }
       },
@@ -454,7 +454,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "亮度降噪"
+            "value": "明度降噪"
           }
         }
       },
@@ -573,7 +573,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "裁剪后晕影"
+            "value": "裁剪后暗角"
           }
         }
       },
@@ -607,7 +607,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "打印边框"
+            "value": "相纸边框"
           }
         }
       },
@@ -692,7 +692,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "红色原色"
+            "value": "红原色"
           }
         }
       },
@@ -777,7 +777,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "色调"
+            "value": "影调"
           }
         }
       },
@@ -794,7 +794,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "晕影强度"
+            "value": "暗角强度"
           }
         }
       },
@@ -811,7 +811,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "晕影羽化"
+            "value": "暗角羽化"
           }
         }
       },
@@ -828,7 +828,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "晕影高光"
+            "value": "暗角高光"
           }
         }
       },
@@ -845,7 +845,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "晕影中点"
+            "value": "暗角中点"
           }
         }
       },
@@ -862,7 +862,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "晕影圆度"
+            "value": "暗角圆度"
           }
         }
       },
@@ -1406,7 +1406,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "紫色低色色相"
+            "value": "紫色色相下限"
           }
         }
       },
@@ -1508,7 +1508,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "亮度"
+            "value": "明度"
           }
         }
       },
@@ -1559,7 +1559,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "阴影分割"
+            "value": "阴影拆分点"
           }
         }
       },
@@ -1865,7 +1865,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Color Chrome"
+            "value": "色彩效果"
           }
         }
       },
@@ -1984,7 +1984,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "绿色高色色相"
+            "value": "绿色色相上限"
           }
         }
       },
@@ -2052,7 +2052,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "亮度范围"
+            "value": "明度范围"
           }
         }
       },
@@ -2171,7 +2171,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "高光分割"
+            "value": "高光拆分点"
           }
         }
       },
@@ -2239,7 +2239,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "中间调分割"
+            "value": "中间调拆分点"
           }
         }
       },
@@ -2273,7 +2273,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "紫色高色色相"
+            "value": "紫色色相上限"
           }
         }
       },
@@ -2324,7 +2324,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "晕影"
+            "value": "暗角"
           }
         }
       },
@@ -2375,7 +2375,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chrome FX Blue"
+            "value": "色彩效果蓝"
           }
         }
       },
@@ -2426,7 +2426,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "灰尘"
+            "value": "尘点"
           }
         }
       },
@@ -2443,7 +2443,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "可视化"
+            "value": "显示灵敏度"
           }
         }
       },
@@ -2630,7 +2630,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "亮度偏移"
+            "value": "明度偏移"
           }
         }
       },
@@ -2647,7 +2647,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "边缘标记"
+            "value": "片边字样"
           }
         }
       },
@@ -2681,7 +2681,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "亮度均匀度"
+            "value": "明度均匀度"
           }
         }
       },
@@ -2732,7 +2732,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "绿色低色色相"
+            "value": "绿色色相下限"
           }
         }
       },
@@ -3472,7 +3472,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "灰尘与划痕"
+            "value": "蒙尘与划痕"
           }
         }
       },
@@ -3490,7 +3490,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "光晕与泛光"
+            "value": "光晕与柔光"
           }
         }
       },
@@ -3706,7 +3706,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "晕影"
+            "value": "暗角"
           }
         }
       },

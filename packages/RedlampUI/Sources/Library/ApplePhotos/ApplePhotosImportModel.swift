@@ -19,8 +19,8 @@ final class ApplePhotosImportModel {
 
         var title: String {
             switch self {
-            case .keep: "Keep in Photos"
-            case .copy: "Copy into a Folder"
+            case .keep: String(localized: "Keep in Photos", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+            case .copy: String(localized: "Copy into a Folder", table: "LibraryUI", bundle: RedlampLocalization.bundle)
             }
         }
     }
@@ -219,7 +219,11 @@ final class ApplePhotosImportModel {
                 self.access = access
                 phase = .access
             } else {
-                problem = "Photos' albums couldn't be read: \(error)"
+                problem = String(
+                    localized: "Photos' albums couldn't be read: \(String(describing: error))",
+                    table: "LibraryUI",
+                    bundle: RedlampLocalization.bundle,
+                )
                 presentationProblem = String(
                     localized: "Photos' albums couldn't be read: \(String(describing: error))",
                     table: "LibraryUI",
@@ -336,7 +340,11 @@ final class ApplePhotosImportModel {
         let ids = keeping
         guard phase == .choosing, !ids.isEmpty, let first = chosenAlbums.first, let editor else { return false }
         guard let service = editor.library.service, service.applePhotosIndexer != nil else {
-            problem = "Albums can be added once the library has opened."
+            problem = String(
+                localized: "Albums can be added once the library has opened.",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             presentationProblem = String(
                 localized: "Albums can be added once the library has opened.",
                 table: "LibraryUI",
@@ -391,7 +399,11 @@ final class ApplePhotosImportModel {
             counted = settings
             phase = .reviewing
         case let .failure(error):
-            problem = "The albums couldn't be counted: \(error)"
+            problem = String(
+                localized: "The albums couldn't be counted: \(String(describing: error))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             presentationProblem = String(
                 localized: "The albums couldn't be counted: \(String(describing: error))",
                 table: "LibraryUI",
@@ -535,7 +547,11 @@ final class ApplePhotosImportModel {
                 )
             }
         case let .failure(error):
-            problem = "The import stopped: \(error)"
+            problem = String(
+                localized: "The import stopped: \(String(describing: error))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             presentationProblem = String(
                 localized: "The import stopped: \(String(describing: error))",
                 table: "LibraryUI",
@@ -590,7 +606,11 @@ final class ApplePhotosImportModel {
             )
             phase = .undone
         case let .failure(error):
-            problem = "Undo Import stopped: \(error)"
+            problem = String(
+                localized: "Undo Import stopped: \(String(describing: error))",
+                table: "LibraryUI",
+                bundle: RedlampLocalization.bundle,
+            )
             presentationProblem = String(
                 localized: "Undo Import stopped: \(String(describing: error))",
                 table: "LibraryUI",

@@ -11,15 +11,19 @@ final class KeywordPainterButton: NSButton {
         self.model = model
         super.init(frame: .zero)
         title = ""
-        image = PixelSymbol.image("paintbrush.pointed", pointSize: 13, accessibilityDescription: "Painter")
+        let painterTitle = String(localized: "Painter", table: "LibraryUI", bundle: RedlampLocalization.bundle)
+        image = PixelSymbol.image("paintbrush.pointed", pointSize: 13, accessibilityDescription: painterTitle)
         imagePosition = .imageOnly
-        setAccessibilityLabel(String(localized: "Painter", table: "LibraryUI", bundle: RedlampLocalization.bundle))
+        setAccessibilityLabel(painterTitle)
         setButtonType(.pushOnPushOff)
         bezelStyle = .push
         controlSize = .regular
         font = PanelControls.font
-        toolTip = "\(ShortcutAction.keywordPainter.title) (\(ShortcutAction.keywordPainter.combos.first?.display ?? "")): "
-            + "click or drag over photos in the grid to put the keyword set's keywords on them, ⌥ to take them off"
+        toolTip = String(
+            localized: "\(ShortcutAction.keywordPainter.title) (\(ShortcutAction.keywordPainter.combos.first?.display ?? "")): click or drag over photos in the grid to put the keyword set's keywords on them, ⌥ to take them off",
+            table: "LibraryUI",
+            bundle: RedlampLocalization.bundle,
+        )
         setAccessibilityIdentifier("keywording.painter")
         target = self
         action = #selector(pressed)
